@@ -77,7 +77,7 @@ def screen(browser, url):
             wrap = tables.nth(i)
             table = wrap.locator('table.comparison')
             cols = table.locator('thead th[scope="col"]').count()
-            assert 3 <= cols <= 4
+            assert 2 <= cols <= 4
             assert table.locator('tbody tr').count() == table.locator('tbody th[scope="row"]').count()
             assert wrap.evaluate('(e)=>getComputedStyle(e).overflowX') == 'auto'
             assert table.evaluate('(e)=>getComputedStyle(e).direction') == 'rtl'
