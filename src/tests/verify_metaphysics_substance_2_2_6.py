@@ -47,8 +47,8 @@ assert all(t in dossier for t in (
 
 main = dossier[dossier.index('<div class="chapter-body">'):dossier.index('<nav class="chapter-endnav"')]
 details = list(re.finditer(r'<details class="hikam-source-depth-inline"[\s\S]*?</details>', main))
-assert len(details) == 5
-assert [int(re.search(r'data-depth-count="(\d+)"', d.group()).group(1)) for d in details] == [2,2,2,3,3]
+assert len(details) == 11
+assert [int(re.search(r'data-depth-count="(\d+)"', d.group()).group(1)) for d in details] == [2,1,1,1,1,1,1,1,1,1,1]
 assert main.count('class="hikam-source-depth-item"') == 12
 assert main.count('class="hikam-source-depth-citation"') == 12
 for d in details:
@@ -101,7 +101,8 @@ print(f"PASS: Ross/Lawson-Tancred explicit authors, 42-page source map, 13 compa
 
 # 29 November 2026: scoped source-led study aid / direct-exposition migration.
 def unit_words(markup: str) -> int:
-    text = re.sub(r"<[^>]+>", "", markup)
+    text = re.sub(r"</(?:p|li)>", " ", markup)
+    text = re.sub(r"<[^>]+>", "", text)
     return sum(1 for token in text.split() if any(c.isalnum() for c in token))
 
 assert 'class="checkpoint"' not in main
@@ -109,6 +110,7 @@ assert 'class="exam-tip"' not in main
 assert main.count('class="box concept"') == 1
 assert main.count('class="box definition"') == 2
 assert main.count('class="box memory"') == 4
+assert main.count('class="box highyield"') == 1
 assert len(re.findall(r'<table class="comparison">', visible)) == 8
 for cell in re.findall(r'<t[dh](?: [^>]*)?>([\s\S]*?)</t[dh]>', dossier):
     assert unit_words(cell) <= 20, cell

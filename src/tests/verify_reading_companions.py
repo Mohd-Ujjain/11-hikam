@@ -494,9 +494,9 @@ assert '<h1 class="chapter-title">Substance, Change and Intelligibility: An Intr
 assert len(re.findall(r'<h2 class="endh">', d226)) == 6
 assert d226.count('class="examq-cat"') == 5
 d226_depth = list(re.finditer(r'<details class="hikam-source-depth-inline"[\s\S]*?</details>', d226_body))
-assert len(d226_depth) == 5
+assert len(d226_depth) == 11
 assert [int(re.search(r'data-depth-count="(\d+)"', block.group()).group(1))
-        for block in d226_depth] == [2, 2, 2, 3, 3]
+        for block in d226_depth] == [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
 assert d226_body.count('class="hikam-source-depth-item"') == 12
 assert all(item['source']['author'] == 'Hugh Lawson-Tancred'
            and item['source']['printedPages'] and all(1 <= p <= 42 for p in item['source']['printedPages'])
