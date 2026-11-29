@@ -275,3 +275,14 @@ This archived edition is read-only, not a reader build input and must never be a
 - **Purpose:** preserve the previously published source-led edition before applying the newly adopted component roles and word limits. Earlier archived editions remain independently immutable.
 
 This archive is excluded from reader build inputs. The scoped 3.2.5 source/aid check protects its exact bytes. It is historical evidence, not the current chapter or an authority overriding the supplied original.
+
+## 29 November 2026 — direct-exposition pass (six Arabic dossiers)
+
+The authoritative baseline is [`6f8acaae08a7e12492f43be3f19a83fdd660f44a`](https://github.com/MohdUjjain/11-hikam/commit/6f8acaae08a7e12492f43be3f19a83fdd660f44a). Each file contains exactly its complete chapter section, without an added trailing newline. The matching predecessor Companion manifest remains pinned in that baseline commit. Earlier archives are unchanged; these files are not reader build inputs.
+
+- [3.1.5 — complete pre-exposition edition](dossier-3.1.5-before-2026-11-29-direct-exposition.html)
+- [3.2.1 — complete pre-exposition edition](dossier-3.2.1-before-2026-11-29-direct-exposition.html)
+- [3.2.2 — complete pre-exposition edition](dossier-3.2.2-before-2026-11-29-direct-exposition.html)
+- [3.2.3 — complete pre-exposition edition](dossier-3.2.3-before-2026-11-29-direct-exposition.html)
+- [3.2.4 — complete pre-exposition edition](dossier-3.2.4-before-2026-11-29-direct-exposition.html)
+- [3.2.5 — complete pre-exposition edition](dossier-3.2.5-before-2026-11-29-direct-exposition.html)
