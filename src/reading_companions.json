@@ -4706,11 +4706,11 @@
     {
       "id": "h226-project",
       "chapter": "ch2-2-6",
-      "passage": "Lawson-Tancred does not offer a simple definition of metaphysics. Science uses observation and revisable hypotheses, whi",
-      "text": "comprehensive knowledge beyond changes",
+      "passage": "A simple definition of metaphysics is elusive. Dissatisfaction with the provisional picture offered by science moti",
+      "text": "comprehensive knowledge immune to shifts",
       "kind": "Contextual explanation",
       "title": "Metaphysics’ ambition",
-      "explanation": "Metaphysics asks for a comprehensive rational view that remains stable despite changes in empirical theories. This distinguishes the aim from scientific hypotheses without treating the aim as necessarily fulfilled.",
+      "explanation": "Scientific hypotheses can change with new observations; metaphysics seeks a more secure account of reality. The difference concerns the intended kind of knowledge, not whether metaphysics actually attains it.",
       "source": {
         "author": "Hugh Lawson-Tancred",
         "work": "Introduction to The Metaphysics (Penguin Classics, 1998); page locator is PDF page",
@@ -4719,18 +4719,18 @@
         ]
       },
       "added_value": "Explains the local source-based inference without placing essential premises in the popup.",
-      "simple": "Metaphysics asks for a comprehensive rational view that remains stable despite changes in empirical theories.",
-      "why_here": "This distinguishes the aim from scientific hypotheses without treating the aim as necessarily fulfilled.",
+      "simple": "Scientific hypotheses can change with new observations; metaphysics seeks a more secure account of reality.",
+      "why_here": "The difference concerns the intended kind of knowledge, not whether metaphysics actually attains it.",
       "remember": "Ambition is not achievement."
     },
     {
       "id": "h226-value",
       "chapter": "ch2-2-6",
-      "passage": "Ordinary facts thus become premises for extraordinary claims about reality; Plato, Kant and Russell illustrate the appro",
-      "text": "arguments can remain worth study",
+      "passage": "The characteristic metaphysical leap runs from familiar premises to extraordinary conclusions. The gap is stupendou",
+      "text": "arguments retain their value",
       "kind": "Contextual explanation",
-      "title": "Arguments without proven conclusions",
-      "explanation": "An argument may reveal important problems and reasoning even if its extraordinary final conclusion is unsuccessful. The author is explaining why historical metaphysical texts still repay reading.",
+      "title": "Arguments without successful conclusions",
+      "explanation": "A philosophical argument can be profound even if its reasoning is invalid or its premises wrong. The intellectual value of dissecting an argument explains the continuing study of metaphysical systems.",
       "source": {
         "author": "Hugh Lawson-Tancred",
         "work": "Introduction to The Metaphysics (Penguin Classics, 1998); page locator is PDF page",
@@ -4739,18 +4739,18 @@
         ]
       },
       "added_value": "Explains the local source-based inference without placing essential premises in the popup.",
-      "simple": "An argument may reveal important problems and reasoning even if its extraordinary final conclusion is unsuccessful.",
-      "why_here": "The author is explaining why historical metaphysical texts still repay reading.",
+      "simple": "A philosophical argument can be profound even if its reasoning is invalid or its premises wrong.",
+      "why_here": "The intellectual value of dissecting an argument explains the continuing study of metaphysical systems.",
       "remember": "Value of argument differs from truth of result."
     },
     {
       "id": "h226-synthesis",
       "chapter": "ch2-2-6",
-      "passage": "Plato combined distrust of the senses, confidence in reason and the pursuit of value into a theory of eternal Forms beyo",
+      "passage": "The Ionian search for common physical stuff gave way to challenges to the apparent stability and diversity of the w",
       "text": "natural reality and intelligible structure",
       "kind": "Contextual explanation",
       "title": "The two demands",
-      "explanation": "Aristotle wants physical things and change to be real, while also holding that their nature can be rationally explained. The historical conflict makes this reconciliation his task.",
+      "explanation": "Physical things and their changes must be real, but their nature must also be open to rational understanding. This reconciliation joins the naturalistic and idealist insights that seem opposed.",
       "source": {
         "author": "Hugh Lawson-Tancred",
         "work": "Introduction to The Metaphysics (Penguin Classics, 1998); page locator is PDF page",
@@ -4759,18 +4759,18 @@
         ]
       },
       "added_value": "Explains the local source-based inference without placing essential premises in the popup.",
-      "simple": "Aristotle wants physical things and change to be real, while also holding that their nature can be rationally explained.",
-      "why_here": "The historical conflict makes this reconciliation his task.",
-      "remember": "Natural reality and order belong together."
+      "simple": "Physical things and their changes must be real, but their nature must also be open to rational understanding.",
+      "why_here": "This reconciliation joins the naturalistic and idealist insights that seem opposed.",
+      "remember": "Natural reality and intelligibility together."
     },
     {
       "id": "h226-development",
       "chapter": "ch2-2-6",
-      "passage": "Lawson-Tancred gives a qualified reconstruction of Aristotle’s development. His father Nicomachus’ medical background ma",
-      "text": "qualified reconstruction",
+      "passage": "The precise sequence of Aristotle’s intellectual development cannot be recovered confidently. His father Nicomachus",
+      "text": "cannot be recovered confidently",
       "kind": "Contextual explanation",
-      "title": "Why historical caution?",
-      "explanation": "The suggested path from medicine through Platonism to synthesis is plausible, but the source says the surviving evidence is insufficient to establish every stage. This marks the difference between philosophical interpretation and documented intellectual biography.",
+      "title": "Why the chronology remains uncertain",
+      "explanation": "The route from naturalistic interests through Platonism to synthesis is plausible, not established at every stage. The philosophical reconciliation does not settle which attitude Aristotle first took in the Academy.",
       "source": {
         "author": "Hugh Lawson-Tancred",
         "work": "Introduction to The Metaphysics (Penguin Classics, 1998); page locator is PDF page",
@@ -4779,18 +4779,18 @@
         ]
       },
       "added_value": "Explains the local source-based inference without placing essential premises in the popup.",
-      "simple": "The suggested path from medicine through Platonism to synthesis is plausible, but the source says the surviving evidence is insufficient to establish every stage.",
-      "why_here": "This marks the difference between philosophical interpretation and documented intellectual biography.",
+      "simple": "The route from naturalistic interests through Platonism to synthesis is plausible, not established at every stage.",
+      "why_here": "The philosophical reconciliation does not settle which attitude Aristotle first took in the Academy.",
       "remember": "Developmental chronology remains proposed."
     },
     {
       "id": "h226-qualities",
       "chapter": "ch2-2-6",
-      "passage": "Aristotle’s three questions are what exists, how it changes, and how it is understood. The Categories distinguishes ten ",
+      "passage": "Aristotle’s three questions concern what exists, how it changes, and how it is understood. The Categories distingui",
       "text": "Musicality requires a bearer",
       "kind": "Contextual explanation",
       "title": "What depends on what?",
-      "explanation": "A quality needs something to have it. Socrates can lose a particular quality without ceasing to be Socrates. The dependency underlies the Categories account of substance’s priority.",
+      "explanation": "Musicality requires something musical. Socrates can lose this particular quality without ceasing to be Socrates. The asymmetry is the Categories’ basis for giving substance priority over quality; it faces the objection that a substance needs some qualities.",
       "source": {
         "author": "Hugh Lawson-Tancred",
         "work": "Introduction to The Metaphysics (Penguin Classics, 1998); page locator is PDF page",
@@ -4799,18 +4799,18 @@
         ]
       },
       "added_value": "Explains the local source-based inference without placing essential premises in the popup.",
-      "simple": "A quality needs something to have it. Socrates can lose a particular quality without ceasing to be Socrates.",
-      "why_here": "The dependency underlies the Categories account of substance’s priority.",
+      "simple": "Musicality requires something musical. Socrates can lose this particular quality without ceasing to be Socrates.",
+      "why_here": "The asymmetry is the Categories’ basis for giving substance priority over quality; it faces the objection that a substance needs some qualities.",
       "remember": "A property needs a bearer."
     },
     {
       "id": "h226-hylemorphism",
       "chapter": "ch2-2-6",
-      "passage": "The Physics confronts Parmenides: change seems impossible if something comes either from what already exists or from not",
-      "text": "This matter–form doctrine",
+      "passage": "Parmenides’ dilemma makes generation appear incoherent: what already exists cannot come into being anew, and nothin",
+      "text": "generation requires matter",
       "kind": "Contextual explanation",
       "title": "Why matter must persist",
-      "explanation": "The subject can remain through changes of quality, but its own birth requires a deeper persisting constituent in Aristotle’s account. The move explains substantial generation and sets up the later problem.",
+      "explanation": "Socrates persists when he becomes musical, but his own coming into being needs an underlying subject other than Socrates. Matter and form extend the response to Parmenides from changes of quality to substantial generation.",
       "source": {
         "author": "Hugh Lawson-Tancred",
         "work": "Introduction to The Metaphysics (Penguin Classics, 1998); page locator is PDF page",
@@ -4819,18 +4819,18 @@
         ]
       },
       "added_value": "Explains the local source-based inference without placing essential premises in the popup.",
-      "simple": "The subject can remain through changes of quality, but its own birth requires a deeper persisting constituent in Aristotle’s account.",
-      "why_here": "The move explains substantial generation and sets up the later problem.",
-      "remember": "Change in quality differs from a thing’s generation."
+      "simple": "Socrates persists when he becomes musical, but his own coming into being needs an underlying subject other than Socrates.",
+      "why_here": "Matter and form extend the response to Parmenides from changes of quality to substantial generation.",
+      "remember": "The individual changes; matter underlies its generation."
     },
     {
       "id": "h226-crisis",
       "chapter": "ch2-2-6",
-      "passage": "But if matter underlies individual substance, it may be more fundamental. An underlying series of composite matter seems",
+      "passage": "But if matter underlies individual substance, matter seems more fundamental. If each underlying matter is itself co",
       "text": "incapable of explaining a thing’s intelligible nature",
       "kind": "Contextual explanation",
-      "title": "Why formlessness is dangerous",
-      "explanation": "If the basic reality has no determining form, it cannot explain what things are. The move from change to intelligibility motivates Metaphysics.",
+      "title": "Why formlessness threatens explanation",
+      "explanation": "A wholly formless foundation could not supply the determinate structure by which natural things are understood. The answers to being and change therefore threaten the third demand, intelligibility.",
       "source": {
         "author": "Hugh Lawson-Tancred",
         "work": "Introduction to The Metaphysics (Penguin Classics, 1998); page locator is PDF page",
@@ -4839,18 +4839,18 @@
         ]
       },
       "added_value": "Explains the local source-based inference without placing essential premises in the popup.",
-      "simple": "If the basic reality has no determining form, it cannot explain what things are.",
-      "why_here": "The move from change to intelligibility motivates Metaphysics.",
-      "remember": "Formless foundation threatens explanation."
+      "simple": "A wholly formless foundation could not supply the determinate structure by which natural things are understood.",
+      "why_here": "The answers to being and change therefore threaten the third demand, intelligibility.",
+      "remember": "Formless foundation threatens understanding."
     },
     {
       "id": "h226-essence",
       "chapter": "ch2-2-6",
-      "passage": "Zeta asks what qualifies as substance and which things are substances. Its candidates are substrate, essence, universal ",
+      "passage": "Zeta distinguishes what it is to be a substance from which things are substances; the second answer depends on the ",
       "text": "what-it-was-to-be-that-thing",
       "kind": "Contextual explanation",
-      "title": "Aristotle’s awkward phrase",
-      "explanation": "The phrase designates essence: what a thing is essentially and what a full definition seeks to capture. It is the central proposed answer to what a substance is in Zeta.",
+      "title": "Aristotle’s difficult term",
+      "explanation": "Essence is the defining nature that a thing was all along destined to be. If the essence is fundamental both to being and to definition, the ontological and conceptual foundations can coincide.",
       "source": {
         "author": "Hugh Lawson-Tancred",
         "work": "Introduction to The Metaphysics (Penguin Classics, 1998); page locator is PDF page",
@@ -4859,18 +4859,18 @@
         ]
       },
       "added_value": "Explains the local source-based inference without placing essential premises in the popup.",
-      "simple": "The phrase designates essence: what a thing is essentially and what a full definition seeks to capture.",
-      "why_here": "It is the central proposed answer to what a substance is in Zeta.",
+      "simple": "Essence is the defining nature that a thing was all along destined to be.",
+      "why_here": "If the essence is fundamental both to being and to definition, the ontological and conceptual foundations can coincide.",
       "remember": "Essence is the defining nature."
     },
     {
       "id": "h226-thisness",
       "chapter": "ch2-2-6",
-      "passage": "What is familiar to us need not be intelligible in itself: the wetness of water is familiar; its structure as H₂O explai",
+      "passage": "Essence is intelligible in itself rather than merely familiar to us: water’s wetness is familiar, whereas H₂O suppl",
       "text": "A breed of dog can be",
       "kind": "Contextual explanation",
       "title": "Species and thisness",
-      "explanation": "One can select a determinate kind of dog without selecting an individual dog. The genus animal is less determinate. This supports the source’s distinction of species from a broad universal.",
+      "explanation": "A determinate breed may be selected without selecting an individual dog; the broad genus animal lacks this determinacy. Thisness can group species with particulars instead of with the broad universals challenged in Zeta.",
       "source": {
         "author": "Hugh Lawson-Tancred",
         "work": "Introduction to The Metaphysics (Penguin Classics, 1998); page locator is PDF page",
@@ -4879,18 +4879,18 @@
         ]
       },
       "added_value": "Explains the local source-based inference without placing essential premises in the popup.",
-      "simple": "One can select a determinate kind of dog without selecting an individual dog. The genus animal is less determinate.",
-      "why_here": "This supports the source’s distinction of species from a broad universal.",
-      "remember": "Thisness need not be individual particularity."
+      "simple": "A determinate breed may be selected without selecting an individual dog; the broad genus animal lacks this determinacy.",
+      "why_here": "Thisness can group species with particulars instead of with the broad universals challenged in Zeta.",
+      "remember": "Thisness need not be particularity."
     },
     {
       "id": "h226-unity",
       "chapter": "ch2-2-6",
-      "passage": "Two objections follow. A definition has genus and differentia: how is it one? Lawson-Tancred reconstructs the contrast b",
-      "text": "how is it one?",
+      "passage": "The first objection concerns definitional unity: genus and differentia seem to divide the essence into parts. Arist",
+      "text": "posterior in understanding to the whole",
       "kind": "Contextual explanation",
       "title": "Unity of a definition",
-      "explanation": "Aristotle’s proposed answer treats the components of a definition as intelligible through the whole they describe, rather than as independently prior pieces. This addresses the objection that genus plus differentia cannot define one essence.",
+      "explanation": "A posterior part can be understood only after its whole is understood, like a section of a circle. If definitional parts are posterior and posterior parts do not divide a unity, the genus and differentia need not destroy essence’s unity.",
       "source": {
         "author": "Hugh Lawson-Tancred",
         "work": "Introduction to The Metaphysics (Penguin Classics, 1998); page locator is PDF page",
@@ -4899,18 +4899,18 @@
         ]
       },
       "added_value": "Explains the local source-based inference without placing essential premises in the popup.",
-      "simple": "Aristotle’s proposed answer treats the components of a definition as intelligible through the whole they describe, rather than as independently prior pieces.",
-      "why_here": "This addresses the objection that genus plus differentia cannot define one essence.",
-      "remember": "Posterior parts need not break a whole."
+      "simple": "A posterior part can be understood only after its whole is understood, like a section of a circle.",
+      "why_here": "If definitional parts are posterior and posterior parts do not divide a unity, the genus and differentia need not destroy essence’s unity.",
+      "remember": "Posterior parts depend on the whole."
     },
     {
       "id": "h226-gill",
       "chapter": "ch2-2-6",
-      "passage": "Eta appears to restore the individual composite. On M. L. Gill’s interpretation, persisting matter has only potential be",
+      "passage": "Eta appears to restore individual composites. In M. L. Gill’s reconstruction, persisting matter has only potential ",
       "text": "potential being within the actual whole",
       "kind": "Contextual explanation",
-      "title": "Why matter is merely potential",
-      "explanation": "Gill proposes that the matter persisting in an actual composite does not itself enjoy the status of an actual, independent constituent there. This is a tentative way to protect the priority of an individual substance.",
+      "title": "Why persistent matter is merely potential",
+      "explanation": "For Gill, matter is actual apart from the composite but only potential within it. A potential constituent cannot outrank an actual composite; this is a disputed reconstruction of Eta’s reply to the hylemorphic crisis.",
       "source": {
         "author": "Hugh Lawson-Tancred",
         "work": "Introduction to The Metaphysics (Penguin Classics, 1998); page locator is PDF page",
@@ -4919,18 +4919,18 @@
         ]
       },
       "added_value": "Explains the local source-based inference without placing essential premises in the popup.",
-      "simple": "Gill proposes that the matter persisting in an actual composite does not itself enjoy the status of an actual, independent constituent there.",
-      "why_here": "This is a tentative way to protect the priority of an individual substance.",
-      "remember": "Actual whole, potential underlying matter."
+      "simple": "For Gill, matter is actual apart from the composite but only potential within it.",
+      "why_here": "A potential constituent cannot outrank an actual composite; this is a disputed reconstruction of Eta’s reply to the hylemorphic crisis.",
+      "remember": "Actual whole, potential matter within it."
     },
     {
       "id": "h226-unfinished",
       "chapter": "ch2-2-6",
-      "passage": "Lawson-Tancred calls the Metaphysics an esoteric specialist text, open to additions and revision. He considers Felix Gra",
+      "passage": "The Metaphysics is an esoteric research text, not polished writing for a lay audience. Ellipsis, disorder and inter",
       "text": "a random heap",
       "kind": "Contextual explanation",
-      "title": "Why compilation need not erase design",
-      "explanation": "Lawson-Tancred allows many rough joins but sees a largely intelligible course of inquiry in the transmitted books. This qualifies the account of Kappa and other editorial irregularities.",
+      "title": "Unfinished need not mean structureless",
+      "explanation": "The specialist manuscripts contain omissions, rearrangements and additions, but most transmitted books serve a coherent philosophical plan. This distinguishes textual roughness from Grayeff’s stronger hypothesis of collective composition; Kappa remains especially awkward.",
       "source": {
         "author": "Hugh Lawson-Tancred",
         "work": "Introduction to The Metaphysics (Penguin Classics, 1998); page locator is PDF page",
@@ -4939,18 +4939,18 @@
         ]
       },
       "added_value": "Explains the local source-based inference without placing essential premises in the popup.",
-      "simple": "Lawson-Tancred allows many rough joins but sees a largely intelligible course of inquiry in the transmitted books.",
-      "why_here": "This qualifies the account of Kappa and other editorial irregularities.",
-      "remember": "Unfinished need not mean structureless."
+      "simple": "The specialist manuscripts contain omissions, rearrangements and additions, but most transmitted books serve a coherent philosophical plan.",
+      "why_here": "This distinguishes textual roughness from Grayeff’s stronger hypothesis of collective composition; Kappa remains especially awkward.",
+      "remember": "Rough joins do not rule out design."
     },
     {
       "id": "h226-translation",
       "chapter": "ch2-2-6",
-      "passage": "Lawson-Tancred ends by weighing literal precision against readability. His version is deliberately an introductory or pr",
+      "passage": "No translation can be definitive for every kind of reader. Literal precision and readability involve a trade-off. T",
       "text": "a first approach for readers new",
       "kind": "Contextual explanation",
       "title": "An introductory translation",
-      "explanation": "The translator accepts a trade-off between literal precision and readability to help beginners approach a demanding work. The final section states a deliberately limited pedagogical purpose.",
+      "explanation": "Readability and literal precision can pull in different directions; a translation for beginners gives greater weight to accessibility. A preliminary version should become less necessary as familiarity with Aristotle grows.",
       "source": {
         "author": "Hugh Lawson-Tancred",
         "work": "Introduction to The Metaphysics (Penguin Classics, 1998); page locator is PDF page",
@@ -4959,8 +4959,8 @@
         ]
       },
       "added_value": "Explains the local source-based inference without placing essential premises in the popup.",
-      "simple": "The translator accepts a trade-off between literal precision and readability to help beginners approach a demanding work.",
-      "why_here": "The final section states a deliberately limited pedagogical purpose.",
+      "simple": "Readability and literal precision can pull in different directions; a translation for beginners gives greater weight to accessibility.",
+      "why_here": "A preliminary version should become less necessary as familiarity with Aristotle grows.",
       "remember": "Introductory is not definitive."
     },
     {
