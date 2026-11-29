@@ -19,17 +19,17 @@ def screen(browser, url):
         assert chap.evaluate('(e) => getComputedStyle(e).direction') == 'rtl'
         assert chap.get_attribute('style').find('--hue:328') != -1
         tables = chap.locator(':scope > .chapter-body .tbl-wrap')
-        assert tables.count() == 2, (width, tables.count())
-        for i in range(2):
+        assert tables.count() == 5, (width, tables.count())
+        for i, cols, rows in [(0,3,3),(1,2,4),(2,3,3),(3,3,3),(4,3,3)]:
             wrap = tables.nth(i)
             table = wrap.locator('table.comparison')
-            assert table.locator('thead th[scope="col"]').count() == 3
-            assert table.locator('tbody th[scope="row"]').count() == 3
+            assert table.locator('thead th[scope="col"]').count() == cols
+            assert table.locator('tbody th[scope="row"]').count() == rows
             assert wrap.evaluate('(e) => getComputedStyle(e).overflowX') == 'auto'
             assert table.evaluate('(e) => getComputedStyle(e).direction') == 'rtl'
         for selector, count in (
-            ('.hierarchy',4),('.box.tip',1),('.box.mistake',1),
-            ('.box.memory',1),('.box.definition',1),('.analogy',1),('.concept-rel',2),
+            ('.hierarchy',4),('.box.tip',0),('.box.mistake',1),
+            ('.box.memory',2),('.box.definition',1),('.analogy',3),('.concept-rel',1),
         ):
             assert chap.locator(':scope > .chapter-body ' + selector).count() == count, (selector,width)
         assert chap.locator(':scope > .end-block .examq-cat').count() == 5
