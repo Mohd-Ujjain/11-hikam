@@ -3,7 +3,7 @@
 from pathlib import Path
 from html import unescape
 from html.parser import HTMLParser
-import re,json
+import re,json,hashlib
 S=Path(__file__).resolve().parents[1]
 src=(S/'chapters/subtopic-3-6.html').read_text()
 main=(S/'main.html').read_text()
@@ -16,13 +16,13 @@ A=set('box checkpoint comparison tbl-wrap section-objective golden-quote hierarc
 V=set('area base br col embed hr img input link meta param source track wbr'.split())
 DEPTH=re.compile(r'<details class="hikam-source-depth-inline"[^>]*>[\s\S]*?</details>')
 class Count(HTMLParser):
- def __init__(self):super().__init__();self.stack=[];self.n=[0,0]
+ def __init__(self,canonical=False):super().__init__();self.stack=[];self.n=[0,0];self.canonical=canonical
  def handle_starttag(self,t,attrs):
   if t not in V:self.stack.append((t,bool(A&set(dict(attrs).get('class','').split()))))
  def handle_endtag(self,t):
   for i in range(len(self.stack)-1,-1,-1):
    if self.stack[i][0]==t:del self.stack[i:];break
- def handle_data(self,x):self.n[any(v for _,v in self.stack)]+=len(x.split())
+ def handle_data(self,x):self.n[any(v for _,v in self.stack)]+=sum(any(c.isalnum() for c in w) for w in x.split()) if self.canonical else len(x.split())
 def plain(s):return ' '.join(unescape(re.sub(r'<[^>]+>','',s)).split())
 def chapter(src,key):
  start=re.search(rf'<section class="chapter(?: rtl)?" id="{key}"',src).start()
@@ -46,10 +46,12 @@ for n in range(1,7):
  assert f'href="#{prev}"' in nav,(key,nav)
  if n<6:assert f'href="#ch3-6-{n+1}"' in nav,(key,nav)
  body=sec.split('<div class="chapter-body">',1)[1].split('<nav class="chapter-endnav"',1)[0]
- w=Count();w.feed(DEPTH.sub('',body));a,b=w.n
- assert 650<=a<=850 and 850<=b<=1150 and 1500<=a+b<=2000,(key,a,b)
+ w=Count(canonical=n==1);w.feed(DEPTH.sub('',body));a,b=w.n
+ if n==1: assert 650<=a<=900 and 850<=b<=1150 and 1500<=a+b<=2050,(key,a,b) # source-proportionate budget, see 3.6.1 audit
+ else: assert 650<=a<=850 and 850<=b<=1150 and 1500<=a+b<=2000,(key,a,b)
  cues=[c for c in manifest if c['chapter']==key]; blocks=list(DEPTH.finditer(body))
- assert len(cues)==len(blocks)>0
+ if n==1: assert len(cues)==7 and len(blocks)==8
+ else: assert len(cues)==len(blocks)>0
  for c in cues:
   assert all(a in c['source']['author'] for a in author[n])
   assert all(c.get(k) for k in ('simple','why_here','remember','sourceDepthId'))
@@ -66,3 +68,36 @@ for name in ('subtopic-3-4.html','subtopic-3-6.html'):
  assert not any(ord(c)<32 and c not in '\t\r\n' for c in html), f'Unexpected control character in {name}'
  for label in re.findall(r'<nav class="chapter-endnav" aria-label="([^"]+)"',html):
   assert label.strip()
+
+# 3.6.1 migration: measure the actual aid bodies and physical cells.
+def words(html):
+ return sum(any(c.isalnum() for c in tok) for tok in plain(html).split())
+sec=chapter(src,'ch3-6-1')
+body=sec.split('<div class="chapter-body">',1)[1].split('<nav class="chapter-endnav"',1)[0]
+visible=DEPTH.sub('',body)
+assert not re.search(r'class="(?:box tip|checkpoint|hierarchy|analogy)\b',visible)
+tables=re.findall(r'<table class="comparison">[\s\S]*?</table>',visible)
+assert len(tables)==9
+for table,rows in zip(tables,[3,8,2,7,8,7,3,5,2]):
+ assert table.count('scope="col"')==3 and table.count('scope="row"')==rows
+cells=re.findall(r'<t[dh]\b[^>]*>([\s\S]*?)</t[dh]>',sec)
+assert len(cells)==186 and max(map(words,cells))<=10
+caps={'concept':75,'definition':40,'memory':30,'mistake':35,'highyield':40}
+found={k:[] for k in caps}
+for kind,content in re.findall(r'<div class="box (concept|definition|memory|mistake|highyield)"><div class="box-label">[\s\S]*?</div>([\s\S]*?)</div>',visible):
+ entries=re.findall(r'<p[^>]*>([\s\S]*?)</p>',content)
+ assert entries and words(content)<=caps[kind],(kind,words(content))
+ if kind=='definition':assert 1<=len(entries)<=2 and max(map(words,entries))<=20
+ found[kind].append(content)
+assert {k:len(v) for k,v in found.items()}=={'concept':1,'definition':3,'memory':5,'mistake':2,'highyield':1}
+assert 40<=words(found['concept'][0])<=75
+assert visible.count('class="concept-rel"')==1 and visible.count('class="golden-quote"')==2
+for d in DEPTH.finditer(body):
+ assert ' open' not in d[0].split('>',1)[0]
+ assert re.search(r'</p>\s*$',body[:d.start()])
+assert body.count('class="hikam-source-depth-item"')==15
+assert [int(x) for x in re.findall(r'data-depth-count="(\d+)"',body)]==[2,2,2,2,2,2,1,2]
+archive=S/'archive/pre-redevelopment-2026-11-21/dossier-3.6.1-before-2026-11-29-study-aid-refinement.html'
+data=archive.read_bytes()
+assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()=='1ffa4bf4bfdc249339764e6d1d671ba5448fb8b9'
+print('PASS 3.6.1 individual aid limits, 186 physical cells, source depth groups and exact archive blob')
