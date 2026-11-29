@@ -4966,7 +4966,7 @@
     {
       "id": "h311-agnostic",
       "chapter": "ch3-1-1",
-      "passage": "Acquaintance with religion takes different forms: practising a faith, consciously rejecting religion, or gradually drifting away from religious life until it seems irrelevant. Agnosticism combines a judgment about human knowledge with suspension of belief: humans do not or cannot know whether God exists. An agnostic withholds belief that God exists and belief that God does not. An atheist unequivocally believes there is no God.",
+      "passage": "Acquaintance with religion ranges from commitment to conscious rejection or gradual disengagement. Agnosticism combines a judgment about knowledge with suspension of belief: humans do not or cannot know whether God exists. An agnostic withholds belief that God exists and belief that God does not; an atheist unequivocally believes there is no God.",
       "text": "withholds belief that God exists",
       "kind": "Contextual explanation",
       "title": "Withholding belief is not denial",
@@ -4986,7 +4986,7 @@
     {
       "id": "h311-freedom",
       "chapter": "ch3-1-1",
-      "passage": "Philosophical reflection examines commonplace realities such as knowledge, moral rightness and love. Awe can prompt reflection; so can discovering that a presumed truth was never known, or losing someone loved and wondering whether life after bodily death is possible. Tensions also generate questions: scientific laws seem to determine our actions in advance, while our inward sense of free choice suggests that we choose among alternatives. Religious philosophical questions arise from this same human condition.",
+      "passage": "Philosophical reflection examines commonplace realities such as knowledge, moral rightness and love. Awe, discovering mistaken knowledge and bereavement provoke reflection, including on life after bodily death. A further tension arises between scientific laws that seem to determine our actions in advance and our inward sense of free choice. Religious philosophical questions emerge from the same human condition.",
       "text": "our inward sense of free choice",
       "kind": "Contextual explanation",
       "title": "External laws and inward freedom",
@@ -5006,7 +5006,7 @@
     {
       "id": "h311-compartment",
       "chapter": "ch3-1-1",
-      "passage": "Whether religion is reasonable or grounded in reality matters on both sides. A believer wants religion to be reasonable. To continue believing while judging it unreasonable would require an arbitrary separation of faith from the rational standards expected in other areas of life. Conversely, anyone who rejects religion because it is unreasonable must be confident in that judgment. Both need to understand the grounds of their convictions.",
+      "passage": "Whether religion is reasonable or grounded in reality matters to both sides. Continuing to believe while judging religion unreasonable requires an arbitrary separation of faith from ordinary rational standards. Anyone rejecting religion because it is unreasonable must be confident in that judgment. Both need to know why they think as they do.",
       "text": "an arbitrary separation of faith",
       "kind": "Contextual explanation",
       "title": "Why compartmentalization matters",
@@ -5026,7 +5026,7 @@
     {
       "id": "h311-proof-relevance",
       "chapter": "ch3-1-1",
-      "passage": "Traditional arguments for God's existence aim to establish the reasonableness of belief. An argument is reasoning designed to support or prove a claim. Two questions must remain distinct: Do they prove God exists? And, even if they succeed, are they relevant to religious belief? A successful demonstration does not finish the investigation of its religious relevance.",
+      "passage": "Traditional arguments for God aim to establish the reasonableness of belief. Two questions arise: Do they prove God exists? And even if they succeed, are they relevant to religious belief?",
       "text": "are they relevant to religious belief?",
       "kind": "Contextual explanation",
       "title": "Why relevance after proof?",
@@ -5046,7 +5046,7 @@
     {
       "id": "h311-experience",
       "chapter": "ch3-1-1",
-      "passage": "Proof is not the only way religion might be reasonable. Other grounds deserve investigation, including the possibility of a kind of experience available to human beings that provides a basis for religion. These possibilities are questions for further inquiry, not established results of this introduction.",
+      "passage": "Proof is not the only possible ground of reasonable religion. Another possibility is a basis in a kind of experience available to human beings.",
       "text": "a kind of experience available to human beings",
       "kind": "Contextual explanation",
       "title": "Another possible ground",
@@ -5066,7 +5066,7 @@
     {
       "id": "h311-evil",
       "chapter": "ch3-1-1",
-      "passage": "The Religious Problem of Evil arises within religions such as traditional Christianity and Judaism, which affirm an all-good, all-powerful God. Both natural suffering and moral evils inflicted by human beings pose the question of how such a God could exist while allowing these evils. A nonbeliever rejecting God on these grounds must examine the proposed explanations and be confident that they fail, and that no sufficient divine reason for allowing evil could exist.",
+      "passage": "The Religious Problem of Evil arises for religions affirming an all-good, all-powerful God, such as traditional Christianity and Judaism. How can such a God exist while allowing natural and moral evil? Anyone rejecting God because of evil must examine proposed explanations and be confident that they fail and that no sufficient divine reason for allowing evil could exist.",
       "text": "no sufficient divine reason for allowing evil could exist",
       "kind": "Contextual explanation",
       "title": "What must evil-based rejection show?",
@@ -5086,7 +5086,7 @@
     {
       "id": "h311-miracles",
       "chapter": "ch3-1-1",
-      "passage": "A miracle in the religious traditions of Judaism, Christianity and Islam is, roughly, an act of God in the world. If a miracle has occurred in this sense, God must exist to perform it. Exodus 3:1–6 reports God speaking to Moses from the burning bush. A believer needs independent reasons for accepting miracle reports and believing miracles possible; a nonbeliever needs to justify impossibility beyond prior disbelief. Different concepts of miracle share the idea of divine action.",
+      "passage": "A miracle in Judaism, Christianity and Islam is roughly an act of God in the world; a true miracle entails God’s existence. Exodus 3:1–6 reports God speaking to Moses from the burning bush. Believers need independent grounds for accepting miracle reports and possibility; nonbelievers must justify impossibility beyond prior disbelief. Different concepts of miracle share divine action.",
       "text": "justify impossibility beyond prior disbelief",
       "kind": "Contextual explanation",
       "title": "Why prior disbelief does not suffice",
@@ -5106,7 +5106,7 @@
     {
       "id": "h311-morality",
       "chapter": "ch3-1-1",
-      "passage": "All people operate in the sphere of morality: they consider what ought to be done and sometimes regret actions they judge wrong. Religious traditions also give precepts, such as “Do not lie.” How do these precepts relate to moral rules? The question of whether morality could exist without religion remains open.",
+      "passage": "Everyone operates in the sphere of morality by considering duties and regretting wrongdoing. Religious precepts such as “Do not lie” raise the question of their relation to moral rules and whether morality could exist without religion.",
       "text": "whether morality could exist without religion",
       "kind": "Contextual explanation",
       "title": "Moral life and its basis",
@@ -5126,7 +5126,7 @@
     {
       "id": "h311-language",
       "chapter": "ch3-1-1",
-      "passage": "Believers who hold that God is merciful or caring must be able to think or say something about God. But can this be literally true, or can divine mercy be expressed only metaphorically? If God is a loving Father, does that mean God is male or masculine? Could God just as well be conceived of as a loving Mother?",
+      "passage": "Belief that God is merciful or caring requires the ability to think or say something about God. But can this be literally true, or only metaphorical? Does the image of a loving Father imply maleness or masculinity? Could God equally be imaged as a loving Mother?",
       "text": "can this be literally true",
       "kind": "Contextual explanation",
       "title": "Literal or metaphorical speech?",
@@ -5146,7 +5146,7 @@
     {
       "id": "h311-realism",
       "chapter": "ch3-1-1",
-      "passage": "Religious Realism requires God to be a transcendent being whose existence is independent of religious practice and belief. Transcendence extends beyond everyday experience, including human religious practice and belief. Religious nonrealism proposes a religious meaning of God without reference to an independently existing transcendent being. It seeks to retain religious language and spirituality, possibly through a return to an earlier meaning of God.",
+      "passage": "Religious Realism requires God’s religious meaning to refer to a transcendent being independent of human religious practice and belief. Religious nonrealism proposes a meaning of God without reference to an independently existing transcendent being, seeking to retain spirituality rather than discard religious language.",
       "text": "without reference to an independently existing transcendent being",
       "kind": "Contextual explanation",
       "title": "Meaning rather than mere disbelief",
@@ -5166,7 +5166,7 @@
     {
       "id": "h311-plurality",
       "chapter": "ch3-1-1",
-      "passage": "Theism can denote belief in one god or several gods, or more narrowly belief in one God. Judaism, Christianity and Islam are monotheistic despite differing conceptions of God. Some Hindu traditions are polytheistic, others non-theistic. Many traditional Buddhists following Gautama Buddha seek enlightenment without belief in God. Can all religions be true? If one is true, must the others be false?",
+      "passage": "Theism can mean belief in one or several gods, or specifically one God. Judaism, Christianity and Islam are monotheistic despite different conceptions of God. Some Hindu traditions are polytheistic, others non-theistic. Many traditional Buddhists following Gautama Buddha seek enlightenment without belief in God. Can all religions be true? If one is true, must others be false?",
       "text": "Some Hindu traditions are polytheistic, others non-theistic",
       "kind": "Contextual explanation",
       "title": "Why Hinduism appears in two categories",
@@ -5186,7 +5186,7 @@
     {
       "id": "h311-sensibility",
       "chapter": "ch3-1-1",
-      "passage": "Philosophical inquiry critically examines both problems and proposed solutions, using clarity and balance. Religious sensibilities are senses of religious appropriateness formed within traditions or currents within them. They anchor issues in the religious background that gives those issues life. They may open new or older approaches to reasonableness and reveal neglected questions, such as whether arguments for God are relevant to religious belief.",
+      "passage": "Critical inquiry examines both problems and proposed solutions with clarity and balance. Religious sensibilities are senses of religious appropriateness formed within traditions or currents within them. They anchor questions in religious life, open new or older perspectives on reasonableness and reveal overlooked questions such as the religious relevance of arguments for God.",
       "text": "senses of religious appropriateness formed within traditions",
       "kind": "Contextual explanation",
       "title": "How sensibilities illuminate inquiry",
