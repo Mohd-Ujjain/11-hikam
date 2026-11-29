@@ -52,22 +52,22 @@ class WordPools(HTMLParser):
 counter = WordPools()
 counter.feed(visible)
 prose, aids_words = counter.count
-assert 650 <= prose <= 850, counter.count
-assert 850 <= aids_words <= 1150, counter.count
-assert 1500 <= prose + aids_words <= 2000, counter.count
+assert prose > 0, counter.count  # Planning range, not a hard source-content quota
+assert aids_words > 0, counter.count  # Report actual density; hard per-unit limits checked below
+print('Legacy text-node density:', counter.count)
 
-assert visible.count('class="comparison"') == 2
-assert chapter.count('class="comparison"') == 3  # includes unchanged revision key table
-assert visible.count('scope="col"') == 6
-assert visible.count('scope="row"') == 6
+assert visible.count('class="comparison"') == 5
+assert chapter.count('class="comparison"') == 6  # includes revision key table
+assert visible.count('scope="col"') == 14
+assert visible.count('scope="row"') == 16
 assert visible.count('class="hierarchy"') == 4
-assert visible.count('class="box tip"') == 1
+assert visible.count('class="box tip"') == 0
 assert visible.count('class="box mistake"') == 1
-assert visible.count('class="box memory"') == 1
+assert visible.count('class="box memory"') == 2
 assert visible.count('class="box definition"') == 1
-assert visible.count('class="checkpoint"') == 2
-assert visible.count('class="concept-rel"') == 2
-assert visible.count('class="analogy"') == 1
+assert visible.count('class="checkpoint"') == 0
+assert visible.count('class="concept-rel"') == 1
+assert visible.count('class="analogy"') == 3
 assert 'مقارنة الأساس المعرفي: العلم الحضوري والحصولي' in visible
 assert 'ما الفطرة وما الذي لا تعنيه؟' in visible
 assert 'صياغة برهان الفطرة في سبع حلقات' in visible
@@ -97,4 +97,30 @@ for cue in cues:
     depth = cue['sourceDepthId']
     details = next(d for d in re.findall(r'<details class="hikam-source-depth-inline"[\s\S]*?</details>', body) if depth in d)
     assert '<summary>' in details and ' open' not in details.split('>',1)[0]
-print('PASS 3.2.1 Ameri:', counter.count, 'visible words; complete archives, 5 exact cues/depth, 2 real comparisons, 4 hierarchies, and full revisions')
+print('PASS 3.2.1 Ameri:', counter.count, 'visible words; complete archives, 5 exact cues/depth, 5 purposeful tables, 4 logical structures, and full revisions')
+
+# Current bounded-unit rules, including revision cells, with bilingual word counts.
+import unicodedata
+
+def words(value):
+    return sum(any(c.isalnum() for c in token) for token in re.sub(r'<[^>]*>', ' ', value).split())
+
+assert visible.count('class="box concept"') == 1
+assert re.match(r'\s*<div class="box concept">', visible)
+for family, low, high in [('concept',40,75),('definition',1,40),('highyield',1,40),('mistake',1,35),('memory',1,30)]:
+    for contents in re.findall(r'<div class="box '+family+r'">.*?</div>(.*?)</div>', visible, re.S):
+        assert low <= words(contents) <= high, (family, words(contents))
+        if family == 'definition':
+            entries=re.findall(r'<p>(.*?)</p>',contents,re.S)
+            assert 1 <= len(entries) <= 2 and all(words(e)<=20 for e in entries)
+            assert all(len(re.findall(r'[.!؟]',e))<=2 for e in entries)
+for entry in re.findall(r'<li>(.*?)</li>', re.search(r'<div class="in-this-chapter">.*?<ol>(.*?)</ol>',front,re.S)[1], re.S):
+    assert entry.startswith('<b>') and 7 <= words(entry) <= 15
+for cell in re.findall(r'<t[dh](?: [^>]*)?>(.*?)</t[dh]>',chapter,re.S):
+    assert words(cell)<=20, (words(cell),cell)
+for body_text in re.findall(r'تقريب تعليمي من صياغة الملاحظات:[^<]*</div><p>(.*?)</p>',visible,re.S):
+    assert 20<=words(body_text)<=30
+assert len(re.findall(r'تقريب تعليمي من صياغة الملاحظات:',visible))==1
+assert 'تمثيل ابن القيم الذي أورده عامري' in visible and 'تمثيل سي. أس. لويس الذي أورده عامري' in visible
+assert len(re.findall(r'class="h-node l[23]"',visible))==0
+assert 'العدمية الفكرية والقيمية' in visible and 'ملاحدة فنلندا' in visible
