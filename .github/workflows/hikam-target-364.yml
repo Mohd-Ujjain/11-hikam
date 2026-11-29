@@ -75,3 +75,5 @@ jobs:
           if-no-files-found: warn
 
 # Verify corrected revision definitions.
+
+# Recheck with the current no-word-quota Companion contract.
