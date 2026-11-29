@@ -4966,11 +4966,11 @@
     {
       "id": "h311-agnostic",
       "chapter": "ch3-1-1",
-      "passage": "Some readers practise a religion; others rejected it or gradually drifted away. For Kellenberger, an agnostic holds that",
+      "passage": "Acquaintance with religion ranges from commitment to conscious rejection or gradual disengagement. Agnosticism combines a judgment about knowledge with suspension of belief: humans do not or cannot know whether God exists. An agnostic withholds belief that God exists and belief that God does not; an atheist unequivocally believes there is no God.",
       "text": "withholds belief that God exists",
       "kind": "Contextual explanation",
-      "title": "Why withholding is not denial",
-      "explanation": "Kellenberger’s agnostic withholds both the assertion that God exists and the assertion that God does not, because knowledge is thought insufficient. This distinction separates agnosticism from his affirmative description of atheism.",
+      "title": "Withholding belief is not denial",
+      "explanation": "An agnostic refrains from believing both that God exists and that God does not exist because humans do not or cannot know whether God exists. Atheism, by contrast, affirms nonexistence.",
       "source": {
         "author": "James Kellenberger",
         "work": "Introduction: Philosophy and Religion, in Introduction to Philosophy of Religion (Routledge); locators are PDF ordinal pages",
@@ -4978,19 +4978,19 @@
           2
         ]
       },
-      "added_value": "Local source-faithful conceptual clarification; essential claim remains in visible notes.",
-      "simple": "Kellenberger’s agnostic withholds both the assertion that God exists and the assertion that God does not, because knowledge is thought insufficient.",
-      "why_here": "This distinction separates agnosticism from his affirmative description of atheism.",
-      "remember": "Agnostic: withholds both beliefs."
+      "added_value": "Clarifies the immediate source-based distinction or relationship.",
+      "simple": "An agnostic refrains from believing both that God exists and that God does not exist because humans do not or cannot know whether God exists.",
+      "why_here": "Atheism, by contrast, affirms nonexistence.",
+      "remember": "Neither affirmation nor denial."
     },
     {
       "id": "h311-freedom",
       "chapter": "ch3-1-1",
-      "passage": "Philosophy questions familiar things: knowledge, moral rightness and love. Such inquiry grows from awe, as in Kant’s hea",
+      "passage": "Philosophical reflection examines commonplace realities such as knowledge, moral rightness and love. Awe, discovering mistaken knowledge and bereavement provoke reflection, including on life after bodily death. A further tension arises between scientific laws that seem to determine our actions in advance and our inward sense of free choice. Religious philosophical questions emerge from the same human condition.",
       "text": "our inward sense of free choice",
       "kind": "Contextual explanation",
       "title": "External laws and inward freedom",
-      "explanation": "The example compares the external picture of our actions as governed by scientific laws with our inward sense that we choose among possibilities. Kellenberger uses the tension to show philosophy arising in ordinary living.",
+      "explanation": "Scientific laws appear to fix our actions in advance, but our experience from within is of choosing among alternatives. The tension illustrates how philosophical questions emerge from ordinary human life.",
       "source": {
         "author": "James Kellenberger",
         "work": "Introduction: Philosophy and Religion, in Introduction to Philosophy of Religion (Routledge); locators are PDF ordinal pages",
@@ -4998,19 +4998,19 @@
           2
         ]
       },
-      "added_value": "Local source-faithful conceptual clarification; essential claim remains in visible notes.",
-      "simple": "The example compares the external picture of our actions as governed by scientific laws with our inward sense that we choose among possibilities.",
-      "why_here": "Kellenberger uses the tension to show philosophy arising in ordinary living.",
+      "added_value": "Clarifies the immediate source-based distinction or relationship.",
+      "simple": "Scientific laws appear to fix our actions in advance, but our experience from within is of choosing among alternatives.",
+      "why_here": "The tension illustrates how philosophical questions emerge from ordinary human life.",
       "remember": "Laws versus felt freedom."
     },
     {
       "id": "h311-compartment",
       "chapter": "ch3-1-1",
-      "passage": "For Kellenberger, the question whether religion is reasonable or grounded in reality concerns both sides. A believer who",
-      "text": "isolate religion arbitrarily from reason elsewhere",
+      "passage": "Whether religion is reasonable or grounded in reality matters to both sides. Continuing to believe while judging religion unreasonable requires an arbitrary separation of faith from ordinary rational standards. Anyone rejecting religion because it is unreasonable must be confident in that judgment. Both need to know why they think as they do.",
+      "text": "an arbitrary separation of faith",
       "kind": "Contextual explanation",
-      "title": "What is compartmentalization?",
-      "explanation": "A person who calls religion unreasonable yet continues believing can isolate religion from the standards of reason used in other areas of life. This explains why believers must examine reasonableness.",
+      "title": "Why compartmentalization matters",
+      "explanation": "A person who regards religion as unreasonable but continues believing puts religion into a separate area where rational standards are not required. This creates a contrast with the rational standards expected in other aspects of life.",
       "source": {
         "author": "James Kellenberger",
         "work": "Introduction: Philosophy and Religion, in Introduction to Philosophy of Religion (Routledge); locators are PDF ordinal pages",
@@ -5018,19 +5018,19 @@
           3
         ]
       },
-      "added_value": "Local source-faithful conceptual clarification; essential claim remains in visible notes.",
-      "simple": "A person who calls religion unreasonable yet continues believing can isolate religion from the standards of reason used in other areas of life.",
-      "why_here": "This explains why believers must examine reasonableness.",
-      "remember": "One standard of reason across life."
+      "added_value": "Clarifies the immediate source-based distinction or relationship.",
+      "simple": "A person who regards religion as unreasonable but continues believing puts religion into a separate area where rational standards are not required.",
+      "why_here": "This creates a contrast with the rational standards expected in other aspects of life.",
+      "remember": "Do not arbitrarily isolate faith."
     },
     {
       "id": "h311-proof-relevance",
       "chapter": "ch3-1-1",
-      "passage": "An argument is reasoning intended to support or prove a claim. Traditional arguments for God’s existence prompt two ques",
+      "passage": "Traditional arguments for God aim to establish the reasonableness of belief. Two questions arise: Do they prove God exists? And even if they succeed, are they relevant to religious belief?",
       "text": "are they relevant to religious belief?",
       "kind": "Contextual explanation",
       "title": "Why relevance after proof?",
-      "explanation": "Even if an argument achieves its intended conclusion, the author asks if this intellectual result matters to religion as a lived commitment. This introduces Chapter 3 as a separate investigation from proof’s success.",
+      "explanation": "Even if a proposed proof establishes God's existence, a further question concerns whether it matters to religious belief. The success of a proof is one investigation; its religious relevance is another.",
       "source": {
         "author": "James Kellenberger",
         "work": "Introduction: Philosophy and Religion, in Introduction to Philosophy of Religion (Routledge); locators are PDF ordinal pages",
@@ -5038,19 +5038,19 @@
           3
         ]
       },
-      "added_value": "Local source-faithful conceptual clarification; essential claim remains in visible notes.",
-      "simple": "Even if an argument achieves its intended conclusion, the author asks if this intellectual result matters to religion as a lived commitment.",
-      "why_here": "This introduces Chapter 3 as a separate investigation from proof’s success.",
-      "remember": "Proof success and religious relevance differ."
+      "added_value": "Clarifies the immediate source-based distinction or relationship.",
+      "simple": "Even if a proposed proof establishes God's existence, a further question concerns whether it matters to religious belief.",
+      "why_here": "The success of a proof is one investigation; its religious relevance is another.",
+      "remember": "Does it work? Does it matter?"
     },
     {
       "id": "h311-experience",
       "chapter": "ch3-1-1",
-      "passage": "An argument is reasoning intended to support or prove a claim. Traditional arguments for God’s existence prompt two ques",
+      "passage": "Proof is not the only possible ground of reasonable religion. Another possibility is a basis in a kind of experience available to human beings.",
       "text": "a kind of experience available to human beings",
       "kind": "Contextual explanation",
-      "title": "Why another basis for belief?",
-      "explanation": "The author considers a possible basis for reasonable religion in an experience available to human beings rather than formal proof. The topic prepares Chapter 5 after other approaches in Chapter 4.",
+      "title": "Another possible ground",
+      "explanation": "Religion might be reasonable on the basis of a kind of experience open to human beings, not only through formal proof. This is a possibility for inquiry, alongside other approaches to reasonableness.",
       "source": {
         "author": "James Kellenberger",
         "work": "Introduction: Philosophy and Religion, in Introduction to Philosophy of Religion (Routledge); locators are PDF ordinal pages",
@@ -5058,19 +5058,19 @@
           3
         ]
       },
-      "added_value": "Local source-faithful conceptual clarification; essential claim remains in visible notes.",
-      "simple": "The author considers a possible basis for reasonable religion in an experience available to human beings rather than formal proof.",
-      "why_here": "The topic prepares Chapter 5 after other approaches in Chapter 4.",
-      "remember": "Experience is a possible ground, not yet established."
+      "added_value": "Clarifies the immediate source-based distinction or relationship.",
+      "simple": "Religion might be reasonable on the basis of a kind of experience open to human beings, not only through formal proof.",
+      "why_here": "This is a possibility for inquiry, alongside other approaches to reasonableness.",
+      "remember": "Experience as a possible basis."
     },
     {
       "id": "h311-evil",
       "chapter": "ch3-1-1",
-      "passage": "The Religious Problem of Evil arises for belief in an all-good, all-powerful God, as in traditional Christianity and Jud",
-      "text": "no sufficient divine reason for allowing it could exist",
+      "passage": "The Religious Problem of Evil arises for religions affirming an all-good, all-powerful God, such as traditional Christianity and Judaism. How can such a God exist while allowing natural and moral evil? Anyone rejecting God because of evil must examine proposed explanations and be confident that they fail and that no sufficient divine reason for allowing evil could exist.",
+      "text": "no sufficient divine reason for allowing evil could exist",
       "kind": "Contextual explanation",
-      "title": "What must the evil-based rejection show?",
-      "explanation": "A nonbeliever who cites evil against God must consider whether proposed reasons why a good and powerful God permits evil actually fail. The issue is relevant to the rejection precisely because that rejection depends on the problem.",
+      "title": "What must evil-based rejection show?",
+      "explanation": "A nonbeliever who rejects God because of evil needs confidence that proposed explanations fail and that God could have no reason for permitting evil. The force of this rejection depends on examining the explanations and the question of possible divine reasons.",
       "source": {
         "author": "James Kellenberger",
         "work": "Introduction: Philosophy and Religion, in Introduction to Philosophy of Religion (Routledge); locators are PDF ordinal pages",
@@ -5078,19 +5078,19 @@
           3
         ]
       },
-      "added_value": "Local source-faithful conceptual clarification; essential claim remains in visible notes.",
-      "simple": "A nonbeliever who cites evil against God must consider whether proposed reasons why a good and powerful God permits evil actually fail.",
-      "why_here": "The issue is relevant to the rejection precisely because that rejection depends on the problem.",
-      "remember": "Evaluate the proposed explanations."
+      "added_value": "Clarifies the immediate source-based distinction or relationship.",
+      "simple": "A nonbeliever who rejects God because of evil needs confidence that proposed explanations fail and that God could have no reason for permitting evil.",
+      "why_here": "The force of this rejection depends on examining the explanations and the question of possible divine reasons.",
+      "remember": "Think through the problem."
     },
     {
       "id": "h311-miracles",
       "chapter": "ch3-1-1",
-      "passage": "A miracle, in the Jewish, Christian and Islamic sense introduced here, is an act of God in the world. Kellenberger cites",
+      "passage": "A miracle in Judaism, Christianity and Islam is roughly an act of God in the world; a true miracle entails God’s existence. Exodus 3:1–6 reports God speaking to Moses from the burning bush. Believers need independent grounds for accepting miracle reports and possibility; nonbelievers must justify impossibility beyond prior disbelief. Different concepts of miracle share divine action.",
       "text": "justify impossibility beyond prior disbelief",
       "kind": "Contextual explanation",
-      "title": "Why a prior stance is not enough",
-      "explanation": "Calling something a miracle entails divine action; rejecting all miracles merely because one already denies God presumes the point at issue. The author asks both positions to give reasons apart from their assumptions.",
+      "title": "Why prior disbelief does not suffice",
+      "explanation": "Recognizing a miracle in the religious sense would concede God's existence. Denying all miracles merely because one already denies God assumes the disputed answer. Both belief and disbelief need reasons apart from their starting convictions.",
       "source": {
         "author": "James Kellenberger",
         "work": "Introduction: Philosophy and Religion, in Introduction to Philosophy of Religion (Routledge); locators are PDF ordinal pages",
@@ -5098,19 +5098,19 @@
           4
         ]
       },
-      "added_value": "Local source-faithful conceptual clarification; essential claim remains in visible notes.",
-      "simple": "Calling something a miracle entails divine action; rejecting all miracles merely because one already denies God presumes the point at issue.",
-      "why_here": "The author asks both positions to give reasons apart from their assumptions.",
+      "added_value": "Clarifies the immediate source-based distinction or relationship.",
+      "simple": "Recognizing a miracle in the religious sense would concede God's existence. Denying all miracles merely because one already denies God assumes the disputed answer.",
+      "why_here": "Both belief and disbelief need reasons apart from their starting convictions.",
       "remember": "Do not assume the answer."
     },
     {
       "id": "h311-morality",
       "chapter": "ch3-1-1",
-      "passage": "Everyone enters the sphere of morality when deciding what ought to be done or regretting wrongdoing. Religions likewise ",
+      "passage": "Everyone operates in the sphere of morality by considering duties and regretting wrongdoing. Religious precepts such as “Do not lie” raise the question of their relation to moral rules and whether morality could exist without religion.",
       "text": "whether morality could exist without religion",
       "kind": "Contextual explanation",
-      "title": "Why morality concerns everyone",
-      "explanation": "People consider what they ought to do whether or not they practise religion. Kellenberger then asks if such moral life depends upon religion. This separates moral participation from religion’s possible grounding role.",
+      "title": "Moral life and its basis",
+      "explanation": "People consider duties and regret wrongdoing whether or not they practise religion. Participating in morality does not decide the question of its relation to religion.",
       "source": {
         "author": "James Kellenberger",
         "work": "Introduction: Philosophy and Religion, in Introduction to Philosophy of Religion (Routledge); locators are PDF ordinal pages",
@@ -5118,19 +5118,19 @@
           4
         ]
       },
-      "added_value": "Local source-faithful conceptual clarification; essential claim remains in visible notes.",
-      "simple": "People consider what they ought to do whether or not they practise religion. Kellenberger then asks if such moral life depends upon religion.",
-      "why_here": "This separates moral participation from religion’s possible grounding role.",
-      "remember": "Moral practice does not settle its basis."
+      "added_value": "Clarifies the immediate source-based distinction or relationship.",
+      "simple": "People consider duties and regret wrongdoing whether or not they practise religion.",
+      "why_here": "Participating in morality does not decide the question of its relation to religion.",
+      "remember": "Practice and basis differ."
     },
     {
       "id": "h311-language",
       "chapter": "ch3-1-1",
-      "passage": "When believers call God merciful or caring, can this be literally true, or is it metaphor? If God is a loving Father, do",
+      "passage": "Belief that God is merciful or caring requires the ability to think or say something about God. But can this be literally true, or only metaphorical? Does the image of a loving Father imply maleness or masculinity? Could God equally be imaged as a loving Mother?",
       "text": "can this be literally true",
       "kind": "Contextual explanation",
-      "title": "What does literal speech about God mean?",
-      "explanation": "Saying God is merciful asserts something about God. Kellenberger asks whether this description is literal or only a metaphor. The same difficulty leads to questions about Father and Mother imagery.",
+      "title": "Literal or metaphorical speech?",
+      "explanation": "Calling God merciful expresses a belief about God. The question is whether mercy can literally be attributed to God, or only metaphorically. Father and Mother imagery raises a related question about gender.",
       "source": {
         "author": "James Kellenberger",
         "work": "Introduction: Philosophy and Religion, in Introduction to Philosophy of Religion (Routledge); locators are PDF ordinal pages",
@@ -5138,19 +5138,19 @@
           4
         ]
       },
-      "added_value": "Local source-faithful conceptual clarification; essential claim remains in visible notes.",
-      "simple": "Saying God is merciful asserts something about God. Kellenberger asks whether this description is literal or only a metaphor.",
-      "why_here": "The same difficulty leads to questions about Father and Mother imagery.",
-      "remember": "Literal statement versus metaphor."
+      "added_value": "Clarifies the immediate source-based distinction or relationship.",
+      "simple": "Calling God merciful expresses a belief about God. The question is whether mercy can literally be attributed to God, or only metaphorically.",
+      "why_here": "Father and Mother imagery raises a related question about gender.",
+      "remember": "Literal versus metaphorical."
     },
     {
       "id": "h311-realism",
       "chapter": "ch3-1-1",
-      "passage": "Religious Realism means that the religious understanding of God requires a transcendent being independent of human belie",
+      "passage": "Religious Realism requires God’s religious meaning to refer to a transcendent being independent of human religious practice and belief. Religious nonrealism proposes a meaning of God without reference to an independently existing transcendent being, seeking to retain spirituality rather than discard religious language.",
       "text": "without reference to an independently existing transcendent being",
       "kind": "Contextual explanation",
-      "title": "Why nonrealism retains religion",
-      "explanation": "The position tries to preserve religious spirituality and the word God without requiring a transcendent being independent of human practice. This is a question about the meaning religion needs, not simply disbelief.",
+      "title": "Meaning rather than mere disbelief",
+      "explanation": "Nonrealism seeks to preserve religious language and spirituality without requiring a transcendent God. The issue concerns what religious practice needs for coherence, not simply whether one believes in God.",
       "source": {
         "author": "James Kellenberger",
         "work": "Introduction: Philosophy and Religion, in Introduction to Philosophy of Religion (Routledge); locators are PDF ordinal pages",
@@ -5158,19 +5158,19 @@
           5
         ]
       },
-      "added_value": "Local source-faithful conceptual clarification; essential claim remains in visible notes.",
-      "simple": "The position tries to preserve religious spirituality and the word God without requiring a transcendent being independent of human practice.",
-      "why_here": "This is a question about the meaning religion needs, not simply disbelief.",
-      "remember": "Nonrealism does not necessarily end spirituality."
+      "added_value": "Clarifies the immediate source-based distinction or relationship.",
+      "simple": "Nonrealism seeks to preserve religious language and spirituality without requiring a transcendent God.",
+      "why_here": "The issue concerns what religious practice needs for coherence, not simply whether one believes in God.",
+      "remember": "Nonrealism seeks to retain religion."
     },
     {
       "id": "h311-plurality",
       "chapter": "ch3-1-1",
-      "passage": "Theism can mean belief in a god or gods, or more narrowly in one God. Christianity, Judaism and Islam are monotheistic, ",
+      "passage": "Theism can mean belief in one or several gods, or specifically one God. Judaism, Christianity and Islam are monotheistic despite different conceptions of God. Some Hindu traditions are polytheistic, others non-theistic. Many traditional Buddhists following Gautama Buddha seek enlightenment without belief in God. Can all religions be true? If one is true, must others be false?",
       "text": "Some Hindu traditions are polytheistic, others non-theistic",
       "kind": "Contextual explanation",
-      "title": "Why two descriptions of Hinduism?",
-      "explanation": "Different forms of Hinduism are described differently: some believe in several gods, while others do not regard God or gods as supreme reality. This avoids turning a varied tradition into a single theological category.",
+      "title": "Why Hinduism appears in two categories",
+      "explanation": "Some forms of Hinduism affirm several gods; others do not believe in God or gods as supreme reality. The variation matters when classifying religious traditions.",
       "source": {
         "author": "James Kellenberger",
         "work": "Introduction: Philosophy and Religion, in Introduction to Philosophy of Religion (Routledge); locators are PDF ordinal pages",
@@ -5178,19 +5178,19 @@
           5
         ]
       },
-      "added_value": "Local source-faithful conceptual clarification; essential claim remains in visible notes.",
-      "simple": "Different forms of Hinduism are described differently: some believe in several gods, while others do not regard God or gods as supreme reality.",
-      "why_here": "This avoids turning a varied tradition into a single theological category.",
+      "added_value": "Clarifies the immediate source-based distinction or relationship.",
+      "simple": "Some forms of Hinduism affirm several gods; others do not believe in God or gods as supreme reality.",
+      "why_here": "The variation matters when classifying religious traditions.",
       "remember": "A tradition need not be uniform."
     },
     {
       "id": "h311-sensibility",
       "chapter": "ch3-1-1",
-      "passage": "The book will consider problems and solutions critically, using philosophy’s clarity and balance. Kellenberger also lets",
+      "passage": "Critical inquiry examines both problems and proposed solutions with clarity and balance. Religious sensibilities are senses of religious appropriateness formed within traditions or currents within them. They anchor questions in religious life and can open new or older perspectives on reasonableness or reveal overlooked questions such as the religious relevance of arguments for God.",
       "text": "senses of religious appropriateness formed within traditions",
       "kind": "Contextual explanation",
-      "title": "What can sensibility illuminate?",
-      "explanation": "A sensibility concerns what is religiously appropriate within a tradition, helping philosophers identify the practical context of a disputed question. Kellenberger explicitly does not treat it as proof or as a final verdict.",
+      "title": "How sensibilities illuminate inquiry",
+      "explanation": "Religious sensibilities arise within traditions or particular currents and identify what is religiously appropriate. They can reveal overlooked questions and connect abstract issues to religious life, without deciding the answers.",
       "source": {
         "author": "James Kellenberger",
         "work": "Introduction: Philosophy and Religion, in Introduction to Philosophy of Religion (Routledge); locators are PDF ordinal pages",
@@ -5198,9 +5198,9 @@
           6
         ]
       },
-      "added_value": "Local source-faithful conceptual clarification; essential claim remains in visible notes.",
-      "simple": "A sensibility concerns what is religiously appropriate within a tradition, helping philosophers identify the practical context of a disputed question.",
-      "why_here": "Kellenberger explicitly does not treat it as proof or as a final verdict.",
+      "added_value": "Clarifies the immediate source-based distinction or relationship.",
+      "simple": "Religious sensibilities arise within traditions or particular currents and identify what is religiously appropriate.",
+      "why_here": "They can reveal overlooked questions and connect abstract issues to religious life, without deciding the answers.",
       "remember": "Illuminate; do not settle."
     },
     {
