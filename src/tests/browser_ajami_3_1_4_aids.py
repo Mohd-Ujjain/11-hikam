@@ -22,19 +22,19 @@ def screen(browser, url):
         assert chapter.evaluate("(e) => getComputedStyle(e).direction") == "rtl"
         tables = chapter.locator(":scope > .chapter-body .tbl-wrap")
         assert tables.count() == 3, (width, tables.count())
-        for i in range(3):
+        for i, rows in enumerate((3,4,3)):
             wrap = tables.nth(i)
             table = wrap.locator("table.comparison")
             assert table.locator("caption").count() == 1
             assert table.locator('thead th[scope="col"]').count() == 3
-            assert table.locator('tbody th[scope="row"]').count() == 3
+            assert table.locator('tbody th[scope="row"]').count() == rows
             assert wrap.evaluate("(e) => getComputedStyle(e).overflowX") == "auto"
             assert table.evaluate("(e) => getComputedStyle(e).direction") == "rtl"
         assert tables.first.locator('tbody td[rowspan="3"]').count() == 1
         for selector, count in (
-            (".hierarchy", 2), (".concept-rel", 1),
+            (".hierarchy", 4), (".concept-rel", 1),
             (".box.mistake", 2), (".box.memory", 2),
-            (".box.tip", 1), (".box.definition", 1),
+            (".box.tip", 0), (".box.definition", 4), (".box.highyield", 1), (".checkpoint", 0),
         ):
             assert chapter.locator(":scope > .chapter-body " + selector).count() == count, selector
         assert chapter.locator(":scope > .end-block .examq-cat").count() == 5
@@ -68,6 +68,7 @@ def print_dossier(browser, url):
     assert len(overflow) == expected
     assert max(overflow) <= 3, ("A4 page horizontal overflow", overflow)
     assert page.locator(f"#{IDENT} .js-print-page .end-block, #{IDENT} .js-print-page .revision-sheet").count() >= 1
+    assert page.locator(f"#{IDENT} .js-print-page .hikam-source-depth-inline").count() == 0
     pdf = page.pdf(print_background=True, prefer_css_page_size=True)
     assert pdf.startswith(b"%PDF") and len(pdf) > 10000
     pages = PdfReader(BytesIO(pdf)).pages
