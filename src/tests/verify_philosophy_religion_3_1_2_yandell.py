@@ -34,7 +34,7 @@ visible = re.sub(r'<details class="hikam-source-depth-inline"[\s\S]*?</details>'
 for claim in ('construction and assessment of categorial systems',
               'Edmund Gettier', 'self-refuting and self-contradictory',
               'false or meaningless', 'failure of intellectual nerve',
-              'necessarily independent', 'false modal proposition is necessarily false',
+              'necessarily exists independently', 'false modal proposition is necessarily false',
               'This does not decide which modal account of God is true',
               'CG*', 'Contingent atheism', 'Weak providence', 'probabilistic'):
     assert claim in visible or claim in chapter, claim
@@ -77,3 +77,40 @@ assert '<span class="ts">Yandell</span>' in (SRC / "main.html").read_text()
 assert "3b7b5759a48f78e36f713feb992f014de762624e" in coverage
 assert "c645f9a706db47be51f153ec910df8e327dcd3f6" in coverage
 print("PASS: Yandell 3.1.2 source map, title, scope, companions, depth, revision; visible words:", words)
+
+# 29 November binding roles and source-centered construction.
+def count(value):
+    from html import unescape
+    return sum(any(c.isalnum() for c in token) for token in unescape(re.sub(r'<[^>]*>', ' ', value)).split())
+assert visible.lstrip().startswith('<div class="box concept">')
+assert visible.count('class="box concept"') == 1
+assert 'class="checkpoint"' not in visible and 'class="box tip"' not in visible
+assert visible.count('<table class="comparison">') == 6
+for role, lo, hi in [('concept',40,75),('definition',1,40),('highyield',1,40),('mistake',1,35),('memory',1,30)]:
+    for value in re.findall(r'<div class="box '+role+r'">.*?</div>(.*?)</div>',visible,re.S):
+        assert lo<=count(value)<=hi,(role,count(value))
+        if role=='definition':
+            entries=re.findall(r'<p>(.*?)</p>',value,re.S)
+            assert 1<=len(entries)<=2 and all(count(e)<=20 for e in entries)
+assert 20 <= count(re.search(r'<div class="analogy">.*?<p>(.*?)</p>',visible,re.S)[1]) <= 30
+for term, definition in re.findall(r'<div class="kd-term">(.*?)</div><div class="kd-def">(.*?)</div>',chapter,re.S):
+    assert count(term+' '+definition)<=20,(term,count(term+' '+definition))
+for cell in re.findall(r'<t[dh](?: [^>]*)?>(.*?)</t[dh]>',chapter,re.S):
+    assert count(cell)<=10,(count(cell),cell)
+for table in re.findall(r'<table class="comparison">.*?</table>',chapter,re.S):
+    assert '<caption>' in table and 'scope="row"' in table and 'scope="col"' in table
+roadmap=re.search(r'<div class="in-this-chapter">.*?<ol>(.*?)</ol>',chapter,re.S)[1]
+for point in re.findall(r'<li>(.*?)</li>',roadmap,re.S):
+    assert point.startswith('<b>') and 7<=count(point)<=15
+for group in re.findall(r'<ul class="memlist">(.*?)</ul>',chapter,re.S):
+    assert all(count(v)<=30 for v in re.findall(r'<li>(.*?)</li>',group,re.S))
+for item in items:
+    for field in ('passage','simple','why_here','remember','explanation','added_value','title'):
+        assert 'Yandell' not in item[field],(item['id'],field)
+student=chapter.split('<div class="chapter-body">',1)[1]
+student=re.sub(r'<cite>.*?</cite>|<p class="hikam-source-depth-citation">.*?</p>','',student,flags=re.S)
+assert 'Yandell' not in student
+predecessor=(SRC/'archive/pre-redevelopment-2026-11-21/dossier-3.1.2-before-2026-11-29-study-aid-refinement.html').read_bytes()
+assert predecessor.startswith(b'<section class="chapter" id="ch3-1-2"') and predecessor.endswith(b'</section>')
+assert re.findall(rb'<section class="hikam-source-depth-item" id="([^"]+)"',predecessor)==re.findall(rb'<section class="hikam-source-depth-item" id="([^"]+)"',chapter.encode())
+print('PASS: 3.1.2 bounded roles, scoped tables, direct-exposition candidate guard and predecessor')

@@ -5206,11 +5206,11 @@
     {
       "id": "h312-systems",
       "chapter": "ch3-1-2",
-      "passage": "We already hold assumptions about what exists, what counts as knowledge and what is good. Yandell calls philosophy the construction and assessment of categorial systems: a category is a concept treated as basic rather than explained through other concepts. Philosophy makes a worldview’s commitments explicit and evaluates their supporting reasons. This is Yandell’s proposed account, not a universally accepted definition.",
+      "passage": "Philosophy is the construction and assessment of categorial systems. Cultural and common-sense beliefs already contain commitments about what exists, what can be known and what is good. Philosophy makes these commitments explicit and examines their reasons; no noncontroversial definition of philosophy is possible.",
       "text": "construction and assessment of categorial systems",
       "kind": "Contextual explanation",
-      "title": "Why two jobs?",
-      "explanation": "Building a worldview makes its commitments clear. Assessing it asks whether there are good reasons to accept them. A clear account is not necessarily a true one.",
+      "title": "Why construction and assessment?",
+      "explanation": "Construction makes a worldview’s basic commitments explicit. Assessment asks whether the reasons for accepting those commitments are good; a clear worldview is not necessarily true.",
       "source": {
         "author": "Keith E. Yandell",
         "work": "Philosophy of Religion: A Contemporary Introduction (Routledge)",
@@ -5219,19 +5219,19 @@
           13
         ]
       },
-      "added_value": "Clarifies the immediate source-backed claim without adding an independent thesis.",
-      "simple": "Building a worldview makes its commitments clear. Assessing it asks whether there are good reasons to accept them.",
-      "why_here": "A clear account is not necessarily a true one.",
-      "remember": "Construct, then test."
+      "added_value": "Clarifies the immediate concept or distinction.",
+      "simple": "Construction makes a worldview’s basic commitments explicit.",
+      "why_here": "Assessment asks whether the reasons for accepting those commitments are good; a clear worldview is not necessarily true.",
+      "remember": "Construct, then assess."
     },
     {
       "id": "h312-particular",
       "chapter": "ch3-1-2",
-      "passage": "Philosophy may build an integrated system or start with a particular problem. Even local answers commit us to wider claims that must be consistent. As Yandell recalls Edmund Gettier saying, one does not understand a philosophical position without understanding its arguments. A description of a belief is therefore only the beginning of philosophical work.",
+      "passage": "Systematic philosophy seeks an integrated account of reality, knowledge and ethics. Particularist philosophy begins with specific problems, but its answers commit it to wider claims that must be consistent. Even this approach is implicitly general.",
       "text": "wider claims that must be consistent",
       "kind": "Contextual explanation",
-      "title": "How does a small question lead outward?",
-      "explanation": "A local answer often assumes something more general. A claim about whether we can be free, for example, depends on a wider account of causation or responsibility. The two ways of starting need not be two kinds of philosophy.",
+      "title": "Why local problems have wider implications",
+      "explanation": "A claim about a particular problem imposes constraints on other claims that can be held consistently. Particularist inquiry can therefore have general implications without constructing a whole system at the outset.",
       "source": {
         "author": "Keith E. Yandell",
         "work": "Philosophy of Religion: A Contemporary Introduction (Routledge)",
@@ -5240,19 +5240,19 @@
           14
         ]
       },
-      "added_value": "Clarifies the immediate source-backed claim without adding an independent thesis.",
-      "simple": "A local answer often assumes something more general. A claim about whether we can be free, for example, depends on a wider account of causation or responsibility.",
-      "why_here": "The two ways of starting need not be two kinds of philosophy.",
-      "remember": "Local answers can have wide commitments."
+      "added_value": "Clarifies the immediate concept or distinction.",
+      "simple": "A claim about a particular problem imposes constraints on other claims that can be held consistently.",
+      "why_here": "Particularist inquiry can therefore have general implications without constructing a whole system at the outset.",
+      "remember": "Local answers, wider commitments."
     },
     {
       "id": "h312-cure",
       "chapter": "ch3-1-2",
-      "passage": "A religion diagnoses what it takes to be humanity’s deep, shared problem and proposes a permanent, desirable cure. These are not merely interchangeable therapies: forgiveness addresses sin, whereas enlightenment through knowledge addresses ignorance or a mistaken view of the self. Each diagnosis presupposes claims about reality, knowledge and value. Yandell therefore argues that conflicting diagnoses and cures cannot all be correct.",
+      "passage": "A religion diagnoses humanity’s basic shared predicament and proposes a permanent, desirable cure. The remedy answers the diagnosis; the combination commits the tradition to a worldview. When different cures presuppose contradictory accounts of human nature, the correctness of one entails the incorrectness of the others.",
       "text": "proposes a permanent, desirable cure",
       "kind": "Contextual explanation",
-      "title": "Why does the remedy change?",
-      "explanation": "A remedy counts as relevant only if it addresses what the tradition takes to be the basic difficulty. Forgiving a person and correcting an error answer different diagnoses. This makes the comparison below a comparison of reasons, not just of customs.",
+      "title": "Why must the remedy fit?",
+      "explanation": "The solution must address what counts as the basic shared problem, whether sin, ignorance or mistaken dependence. Incompatible diagnoses involve incompatible metaphysical and epistemological commitments, not merely different practices.",
       "source": {
         "author": "Keith E. Yandell",
         "work": "Philosophy of Religion: A Contemporary Introduction (Routledge)",
@@ -5261,19 +5261,19 @@
           17
         ]
       },
-      "added_value": "Clarifies the immediate source-backed claim without adding an independent thesis.",
-      "simple": "A remedy counts as relevant only if it addresses what the tradition takes to be the basic difficulty. Forgiving a person and correcting an error answer different diagnoses.",
-      "why_here": "This makes the comparison below a comparison of reasons, not just of customs.",
-      "remember": "A cure answers a diagnosis."
+      "added_value": "Clarifies the immediate concept or distinction.",
+      "simple": "The solution must address what counts as the basic shared problem, whether sin, ignorance or mistaken dependence.",
+      "why_here": "Incompatible diagnoses involve incompatible metaphysical and epistemological commitments, not merely different practices.",
+      "remember": "Diagnosis determines the cure."
     },
     {
       "id": "h312-definitions",
       "chapter": "ch3-1-2",
-      "passage": "A substantial definition identifies religion through doctrines, while a functional definition identifies what religion does. Yandell seeks a neutral account that declares no tradition true or false in advance: religion interprets the world and our place in it, prescribes a way to live, and embodies both in rituals, institutions and practices. Doctrines give practice meaning; practices give doctrine living expression.",
+      "passage": "A substantial definition identifies religion by doctrines; a functional definition identifies what religion does. A neutral definition must not presuppose the truth or falsity of a tradition. Religion is a conceptual system interpreting the world and humanity’s place in it, grounding a way of life and embodying both in rituals, institutions and practices.",
       "text": "identifies what religion does",
       "kind": "Contextual explanation",
-      "title": "Function or substance?",
-      "explanation": "Functional accounts look at a role in human life; substantial ones look at what adherents believe. Yandell wants his account to recognise both activity and belief. The distinction explains why doctrine and ritual both appear in his proposal.",
+      "title": "Function and substance",
+      "explanation": "Functional definitions concern a religion’s role in human life; substantial definitions concern the beliefs of adherents. A neutral integrated definition includes both a world interpretation and its expression in life and practice.",
       "source": {
         "author": "Keith E. Yandell",
         "work": "Philosophy of Religion: A Contemporary Introduction (Routledge)",
@@ -5282,19 +5282,19 @@
           17
         ]
       },
-      "added_value": "Clarifies the immediate source-backed claim without adding an independent thesis.",
-      "simple": "Functional accounts look at a role in human life; substantial ones look at what adherents believe. Yandell wants his account to recognise both activity and belief.",
-      "why_here": "The distinction explains why doctrine and ritual both appear in his proposal.",
-      "remember": "Role and content are distinct."
+      "added_value": "Clarifies the immediate concept or distinction.",
+      "simple": "Functional definitions concern a religion’s role in human life; substantial definitions concern the beliefs of adherents.",
+      "why_here": "A neutral integrated definition includes both a world interpretation and its expression in life and practice.",
+      "remember": "Role and content."
     },
     {
       "id": "h312-preference",
       "chapter": "ch3-1-2",
-      "passage": "Yandell insists that religious doctrines make claims assessable by reasons, though no single procedure fits every claim. Objectivity means considering arguments for and against a belief even when one cares passionately about the answer. He rejects both the assumption that only neutral description can be objective and the blanket assertion that no objective judgment is possible.",
-      "text": "Objectivity means considering arguments for and against a belief",
+      "passage": "Objectivity means accepting or rejecting a belief on the basis of reasons for and against its truth, regardless of what one would prefer. Religious claims are neither more nor less open to rational assessment than other claims. The difference concerns difficulty, not possibility; evaluation must proceed claim by claim.",
+      "text": "Objectivity means accepting or rejecting a belief",
       "kind": "Contextual explanation",
-      "title": "Can I care and still be objective?",
-      "explanation": "One may strongly prefer an outcome and still accept evidence against it. Yandell gives the example of caring whether a dog has cancer without denying what the evidence shows. Objectivity describes the basis of judgement, not the strength of feeling.",
+      "title": "Can concern coexist with objectivity?",
+      "explanation": "A person can care deeply whether a dog has cancer and still judge on the evidence. The criterion is what grounds acceptance or rejection, not the strength of the preference.",
       "source": {
         "author": "Keith E. Yandell",
         "work": "Philosophy of Religion: A Contemporary Introduction (Routledge)",
@@ -5302,19 +5302,19 @@
           15
         ]
       },
-      "added_value": "Clarifies the immediate source-backed claim without adding an independent thesis.",
-      "simple": "One may strongly prefer an outcome and still accept evidence against it. Yandell gives the example of caring whether a dog has cancer without denying what the evidence shows.",
-      "why_here": "Objectivity describes the basis of judgement, not the strength of feeling.",
-      "remember": "Follow the evidence, not the wish."
+      "added_value": "Clarifies the immediate concept or distinction.",
+      "simple": "A person can care deeply whether a dog has cancer and still judge on the evidence.",
+      "why_here": "The criterion is what grounds acceptance or rejection, not the strength of the preference.",
+      "remember": "Reasons, not preference."
     },
     {
       "id": "h312-person",
       "chapter": "ch3-1-2",
-      "passage": "To respect religious diversity is to take its claims seriously enough to assess them. Jainism affirms an enduring self that continues into enlightenment; Theravāda Buddhism denies such an enduring person. For Yandell, their incompatible views of identity cannot both be right. He further rejects the particular Religious Pluralism which declares doctrines false or meaningless and judges traditions only by a common moral ideal. He argues that this view is self-refuting and self-contradictory, rather than a solution to doctrinal conflict.",
+      "passage": "Jainism affirms an enduring self that continues into enlightenment, whereas Theravāda Buddhism understands a person at a time as a collection of momentary states and over time as a succession of collections. Change requires an enduring subject gaining or losing properties; without endurance there is replacement, not change in that sense.",
       "text": "an enduring self that continues into enlightenment",
       "kind": "Contextual explanation",
-      "title": "What is at stake in endurance?",
-      "explanation": "The issue is not whether events follow one another. It is whether there is an identical person undergoing the change. The Jain view says yes; the Theravāda view presented denies it. This is why the two cures are not just interchangeable descriptions.",
+      "title": "What persists through enlightenment?",
+      "explanation": "Successive momentary states are not an identical subject that persists while acquiring or losing qualities. The Jain and Theravāda positions differ over whether personal identity survives into the ultimate state.",
       "source": {
         "author": "Keith E. Yandell",
         "work": "Philosophy of Religion: A Contemporary Introduction (Routledge)",
@@ -5322,19 +5322,19 @@
           5
         ]
       },
-      "added_value": "Clarifies the immediate source-backed claim without adding an independent thesis.",
-      "simple": "The issue is not whether events follow one another. It is whether there is an identical person undergoing the change. The Jain view says yes; the Theravāda view presented denies it.",
-      "why_here": "This is why the two cures are not just interchangeable descriptions.",
-      "remember": "Continuity is not identity."
+      "added_value": "Clarifies the immediate concept or distinction.",
+      "simple": "Successive momentary states are not an identical subject that persists while acquiring or losing qualities.",
+      "why_here": "The Jain and Theravāda positions differ over whether personal identity survives into the ultimate state.",
+      "remember": "Succession is not endurance."
     },
     {
       "id": "h312-independence",
       "chapter": "ch3-1-2",
-      "passage": "Generic philosophical monotheism attributes four things to God: necessarily independent existence, self-conscious personhood, transcendence of the world and supreme value. The first means God cannot depend on anything if God exists; it does not by itself entail that God must exist. Greek, Semitic and Hindu monotheism add different accounts of history and creation. Yandell presents these as important examples, not an exhaustive taxonomy.",
+      "passage": "Generic philosophical monotheism identifies God as ultimate reality. God necessarily exists independently in the sense that God cannot depend on anything if God exists. This is distinct from logical necessity of existence. Greek, Semitic and Hindu monotheisms exemplify different ways of understanding God’s relation to the world; these are not exhaustive.",
       "text": "cannot depend on anything if God exists",
       "kind": "Contextual explanation",
-      "title": "Is independence the same as necessary existence?",
-      "explanation": "No. One claim rules out dependence if God exists. The other rules out every possibility of God not existing. The contingent monotheist accepts the first without accepting the second. This prepares the comparison of two kinds of monotheism.",
+      "title": "Does independence imply necessity?",
+      "explanation": "Necessary independence rules out every possibility of God depending on another being for existence. Necessary existence additionally rules out every possibility of God not existing; a contingent monotheist need not accept that.",
       "source": {
         "author": "Keith E. Yandell",
         "work": "Philosophy of Religion: A Contemporary Introduction (Routledge)",
@@ -5344,19 +5344,19 @@
           93
         ]
       },
-      "added_value": "Clarifies the immediate source-backed claim without adding an independent thesis.",
-      "simple": "No. One claim rules out dependence if God exists. The other rules out every possibility of God not existing. The contingent monotheist accepts the first without accepting the second.",
-      "why_here": "This prepares the comparison of two kinds of monotheism.",
+      "added_value": "Clarifies the immediate concept or distinction.",
+      "simple": "Necessary independence rules out every possibility of God depending on another being for existence.",
+      "why_here": "Necessary existence additionally rules out every possibility of God not existing; a contingent monotheist need not accept that.",
       "remember": "Cannot depend does not mean must exist."
     },
     {
       "id": "h312-beginningless",
       "chapter": "ch3-1-2",
-      "passage": "On the Greek account, God is immutable, knows necessary truths but not contingent historical facts, and neither chooses to create nor exercises providence; the beginningless world depends on God without divine choice. In Semitic monotheism, God wills a contingent world’s creation and acts directly in public history. Hindu monotheism combines a beginningless world with God’s continual willing and sustaining of it, along with weak providence. Beginninglessness does not entail necessary existence.",
+      "passage": "On Hindu monotheism, Brahman with qualities sustains the world at every moment and could cease doing so. Beginninglessness does not entail necessary existence. Karma is under divine control; God can remit negative karma in response to repentance and faith, and release from reincarnation comes through grace.",
       "text": "Beginninglessness does not entail necessary existence",
       "kind": "Contextual explanation",
-      "title": "Can a beginningless world be contingent?",
-      "explanation": "Yes, on the Hindu account compared here. The world never first began, yet it exists at every moment only because God sustains it. An account of its duration does not settle whether it could fail to exist. This explains why the Hindu and Greek answers differ even though neither model gives the world a first moment.",
+      "title": "How can a beginningless world be contingent?",
+      "explanation": "The Hindu world has no first moment, but God could cease sustaining it at any moment. The Greek account and Hindu account therefore agree about past duration while disagreeing about necessity and creative choice.",
       "source": {
         "author": "Keith E. Yandell",
         "work": "Philosophy of Religion: A Contemporary Introduction (Routledge)",
@@ -5365,19 +5365,19 @@
           90
         ]
       },
-      "added_value": "Clarifies the immediate source-backed claim without adding an independent thesis.",
-      "simple": "Yes, on the Hindu account compared here. The world never first began, yet it exists at every moment only because God sustains it. An account of its duration does not settle whether it could fail to exist.",
-      "why_here": "This explains why the Hindu and Greek answers differ even though neither model gives the world a first moment.",
-      "remember": "Always and necessarily answer different questions."
+      "added_value": "Clarifies the immediate concept or distinction.",
+      "simple": "The Hindu world has no first moment, but God could cease sustaining it at any moment.",
+      "why_here": "The Greek account and Hindu account therefore agree about past duration while disagreeing about necessity and creative choice.",
+      "remember": "Always is not necessarily."
     },
     {
       "id": "h312-frog",
       "chapter": "ch3-1-2",
-      "passage": "A first-order claim says that something exists; a modal claim says whether its truth is necessary, impossible or contingent. Tim says there are frogs, Tom denies this; Tex agrees with Tim about frogs but insists that there could not have been none. The first dispute concerns fact, the second what is logically possible. Yandell applies the difference to arguments about God.",
+      "passage": "Tim says there are frogs; Tom denies it. Tex agrees with Tim that frogs exist but insists a frogless world is logically impossible. The Tim–Tom dispute concerns fact; the Tex–Tim dispute concerns modality. Logical possibility means absence of self-contradiction, not uncertainty.",
       "text": "Tim says there are frogs",
       "kind": "Contextual explanation",
       "title": "Which disagreement is modal?",
-      "explanation": "Tex and Tim agree there are frogs. They disagree over whether a frogless world is possible. Tim and Tom instead disagree about whether there actually are frogs. The contrast separates a proposition from a judgement about its status.",
+      "explanation": "Tim and Tom disagree over whether frogs actually exist; Tex and Tim agree that they do. The latter dispute concerns whether a frogless world is logically possible, not whether frogs are present.",
       "source": {
         "author": "Keith E. Yandell",
         "work": "Philosophy of Religion: A Contemporary Introduction (Routledge)",
@@ -5386,19 +5386,19 @@
           92
         ]
       },
-      "added_value": "Clarifies the immediate source-backed claim without adding an independent thesis.",
-      "simple": "Tex and Tim agree there are frogs. They disagree over whether a frogless world is possible. Tim and Tom instead disagree about whether there actually are frogs.",
-      "why_here": "The contrast separates a proposition from a judgement about its status.",
+      "added_value": "Clarifies the immediate concept or distinction.",
+      "simple": "Tim and Tom disagree over whether frogs actually exist; Tex and Tim agree that they do.",
+      "why_here": "The latter dispute concerns whether a frogless world is logically possible, not whether frogs are present.",
       "remember": "Is it so? Must it be so?"
     },
     {
       "id": "h312-nn",
       "chapter": "ch3-1-2",
-      "passage": "The NN thesis says every true modal proposition is necessarily true, and every false modal proposition is necessarily false. This does not decide which modal account of God is true. A believer can accept CG (God exists contingently) alongside CG* (God could never depend on another being for existence); another accepts NG (God exists necessarily). Atheism likewise divides into necessary and contingent forms.",
+      "passage": "The NN thesis governs propositions about modality, including higher-order modal propositions. Every true modal proposition is necessarily true, and every false modal proposition is necessarily false. Within each of the monotheistic and atheistic pairs, one alternative is necessarily false. This does not decide which modal account of God is true.",
       "text": "This does not decide which modal account of God is true",
       "kind": "Contextual explanation",
-      "title": "What does NN leave undecided?",
-      "explanation": "NN makes true modal claims necessarily true and false modal claims necessarily false. It does not give evidence for which modal claim is true or establish the truth of the underlying claim. This prevents a rule about modality from being misread as a proof.",
+      "title": "What does NN settle?",
+      "explanation": "NN fixes the status of modal propositions as necessarily true or necessarily false. The principle does not tell us which of the rival modal propositions is true or settle whether God actually exists.",
       "source": {
         "author": "Keith E. Yandell",
         "work": "Philosophy of Religion: A Contemporary Introduction (Routledge)",
@@ -5407,19 +5407,19 @@
           93
         ]
       },
-      "added_value": "Clarifies the immediate source-backed claim without adding an independent thesis.",
-      "simple": "NN makes true modal claims necessarily true and false modal claims necessarily false. It does not give evidence for which modal claim is true or establish the truth of the underlying claim.",
-      "why_here": "This prevents a rule about modality from being misread as a proof.",
-      "remember": "Status is not evidence."
+      "added_value": "Clarifies the immediate concept or distinction.",
+      "simple": "NN fixes the status of modal propositions as necessarily true or necessarily false.",
+      "why_here": "The principle does not tell us which of the rival modal propositions is true or settle whether God actually exists.",
+      "remember": "Modal status is not a proof."
     },
     {
       "id": "h312-laws",
       "chapter": "ch3-1-2",
-      "passage": "Yandell distinguishes uncreated ultimate reality from created persons and physical objects. He then asks how the laws governing physical things should be understood: necessary conditionals, dispositions grounded in things’ essences, approximate generalizations, or genuinely probabilistic laws. The options matter to creation and to later disputes about determinism, freedom and responsibility; the excerpt does not decide between them.",
+      "passage": "Created persons and physical objects are distinct from ultimate reality. Persons, as self-conscious agents capable of love, moral action, worship and rebellion, most resemble God among created things. Necessary conditionals, essential dispositions, approximate generalizations and probabilistic laws offer different accounts of nature; their implications for determinism, freedom and responsibility require further consideration.",
       "text": "probabilistic laws",
       "kind": "Contextual explanation",
-      "title": "What would a probabilistic law say?",
-      "explanation": "A probabilistic law says how likely an outcome is given certain things and conditions. It does not assert that the outcome happens in every case meeting the conditions. Yandell leaves room for different pictures of what a law explains.",
+      "title": "Probability and laws",
+      "explanation": "A probabilistic law specifies the probability of an outcome under given conditions, rather than guaranteeing its occurrence. This matters to later questions of determinism and freedom, which require further reasoning.",
       "source": {
         "author": "Keith E. Yandell",
         "work": "Philosophy of Religion: A Contemporary Introduction (Routledge)",
@@ -5428,10 +5428,10 @@
           95
         ]
       },
-      "added_value": "Clarifies the immediate source-backed claim without adding an independent thesis.",
-      "simple": "A probabilistic law says how likely an outcome is given certain things and conditions. It does not assert that the outcome happens in every case meeting the conditions.",
-      "why_here": "Yandell leaves room for different pictures of what a law explains.",
-      "remember": "A probability is not a guarantee."
+      "added_value": "Clarifies the immediate concept or distinction.",
+      "simple": "A probabilistic law specifies the probability of an outcome under given conditions, rather than guaranteeing its occurrence.",
+      "why_here": "This matters to later questions of determinism and freedom, which require further reasoning.",
+      "remember": "Probability is not guarantee."
     },
     {
       "id": "h313-alienation",
@@ -11203,11 +11203,11 @@
     {
       "id": "h312-gettier",
       "chapter": "ch3-1-2",
-      "passage": "Philosophy may build an integrated system or start with a particular problem. Even local answers commit us to wider claims that must be consistent. As Yandell recalls Edmund Gettier saying, one does not understand a philosophical position without understanding its arguments. A description of a belief is therefore only the beginning of philosophical work.",
+      "passage": "As Edmund Gettier remarked in conversation, one does not understand a philosophical position without understanding the arguments for it. Understanding idealism, a modal principle or the compatibility of God and evil requires grasping the reasons offered, not merely repeating conclusions.",
       "text": "one does not understand a philosophical position",
       "kind": "Contextual explanation",
-      "title": "Why Gettier insists on reasons",
-      "explanation": "Knowing a philosophical conclusion is not yet understanding a position. One must also grasp the arguments offered for it. Yandell uses Gettier’s observation to explain why his book evaluates religious claims rather than merely reporting them.",
+      "title": "Why reasons matter",
+      "explanation": "Knowing a philosophical conclusion is not yet knowing the arguments that could establish it. A grasp of the supporting reasons is part of understanding a philosophical position, not an optional extra.",
       "source": {
         "author": "Keith E. Yandell",
         "work": "Philosophy of Religion: A Contemporary Introduction (Routledge)",
@@ -11215,19 +11215,19 @@
           18
         ]
       },
-      "added_value": "Local source-grounded explanation of the argumentative role, independent of optional additional history.",
-      "simple": "Knowing a philosophical conclusion is not yet understanding a position. One must also grasp the arguments offered for it.",
-      "why_here": "Yandell uses Gettier’s observation to explain why his book evaluates religious claims rather than merely reporting them.",
-      "remember": "Know the claim and its reasons."
+      "added_value": "Clarifies the immediate concept or distinction.",
+      "simple": "Knowing a philosophical conclusion is not yet knowing the arguments that could establish it.",
+      "why_here": "A grasp of the supporting reasons is part of understanding a philosophical position, not an optional extra.",
+      "remember": "Claim and argument."
     },
     {
       "id": "h312-pluralism",
       "chapter": "ch3-1-2",
-      "passage": "To respect religious diversity is to take its claims seriously enough to assess them. Jainism affirms an enduring self that continues into enlightenment; Theravāda Buddhism denies such an enduring person. For Yandell, their incompatible views of identity cannot both be right. He further rejects the particular Religious Pluralism which declares doctrines false or meaningless and judges traditions only by a common moral ideal. He argues that this view is self-refuting and self-contradictory, rather than a solution to doctrinal conflict.",
+      "passage": "Reducing religion to private feelings is false. Respect for diversity requires serious examination of religious claims. Avoiding it in the name of politeness is a failure of intellectual nerve. Religious Pluralism, in the specific form that treats doctrines as false or meaningless and evaluates traditions only by its own moral ideal, is self-refuting and self-contradictory.",
       "text": "self-refuting and self-contradictory",
       "kind": "Contextual explanation",
-      "title": "Which Religious Pluralism does Yandell reject?",
-      "explanation": "The author describes a specific account that treats religious doctrines as false or meaningless and evaluates religions by one moral ideal. He argues that it cannot avoid doctrinal judgment while making its own claims. This is not a rejection of the mere existence of different religious traditions.",
+      "title": "Which Religious Pluralism is at issue?",
+      "explanation": "This specific position regards straightforward religious doctrines as false or meaningless, and judges religions by conformity to its own moral ideal. It is the doctrine-denying account that is rejected, not the mere presence of diverse traditions. The detailed refutation belongs to the later chapter.",
       "source": {
         "author": "Keith E. Yandell",
         "work": "Philosophy of Religion: A Contemporary Introduction (Routledge)",
@@ -11235,10 +11235,10 @@
           4
         ]
       },
-      "added_value": "Local source-grounded explanation of the argumentative role, independent of optional additional history.",
-      "simple": "The author describes a specific account that treats religious doctrines as false or meaningless and evaluates religions by one moral ideal.",
-      "why_here": "He argues that it cannot avoid doctrinal judgment while making its own claims. This is not a rejection of the mere existence of different religious traditions.",
-      "remember": "A critique of a specific doctrine-denying theory."
+      "added_value": "Clarifies the immediate concept or distinction.",
+      "simple": "This specific position regards straightforward religious doctrines as false or meaningless, and judges religions by conformity to its own moral ideal.",
+      "why_here": "It is the doctrine-denying account that is rejected, not the mere presence of diverse traditions. The detailed refutation belongs to the later chapter.",
+      "remember": "A specific doctrine, not diversity."
     }
   ]
 }
