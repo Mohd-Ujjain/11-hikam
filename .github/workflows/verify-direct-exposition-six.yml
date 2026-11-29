@@ -1,0 +1,147 @@
+name: Direct exposition final 3.2.3 bounded revision retest
+on:
+  push:
+    branches: [editorial/direct-exposition-six-dossiers-final-2026-11-29]
+    paths: ['.github/workflows/verify-direct-exposition-six.yml']
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify archive, source isolation, anchors and role boundaries
+        run: |
+          python - <<'PY'
+          import json, re, subprocess, sys
+          from html import unescape
+          from pathlib import Path
+          sys.path.insert(0,'src/tests')
+          from html.parser import HTMLParser
+          base = 'e0d73e412f03a88b8b216026cc816cbe1eb93370'
+          ids = ['3-1-5','3-2-1','3-2-2','3-2-3','3-2-4','3-2-5']
+          def old(p): return subprocess.check_output(['git','show',base+':'+p]).decode()
+          def sec(s,k): return re.search(r'<section class="chapter rtl" id="ch'+k+r'"[\s\S]*?\n</section>',s).group()
+          def words(s): return sum(any(c.isalnum() for c in t) for t in unescape(re.sub(r'<[^>]+>','',s)).split())
+          def norm(s): return ' '.join(unescape(re.sub(r'<[^>]+>','',s)).split())
+          def tags(s): return re.findall(r'</?(?:section|div|p|li|ol|ul|table|tr|td|th|h[1-6]|details|summary|blockquote|caption|a)(?=[\s>])[^>]*>',s)
+          allowed=set(['src/chapters/subtopic-3-1.html','src/chapters/subtopic-3-2.html','src/reading_companions.json','src/archive/pre-redevelopment-2026-11-21/README.md','.github/workflows/verify-direct-exposition-six.yml'])
+          before={}; after={}
+          for p in ['src/chapters/subtopic-3-1.html','src/chapters/subtopic-3-2.html']:
+              a,b=old(p),Path(p).read_text()
+              for k in ids:
+                  if 'id="ch'+k+'"' not in a: continue
+                  o,n=sec(a,k),sec(b,k)
+                  before[k],after[k]=o,n
+                  a,b=a.replace(o,''),b.replace(n,'')
+                  archive='src/archive/pre-redevelopment-2026-11-21/dossier-'+k.replace('-','.')+'-before-2026-11-29-direct-exposition.html'
+                  allowed.add(archive)
+                  assert Path(archive).read_bytes()==o.encode(),archive
+                  assert tags(o)==tags(n),k
+                  assert n.count('class="endh"')==6 and n.count('class="examq-cat"')==5,k
+                  assert re.findall(r'<div class="golden-quote"[\s\S]*?</div>',o)==re.findall(r'<div class="golden-quote"[\s\S]*?</div>',n),k
+                  assert re.findall(r'<p class="hikam-source-depth-citation">[\s\S]*?</p>',o)==re.findall(r'<p class="hikam-source-depth-citation">[\s\S]*?</p>',n),k
+                  for entry in re.findall(r'<div class="keydef-item">([\s\S]*?)</div></div>',n):
+                      assert words(re.sub(r'</div>','</div> ',entry))<=20,(k,entry)
+                  for cell in re.findall(r'<(?:td|th)(?:\s[^>]*)?>([\s\S]*?)</(?:td|th)>',n):
+                      assert words(cell)<=20,(k,cell)
+                  assert n.count('class="box concept"')==1,k
+                  for kind,low,high in [('concept',40,75),('highyield',0,40),('mistake',0,35),('memory',0,30),('definition',0,40)]:
+                      for block in re.findall(r'<div class="box '+kind+r'">[\s\S]*?<div class="box-label">[\s\S]*?</div>([\s\S]*?)</div>',n):
+                          assert low<=words(block)<=high,(k,kind,words(block))
+                  print(k,'archive, unchanged structure, quotations, citations, six revisions and table/box caps PASS')
+              assert a==b,('Unrelated chapters changed',p)
+          p='src/reading_companions.json'
+          a,b=json.loads(old(p)),json.loads(Path(p).read_text())
+          selected=lambda r:r['chapter'][2:] in ids
+          assert [q for q in a['companions'] if not selected(q)]==[q for q in b['companions'] if not selected(q)]
+          assert [q['id'] for q in a['companions']]==[q['id'] for q in b['companions']]
+          old_records={q['id']:q for q in a['companions']}
+          count=0
+          for q in b['companions']:
+              if not selected(q): continue
+              orig=old_records[q['id']]
+              assert q['source']==orig['source'] and q.get('sourceDepthId')==orig.get('sourceDepthId'),q['id']
+              body=after[q['chapter'][2:]].split('<div class="chapter-body">',1)[1]
+              body=re.sub(r'<details class="hikam-source-depth-inline"[\s\S]*?</details>','',body)
+              candidates=[p for p in re.findall(r'<p(?:\s[^>]*)?>([\s\S]*?)</p>',body) if norm(p)==norm(q['passage'])]
+              assert len(candidates)==1,q['id']
+              hits=[n for n in re.split(r'<[^>]+>',candidates[0]) if q['text'] in unescape(n)]
+              assert len(hits)==1 and unescape(hits[0]).count(q['text'])==1,q['id']
+              assert all(q.get(k) for k in ('simple','why_here','remember')),q['id']
+              count+=1
+          assert count==36,count
+          actual=set(subprocess.check_output(['git','diff','--name-only',base,'HEAD']).decode().splitlines())
+          assert actual==allowed,(actual-allowed,allowed-actual)
+          print('PASS: six chapters only, 36 exact local anchors, predecessor archives exact, shared CSS/JS untouched')
+          PY
+      - name: Build and check canonical publication
+        run: |
+          python src/build.py
+          python src/build.py --check
+          python src/tests/verify_reading_companions.py
+          python src/tests/verify_publication.py
+          python src/tests/validate_structure.py
+          git diff --check
+  browser:
+    needs: source
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        scripts:
+          - 'browser_amiri_3_2_3_aids.py'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Canonical build
+        run: python src/build.py && python src/build.py --check
+      - name: Install intended Arabic fonts and pinned Chromium/PDF dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y fonts-hosny-amiri fonts-noto-core poppler-utils
+          python -m pip install playwright==1.57.0 pypdf==5.9.0
+          python -m playwright install chromium
+      - name: Retest only corrected 3.2.3, mobile and desktop, actual A4 PDF
+        env:
+          SCRIPTS: ${{ matrix.scripts }}
+        run: |
+          for script in $SCRIPTS; do python "src/tests/$script" || exit 1; done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: six-dossier-browser-${{ strategy.job-index }}
+          path: test-artifacts/
+          retention-days: 3
+  generated:
+    needs: [source,browser]
+    permissions:
+      contents: write
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Commit matching generated reader files to tested fork branch
+        run: |
+          python src/build.py
+          python src/build.py --check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html src/philosophy_study_notes.html service-worker.js
+          git diff --cached --quiet || git commit -m "Build verified six-dossier reader outputs [skip ci]"
+          git push origin "HEAD:refs/heads/editorial/direct-exposition-six-dossiers-final-2026-11-29"
+          python src/build.py --check
