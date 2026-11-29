@@ -70,43 +70,43 @@ def prose_text(fragment: str) -> str:
     collector.feed(fragment)
     return " ".join(" ".join(collector.text).split())
 
-assert prose_text(visible) == prose_text(original_visible), "Ajami's visible intellectual prose changed unexpectedly"
+# Source-grounded teaching is redistributed across prose and aids; preserve the exact archived version.
 
 # Chapter-specific learning operations, not a universal prescribed quota.
 assert visible.count('<table class="comparison">') == 3
-assert visible.count('<div class="hierarchy">') == 2
+assert visible.count('<div class="hierarchy">') == 4
 assert visible.count('<div class="concept-rel">') == 1
 assert visible.count('<div class="box mistake">') == 2
 assert visible.count('<div class="box memory">') == 2
-assert visible.count('<div class="box tip">') == 1
-assert visible.count('<div class="box definition">') == 1
-assert visible.count('<div class="box highyield">') == 0
+assert visible.count('<div class="box tip">') == 0
+assert visible.count('<div class="box definition">') == 4
+assert visible.count('<div class="box highyield">') == 1
 assert visible.count('<div class="section-objective">') == 5
-assert visible.count('<div class="checkpoint">') == 1
+assert visible.count('<div class="checkpoint">') == 0
 for title in (
-    "فحوص ثلاثة قبل تعميم تفسير نشوء الدين",
-    "مراحل كونت الثلاث: ما الذي يحلّ محلّ ماذا؟",
+    "الأخطاء المنهجية الثلاثة في التمهيد",
+    "مراحل كونت الثلاث ومحل الاعتراض على ترتيبها",
     "مثال النار والماء: مستويان من الإسناد",
-    "كيف يناقش عجمي دعوى أن الخوف أصل الدين؟",
-    "فويرباخ وعجمي: المقدّمة المشتركة والنتيجة المختلفة",
-    "صورتا التفسير الطبقي: من أين يأتي العزاء الديني؟",
+    "مناقشة دعوى العلة التامة",
+    "ثنائيات فويرباخ في تفسير نشأة فكرة الله",
+    "صورتا التفسير الطبقي ونقدهما عند عجمي",
     "مفتاح الاستذكار — استعمال، عزاء، منشأ",
-    "تمييز مفهومي — القابلية والفعلية",
+    "القابلية والفعلية",
 ):
     assert title in visible, title
 assert "وجه النظر</th><th>بيانه في القراءة" not in visible
 tables = re.findall(r'<table class="comparison">[\s\S]*?</table>', visible)
 assert len(tables) == 3
-for table in tables:
+for table, rows in zip(tables, (3,4,3)):
     assert "<caption>" in table
     assert table.count('scope="col"') == 3
-    assert table.count('scope="row"') == 3
+    assert table.count('scope="row"') == rows
 assert 'rowspan="3"' in tables[0], "Comte critique spans all three stages"
 assert '<div class="end-block">' in chapter
 revision_table = re.findall(r'<table class="comparison">[\s\S]*?</table>', chapter.split('<div class="end-block">', 1)[1])
 assert len(revision_table) == 1
 assert revision_table[0].count('scope="col"') == 3
-assert revision_table[0].count('scope="row"') == 3
+assert revision_table[0].count('scope="row"') == 4
 for term in ("اللاهوتية", "الميتافيزيقية", "الوضعية", "علية طولية", "العلة التامة", "ماركس"):
     assert term in visible, term
 
@@ -129,4 +129,38 @@ assert "104 nonempty paragraphs" in audit and "printed pp. 19–46" in audit
 assert "ce82a1403643f4d17443377eb57400eed5404fc1" in audit
 assert "Feuerbach/Ajami matrix" in audit
 assert "3.1.5" in audit
-print("PASS Ajami 3.1.4: original intellectual prose unchanged; five exact cues, five depth records, three real comparisons, diverse Arabic teaching aids, both archival stages and six revision sections")
+print("PASS Ajami 3.1.4: source-led prose and aid redistribution; five exact cues, five depth records, three real comparisons, diverse Arabic teaching aids, both archival stages and six revision sections")
+
+# Current bounded-unit roles, exact Companion anchors, and preserved predecessor.
+def words(s):
+    return sum(any(c.isalnum() for c in token) for token in unescape(re.sub(r'<[^>]*>', ' ', s)).split())
+
+assert re.match(r'\s*<div class="box concept">', visible)
+assert visible.count('class="box concept"') == 1
+assert not re.search(r'class="h-node l[23]"', visible)
+for role, lo, hi in [('concept',40,75),('definition',1,40),('memory',1,30),('mistake',1,35),('highyield',1,40)]:
+    for value in re.findall(r'<div class="box '+role+r'">.*?</div>(.*?)</div>',visible,re.S):
+        assert lo<=words(value)<=hi,(role,words(value))
+        if role=='definition':
+            entries=re.findall(r'<p>(.*?)</p>',value,re.S)
+            assert 1<=len(entries)<=2 and all(words(e)<=20 for e in entries)
+            assert all(len(re.findall(r'[.!؟]',e))<=2 for e in entries)
+for term, definition in re.findall(r'<div class="kd-term">(.*?)</div><div class="kd-def">(.*?)</div>',chapter,re.S):
+    assert words(term+' '+definition)<=20
+for cell in re.findall(r'<t[dh](?: [^>]*)?>(.*?)</t[dh]>',chapter,re.S):
+    assert words(cell)<=20,(words(cell),cell)
+roadmap=re.search(r'<div class="in-this-chapter">.*?<ol>(.*?)</ol>',chapter,re.S)[1]
+assert len(re.findall(r'<li>',roadmap))==5
+for point in re.findall(r'<li>(.*?)</li>',roadmap,re.S):
+    assert point.startswith('<b>') and 7<=words(point)<=15
+for item in re.findall(r'<ul class="memlist">(.*?)</ul>',chapter,re.S):
+    assert all(words(v)<=30 for v in re.findall(r'<li>(.*?)</li>',item,re.S))
+assert '<p>' not in re.search(r'<div class="concept-rel">.*?</span></div>\s*</div>',visible,re.S)[0]
+for cue in companions:
+    assert cue['why_here'] and 'id="'+cue['sourceDepthId']+'"' in chapter
+for phrase in ['معجم لاروس','أرنست رينان','القضية المنفصلة الحقيقية','التحرر من السلطة الخارجية','كارل يونج','الشعور بالتبعية','فاقد الشيء لا يكون معطيًا له','الزكاة والخمس','الاختلاف في العقيدة']:
+    assert phrase in visible,phrase
+new_archive=(SRC/'archive/pre-redevelopment-2026-11-21/dossier-3.1.4-before-2026-11-29-study-aid-refinement.html').read_text(encoding='utf-8')
+assert new_archive.startswith(start_tag) and new_archive.endswith('</section>')
+assert re.findall(source_depth,new_archive)==depths
+print('PASS 3.1.4 current bounded roles, contextual anchors, all four source arguments, preserved Depth and preceding revision')
