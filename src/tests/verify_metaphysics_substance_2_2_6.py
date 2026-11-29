@@ -2,6 +2,7 @@
 """Protect Lawson-Tancred's full-source 2.2.6 and the independent Ross credit."""
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 from html.parser import HTMLParser
@@ -124,6 +125,9 @@ for term, definition in re.findall(r'<div class="kd-term">([\s\S]*?)</div><div c
 roadmap = re.search(r'<div class="in-this-chapter">[\s\S]*?<ol>([\s\S]*?)</ol>', dossier).group(1)
 assert all(7 <= unit_words(item) <= 15 and item.startswith('<strong>') for item in re.findall(r'<li>([\s\S]*?)</li>', roadmap))
 assert all('scope="row"' in table for table in re.findall(r'<table class="comparison">[\s\S]*?</table>', visible))
-assert "dossier-2.2.6-before-2026-11-29-study-aid-refinement.html" in "src/archive/pre-redevelopment-2026-11-21/dossier-2.2.6-before-2026-11-29-study-aid-refinement.html"
-assert (SRC / "archive/pre-redevelopment-2026-11-21/dossier-2.2.6-before-2026-11-29-study-aid-refinement.html").is_file()
+archive = (SRC / "archive/pre-redevelopment-2026-11-21/dossier-2.2.6-before-2026-11-29-study-aid-refinement.html").read_bytes()
+assert hashlib.sha1(b"blob " + str(len(archive)).encode("ascii") + b"\0" + archive).hexdigest() == "98e931c9105aa49ebdee4ff2ec4d607351350427"
+memory = re.findall(r'<div class="box memory">[\s\S]*?</div><p>([\s\S]*?)</p></div>', visible)
+collected = re.search(r'<ul class="memlist">([\s\S]*?)</ul>', dossier).group(1)
+assert len(memory) == 4 and all(body in collected for body in memory)
 print("PASS: 2.2.6 bounded aid roles, semantic table headers, roadmap, retained source and revision contracts")
