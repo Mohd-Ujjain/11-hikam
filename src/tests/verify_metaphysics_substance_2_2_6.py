@@ -2,6 +2,7 @@
 """Protect Lawson-Tancred's full-source 2.2.6 and the independent Ross credit."""
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 from html.parser import HTMLParser
@@ -46,8 +47,8 @@ assert all(t in dossier for t in (
 
 main = dossier[dossier.index('<div class="chapter-body">'):dossier.index('<nav class="chapter-endnav"')]
 details = list(re.finditer(r'<details class="hikam-source-depth-inline"[\s\S]*?</details>', main))
-assert len(details) == 5
-assert [int(re.search(r'data-depth-count="(\d+)"', d.group()).group(1)) for d in details] == [2,2,2,3,3]
+assert len(details) == 11
+assert [int(re.search(r'data-depth-count="(\d+)"', d.group()).group(1)) for d in details] == [2,1,1,1,1,1,1,1,1,1,1]
 assert main.count('class="hikam-source-depth-item"') == 12
 assert main.count('class="hikam-source-depth-citation"') == 12
 for d in details:
@@ -97,3 +98,38 @@ coverage = (SRC / "docs/editorial/READING_2_2_6_LAWSON_TANCRED_METAPHYSICS_SOURC
 assert "42 consecutive PDF pages" in coverage and "Hugh Lawson-Tancred" in coverage
 assert "W. D. Ross" in coverage
 print(f"PASS: Ross/Lawson-Tancred explicit authors, 42-page source map, 13 companions, 12 source records, six revisions; main={w['prose']}, aids={w['aids']}, total={sum(w.values())}")
+
+# 29 November 2026: scoped source-led study aid / direct-exposition migration.
+def unit_words(markup: str) -> int:
+    text = re.sub(r"</(?:p|li)>", " ", markup)
+    text = re.sub(r"<[^>]+>", "", text)
+    return sum(1 for token in text.split() if any(c.isalnum() for c in token))
+
+assert 'class="checkpoint"' not in main
+assert 'class="exam-tip"' not in main
+assert main.count('class="box concept"') == 1
+assert main.count('class="box definition"') == 2
+assert main.count('class="box memory"') == 4
+assert main.count('class="box highyield"') == 1
+assert len(re.findall(r'<table class="comparison">', visible)) == 8
+for cell in re.findall(r'<t[dh](?: [^>]*)?>([\s\S]*?)</t[dh]>', dossier):
+    assert unit_words(cell) <= 20, cell
+for role, cap in [('concept', 75), ('definition', 40), ('highyield', 40), ('mistake', 35), ('memory', 30)]:
+    for aid in re.findall(r'<div class="box ' + role + r'">[\s\S]*?</div>([\s\S]*?)</div>', visible):
+        assert unit_words(aid) <= cap, (role, aid)
+        if role == 'concept':
+            assert unit_words(aid) >= 40
+        if role == 'definition':
+            entries = re.findall(r'<p>([\s\S]*?)</p>', aid)
+            assert 1 <= len(entries) <= 2 and all(unit_words(entry) <= 20 for entry in entries)
+for term, definition in re.findall(r'<div class="kd-term">([\s\S]*?)</div><div class="kd-def">([\s\S]*?)</div>', dossier):
+    assert unit_words(term + " " + definition) <= 20, term
+roadmap = re.search(r'<div class="in-this-chapter">[\s\S]*?<ol>([\s\S]*?)</ol>', dossier).group(1)
+assert all(7 <= unit_words(item) <= 15 and item.startswith('<strong>') for item in re.findall(r'<li>([\s\S]*?)</li>', roadmap))
+assert all('scope="row"' in table for table in re.findall(r'<table class="comparison">[\s\S]*?</table>', visible))
+archive = (SRC / "archive/pre-redevelopment-2026-11-21/dossier-2.2.6-before-2026-11-29-study-aid-refinement.html").read_bytes()
+assert hashlib.sha1(b"blob " + str(len(archive)).encode("ascii") + b"\0" + archive).hexdigest() == "98e931c9105aa49ebdee4ff2ec4d607351350427"
+memory = re.findall(r'<div class="box memory">[\s\S]*?</div><p>([\s\S]*?)</p></div>', visible)
+collected = re.search(r'<ul class="memlist">([\s\S]*?)</ul>', dossier).group(1)
+assert len(memory) == 4 and all(body in collected for body in memory)
+print("PASS: 2.2.6 bounded aid roles, semantic table headers, roadmap, retained source and revision contracts")
