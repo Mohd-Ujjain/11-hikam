@@ -19,19 +19,19 @@ def screen(browser, url):
         chapter = page.locator(f"#{CHAPTER}")
         assert chapter.count() == 1
         wrappers = chapter.locator(":scope > .chapter-body .tbl-wrap")
-        assert wrappers.count() == 2, "Two pedagogically genuine comparison tables are expected"
-        for index, columns in ((0, 3), (1, 4)):
+        assert wrappers.count() == 3, "Three genuine comparisons are expected"
+        for index, columns, rows in ((0, 3, 4), (1, 3, 3), (2, 3, 3)):
             wrap = wrappers.nth(index)
             table = wrap.locator("table.comparison")
             assert table.count() == 1
             assert table.locator("caption").count() == 1
             assert table.locator('thead th[scope="col"]').count() == columns
-            assert table.locator('tbody th[scope="row"]').count() == 3
+            assert table.locator('tbody th[scope="row"]').count() == rows
             assert wrap.evaluate("(e) => getComputedStyle(e).overflowX") == "auto"
             assert table.evaluate("(e) => Number.parseFloat(getComputedStyle(e).fontSize)") >= 14
         assert chapter.locator(":scope > .chapter-body .concept-rel").count() == 1
-        assert chapter.locator(":scope > .chapter-body .hierarchy").count() == 2
-        for name, amount in (("mistake", 2), ("memory", 1), ("tip", 1)):
+        assert chapter.locator(":scope > .chapter-body .hierarchy").count() == 7
+        for name, amount in (("mistake", 2), ("memory", 1), ("tip", 0), ("definition", 5), ("highyield", 1), ("concept", 1)):
             assert chapter.locator(f":scope > .chapter-body .box.{name}").count() == amount
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"), f"Page overflow at {width}px"
         if width == 390:
@@ -59,6 +59,7 @@ def print_dossier(browser, url):
       el => ({width: el.scrollWidth-el.clientWidth, height: el.scrollHeight-el.clientHeight}))""")
     assert len(overflows) == count
     assert all(item["width"] <= 3 for item in overflows), ("A4 page horizontal overflow", overflows)
+    assert page.locator(f'#{CHAPTER} .js-print-page .hikam-source-depth-inline').count() == 0
     pdf = page.pdf(print_background=True, prefer_css_page_size=True)
     assert pdf.startswith(b"%PDF") and len(pdf) > 10000
     parsed = PdfReader(BytesIO(pdf))

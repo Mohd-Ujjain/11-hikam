@@ -5436,11 +5436,11 @@
     {
       "id": "h313-alienation",
       "chapter": "ch3-1-3",
-      "passage": "Hegel saw religions as presenting philosophical truths in shifting, mythical forms. Kenny begins by placing two reactions on opposite sides of Hegel. Ludwig Feuerbach thought Hegel conceded too much to religion: human beings become strangers to their own nature when they ascribe their reason, will and love to a separate divine being. Feuerbach describes a move from dependence on nature, and the divinisation of natural objects, to the conception of a personal God.",
+      "passage": "For Ludwig Feuerbach, human beings become strangers to their own nature when they worship their own reason, will and love as attributes of an independent being. Dependence on nature first inspires the deification of natural objects; self-consciousness then gives rise to the personal God.",
       "text": "become strangers to their own nature",
       "kind": "Contextual explanation",
       "title": "What becomes alien?",
-      "explanation": "What belongs to humanity is experienced as the attribute of someone else. For Feuerbach, this is not simply an error about an external object; it changes how people understand themselves. Marx retains the pattern of alienation but changes what produces it.",
+      "explanation": "What belongs to humanity is experienced as someone else’s attribute. For Feuerbach, the problem is estrangement from the human essence itself. Marx shifts the problem of alienation from projected divine attributes to capitalist conditions.",
       "source": {
         "author": "Anthony Kenny",
         "work": "God, Chapter 12 of Philosophy in the Modern World (Oxford University Press)",
@@ -5449,19 +5449,20 @@
           292
         ]
       },
-      "added_value": "Explains a distinction in the immediate source-backed passage.",
-      "simple": "What belongs to humanity is experienced as the attribute of someone else. For Feuerbach, this is not simply an error about an external object; it changes how people understand themselves.",
-      "why_here": "Marx retains the pattern of alienation but changes what produces it.",
-      "remember": "Human powers treated as another’s."
+      "added_value": "Local explanation of the concept and its argumentative role.",
+      "simple": "What belongs to humanity is experienced as someone else’s attribute. For Feuerbach, the problem is estrangement from the human essence itself.",
+      "why_here": "Marx shifts the problem of alienation from projected divine attributes to capitalist conditions.",
+      "remember": "Human powers treated as another’s.",
+      "sourceDepthId": "h313-depth-alienation"
     },
     {
       "id": "h313-abraham",
       "chapter": "ch3-1-3",
-      "passage": "Kierkegaard calls Abraham’s act a teleological suspension of the ethical: the private relation to God claims priority over a universal duty. This is not an ordinary ethical justification. Kenny stresses the unanswered question of how to distinguish a divine command from a delusion. Kierkegaard also gives three reasons why objective history cannot ground faith: historical research yields probability rather than certainty; research never finally ends, so commitment would be postponed; and detached inquiry cannot supply faith’s passionate inwardness. Abraham trusts the promise of descendants even as he raises the knife. Kenny notes that few Christians accept infinite improbability, while some atheist existentialists were attracted to this account of individual choice.",
+      "passage": "Identifying God with universal duty leaves no distinct duty to God himself. Yet how can the solitary believer distinguish a genuine divine command from delusion? No criterion is supplied. For Kierkegaard there are three reasons why objective history cannot ground Christian faith in salvation through Christ’s death.",
       "text": "three reasons",
       "kind": "Contextual explanation",
       "title": "Why can Abraham not explain himself?",
-      "explanation": "A tragic hero can offer a reason the community recognises. Abraham cannot justify his decision that way; Kierkegaard makes it depend on his relation to God. Without shared grounds, faith does not become a public exception anyone can verify.",
+      "explanation": "Historical investigation cannot remove every possibility of error, never reaches a final stopping point, and proceeds through detachment rather than passionate commitment. These three obstacles concern Kierkegaard’s particular conception of Christian faith as infinite personal passion.",
       "source": {
         "author": "Anthony Kenny",
         "work": "God, Chapter 12 of Philosophy in the Modern World (Oxford University Press)",
@@ -5472,19 +5473,20 @@
           297
         ]
       },
-      "added_value": "Explains a distinction in the immediate source-backed passage.",
-      "simple": "A tragic hero can offer a reason the community recognises. Abraham cannot justify his decision that way; Kierkegaard makes it depend on his relation to God.",
-      "why_here": "Without shared grounds, faith does not become a public exception anyone can verify.",
-      "remember": "The tragic hero can invoke a public end."
+      "added_value": "Local explanation of the concept and its argumentative role.",
+      "simple": "Historical investigation cannot remove every possibility of error, never reaches a final stopping point, and proceeds through detachment rather than passionate commitment.",
+      "why_here": "These three obstacles concern Kierkegaard’s particular conception of Christian faith as infinite personal passion.",
+      "remember": "Probability, postponement, detachment.",
+      "sourceDepthId": "h313-depth-abraham"
     },
     {
       "id": "h313-mill",
       "chapter": "ch3-1-3",
-      "passage": "John Stuart Mill rejects ontological and causal proofs but allows the design argument some evidential weight. He does not infer that every feature of nature is good. Suffering, destructive natural processes and the doctrine of hell stand against identifying the world’s ruler with both unrestricted power and goodness as human beings understand it.",
+      "passage": "John Stuart Mill rejects ontological and causal proofs but grants design some evidential weight: adaptation makes creation by intelligence substantially probable. An omnipotent being would not need adaptation of means to ends. The amount of evil rules out omnipotent goodness.",
       "text": "some evidential weight",
       "kind": "Contextual explanation",
       "title": "Why not infer omnipotence?",
-      "explanation": "An adaptation can count in favour of intelligence without telling us that the designer can do anything. Mill measures the inference against the rest of what nature contains, including suffering. The conclusion is narrower than traditional theism.",
+      "explanation": "An adaptation supports an inference to intelligence without establishing unrestricted power. An omnipotent designer would have no need to arrange means for an end. The inference from design to intelligence differs from the inference to unlimited benevolence, which the evil in nature opposes.",
       "source": {
         "author": "Anthony Kenny",
         "work": "God, Chapter 12 of Philosophy in the Modern World (Oxford University Press)",
@@ -5493,19 +5495,20 @@
           299
         ]
       },
-      "added_value": "Explains a distinction in the immediate source-backed passage.",
-      "simple": "An adaptation can count in favour of intelligence without telling us that the designer can do anything. Mill measures the inference against the rest of what nature contains, including suffering.",
-      "why_here": "The conclusion is narrower than traditional theism.",
-      "remember": "Design alone does not establish unlimited power."
+      "added_value": "Local explanation of the concept and its argumentative role.",
+      "simple": "An adaptation supports an inference to intelligence without establishing unrestricted power. An omnipotent designer would have no need to arrange means for an end.",
+      "why_here": "The inference from design to intelligence differs from the inference to unlimited benevolence, which the evil in nature opposes.",
+      "remember": "Design does not establish omnipotent goodness.",
+      "sourceDepthId": "h313-depth-mill"
     },
     {
       "id": "h313-darwin",
       "chapter": "ch3-1-3",
-      "passage": "Kenny distinguishes Darwin’s opposition to special creation from a denial of creation itself. Darwin allows descent from created forms through secondary causes; he does not claim to explain life’s first origin. Kenny says evolution conflicts with a literal Genesis chronology and, more deeply, with an account in which human sin first brought death into nature.",
+      "passage": "Darwin’s opposition to special creation does not entail opposition to creation itself. Descent from created forms through secondary causes is compatible with a creator. Non-literal Genesis can accommodate an ancient earth; original sin presents a harder problem, since death preceded humanity.",
       "text": "opposition to special creation",
       "kind": "Contextual explanation",
       "title": "What does the distinction protect?",
-      "explanation": "Darwin rejects a separate creative act for each species. Kenny points out that this does not rule out a creator working through the laws and processes by which lineages change. One explanation need not displace every other level of explanation.",
+      "explanation": "Darwin rejects immediate separate creative acts for living forms, not a creator who works through the secondary causes of descent and modification. The distinction keeps natural selection separate from the older argument to intelligence as the ultimate explanation.",
       "source": {
         "author": "Anthony Kenny",
         "work": "God, Chapter 12 of Philosophy in the Modern World (Oxford University Press)",
@@ -5514,19 +5517,20 @@
           302
         ]
       },
-      "added_value": "Explains a distinction in the immediate source-backed passage.",
-      "simple": "Darwin rejects a separate creative act for each species. Kenny points out that this does not rule out a creator working through the laws and processes by which lineages change.",
-      "why_here": "One explanation need not displace every other level of explanation.",
-      "remember": "Separate creation from special creation."
+      "added_value": "Local explanation of the concept and its argumentative role.",
+      "simple": "Darwin rejects immediate separate creative acts for living forms, not a creator who works through the secondary causes of descent and modification.",
+      "why_here": "The distinction keeps natural selection separate from the older argument to intelligence as the ultimate explanation.",
+      "remember": "Special creation is not creation itself.",
+      "sourceDepthId": "h313-depth-darwin"
     },
     {
       "id": "h313-universe",
       "chapter": "ch3-1-3",
-      "passage": "Kenny then separates selection among breeding populations from the origins of language, life and the universe. Language is a rule-governed communal practice, not merely a feature possessed by one isolated individual. Kenny rejects the question ‘Why is there something rather than nothing?’ as incoherent. Instead, if the universe had a beginning, he asks why it came into existence. Even a cause beyond the universe would not by itself identify the God of a monotheistic religion.",
+      "passage": "The question ‘Why is there something rather than nothing?’ is incoherent: ‘There is nothing’ has no coherent sense. If the universe began, the question is why it came into existence; even an extra-cosmic cause would not establish the God of a monotheistic religion.",
       "text": "why it came into existence",
       "kind": "Contextual explanation",
       "title": "Which question about the universe?",
-      "explanation": "Kenny does not ask why a state of complete nothingness failed to obtain. He asks whether a universe that began needs an explanation of that beginning, distinct from an account of its subsequent development.",
+      "explanation": "A universe that began raises the question of the cause of its beginning; the proposition that there is absolutely nothing is itself incoherent. The beginning of the universe is different from an explanation of how existing entities develop.",
       "source": {
         "author": "Anthony Kenny",
         "work": "God, Chapter 12 of Philosophy in the Modern World (Oxford University Press)",
@@ -5536,19 +5540,19 @@
           305
         ]
       },
-      "added_value": "Clarifies Kenny’s exact distinction between the incoherent nothing-question and an explanation of a beginning.",
-      "simple": "The question is why a universe began, not why there is not ‘nothing’.",
-      "why_here": "Kenny is separating origins from what natural selection or cosmology explains after entities already exist.",
-      "remember": "Beginning is the issue here."
+      "added_value": "Local explanation of the concept and its argumentative role.",
+      "simple": "A universe that began raises the question of the cause of its beginning; the proposition that there is absolutely nothing is itself incoherent.",
+      "why_here": "The beginning of the universe is different from an explanation of how existing entities develop.",
+      "remember": "Beginning, not the nothing-question."
     },
     {
       "id": "h313-frege",
       "chapter": "ch3-1-3",
-      "passage": "Newman appeals to the emotional colouring of conscience, not to bare moral judgement, as pointing to a personal judge. Kenny allows the feelings but challenges the inference to their cause. Gottlob Frege approaches from a different direction: existence and uniqueness concern whether a concept has instances, not features included in its definition. Kenny does not treat that analysis as closing every possible ontological argument.",
+      "passage": "For Gottlob Frege, existence and uniqueness concern whether a concept has instances and how many, not characteristics within its definition. But conceptual conditions can determine a concept’s properties. If possible objects are admitted, existence distinguishes actual from merely possible objects.",
       "text": "whether a concept has instances",
       "kind": "Contextual explanation",
       "title": "What belongs to the concept?",
-      "explanation": "To say there is one God is to say that the concept has one instance. It is not to add being the only one to a list of characteristics inside the concept. Kenny nevertheless distinguishes this point from a universal ban on reasoning from a concept to its properties.",
+      "explanation": "To say that one God exists is to say that the concept has one instance. Existence and uniqueness therefore concern the number of instances. An inference from conceptual conditions to a number of instances is still possible, as the impossible triangle illustrates.",
       "source": {
         "author": "Anthony Kenny",
         "work": "God, Chapter 12 of Philosophy in the Modern World (Oxford University Press)",
@@ -5557,19 +5561,20 @@
           309
         ]
       },
-      "added_value": "Explains a distinction in the immediate source-backed passage.",
-      "simple": "To say there is one God is to say that the concept has one instance. It is not to add being the only one to a list of characteristics inside the concept.",
-      "why_here": "Kenny nevertheless distinguishes this point from a universal ban on reasoning from a concept to its properties.",
-      "remember": "Existence asks whether the concept has instances."
+      "added_value": "Local explanation of the concept and its argumentative role.",
+      "simple": "To say that one God exists is to say that the concept has one instance. Existence and uniqueness therefore concern the number of instances.",
+      "why_here": "An inference from conceptual conditions to a number of instances is still possible, as the impossible triangle illustrates.",
+      "remember": "Existence denies zero instances.",
+      "sourceDepthId": "h313-depth-frege"
     },
     {
       "id": "h313-newman-conscience",
       "chapter": "ch3-1-3",
-      "passage": "Newman appeals to the emotional colouring of conscience, not to bare moral judgement, as pointing to a personal judge. Kenny allows the feelings but challenges the inference to their cause. Gottlob Frege approaches from a different direction: existence and uniqueness concern whether a concept has instances, not features included in its definition. Kenny does not treat that analysis as closing every possible ontological argument.",
+      "passage": "Newman’s further argument rests on the emotional colouring of conscience, not moral judgement itself. Natural reason can explain moral judgements; feelings may be appropriate only if there is a Father in heaven, but cannot guarantee their appropriateness without reason.",
       "text": "emotional colouring of conscience",
       "kind": "Contextual explanation",
       "title": "What part of conscience matters?",
-      "explanation": "Newman points to the personal feelings that accompany doing right or wrong, such as shame, remorse or relief. Kenny distinguishes these feelings from the judgement that an act is right or wrong, and asks whether feelings can establish that a divine judge caused them.",
+      "explanation": "Remorse and approval accompany moral judgement, but they are distinct from the judgement that an action is right or wrong. For Newman these feelings point to a personal judge; the feelings cannot guarantee their own appropriateness without reason.",
       "source": {
         "author": "Anthony Kenny",
         "work": "God, Chapter 12 of Philosophy in the Modern World (Oxford University Press)",
@@ -5578,19 +5583,19 @@
           308
         ]
       },
-      "added_value": "Separates Newman’s emotional argument from moral judgement itself at the local point of mention.",
-      "simple": "Newman means the feelings attached to a moral judgement, not merely the judgement itself.",
-      "why_here": "Kenny then asks whether those feelings justify inferring a heavenly Judge.",
-      "remember": "Feelings are the proposed clue."
+      "added_value": "Local explanation of the concept and its argumentative role.",
+      "simple": "Remorse and approval accompany moral judgement, but they are distinct from the judgement that an action is right or wrong.",
+      "why_here": "For Newman these feelings point to a personal judge; the feelings cannot guarantee their own appropriateness without reason.",
+      "remember": "Feelings, not bare judgement."
     },
     {
       "id": "h313-james-pragmatism",
       "chapter": "ch3-1-3",
-      "passage": "Nietzsche announces that belief in the Christian God has become incredible. He argues that keeping Christian morality while rejecting God breaks apart the system that gave its commands authority. William James takes Nietzsche’s attack on saintliness seriously, but gives saintliness a qualified defence: its value depends partly on the circumstances in which it is practised. James holds that varied, private mystical experiences cannot establish a truth binding on everyone. His pragmatist test asks what difference a divine attribute makes to conduct; moral attributes matter to hope and action in ways that purely metaphysical attributes may not.",
-      "text": "His pragmatist test",
+      "passage": "Private mystical experience cannot claim universal authority. James’s pragmatist test makes the conduct a thought can produce its significance. Metaphysical attributes without practical consequences lack intelligible significance; moral attributes shape hope and fear, yet dogmatic theology has not convincingly established them.",
+      "text": "James’s pragmatist test",
       "kind": "Contextual explanation",
       "title": "What is James testing?",
-      "explanation": "James asks what practical difference a belief would make to a person's action, fear or hope. On that test, divine justice and mercy may matter in daily life, while some abstract metaphysical attributes do not change conduct.",
+      "explanation": "A thought’s practical consequences determine its significance in James’s account. Justice and mercy affect hope, fear and conduct in ways that metaphysical simplicity may not. Practical significance differs from a proof that the morally significant attributes actually belong to God.",
       "source": {
         "author": "Anthony Kenny",
         "work": "God, Chapter 12 of Philosophy in the Modern World (Oxford University Press)",
@@ -5600,19 +5605,19 @@
           312
         ]
       },
-      "added_value": "Explains the local meaning of James’s pragmatist criterion without introducing unrelated philosophy.",
-      "simple": "He asks what difference an attribute of God actually makes to how one lives.",
-      "why_here": "This explains why he treats moral and metaphysical attributes differently.",
-      "remember": "Test by practical consequences."
+      "added_value": "Local explanation of the concept and its argumentative role.",
+      "simple": "A thought’s practical consequences determine its significance in James’s account. Justice and mercy affect hope, fear and conduct in ways that metaphysical simplicity may not.",
+      "why_here": "Practical significance differs from a proof that the morally significant attributes actually belong to God.",
+      "remember": "Test by conduct."
     },
     {
       "id": "h313-illusion",
       "chapter": "ch3-1-3",
-      "passage": "James distinguishes prayers requesting particular outcomes from inward communion with the divine; he contrasts science’s general laws with religion’s personal concerns. Kenny finds his positive conception of God imprecise. Freud, by contrast, calls religion a wish-shaped illusion: belief is determined by wishes rather than evidence, but need not be false. Freud traces the wish for protection to childhood dependence on a father. Kenny distinguishes that psychological proposal from Freud’s speculative tale of a murdered primal father, which he sharply criticises.",
+      "passage": "For Sigmund Freud, religion is a wish-shaped illusion, not for that reason necessarily false. Lifelong helplessness sustains the desire for a powerful father, providence, justice and a future life. Religious doctrines can no more be disproved than proved.",
       "text": "wish-shaped illusion",
       "kind": "Contextual explanation",
       "title": "Does Freud mean false?",
-      "explanation": "For Freud an illusion is a belief motivated by a wish, not necessarily a false belief. Its origin does not provide evidence for its truth; if true, it may be true by accident. Kenny keeps this definition apart from his criticism of Freud’s speculative history.",
+      "explanation": "A wish can produce a belief that happens to be true. Freud distinguishes this kind of illusion from a delusion, which is false. The question of the belief’s evidence is distinct from the historical credibility of Freud’s psychoanalytic origin narrative.",
       "source": {
         "author": "Anthony Kenny",
         "work": "God, Chapter 12 of Philosophy in the Modern World (Oxford University Press)",
@@ -5621,19 +5626,20 @@
           315
         ]
       },
-      "added_value": "Explains a distinction in the immediate source-backed passage.",
-      "simple": "For Freud an illusion is a belief motivated by a wish, not necessarily a false belief. Its origin does not provide evidence for its truth; if true, it may be true by accident.",
-      "why_here": "Kenny keeps this definition apart from his criticism of Freud’s speculative history.",
-      "remember": "Wish-shaped is not the same as false."
+      "added_value": "Local explanation of the concept and its argumentative role.",
+      "simple": "A wish can produce a belief that happens to be true. Freud distinguishes this kind of illusion from a delusion, which is false.",
+      "why_here": "The question of the belief’s evidence is distinct from the historical credibility of Freud’s psychoanalytic origin narrative.",
+      "remember": "Wish-determined need not mean false.",
+      "sourceDepthId": "h313-depth-illusion"
     },
     {
       "id": "h313-plantinga",
       "chapter": "ch3-1-3",
-      "passage": "Alvin Plantinga recasts the ontological argument through possible worlds. Maximal excellence is omniscience, omnipotence and moral perfection in a world; maximal greatness requires that excellence in every possible world. If maximal greatness is possible, his reasoning brings it into the actual world. Kenny identifies the possibility premise and assumptions about possible worlds and identity across them. The ending is a warning against calling a philosophical question definitively closed, not Kenny’s declaration that the argument proves God exists.",
+      "passage": "Alvin Plantinga’s modal argument distinguishes excellence within a world from greatness across worlds. Maximal excellence is omniscience, omnipotence and moral perfection. The coherence of possible worlds and a solution to transworld identity are required; the latter problem is less pressing for God.",
       "text": "Maximal excellence is",
       "kind": "Contextual explanation",
       "title": "Why distinguish excellence and greatness?",
-      "explanation": "Excellence concerns what a being is like in a particular world. Greatness extends that standard across possible worlds. The move to actuality depends on whether greatness really can be exemplified. Kenny identifies the premise; he does not declare it proved.",
+      "explanation": "A being’s excellence in a particular world concerns its properties there; greatness also depends on its properties in every other possible world. Existence in the actual world follows only if the possibility premise of maximal greatness holds.",
       "source": {
         "author": "Anthony Kenny",
         "work": "God, Chapter 12 of Philosophy in the Modern World (Oxford University Press)",
@@ -5642,10 +5648,11 @@
           318
         ]
       },
-      "added_value": "Explains a distinction in the immediate source-backed passage.",
-      "simple": "Excellence concerns what a being is like in a particular world. Greatness extends that standard across possible worlds. The move to actuality depends on whether greatness really can be exemplified.",
-      "why_here": "Kenny identifies the premise; he does not declare it proved.",
-      "remember": "One world versus every possible world."
+      "added_value": "Local explanation of the concept and its argumentative role.",
+      "simple": "A being’s excellence in a particular world concerns its properties there; greatness also depends on its properties in every other possible world.",
+      "why_here": "Existence in the actual world follows only if the possibility premise of maximal greatness holds.",
+      "remember": "One world versus every possible world.",
+      "sourceDepthId": "h313-depth-plantinga"
     },
     {
       "id": "h314-distinction",

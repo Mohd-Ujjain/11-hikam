@@ -58,22 +58,13 @@ for d in depth:
     assert "Anthony Kenny" in d.group()
 visible = re.sub(r'<details class="hikam-source-depth-inline"[\s\S]*?</details>', "", body)
 # Source-dependent teaching operations, not an arbitrary chapter template.
-assert visible.count('<table class="comparison">') == 2
-assert visible.count('<div class="hierarchy">') == 2
+assert visible.count('<table class="comparison">') == 3
+assert visible.count('<div class="hierarchy">') == 7
 assert visible.count('<div class="concept-rel">') == 1
 assert visible.count('<div class="box mistake">') == 2
 assert visible.count('<div class="box memory">') == 1
-assert visible.count('<div class="box tip">') == 1
-assert all(phrase in visible for phrase in (
-    "How Hegel’s account draws opposing responses",
-    "Two standpoints on a sacrifice",
-    "Levels of explanation — what selection presupposes",
-    "Three different examinations of religious belief",
-    "Plantinga’s modal inference — locate the indispensable premise",
-    "Common Mistake — Private Conviction Is Not a Public Criterion",
-    "Examination Method — Separate Two Objections",
-    "Memory Aid — Three Questions, Three Tests",
-))
+assert visible.count('<div class="box tip">') == 0
+assert all(phrase in visible for phrase in ("How Hegel’s account draws opposing responses", "Two standpoints on a sacrifice", "Three obstacles to faith grounded in historical enquiry", "Different explanatory problems", "Two objections to antecedent probabilities and Newman’s replies", "Nietzsche and James: competing evaluations of saintliness", "Plantinga’s modal inference", "Three questions, three tests"))
 assert "What Kenny’s account distinguishes" not in visible
 assert "Four questions not to collapse into one" not in visible
 main_tables = re.findall(r'<table class="comparison">[\s\S]*?</table>', visible)
@@ -93,7 +84,7 @@ required = (
     "special creation", "selection among breeding populations",
     "rather than nothing", "why it came into existence", "monotheistic religion",
     "revealed by God", "antecedent", "emotional colouring of conscience",
-    "Frege", "Nietzsche", "qualified defence", "pragmatist test",
+    "Frege", "Nietzsche", "Qualified defence", "pragmatist test",
     "wish-shaped illusion", "primal father", "Wittgenstein", "Ayer",
     "maximal greatness", "possible worlds", "possibility premise"
 )
@@ -123,7 +114,7 @@ class WordPool(HTMLParser):
 wc = WordPool()
 wc.feed(visible)
 counts = wc.words
-assert 650 <= counts["prose"] <= 950, counts
+assert 650 <= counts["prose"] <= 850, counts
 assert 850 <= counts["aids"] <= 1150, counts
 assert 1500 <= sum(counts.values()) <= 2000, counts
 
@@ -148,3 +139,38 @@ assert ledger == list(range(1, 27)), ledger
 assert "**Absent from the supplied PDF.**" in audit
 assert "783ef089b31252a077dd5257fae81d7501ec8a61" in audit
 print("PASS: Kenny 3.1.3 source, both pinned editions, diverse source-led aids, semantic comparisons, 10 companions, 7 local depth records and six revisions:", counts)
+
+# Current binding roles; complete all-layer direct-exposition review is separately documented.
+def words(value):
+    return sum(any(c.isalnum() for c in token) for token in unescape(re.sub(r'<[^>]*>', ' ', value)).split())
+assert visible.lstrip().startswith('<div class="box concept">')
+assert visible.count('class="box concept"') == 1
+assert 'class="checkpoint"' not in visible and 'class="box tip"' not in visible
+assert not re.search(r'class="h-node l[234]"', visible)
+for role, lo, hi in [('concept',40,75),('definition',1,40),('highyield',1,40),('mistake',1,35),('memory',1,30)]:
+    for value in re.findall(r'<div class="box '+role+r'">.*?</div>(.*?)</div>',visible,re.S):
+        assert lo<=words(value)<=hi,(role,words(value))
+        if role=='definition':
+            entries=re.findall(r'<p>(.*?)</p>',value,re.S)
+            assert 1<=len(entries)<=2 and all(words(e)<=20 for e in entries)
+for term, definition in re.findall(r'<div class="kd-term">(.*?)</div><div class="kd-def">(.*?)</div>',chapter,re.S):
+    assert words(term+' '+definition)<=20
+for cell in re.findall(r'<t[dh](?: [^>]*)?>(.*?)</t[dh]>',chapter,re.S):
+    assert words(cell)<=10,(words(cell),cell)
+roadmap=re.search(r'<div class="in-this-chapter">.*?<ol>(.*?)</ol>',chapter,re.S)[1]
+for point in re.findall(r'<li>(.*?)</li>',roadmap,re.S):
+    assert point.startswith('<b>') and 7<=words(point)<=15
+for item in re.findall(r'<ul class="memlist">(.*?)</ul>',chapter,re.S):
+    assert all(words(v)<=30 for v in re.findall(r'<li>(.*?)</li>',item,re.S))
+for c in companions:
+    if c.get('sourceDepthId'):
+        assert 'id="'+c['sourceDepthId']+'"' in chapter
+    for field in ('passage','simple','why_here','remember','explanation','added_value','title'):
+        assert 'Kenny' not in c[field],(c['id'],field)
+student=chapter.split('<div class="chapter-body">',1)[1]
+student=re.sub(r'<cite>.*?</cite>|<p class="hikam-source-depth-citation">.*?</p>','',student,flags=re.S)
+assert 'Kenny' not in student
+predecessor=(SRC/'archive/pre-redevelopment-2026-11-21/dossier-3.1.3-before-2026-11-29-study-aid-refinement.html').read_bytes()
+assert predecessor.startswith(b'<section class="chapter" id="ch3-1-3"') and predecessor.endswith(b'</section>')
+assert re.findall(rb'<section class="hikam-source-depth-item" id="([^"]+)"',predecessor)==re.findall(rb'<section class="hikam-source-depth-item" id="([^"]+)"',chapter.encode())
+print('PASS: 3.1.3 bounded roles, flat logical sequences, table-cell limits, current direct-exposition candidate guard and preserved predecessor')
