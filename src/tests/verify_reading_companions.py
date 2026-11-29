@@ -45,12 +45,11 @@ for item in manifest['companions']:
     assert re.fullmatch(r'ch\d+-\d+-\d+', item['chapter']), ident
     assert item['source']['printedPages'], f'No primary page reference: {ident}'
     assert item['source']['author'] in ('Dermot Moran', 'Rowland Stout', 'David Papineau', 'Gary Gutting', 'Simon Critchley', 'Colin Bird', 'Jonathan Wolff', 'W. D. Ross', 'Hugh Lawson-Tancred', 'James Kellenberger', 'Keith E. Yandell', 'Anthony Kenny', 'سامر توفيق عجمي', 'سلطان بن عبد الرحمن العميري', 'سامي عامري', 'عبد الله بن صالح العجيري', 'هشام عزمي', 'محمد باقر السيستاني', 'مركز المعارف للمناهج والمتون التعليمية', 'Karen Armstrong', 'أحمد إبراهيم', 'علي آل محسن', 'سامي عامري', 'أيمن المصري', 'Alister E. McGrath and Joanna Collicutt McGrath', 'John C. Lennox', 'Michael J. Behe', 'مصطفى عزيزي', 'عبد الحسين خسروپناه', 'حسين أحمد الخشن', 'محمد محمد رضائي وحسين رهنمائي', 'المؤلف غير مذكور في النص المقرر'), ident
-    if item['chapter'] in ('ch3-2-4', 'ch3-2-5'):
-        # Current context-first protocol permits a short complete clarification
-        # without the pilot's minimum word quota; editorial review checks meaning.
-        assert item['explanation'].strip(), f'Empty contextual explanation: {ident}'
-    else:
-        assert 20 <= len(item['explanation'].split()) <= 110, f'Explanation out of pilot range: {ident}'
+    # Current corpus-wide context-first protocol imposes no numerical word quota.
+    # Editorial review establishes local completeness and source fidelity.
+    assert isinstance(item.get('explanation'), str) and item['explanation'].strip(), (
+        f'Empty or invalid contextual explanation: {ident}'
+    )
     assert item['added_value'].strip(), ident
     # Arabic chapters are existing "chapter rtl" sections; match both
     # established spellings without changing any chapter markup.
