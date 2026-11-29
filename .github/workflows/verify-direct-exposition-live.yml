@@ -1,0 +1,25 @@
+name: Verify live six-dossier edition bytes
+on:
+  push:
+    branches: [verify/direct-exposition-live-2026-11-29]
+    paths: ['.github/workflows/verify-direct-exposition-live.yml']
+permissions:
+  contents: read
+jobs:
+  live:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - name: Fetch deployed reader and service worker; compare with verified merge
+        run: |
+          set -euo pipefail
+          url=https://mohdujjain.github.io/11-hikam
+          curl --fail --silent --show-error --location --retry 2 --max-time 30 -H 'Cache-Control: no-cache' "$url/?edition=d93983182482810eec27db52b7c5f039ce834978" -o /tmp/hikam-live.html -w 'Reader HTTP %{http_code}\n'
+          curl --fail --silent --show-error --location --retry 2 --max-time 30 -H 'Cache-Control: no-cache' "$url/service-worker.js?edition=d93983182482810eec27db52b7c5f039ce834978" -o /tmp/hikam-live-sw.js -w 'Service worker HTTP %{http_code}\n'
+          reader=$(git hash-object /tmp/hikam-live.html)
+          worker=$(git hash-object /tmp/hikam-live-sw.js)
+          echo "Live index.html: $reader"
+          echo "Live service-worker.js: $worker"
+          test "$reader" = 21c7165a5b72dc9c9abbb1e978c0bc533a809753
+          test "$worker" = abb3aeab3d30974fd522a8ad67055e2a299986c0
+          echo "PASS live bytes match the verified merged edition."
