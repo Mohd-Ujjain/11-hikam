@@ -82,7 +82,7 @@ class WordPool(HTMLParser):
 wc=WordPool()
 wc.feed(visible)
 w=wc.words
-assert 650 <= w["prose"] <= 880, w
+assert 650 <= w["prose"] <= 850, w
 assert 850 <= w["aids"] <= 1150, w
 assert 1500 <= sum(w.values()) <= 2000, w
 
@@ -99,3 +99,41 @@ coverage=(SRC/"docs/editorial/READING_3_1_1_KELLENBERGER_PHILOSOPHY_RELIGION_SOU
 assert "James Kellenberger" in coverage and "PDF pages" in coverage
 assert "e684148b7b500c424830aecbb5264f21bf88e768" in coverage
 print(f"PASS: Kellenberger five-page source audit, author attribution, original archive, 12 companions, 11 source records, all revisions, main={w['prose']}, aids={w['aids']}, total={sum(w.values())}")
+
+# 29 November binding roles and source-centered construction.
+def count(value):
+    from html import unescape
+    return sum(any(c.isalnum() for c in token) for token in unescape(re.sub(r'<[^>]*>', ' ', value)).split())
+assert visible.split('<div class="chapter-body">',1)[1].lstrip().startswith('<div class="box concept">')
+assert visible.count('class="box concept"') == 1
+assert 'class="checkpoint"' not in visible and 'class="box tip"' not in visible
+assert visible.count('<table class="comparison">') == 5
+for role, lo, hi in [('concept',40,75),('definition',1,40),('highyield',1,40),('mistake',1,35),('memory',1,30)]:
+    for value in re.findall(r'<div class="box '+role+r'">.*?</div>(.*?)</div>',visible,re.S):
+        assert lo<=count(value)<=hi,(role,count(value))
+        if role=='definition':
+            entries=re.findall(r'<p>(.*?)</p>',value,re.S)
+            assert 1<=len(entries)<=2 and all(count(e)<=20 for e in entries)
+assert 'class="analogy"' not in visible
+for term, definition in re.findall(r'<div class="kd-term">(.*?)</div><div class="kd-def">(.*?)</div>',chapter,re.S):
+    assert count(term+' '+definition)<=20,(term,count(term+' '+definition))
+for cell in re.findall(r'<t[dh](?: [^>]*)?>(.*?)</t[dh]>',chapter,re.S):
+    assert count(cell)<=10,(count(cell),cell)
+for table in re.findall(r'<table class="comparison">.*?</table>',chapter,re.S):
+    assert '<caption>' in table and 'scope="row"' in table and 'scope="col"' in table
+roadmap=re.search(r'<div class="in-this-chapter">.*?<ol>(.*?)</ol>',chapter,re.S)[1]
+for point in re.findall(r'<li>(.*?)</li>',roadmap,re.S):
+    assert point.startswith('<b>') and 7<=count(point)<=15
+for group in re.findall(r'<ul class="memlist">(.*?)</ul>',chapter,re.S):
+    assert all(count(v)<=30 for v in re.findall(r'<li>(.*?)</li>',group,re.S))
+for item in items:
+    for field in ('passage','simple','why_here','remember','explanation','added_value','title'):
+        assert 'Kellenberger' not in item[field],(item['id'],field)
+student=chapter.split('<div class="chapter-body">',1)[1]
+student=re.sub(r'<cite>.*?</cite>|<p class="hikam-source-depth-citation">.*?</p>','',student,flags=re.S)
+student=re.sub(r'<span class="ekick">.*?</span>|<div class="rev-item"><b>Author and reading</b>.*?</div>','',student,flags=re.S)
+assert 'Kellenberger' not in student
+predecessor=(SRC/'archive/pre-redevelopment-2026-11-21/dossier-3.1.1-before-2026-11-29-study-aid-refinement.html').read_bytes()
+assert predecessor.startswith(b'<section class="chapter" id="ch3-1-1"') and predecessor.endswith(b'</section>')
+assert re.findall(rb'<section class="hikam-source-depth-item" id="([^"]+)"',predecessor)==re.findall(rb'<section class="hikam-source-depth-item" id="([^"]+)"',chapter.encode())
+print('PASS: 3.1.1 bounded roles, scoped tables, direct-exposition candidate guard and predecessor')
