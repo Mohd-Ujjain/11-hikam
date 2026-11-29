@@ -73,3 +73,5 @@ jobs:
           name: khosropanah-364-targeted-evidence
           path: test-artifacts/
           if-no-files-found: warn
+
+# Verify corrected revision definitions.
