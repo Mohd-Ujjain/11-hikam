@@ -46,11 +46,12 @@ for n in range(1,7):
  assert f'href="#{prev}"' in nav,(key,nav)
  if n<6:assert f'href="#ch3-6-{n+1}"' in nav,(key,nav)
  body=sec.split('<div class="chapter-body">',1)[1].split('<nav class="chapter-endnav"',1)[0]
- w=Count(canonical=n==1);w.feed(DEPTH.sub('',body));a,b=w.n
+ w=Count(canonical=n in (1,2));w.feed(DEPTH.sub('',body));a,b=w.n
  if n==1: assert 650<=a<=900 and 850<=b<=1150 and 1500<=a+b<=2050,(key,a,b) # source-proportionate budget, see 3.6.1 audit
  else: assert 650<=a<=850 and 850<=b<=1150 and 1500<=a+b<=2000,(key,a,b)
  cues=[c for c in manifest if c['chapter']==key]; blocks=list(DEPTH.finditer(body))
  if n==1: assert len(cues)==7 and len(blocks)==8
+ elif n==2: assert len(cues)==7 and len(blocks)==10
  else: assert len(cues)==len(blocks)>0
  for c in cues:
   assert all(a in c['source']['author'] for a in author[n])
@@ -101,3 +102,45 @@ archive=S/'archive/pre-redevelopment-2026-11-21/dossier-3.6.1-before-2026-11-29-
 data=archive.read_bytes()
 assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()=='1ffa4bf4bfdc249339764e6d1d671ba5448fb8b9'
 print('PASS 3.6.1 individual aid limits, 186 physical cells, source depth groups and exact archive blob')
+
+# 3.6.2 migration: preserve every argument while enforcing the current bounded-unit roles.
+sec=chapter(src,'ch3-6-2')
+body=sec.split('<div class="chapter-body">',1)[1].split('<nav class="chapter-endnav"',1)[0]
+visible=DEPTH.sub('',body)
+assert not re.search(r'class="(?:box tip|checkpoint|hierarchy|analogy)\b',visible)
+tables=re.findall(r'<table class="comparison">[\s\S]*?</table>',visible)
+assert len(tables)==10
+for table,rows in zip(tables,[3,5,6,5,4,3,3,2,3,3]):
+ assert table.count('scope="col"')==3 and table.count('scope="row"')==rows
+rev=sec.split('<div class="end-block">',1)[1]
+rt=re.findall(r'<table class="comparison">[\s\S]*?</table>',rev)
+assert len(rt)==1 and rt[0].count('scope="row"')==5 and rt[0].count('scope="col"')==3
+cells=re.findall(r'<t[dh]\b[^>]*>([\s\S]*?)</t[dh]>',sec)
+assert len(cells)==159 and max(map(words,cells))<=10
+found={k:[] for k in caps}
+for kind,content in re.findall(r'<div class="box (concept|definition|memory|mistake|highyield)"><div class="box-label">[\s\S]*?</div>([\s\S]*?)</div>',visible):
+ entries=re.findall(r'<p[^>]*>([\s\S]*?)</p>',content)
+ assert entries and sum(map(words,entries))<=caps[kind],(kind,entries)
+ if kind=='definition':assert 1<=len(entries)<=2 and max(map(words,entries))<=20
+ found[kind].append(content)
+assert {k:len(v) for k,v in found.items()}=={'concept':1,'definition':7,'memory':7,'mistake':2,'highyield':1}
+assert 40<=words(found['concept'][0])<=75
+assert visible.count('class="concept-rel"')==1 and visible.count('class="golden-quote"')==3
+for d in DEPTH.finditer(body):
+ assert ' open' not in d[0].split('>',1)[0]
+ assert re.search(r'</p>\s*$',body[:d.start()])
+assert body.count('class="hikam-source-depth-item"')==26
+assert [int(x) for x in re.findall(r'data-depth-count="(\d+)"',body)]==[3,3,2,4,3,1,2,1,3,4]
+ids=re.findall(r'<section class="hikam-source-depth-item" id="([^"]+)"',body)
+assert len(set(ids))==26
+road=sec.split('<div class="in-this-chapter">',1)[1].split('</ol>',1)[0]
+assert len(re.findall(r'<li>',road))==10
+assert all(7<=words(x)<=15 for x in re.findall(r'<li>(.*?)</li>',road))
+definitions=re.findall(r'<div class="kd-term">([^<]+)</div><div class="kd-def">([^<]+)</div>',rev)
+assert len(definitions)==10 and all(words(a+' '+b)<=20 for a,b in definitions)
+mem=re.search(r'<ul class="memlist">([\s\S]*?)</ul>',rev)[1]
+assert [plain(x) for x in re.findall(r'<li>(.*?)</li>',mem)]==[plain(x) for x in found['memory']]
+archive=S/'archive/pre-redevelopment-2026-11-21/dossier-3.6.2-before-2026-11-29-study-aid-refinement.html'
+data=archive.read_bytes()
+assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()=='ad477d18c3eeef84d27b2e0b450948c95071c66b'
+print('PASS 3.6.2 bounded aids, 159 physical cells, exact revision memories, roadmap, 26 depth records and predecessor archive')
