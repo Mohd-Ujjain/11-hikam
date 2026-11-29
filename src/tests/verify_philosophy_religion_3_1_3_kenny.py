@@ -52,7 +52,7 @@ assert 850 <= words["aids"] <= 1150, words
 assert 1500 <= sum(words.values()) <= 2000, words
 m = json.loads((SRC / "reading_companions.json").read_text())
 items = [x for x in m["companions"] if x["chapter"] == "ch3-1-3"]
-assert len(items) == 7 and all(x["source"]["author"] == "Anthony Kenny" for x in items)
+assert len(items) == 10 and all(x["source"]["author"] == "Anthony Kenny" for x in items)
 coverage = (SRC / "docs/editorial/READING_3_1_3_KENNY_GOD_SOURCE_COVERAGE.md").read_text()
 assert [int(x) for x in re.findall(r"^\| (\d+) \|", coverage, re.M)] == list(range(1, 27))
 assert "pp. 294 and 300 absent" in chapter and coverage.count("Absent from the supplied PDF") == 2
