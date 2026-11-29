@@ -1,5 +1,7 @@
 # Context-First Reading Companions and Optional Source Depth
 
+> **MANDATORY — SOURCE FIDELITY AND DIRECT EXPOSITION HAVE EQUAL AUTHORITY.** Before composing, revising, shortening, structuring, emphasizing or approving any student-facing sentence or idea, **read in full and apply the [Direct Exposition and Student-Facing Teaching Protocol](DIRECT_EXPOSITION_AND_STUDENT_FACING_TEACHING_PROTOCOL.md)**. Teach the assigned material directly in its already identified source context; do not report the primary author's activities or insert redundant attribution, neutral reporting verbs, passive reporting or distancing in any teaching layer. Preserve cited third-party ownership, quotations, evidence provenance, source qualifications and exact certainty. Failure of either source fidelity or direct exposition fails editorial acceptance. This instruction overrides any conflicting earlier wording about attribution or language; it is not an optional cross-reference.
+
 **Project:** Takhassus Hikam · **Adopted:** 18 November 2026 · **Consolidated:** 28 November 2026
 
 **Scope:** Every existing and future Arabic/English dossier, within the user-authorized task.
@@ -41,12 +43,12 @@ The retained programme guidance is approximately **650–850 prose words plus 85
 Use the following available functions only where they help:
 
 1. **In simple words:** explain the current term, assertion or relationship using concepts the reader can place in this passage.
-2. **Why this appears here:** connect the phrase to the source author's present question or argumentative step.
+2. **Why this appears here:** explain directly how the phrase connects to the present question, premise, distinction or inference. Do not narrate what the primary author is doing.
 3. **Remember:** optionally supply a brief recall handle for the same accurately taught idea.
 
 These are learning functions, not a requirement to produce three equally long or repetitive blocks. One direct explanation may suffice. There is no mandatory cue count or numerical word quota. Use the shortest explanation that answers the actual local question completely; do not replace clarity with jargon fragments or an instruction to open another popup.
 
-Review the neighboring paragraph, existing aids and revision before adding the cue. A Companion can complement a definition by explaining its present argumentative role; it should not simply repeat the definition without an additional comprehension need. Maintain an informative title and accurate source attribution without repetitive distancing language.
+Review the neighboring paragraph, existing aids and revision before adding the cue. A Companion can complement a definition by explaining its present argumentative role; it should not simply repeat the definition without an additional comprehension need. Maintain an informative title; establish source identity through the dossier and the record's source metadata, and identify distinct cited speakers or reported evidence where the content requires it. **Apply the [Direct Exposition protocol](DIRECT_EXPOSITION_AND_STUDENT_FACING_TEACHING_PROTOCOL.md) to every displayed field**: do not repeat the primary author's name, "according to the text", "في نظره", or substitute neutral or passive reporting for explanation.
 
 A recall line remains recall. It must not introduce a second argument, a new classification or a new cross-domain analogy. The latest **compiler-added analogy / EL10 / ELI10** permission is restricted to its dedicated aid under the canonical role protocol. Do not embed it in Companions or memory fields to evade its limits. Ordinary simpler restatement does not thereby become an EL10 analogy. Preserve author-supplied analogies as source material, with their actual ownership and inference; indispensable examples belong in the visible teaching.
 
@@ -72,7 +74,7 @@ There is **no artificial word, paragraph, record or group limit** on Source Dept
 
 Use a native, initially closed `<details class="hikam-source-depth-inline">` **immediately after the relevant ordinary prose paragraph**. The summary must identify Source Depth, give a meaningful grounded title and make its optional nature clear. When several source records concern the same paragraph, group them under one disclosure with separately titled records. Do not create a detached end-of-chapter appendix, consecutive controls for the same passage without reason, automatic opening or a requirement that every paragraph/cue have a disclosure.
 
-Retain verified author/speaker identity and source locators for every record. Distinguish the author's own claim from a quoted witness, reported research, historical narrative or an illustration. Paraphrases must preserve the source's certainty; quotations must be accurate. An image or screenshot embedded in the source must not be silently assigned to the speaker of adjacent prose.
+Retain verified author/speaker identity and source locators for every record, using the existing source metadata/citation and any intellectually necessary speaker identification. **Teach the Source Depth particulars directly under the [Direct Exposition protocol](DIRECT_EXPOSITION_AND_STUDENT_FACING_TEACHING_PROTOCOL.md);** do not turn a page locator into a recurring reporting preamble. Distinguish the author's own claim from a quoted witness, reported research, historical narrative or an illustration. Paraphrases must preserve the source's certainty; quotations must be accurate. An image or screenshot embedded in the source must not be silently assigned to the speaker of adjacent prose.
 
 The native control must remain usable with keyboard, touch and screen readers when JavaScript is disabled. Source Depth stays in interactive HTML for local access but is excluded from visible-body word counts and from standard print/PDF. Its removal before print measurement is a required existing boundary, detailed in §8 below.
 
@@ -151,7 +153,7 @@ The following are ongoing interaction and preservation requirements, not a claim
 
 > **This permission does not authorize an independent judgment that the author’s position is unproved, generalized or unacceptable.**
 
-Apply the standing language protocol and actual supplied Arabic profile/samples to titles, summaries, explanations, recall lines, citations and visible control wording as well as to ordinary prose. Write natural, accessible scholarly sentences with precise terms and clear references. A popup is not an exemption from language quality or source fidelity.
+Read and enforce the [Direct Exposition protocol](DIRECT_EXPOSITION_AND_STUDENT_FACING_TEACHING_PROTOCOL.md) in every sentence and field, together with the standing language protocol and actual supplied Arabic profile/samples. Apply these to titles, summaries, explanations, recall lines, citations and visible control wording as well as to ordinary prose. Write natural, accessible scholarly sentences with precise terms and clear references. A popup is not an exemption from language quality or source fidelity.
 
 Keep Arabic confidence calibrated to the source. Do not insert cautious verbs, generalization warnings, consensus claims or qualifications because they sound academically restrained. Preserve the boundaries among the source author's judgment, quotation, hypothesis and reported evidence. English and Arabic are not literal templates for each other.
 
@@ -171,7 +173,7 @@ Before accepting an optional record, establish:
 4. A Companion's safe exact ordinary-prose anchor, or Source Depth's correct paragraph-adjacent location and grouped record identity.
 5. Local completeness without an unrelated branch, a second hidden argument, an unauthorized EL10 analogy or circular instructions to open another aid.
 6. Distinct value compared with nearby teaching, allowing simpler restatement where it resolves a real difficulty.
-7. Clear language, readable actual rendering and applicable keyboard/touch/RTL/no-JavaScript behavior.
+7. Clear language and a separate direct-exposition check under the [mandatory protocol](DIRECT_EXPOSITION_AND_STUDENT_FACING_TEACHING_PROTOCOL.md), readable actual rendering and applicable keyboard/touch/RTL/no-JavaScript behavior. Review all displayed fields, including the contextual explanation and recall handle, for implicit or explicit reportorial framing.
 8. Preservation of standard print exclusion, source-text recovery, offline edition integrity and the six revision functions.
 
 For a later authorized chapter change, choose bounded checks for the changed text, anchors and affected presentation. Source/anchor review is not replaced by a passing browser test; a passing static check is not a claim of runtime or real-PDF verification. Report actual observations and limitations separately from planned work.

@@ -1,5 +1,7 @@
 # Study Aid Refinement Audit and Migration Plan
 
+> **MANDATORY — SOURCE FIDELITY AND DIRECT EXPOSITION HAVE EQUAL AUTHORITY.** Before composing, revising, shortening, structuring, emphasizing or approving any student-facing sentence or idea, **read in full and apply the [Direct Exposition and Student-Facing Teaching Protocol](DIRECT_EXPOSITION_AND_STUDENT_FACING_TEACHING_PROTOCOL.md)**. Teach the assigned material directly in its already identified source context; do not report the primary author's activities or insert redundant attribution, neutral reporting verbs, passive reporting or distancing in any teaching layer. Preserve cited third-party ownership, quotations, evidence provenance, source qualifications and exact certainty. Failure of either source fidelity or direct exposition fails editorial acceptance. This instruction overrides any conflicting earlier wording about attribution or language; it is not an optional cross-reference.
+
 **Recorded:** 28 November 2026
 
 **Decision follow-up, 28 November 2026:** explanatory support is incorporated into the expanded memory-aid role (maximum 30 words); no separate general-purpose callout is introduced. Essential/useful/supplementary is a preparation framework without additional visual markers. Colour/icon design, exact Arabic typography and the ordinary-prose bullet/highlighting pass remain deferred. The user has authorized a focused 3.2.5 implementation pass. The measurements below remain the frozen baseline, not measurements of that later revision.
@@ -7,6 +9,8 @@
 **Policy:** [Study Aid Roles and Reading Design Protocol](STUDY_AID_ROLES_AND_READING_DESIGN_PROTOCOL.md).
 
 **Evidence baseline:** repository commit [`7798593e40ceafb9ff9590e1c1fea149347e5fdd`](https://github.com/MohdUjjain/11-hikam/tree/7798593e40ceafb9ff9590e1c1fea149347e5fdd). Measurements describe that edition, not a completed migration to the new rules. The source-page survey covers the broader programme; the detailed main-aid census covers 29 dossiers through 3.2.5. The accompanying [baseline data](data/study_aid_baseline_2026_11_28.json) preserves compact measurements and the 62 source allocations without uploading the original reading files.
+
+**29 November direct-exposition follow-up:** the separate candidate audit through 3.2.5 and its limitations are recorded in the [Direct Exposition protocol](DIRECT_EXPOSITION_AND_STUDENT_FACING_TEACHING_PROTOCOL.md). Apply its mandatory, coequal sentence-construction and acceptance rule throughout each future authorized migration. These candidate counts do not replace this frozen study-aid baseline or imply that the remainder of the corpus has been reviewed. The Intellectual Journey is a documented editorial direction, not an implemented migration or new budget.
 
 > **This permission does not authorize an independent judgment that the author’s position is unproved, generalized or unacceptable.** Every migration decision must preserve source meaning, attribution, reasoning and certainty. This audit evaluates the notes' classification, length, coverage and presentation; it does not adjudicate the authors' philosophical positions.
 
@@ -319,7 +323,7 @@ The original consolidation was documentation only. The later 28 November user re
 4. Apply the settled individual limits. Record 11–20-word table cells whose accurate expression requires exceeding the normal target. Preserve quotations and complex source explanations through appropriate placement rather than misleading truncation.
 5. Restore roadmap previews and emphasis, correct real hierarchy relations, and review the two maps with attached prose. Do not impose arbitrary uniform node limits or a fixed table column count.
 6. Review missing learning operations and the overall aid distribution. Add only aids with a distinct source-grounded purpose.
-7. Align the six revision functions, optional layers and exact source references. Confirm essential material survives with popups and disclosures closed and in ordinary print.
+7. Align the six revision functions, optional layers and exact source references. **Read and enforce the [Direct Exposition protocol](DIRECT_EXPOSITION_AND_STUDENT_FACING_TEACHING_PROTOCOL.md) during drafting and conduct its distinct whole-dossier semantic language audit**, classifying actual other-speaker references and reporting shells without deleting substantive content. Record out-of-scope locations rather than widening the task. Confirm essential material survives with popups and disclosures closed and in ordinary print.
 8. Implement only the authorized presentation decisions. Use existing tokens, preserve RTL and accessibility, and keep pending palette or pixel choices distinct from adopted policy.
 9. Update affected tests that encode superseded roles, preserving unrelated source, archive and reader contracts. Run targeted checks corresponding to changed content or behavior, not the full suite automatically.
 10. Review the exact diff, verify the applicable fork/upstream transfer and report what was actually saved, merged or published. Do not claim a reader deployment from a documentation commit alone.
@@ -332,7 +336,7 @@ The separate future prose task may split long paragraphs at their actual sentenc
 
 > **This permission does not authorize an independent judgment that the author’s position is unproved, generalized or unacceptable.**
 
-For the documentation portion of an update, check that all active entrypoints reach the canonical policy, local links and anchors resolve, the latest decisions agree across the language/concise/context/design guidance, and superseded instructions are removed from active directions. A documentation-only change contains no reader implementation; a separately authorized chapter migration must have its own scope and verification evidence. The baseline data should reproduce the stated totals and distribution without containing full original reading texts or private language samples.
+For the documentation portion of an update, check that all active entrypoints reach the canonical policy, local links and anchors resolve, the latest decisions agree across the direct-exposition/language/concise/context/design guidance, and superseded instructions are removed from active directions. A documentation-only change contains no reader implementation; a separately authorized chapter migration must have its own scope and verification evidence. The baseline data should reproduce the stated totals and distribution without containing full original reading texts or private language samples.
 
 The GitHub workflows remain separate technical configuration. Selecting targeted documentation checks does not silently change their triggers, bypass branch protections or turn a skipped job into a passed job. The [release guide](../hosting/SECONDARY_FORK_CI_AND_RELEASE.md) distinguishes documentation publication from a built reader release and preserves the fork's verification role where applicable.
 

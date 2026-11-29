@@ -2,11 +2,14 @@
 
 ## Current editorial reading order
 
+> **MANDATORY — SOURCE FIDELITY AND DIRECT EXPOSITION HAVE EQUAL AUTHORITY.** Before composing, revising, shortening, structuring, emphasizing or approving any student-facing sentence or idea, **read in full and apply the [Direct Exposition and Student-Facing Teaching Protocol](editorial/DIRECT_EXPOSITION_AND_STUDENT_FACING_TEACHING_PROTOCOL.md)**. Teach the assigned material directly in its already identified source context; do not report the primary author's activities or insert redundant attribution, neutral reporting verbs, passive reporting or distancing in any teaching layer. Preserve cited third-party ownership, quotations, evidence provenance, source qualifications and exact certainty. Failure of either source fidelity or direct exposition fails editorial acceptance. This instruction overrides any conflicting earlier wording about attribution or language; it is not an optional cross-reference.
+
 The latest editorial policy applies to all **62 published dossiers**, in Arabic and English. This documentation pass records that policy; changes to chapter content, reader behavior, CSS, JavaScript and generated assets remain deferred. Follow the current user instructions and the roles protocol where older documents conflict.
 
 **This permission does not authorize an independent judgment that the author’s position is unproved, generalized or unacceptable.**
 
-1. **[Study-Aid Roles and Reading Design Protocol](editorial/STUDY_AID_ROLES_AND_READING_DESIGN_PROTOCOL.md)** — current component purposes, limits, information preservation, teaching layers and revision distinctions. This is the current policy entrypoint.
+0. **[Direct Exposition and Student-Facing Teaching Protocol](editorial/DIRECT_EXPOSITION_AND_STUDENT_FACING_TEACHING_PROTOCOL.md)** — mandatory coequal authority with source fidelity; read in full before drafting or reviewing any teaching, and enforce it across every component.
+1. **[Study-Aid Roles and Reading Design Protocol](editorial/STUDY_AID_ROLES_AND_READING_DESIGN_PROTOCOL.md)** — current component purposes, limits, information preservation, teaching layers and revision distinctions. This is the current component-role policy entrypoint; direct exposition is governed by the coequal protocol above.
 2. **[Language and source fidelity](editorial/LANGUAGE_AND_SOURCE_FIDELITY_REFINEMENT_PROTOCOL.md)** — original-source authority, Arabic/English voice, attribution, coverage and disciplined editing.
 3. **[Concise dossiers and Reading Companions](editorial/CONCISE_DOSSIER_AND_READING_COMPANIONS.md)** — source-proportionate prose, programme-level averages, visible teaching and layer allocation, under the current component limits.
 4. **[Context-first Companions and Source Depth](editorial/CONTEXT_FIRST_COMPANIONS_AND_SOURCE_DEPTH.md)** — local explanation, optional paragraph-adjacent depth, source citations, keyboard/no-JS behavior and print exclusion of optional depth.

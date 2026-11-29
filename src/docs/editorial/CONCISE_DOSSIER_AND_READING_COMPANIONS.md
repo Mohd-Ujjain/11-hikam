@@ -1,5 +1,7 @@
 # Concise Dossiers and Source-Grounded Reading Companions
 
+> **MANDATORY — SOURCE FIDELITY AND DIRECT EXPOSITION HAVE EQUAL AUTHORITY.** Before composing, revising, shortening, structuring, emphasizing or approving any student-facing sentence or idea, **read in full and apply the [Direct Exposition and Student-Facing Teaching Protocol](DIRECT_EXPOSITION_AND_STUDENT_FACING_TEACHING_PROTOCOL.md)**. Teach the assigned material directly in its already identified source context; do not report the primary author's activities or insert redundant attribution, neutral reporting verbs, passive reporting or distancing in any teaching layer. Preserve cited third-party ownership, quotations, evidence provenance, source qualifications and exact certainty. Failure of either source fidelity or direct exposition fails editorial acceptance. This instruction overrides any conflicting earlier wording about attribution or language; it is not an optional cross-reference.
+
 **Project:** 11AM — Takhassus Hikam Dossier
 
 **Adopted:** 18 November 2026 · **Consolidated:** 28 November 2026
@@ -16,7 +18,7 @@
 
 > **This permission does not authorize an independent judgment that the author’s position is unproved, generalized or unacceptable.**
 
-The governing objective is that every page improve **comprehension, navigation and retention** while preserving the supplied scholarly content. Concision means removing redundant exposition and organizing necessary material so that it is easier to learn. It does not mean producing a shorter replacement for the author's argument or making a difficult conclusion more acceptable to the compiler.
+The governing objective is that every page improve **comprehension, navigation and retention** while preserving the supplied scholarly content. Concision means removing redundant exposition and organizing necessary material so that it is easier to learn. **Before drafting or shortening any sentence, enforce the [Direct Exposition protocol](DIRECT_EXPOSITION_AND_STUDENT_FACING_TEACHING_PROTOCOL.md)**: remove empty reporting shells rather than the intellectual propositions they introduce, and preserve the full substantive argument. It does not mean producing a shorter replacement for the author's argument or making a difficult conclusion more acceptable to the compiler.
 
 Read these documents together:
 
@@ -125,7 +127,7 @@ Source Depth is in the interactive HTML for local access but remains outside the
 
 > **This permission does not authorize an independent judgment that the author’s position is unproved, generalized or unacceptable.**
 
-Apply the language protocol and supplied Arabic profile to every layer: main text, aids, labels, captions, Companions, Source Depth and revision. Preserve source terminology while making referents, transitions and logical connections clear. Do not replace the source's categorical position with tentative verbs merely because the Arabic language samples use them elsewhere; do not make a tentative source claim categorical for a cleaner aid.
+Apply the [Direct Exposition protocol](DIRECT_EXPOSITION_AND_STUDENT_FACING_TEACHING_PROTOCOL.md) as a mandatory construction and review rule, together with the language protocol and supplied Arabic profile, to every layer: main text, aids, labels, captions, Companions, Source Depth and revision. Preserve source terminology while making referents, transitions and logical connections clear. Do not replace the source's categorical position with tentative verbs merely because the Arabic language samples use them elsewhere; do not make a tentative source claim categorical for a cleaner aid.
 
 A readable page needs visible thought boundaries and navigation as well as clear sentences. Use purposeful headings and complete short points where authorized. In the affected aids and roadmap previews, selective bold anchors may identify their terms, conditions and distinctions without hiding qualifications. The separate ordinary-prose pass for complete-sentence bullets and improved highlighting remains deferred; do not broaden a study-aid pass into that work.
 
@@ -142,10 +144,10 @@ For a later authorized chapter pass:
 1. Reopen the current protocols, actual assigned original, supplied secondary syntheses, relevant Arabic profile/samples, canonical chapter and complete revision material. Verify title, authorship, edition and excerpt boundaries.
 2. Preserve the exact current full chapter section in the appropriate dated, integrity-checked pre-edit snapshot before replacement. Keep previous archives immutable and outside the active book spine, search, print and offline package.
 3. Build a source-unit map before drafting to a budget. Identify essential content, further source detail, unresolved transcription issues and any earlier synthesis errors.
-4. Draft the connected visible argument and select aids by the canonical functional rules. Preserve necessary source reasoning and qualifications while applying the bounded units accurately.
+4. Draft the connected visible argument and select aids by the canonical functional rules. **Construct the prose and every aid under the [Direct Exposition protocol](DIRECT_EXPOSITION_AND_STUDENT_FACING_TEACHING_PROTOCOL.md)**; do not begin from a report of the author's actions. Preserve necessary source reasoning and qualifications while applying the bounded units accurately.
 5. Review one opening central concept, every actual definition entry, every memory aid, every cell and every roadmap point. Audit source-analogy provenance before relabeling; remove retired main-body functions without losing their source substance.
 6. Choose local Companions independently from optional Source Depth. Confirm exact anchors and source pages, then apply the skip test to every optional record.
-7. Recheck all six revision functions against the original and revised visible teaching. Review language, speaker boundaries, certainty and quotations across all layers.
+7. Recheck all six revision functions against the original and revised visible teaching. Review language, speaker boundaries, certainty and quotations across all layers. **Perform and record a separate direct-exposition acceptance review** under the [mandatory protocol](DIRECT_EXPOSITION_AND_STUDENT_FACING_TEACHING_PROTOCOL.md), including optional text. A compliant word count cannot excuse reportorial teaching.
 8. Count and report the distinct word pools. Assess any variance against source complexity and learning purpose, not a mechanical need to fill the band.
 9. Perform the bounded verification appropriate to the actual authorized changes and report unresolved limitations accurately. A documentation update alone is not a completed chapter migration.
 

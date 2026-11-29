@@ -1,5 +1,7 @@
 # Long-Run Editorial Refinement Protocol — Language, Source Fidelity, and Study Aids
 
+> **MANDATORY — SOURCE FIDELITY AND DIRECT EXPOSITION HAVE EQUAL AUTHORITY.** Before composing, revising, shortening, structuring, emphasizing or approving any student-facing sentence or idea, **read in full and apply the [Direct Exposition and Student-Facing Teaching Protocol](DIRECT_EXPOSITION_AND_STUDENT_FACING_TEACHING_PROTOCOL.md)**. Teach the assigned material directly in its already identified source context; do not report the primary author's activities or insert redundant attribution, neutral reporting verbs, passive reporting or distancing in any teaching layer. Preserve cited third-party ownership, quotations, evidence provenance, source qualifications and exact certainty. Failure of either source fidelity or direct exposition fails editorial acceptance. This instruction overrides any conflicting earlier wording about attribution or language; it is not an optional cross-reference.
+
 **This permission does not authorize an independent judgment that the author’s position is unproved, generalized or unacceptable.**
 
 **Project:** 11AM — Takhassus Hikam Dossier
@@ -98,7 +100,7 @@ This is a continuing **project-wide metadata correction requirement**, separate 
 
 **This permission does not authorize an independent judgment that the author’s position is unproved, generalized or unacceptable.**
 
-Treat the dossier as an accurate teaching presentation of **what the source author says**, not a place for ChatGPT's independent philosophical opinions.
+Teach the identified source's intellectual content directly as student-facing explanation, not as a report of what the primary author says or does, and never as ChatGPT's independent philosophical opinions. **Read and enforce the [Direct Exposition protocol](DIRECT_EXPOSITION_AND_STUDENT_FACING_TEACHING_PROTOCOL.md) alongside every source-fidelity decision below.** Source identity is established in frontmatter; retain attribution for actual other voices, quotations and necessary evidence provenance, not redundant primary-author framing.
 
 - Preserve every significant premise, inference, argument, objection, reply, distinction, definition, qualification, and conclusion present in the supplied source.
 - Preserve the **strength and uncertainty** of the author's actual assertions: neither soften categorical claims nor turn tentative claims into certainties.
@@ -135,6 +137,8 @@ The following is the workflow for an authorized reading pass. Apply only the pha
 **This permission does not authorize an independent judgment that the author’s position is unproved, generalized or unacceptable.**
 
 Edit the existing explanation **in place** for immediately understandable Arabic or English. The goal is first-careful-reading comprehension without loss of argument or intellectual seriousness.
+
+**Construct and review every sentence under the [Direct Exposition protocol](DIRECT_EXPOSITION_AND_STUDENT_FACING_TEACHING_PROTOCOL.md), including headings, aids, revision, Companions and Source Depth.** Subject-centered explanation is required; removing names while preserving implicit reporting verbs or passive source-reporting fails. Do not delete genuine intellectual content or a source qualification.
 
 - Make each sentence communicate a clear logical step; untangle excessive clause nesting where it obscures meaning.
 - Prefer familiar, precise terms and natural syntax over unnecessary jargon or ornamental difficulty, **but retain necessary technical terminology** and teach it in context.
@@ -185,6 +189,8 @@ Use the user's provided Arabic texts (including dissertation passages on رسا�
 
 The voice's useful governing traits are documentary primacy, evidence-led development, precise distinctions between testimony and inference, carefully calibrated inference vocabulary (where *the source* warrants inference), purposeful connectives, coherent paragraph progression, and unforced scholarly restraint.
 
+**Mandatory Arabic construction rule:** apply the [Direct Exposition protocol](DIRECT_EXPOSITION_AND_STUDENT_FACING_TEACHING_PROTOCOL.md) before choosing verbs, subjects, transitions or explanatory language. Documentary primacy does not require dissertation-style repeated attribution, and neutral reporting verbs or an implied chain of author actions are not acceptable substitutes for direct student-facing explanation.
+
 - Preserve the profile’s exact lexical forms when using its signature vocabulary; do not manufacture synonyms that change its force or let the lexicon displace a source’s necessary terminology. Retain the scholarly diction and connective choices where they work naturally and improve precision; do **not** imitate the samples' densest dissertation syntax if it makes a study explanation hard to understand.
 - Keep the prose fluent, readable, orderly, and suitable for teaching; an idāfah-heavy or nominal construction is not required when a simpler accurate construction communicates better.
 - The **source's epistemic degree prevails** over any stylistic preference for tentative language. Do not turn the source's categorical claims into `يظهر`/`يمكن أن` merely because such verbs occur in the Arabic profile.
@@ -207,6 +213,8 @@ Check comfortable multiline reading, Arabic font coverage and joining, appropria
 **This permission does not authorize an independent judgment that the author’s position is unproved, generalized or unacceptable.**
 
 Prefer direct, readable scholarly English. Replace avoidable syntactic density with clear relationships between claims; define difficult vocabulary without diluting it; preserve the source's actual distinctions and degrees of certainty. Avoid inflated academic jargon, formulaic hedging, conversational oversimplification, and unsupported interpretations. Neither language is a word-for-word translation template for the other.
+
+**Enforce the [Direct Exposition protocol](DIRECT_EXPOSITION_AND_STUDENT_FACING_TEACHING_PROTOCOL.md) sentence by sentence**, not merely by reducing the number of named-author references. Direct teaching and source fidelity are separate required checks.
 
 ### Shared readability test
 
@@ -315,6 +323,7 @@ For **each reading**, maintain a compact record (in the task report, and in repo
 | Voice | Arabic sample/profile consulted if applicable; English/Arabic fluent and accessible |
 | Language | Sentences, terms, transitions, and all aid text made clearer without trivialization |
 | Source fidelity | Thesis, reasoning, conclusions, certainty, quotation and attribution unchanged in substance |
+| Direct exposition — separate mandatory gate | Read and apply the [Direct Exposition protocol](DIRECT_EXPOSITION_AND_STUDENT_FACING_TEACHING_PROTOCOL.md); inspect all authorized layers for redundant primary-author/source reporting, including implicit subjects and passive reporting. Preserve real speaker changes and substantive textual content. Record unresolved out-of-scope locations. |
 | Coverage | Original-to-dossier comparison performed in Phase 2; omissions and misstatements addressed or explicitly flagged |
 | Study aids | Every existing instance reviewed by function, source ownership and the accepted limits; retired roles accounted for; dedicated EL10 used only where useful |
 | Revision | All six end-block components and five question categories retained and aligned |

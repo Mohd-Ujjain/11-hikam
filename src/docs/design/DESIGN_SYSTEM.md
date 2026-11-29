@@ -1,5 +1,7 @@
 # Design System — Philosophy Revision Dossier
 
+> **MANDATORY — SOURCE FIDELITY AND DIRECT EXPOSITION HAVE EQUAL AUTHORITY.** Before composing, revising, shortening, structuring, emphasizing or approving any student-facing sentence or idea, **read in full and apply the [Direct Exposition and Student-Facing Teaching Protocol](../editorial/DIRECT_EXPOSITION_AND_STUDENT_FACING_TEACHING_PROTOCOL.md)**. Teach the assigned material directly in its already identified source context; do not report the primary author's activities or insert redundant attribution, neutral reporting verbs, passive reporting or distancing in any teaching layer. Preserve cited third-party ownership, quotations, evidence provenance, source qualifications and exact certainty. Failure of either source fidelity or direct exposition fails editorial acceptance. This instruction overrides any conflicting earlier wording about attribution or language; it is not an optional cross-reference.
+
 **This permission does not authorize an independent judgment that the author’s position is unproved, generalized or unacceptable.**
 
 > **Repository paths (November 2026):** The authoritative stylesheet is `src/philosophy_notes.css`, the book spine is `src/main.html`, chapter fragments are in `src/chapters/`, and the builder is `src/build.py`. Historical records below retain the filenames and inventories used at the time.
@@ -148,7 +150,7 @@ Role is established by intellectual function and source ownership, not by HTML c
 | Hierarchy / sequence | `.hierarchy` and its nodes | Decimal levels for parent–child relations; ordinary numbering for actual steps; peers share a level. Do not infer intellectual rank from CSS indentation. |
 | Concept relationship map | `.concept-rel` | Concise concepts and explicit short source-grounded relations; no substantial attached paragraph masquerading as a node. |
 | EL10 / ELI10 / compiler-added analogy | Dedicated analogy container, using the approved existing architecture | The three names denote the same role: a compiler-added explanatory analogy, **20–30 words**, hard maximum 30; no quota and no embedding in memory/other roles. |
-| Source analogy / simple explanation | Existing source-content presentation with explicit attribution | An analogy or explanatory comparison supplied or cited by the author, preserving its inference; outside the EL10 cap. Source-derived non-analogies require reclassification, not unlimited generic callouts. |
+| Source analogy / simple explanation | Existing source-content presentation with verified ownership; identify cited voices where necessary | An analogy or explanatory comparison supplied or cited by the author, preserving its inference; outside the EL10 cap. Source-derived non-analogies require reclassification, not unlimited generic callouts. |
 | Tables / comparisons | `.tbl-wrap`, `table.comparison` | Every physical cell, including column headers, row headers and revision tables: normally **≤10 words**; **11–20 only for accuracy**; hard maximum **20**. |
 | Timeline | `.historical-timeline` | Source-grounded chronological sequence; a thematic comparison stays a comparison. |
 | Examination tip / checkpoint | `.box.tip`, `.checkpoint` | **Legacy main-body components, retired.** Necessary source content must be accounted for during later migration. No midpoint checkpoint quota remains. |
@@ -618,21 +620,16 @@ The entries below preserve dated implementation evidence, including old inventor
 
 **This permission does not authorize an independent judgment that the author’s position is unproved, generalized or unacceptable.**
 
-**Continuing language principle, within source fidelity:** direct exposition does not turn an attributed, disputed, quoted or tentative source statement into the compiler’s independent fact. Preserve necessary ownership and the source’s exact degree of certainty without repetitive distancing. The examples and implementation count below are historical.
+**Binding current rule, elevated on 29 November 2026:** **read and enforce the [Direct Exposition and Student-Facing Teaching Protocol](../editorial/DIRECT_EXPOSITION_AND_STUDENT_FACING_TEACHING_PROTOCOL.md)** before writing or reviewing any sentence or idea in any dossier layer. Direct exposition has equal authority to source fidelity. The frontmatter establishes the primary source's perspective; do not add recurring primary-author attribution or indirect reporting. Preserve actual cited speakers, quotation ownership, evidence provenance and the original degree of certainty. The following examples remain governing illustrations; the 4 November implementation count is historical.
 
-In the main body of a dossier, use **direct explanatory prose**, not a
+Throughout a dossier's teaching and revision layers, use **direct explanatory prose**, not a
 third-person running commentary on the supplied extract. The reader already
 knows these are notes from the assigned material. Prefer “The modern synthesis
 combined selection with Mendelian genetics” to “The extract explains that the
 modern synthesis combined …”; likewise prefer “تُبحث آليات التطور في علم الأحياء”
 to “يردّ المصدر بأن آليات التطور …”.
 
-Keep **essential provenance** where accuracy requires it: identify named
-speakers before attributed quotations, distinguish an author's particular
-objection from an observed fact when that distinction matters, and retain
-source labels/academic references. Do not replace sustained explanation with
-repeated “according to the text” caveats. Preserve the existing teaching
-components and their internal text unless specifically asked to revise them.
+Keep **essential provenance**: identify cited speakers, distinguish quoted objections, replies, empirical reports and hypotheses by their actual source status, and retain source labels/academic references. The assigned primary author's perspective is already established by the dossier identification. Do not replace sustained explanation with “according to the text” caveats, neutral reporting verbs or implicit author-activity chains. Preserve actual source qualifications and the intellectual content of textual discussion. The [new protocol](../editorial/DIRECT_EXPOSITION_AND_STUDENT_FACING_TEACHING_PROTOCOL.md) governs every authorized teaching component; preserve untouched material and record outstanding review rather than editing beyond scope.
 
 The 2026-11-04 direct-voice pass applied this rule only to the standalone
 explanatory paragraphs of dossiers 3.4.3 and 3.4.4: **17 Arabic paragraphs and
