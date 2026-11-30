@@ -2,7 +2,7 @@
 """Verify the first two source-led dossiers in the 3.3 catalog."""
 from pathlib import Path
 from html.parser import HTMLParser
-import json, re
+import json, re, html
 R=Path(__file__).resolve().parents[2]
 S=R/'src'
 ids=['ch3-3-2','ch3-3-3']
@@ -49,6 +49,10 @@ for key,hue,author,prev,nxt in zip(ids,(268,288),('أحمد إبراهيم','ع�
         assert all(c.get(k) for k in ('simple','why_here','remember','sourceDepthId'))
         d=next(x for x in depths if c['sourceDepthId'] in x[0])
         assert ' open' not in d[0].split('>',1)[0]
-        i=body.rfind('<p>',0,d.start())
-        assert c['text'] in body[i:d.start()] and body[:d.start()].rstrip().endswith('</p>')
+        if key=='ch3-3-3':
+            anchor=re.search(r'<p id="'+re.escape(c['id'])+r'-p">(.*?)</p>\s*\Z',body[:d.start()],re.S)
+            assert anchor and html.unescape(re.sub(r'<[^>]+>','',anchor[1]))==c['passage'] and anchor[1].count(c['text'])==1,c['id']
+        else:
+            i=body.rfind('<p>',0,d.start())
+            assert c['text'] in body[i:d.start()] and body[:d.start()].rstrip().endswith('</p>')
     print(f'PASS {key}: prose {a} + aids {b} = {a+b} visible words; {len(entries)} anchored Companions and closed Depth')
