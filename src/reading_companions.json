@@ -8118,7 +8118,7 @@
     {
       "id": "h344-history",
       "chapter": "ch3-4-4",
-      "passage": "At the turn of the millennium, distinguished biologists questioned the adequacy of Darwin’s mechanism; a debate in Nature called for reassessment. Self-organization, facilitated variation, symbiosis and complexity theory have not supplied an accepted replacement. Intellectual inertia sustains textbook Darwinism. Yet there is terrific evidence consistent with descent with modification. Darwin did not originate the idea of descent; his distinctive contribution was to popularize a mechanical cause that science could investigate. Evidence of ancestry and evidence of a mechanism are different explanatory achievements.",
+      "passage": "By 2020, criticism by distinguished biologists and a debate in Nature reveal an advancing eclipse of Darwinism, despite its defenders. Self-organization, facilitated variation, symbiosis and complexity theory have not provided an accepted replacement. Intellectual inertia and the theory’s usefulness in answering public skepticism sustain textbook Darwinism. Yet there is terrific evidence consistent with descent with modification. Evidence of ancestry and evidence of a mechanism are different explanatory achievements. Darwin’s distinctive achievement was popularizing a mechanical cause of evolution open to scientific investigation.",
       "text": "Evidence of ancestry and evidence of a mechanism",
       "kind": "Context",
       "title": "Why are descent and its cause separate questions?",
@@ -8140,7 +8140,7 @@
     {
       "id": "h344-networks",
       "chapter": "ch3-4-4",
-      "passage": "Postwar techniques reached the molecular foundation of life. Myoglobin’s shape reveals a machine for a concrete task; DNA carries information, and genetic control networks coordinate the production of molecules at the right times and places. The complexity is not confined to a single code: multiple levels of programs and controls organize cellular work. Natural selection operates on small chance variations without anticipating future needs. The molecular arrangements demand an explanation, even when a system bears defects. Only minds have purposes; the discovery of purposeful arrangements supplies grounds for inferring intelligence.",
+      "passage": "Postwar discoveries reached the molecular foundation of life. The 1950s breakthroughs overturned the image of a primitive cell. Sophisticated genetic control networks coordinate the production of molecules at the right times and places; multiple levels of codes, programs and controls govern cellular activity. Darwinian selection acts on small random variations without foresight. No proposed mechanism accounts for the whole of this molecular sophistication. The functional arrangement, not its defects, is the primary explanatory problem.",
       "text": "genetic control networks",
       "kind": "Context",
       "title": "What makes a regulatory network a control system?",
@@ -8162,7 +8162,7 @@
     {
       "id": "h344-vision",
       "chapter": "ch3-4-4",
-      "passage": "Darwin answered the apparent interdependence of eye components by comparing different eyes in living organisms. Such examples suggest possible intermediates from a pigmented patch to a camera eye; they do not demonstrate an actual pathway. A curved depression improves directional sensing but reduces light collection; a crude lens increases sensitivity. The earliest spot already detects light. The origin of light sensitivity was beyond nineteenth-century science. Every apparently small anatomical step depends on molecular machinery, so the relevant evolutionary account must reach the detailed biochemical level.",
+      "passage": "Darwin’s comparison of existing eyes made gradual anatomical improvement appear credible without discovering an actual evolutionary pathway. The earliest spot already detects light. How a nerve becomes sensitive to light was beyond nineteenth-century science, as were the mechanisms of movement, photosynthesis, energy extraction and immunity. The visual relay changes the explanatory target: apparently small anatomical steps are enormous leaps between tailored biochemical machines. A satisfactory explanation must reach every relevant molecular step.",
       "text": "The earliest spot already detects light",
       "kind": "Context",
       "title": "Why is the light-sensitive spot not a complete starting explanation?",
@@ -8185,7 +8185,7 @@
     {
       "id": "h344-paths",
       "chapter": "ch3-4-4",
-      "passage": "Darwin’s failure criterion concerns a complex organ that could not possibly arise by successive slight modifications. Natural selection can choose only already functioning systems. A direct construction of an irreducibly complex system through working precursors is therefore excluded: removing a required part destroys that function. But this is not a proof that no indirect route exists. Indirect, circuitous formation cannot be definitively excluded; its likelihood drops precipitously as interacting complexity increases. Accumulating unexplained cases increases confidence toward the maximum science allows.",
+      "passage": "Darwin’s failure criterion concerns possible formation, not complexity alone. Natural selection can choose only already functioning systems. Direct construction through working precursors missing a required part is impossible: the integrated unit must exist before its function can be selected. But this is not a proof that no indirect route exists. The likelihood of an indirect, circuitous route drops precipitously as interacting complexity increases; accumulating unexplained cases increases confidence toward the maximum science allows.",
       "text": "no indirect route exists",
       "kind": "Context",
       "title": "What does the removal test actually exclude?",
@@ -8207,7 +8207,7 @@
     {
       "id": "h344-bending",
       "chapter": "ch3-4-4",
-      "passage": "Cilia move fluid across cells or propel single cells. Their axoneme contains nine outer microtubule doublets surrounding two single central microtubules. Dynein arms walk along neighboring microtubules, using chemical energy to make them slide. Protein cross-links restrict the sliding to a short distance, turning it into a bend of the axoneme. Without strands there is nothing to slide, without motors no movement, and without connectors no coordinated bending. The cilium is therefore irreducibly complex.",
+      "passage": "Cilia move fluid over cells or propel single cells. Dynein arms walk along neighboring microtubules, making them slide. Cross-links restrict this displacement, turning it into a bend of the axoneme. Without strands there is nothing to slide; without motors the strands remain stiff; without connectors the assembly cannot produce the bending stroke and would come apart. The cilium is therefore irreducibly complex.",
       "text": "turning it into a bend",
       "kind": "Context",
       "title": "How can sliding generate a bending stroke?",
@@ -8230,7 +8230,7 @@
     {
       "id": "h344-comparison",
       "chapter": "ch3-4-4",
-      "passage": "The Journal of Molecular Evolution was established specifically to study evolution at molecular level. Comparing amino-acid or nucleotide sequences can suggest descent, but cannot show how complex biochemical systems acquired their functions. In the October 1994 issue all eleven papers compared sequences. The preceding decade contained over a thousand papers, yet no detailed model of intermediate stages in the development of complex biomolecular structures. No such paper was known in the other journals examined. A theory that generates no attempted explanation of its claimed phenomenon should perish as surely as an academic who does not publish.",
+      "passage": "The Journal of Molecular Evolution was founded specifically to address molecular evolution. Comparing amino-acid or nucleotide sequences can suggest descent, but cannot show how complex biochemical systems acquired their functions. In the 1996 survey, no detailed models of intermediates were found in the preceding decade of that journal, nor in several other major journals; none was known in any scientific journal. Darwinian molecular evolution had not addressed the relevant question of constructive origins. A theory that generates no attempted explanation of its claimed phenomenon should perish, just as an academic who does not publish.",
       "text": "can suggest descent",
       "kind": "Context",
       "title": "Why does matching sequences not explain a system’s origin?",
@@ -8252,7 +8252,7 @@
     {
       "id": "h344-purpose",
       "chapter": "ch3-4-4",
-      "passage": "Design is the purposeful arrangement of parts. An interconnected assembly acting with great specificity supplies positive evidence of intelligence, not merely a gap in the literature. Purpose is a property of minds, so such an arrangement permits an inference to a mind. Natural components can also be arranged for a purpose. The conclusion follows from biochemical data and ordinary inference, not sacred books or sectarian beliefs. It concerns critical molecular systems, not every feature of life; other evolutionary factors remain operative, common and important. As earlier scientific shocks show, an unfamiliar conclusion need not be rejected because it is strange.",
+      "passage": "Only minds have purposes; purposeful arrangement therefore indicates a mind. Specific coordinated action distinguishes a functional assembly from a chance heap. Natural components can also be arranged for a purpose. The conclusion follows from biochemical data and ordinary inference, not sacred books or sectarian beliefs: life’s critical molecular systems are products of intelligent activity. This does not explain everything or exclude common descent, selection, migration, population size, founder effects, drift, gene flow, linkage, meiotic drive and transposition. The unfamiliarity of design is no objection: scientific progress has repeatedly disturbed accepted pictures of nature.",
       "text": "Natural components can also be arranged for a purpose",
       "kind": "Context",
       "title": "Why can natural materials still indicate design?",
