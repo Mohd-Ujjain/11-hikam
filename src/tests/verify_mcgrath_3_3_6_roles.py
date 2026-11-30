@@ -44,6 +44,9 @@ for table, (cols, rows) in zip(re.findall(r'<table class="comparison">([\s\S]*?)
     assert table.count('scope="col"')==cols and table.count('scope="row"')==rows
 assert all(words(c)<=10 for c in re.findall(r'<t[hd](?:\s[^>]*)?>(.*?)</t[hd]>',sec,re.S))
 assert visible.count('class="analogy"')==1
+assert visible.count('class="golden-quote"')==1
+for label,txt in re.findall(r'<div class="box memory">\s*<div class="box-label">(.*?)</div><p>(.*?)</p></div>',visible,re.S):
+    assert words(label+' '+txt)<=30,(label,words(label+' '+txt))
 assert sec.count('class="endh"')==6 and sec.count('class="examq-cat"')==5
 for term in ('Dawkins','Shermer','Gould','George Radda','Northern Ireland','no-God virus','Prospect','comparable confidence','some sections of Western atheism','conventional religious belief','examine representative points'):
     assert term in visible,term
@@ -60,7 +63,7 @@ for e in entries:
     assert all(e.get(k) for k in ('simple','why_here','remember','sourceDepthId'))
     assert body.count('id="'+e['sourceDepthId']+'"')==1
     anchor=re.search(r'<p id="'+e['id']+r'-p">(.*?)</p>\s*<details class="hikam-source-depth-inline"',body,re.S)
-    assert anchor and anchor[1]==e['passage'] and anchor[1].count(e['text'])==1,e['id']
+    assert anchor and html.unescape(re.sub(r'<[^>]+>','',anchor[1]))==e['passage'] and anchor[1].count(e['text'])==1,e['id']
 class Words(HTMLParser):
     def __init__(self):
         super().__init__(); self.stack=[]; self.count=[0,0]

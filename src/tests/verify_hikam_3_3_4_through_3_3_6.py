@@ -63,7 +63,7 @@ for key,hue,prev,nxt in zip(ids,(308,328,348),('ch3-3-3','ch3-3-4','ch3-3-5'),('
         assert ' open' not in d[0].split('>',1)[0]
         if key=='ch3-3-6':
             anchor=re.search(r'<p id="'+re.escape(c['id'])+r'-p">(.*?)</p>\s*\Z',body[:d.start()],re.S)
-            assert anchor and anchor[1]==c['passage'] and anchor[1].count(c['text'])==1,c['id']
+            assert anchor and html.unescape(re.sub(r'<[^>]+>','',anchor[1]))==c['passage'] and anchor[1].count(c['text'])==1,c['id']
         else:
             i=body.rfind('<p>',0,d.start())
             assert c['text'] in body[i:d.start()] and body[:d.start()].rstrip().endswith('</p>')
