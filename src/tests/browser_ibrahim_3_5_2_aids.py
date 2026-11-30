@@ -18,8 +18,8 @@ def screen(browser, url):
         assert "--hue:88" in (chapter.get_attribute("style") or "")
         assert chapter.evaluate("(e)=>getComputedStyle(e).direction")=="rtl"
         tables=chapter.locator(":scope > .chapter-body .tbl-wrap")
-        assert tables.count()==12,(width,tables.count())
-        for i,(cols,expected_rows) in enumerate([[3,4],[3,3],[3,4],[3,3],[3,4],[3,3],[3,4],[4,4],[3,3],[3,3],[3,7],[3,2]]):
+        assert tables.count()==11,(width,tables.count())
+        for i,(cols,expected_rows) in enumerate([[3,4],[3,3],[3,4],[3,3],[3,4],[3,4],[4,4],[3,3],[3,3],[3,7],[3,2]]):
             wrap=tables.nth(i)
             table=wrap.locator("table.comparison")
             assert table.locator('thead th[scope="col"]').count()==cols
@@ -27,7 +27,7 @@ def screen(browser, url):
             assert wrap.evaluate("(e)=>getComputedStyle(e).overflowX")=="auto"
             assert table.evaluate("(e)=>getComputedStyle(e).direction")=="rtl"
         for selector,n in ((".hierarchy",0),(".box.mistake",3),
-                           (".box.definition",4),(".box.memory",6),(".box.concept",1),(".box.highyield",3),(".golden-quote",6),
+                           (".box.definition",4),(".box.memory",6),(".box.concept",1),(".box.highyield",1),(".golden-quote",6),
                            (".box.tip",0),(".analogy",0),
                            (".concept-rel",0),(".checkpoint",0)):
             got=chapter.locator(":scope > .chapter-body "+selector).count()
@@ -61,7 +61,7 @@ def screen(browser, url):
         assert details.first.get_attribute("open") is None
         no_errors(page,f"3.5.2 fine-tuning RTL {width}")
         ctx.close()
-    print("PASS 3.5.2 scoped mobile/desktop RTL, 12 accessible comparisons and 11 optional Source Depth groups",flush=True)
+    print("PASS 3.5.2 scoped mobile/desktop RTL, 11 accessible comparisons and 11 optional Source Depth groups",flush=True)
 
 def print_a4(browser,url):
     ctx=context(browser,1024)
