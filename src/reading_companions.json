@@ -8274,11 +8274,11 @@
     {
       "id": "h345-literature",
       "chapter": "ch3-4-5",
-      "passage": "The advance of biochemistry raises a different question: can the same mechanism explain the molecular machines that do the work of life? Experiments revealed machinery for transport, structure, signaling, energy capture and manufacture. Behe says that accounts of the origin of such machines are absent from the scientific literature he discusses. He separates that challenge from a dispute over the age of the universe or whether organisms share ancestors.",
-      "text": "scientific literature he discusses",
+      "passage": "Darwin's mechanism starts with chance variations, limited resources and differential survival. Organisms with an advantage tend to leave more offspring; inherited variations accumulate over generations. This principle explains many observable adaptations, and its influence extends across biology. Yet a successful explanation at one level cannot settle the question at every deeper level. Biochemical discoveries disclose machinery that performs the cell's work. At the time of this book, the scientific literature offers no account of the evolutionary construction of those molecular machines. Their origin, rather than their mere existence or operation, is the challenge to universal Darwinism.",
+      "text": "evolutionary construction of those molecular machines",
       "kind": "Contextual clarification",
-      "title": "What kind of evidence is Behe looking for?",
-      "explanation": "A published account of how functioning molecular machinery could have come to be, not just an experimental report showing that the machinery works.",
+      "title": "What does a molecular origin account establish?",
+      "explanation": "A published account of the steps by which functioning molecular machinery could have developed, rather than experiments revealing its present operation.",
       "source": {
         "author": "Michael J. Behe",
         "work": "Darwin’s Black Box: The Biochemical Challenge to Evolution",
@@ -8287,20 +8287,20 @@
           5
         ]
       },
-      "added_value": "The distinction explains why a successful experiment on a machine does not answer the historical question Behe poses.",
-      "simple": "A published account of how functioning molecular machinery could have come to be, not just an experimental report showing that the machinery works.",
-      "why_here": "The distinction explains why a successful experiment on a machine does not answer the historical question Behe poses.",
-      "remember": "Knowing the operation is not a history of its origin.",
+      "added_value": "The historical construction of a working mechanism is a separate explanatory problem from identifying its present parts and actions.",
+      "simple": "A published account of the steps by which functioning molecular machinery could have developed, rather than experiments revealing its present operation.",
+      "why_here": "The historical construction of a working mechanism is a separate explanatory problem from identifying its present parts and actions.",
+      "remember": "Operation is not origin.",
       "sourceDepthId": "source-depth-h345-literature"
     },
     {
       "id": "h345-return",
       "chapter": "ch3-4-5",
-      "passage": "For Behe, a black box is something we can use or observe without understanding how it works. The history of biology opens a succession of such boxes. Early physicians sought physical causes of illness, and Aristotle made systematic observation central to investigation. Galen saw the heart pump blood but supposed it was continually replaced. Harvey calculated that the heart would pump roughly 540 pounds an hour. The body could not make that much so quickly, so the blood had to return.",
-      "text": "so the blood had to return",
+      "passage": "A working object may disclose its function before its mechanism is known. Early medicine sought natural causes of illness, and Aristotle made systematic observation central to biology. Galen knew that the heart pumped blood, but treated the supply as continually renewed after irrigating tissues. Harvey estimated an hourly output of 540 pounds, far beyond the body's ability to produce fresh blood. Therefore the blood had to return. Calculation exposed an internal process hidden even from dissection. Subsequent naturalists expanded classification, but the unaided eye could not resolve objects indefinitely.",
+      "text": "the blood had to return",
       "kind": "Contextual clarification",
-      "title": "Why does the amount matter?",
-      "explanation": "Harvey accepts that the heart pumps, but the quantity rules out a fresh supply on every pass. Reuse makes the output possible.",
+      "title": "Why does the amount imply circulation?",
+      "explanation": "The heart would pump far more blood in an hour than the body could manufacture anew. Reuse accounts for the repeated output.",
       "source": {
         "author": "Michael J. Behe",
         "work": "Darwin’s Black Box: The Biochemical Challenge to Evolution",
@@ -8309,20 +8309,20 @@
           8
         ]
       },
-      "added_value": "The example shows reasoning disclosing an internal process that dissection alone had not made obvious.",
-      "simple": "Harvey accepts that the heart pumps, but the quantity rules out a fresh supply on every pass. Reuse makes the output possible.",
-      "why_here": "The example shows reasoning disclosing an internal process that dissection alone had not made obvious.",
-      "remember": "Quantity distinguishes replacement from circulation.",
+      "added_value": "Quantitative reasoning reveals a hidden process that dissection alone had not made obvious.",
+      "simple": "The heart would pump far more blood in an hour than the body could manufacture anew. Reuse accounts for the repeated output.",
+      "why_here": "Quantitative reasoning reveals a hidden process that dissection alone had not made obvious.",
+      "remember": "Volume rules out continual replacement.",
       "sourceDepthId": "source-depth-h345-return"
     },
     {
       "id": "h345-structure",
       "chapter": "ch3-4-5",
-      "passage": "Wöhler made urea from nonliving material, unsettling the view that living and nonliving things were made from different kinds of matter. Liebig traced body heat to the combustion of food, Hoppe-Seyler showed how hemoglobin carries oxygen, and Fischer identified the amino-acid building blocks of proteins. Their shapes were still hidden. In 1958 Kendrew resolved myoglobin by X-ray crystallography; work on DNA and further methods, including nuclear magnetic resonance, opened molecular structure to study.",
-      "text": "opened molecular structure to study",
+      "passage": "The chemical divide between living and nonliving matter collapsed with Wöhler's synthesis of urea. Knowing the ingredients did not establish their arrangement. Protein structures lay beyond electron microscopy; X-ray diffraction made atomic positions accessible. The structural work of Kendrew and of Watson and Crick inaugurated modern biochemistry, assisted by advances in physics and chemistry. Molecules mark the bedrock of biological explanation, even though many details and surprises remain.",
+      "text": "Knowing the ingredients did not establish their arrangement",
       "kind": "Contextual clarification",
       "title": "Why is identifying protein ingredients not enough?",
-      "explanation": "Knowing what a protein is made of does not show the shape in which it operates. Structural methods disclose information the ingredient list cannot provide.",
+      "explanation": "Knowing a protein’s building blocks does not disclose their arrangement in a functioning molecule.",
       "source": {
         "author": "Michael J. Behe",
         "work": "Darwin’s Black Box: The Biochemical Challenge to Evolution",
@@ -8332,20 +8332,20 @@
           13
         ]
       },
-      "added_value": "The protein is another black box even after scientists identify its building blocks.",
-      "simple": "Knowing what a protein is made of does not show the shape in which it operates. Structural methods disclose information the ingredient list cannot provide.",
-      "why_here": "The protein is another black box even after scientists identify its building blocks.",
-      "remember": "Composition and structure answer different questions.",
+      "added_value": "Structural methods expose another black box beneath the already known chemical composition.",
+      "simple": "Knowing a protein’s building blocks does not disclose their arrangement in a functioning molecule.",
+      "why_here": "Structural methods expose another black box beneath the already known chemical composition.",
+      "remember": "Composition is not structure.",
       "sourceDepthId": "source-depth-h345-structure"
     },
     {
       "id": "h345-jumps",
       "chapter": "ch3-4-5",
-      "passage": "In Behe’s story, jumping a ditch is believable; jumping a canyon is not. Small steps could make the longer crossing possible, but their existence cannot be inferred simply from somebody having arrived. Behe calls one or a few small changes microevolution, and changes that appear to require large jumps macroevolution. He grants the first kind, including observed changes in finch beaks. He argues that the small steps proposed for large innovations must also be credible on the molecular scale. In his account, looking closer reveals further chasms between systems rather than making the large changes readily divisible into small ones.",
+      "passage": "Small evolutionary changes are directly observable: finch beaks vary, moth coloration shifts with surroundings, viruses alter their coats, and bacteria become antibiotic resistant. At this scale the Darwinian explanation is compelling. Persuasive evidence for the small steps proposed to produce major changes has not been forthcoming. Previously their existence was difficult to evaluate. Biochemistry now makes that evaluation possible; the chasms recur at smaller scales like a fractal pattern. The proposed steps must also be credible on the molecular scale.",
       "text": "must also be credible on the molecular scale",
       "kind": "Contextual clarification",
-      "title": "What do the stepping stones stand for?",
-      "explanation": "They are intermediate changes small enough to occur successively, each carrying the system a little further, rather than leaving one abrupt transformation unexplained.",
+      "title": "What makes a proposed molecular step credible?",
+      "explanation": "The proposed changes must be small enough to occur successively. A large transformation does not itself establish the existence of such steps.",
       "source": {
         "author": "Michael J. Behe",
         "work": "Darwin’s Black Box: The Biochemical Challenge to Evolution",
@@ -8355,20 +8355,20 @@
           15
         ]
       },
-      "added_value": "The metaphor makes Behe’s shift from visible differences to the unseen steps needed to produce them easier to follow.",
-      "simple": "They are intermediate changes small enough to occur successively, each carrying the system a little further, rather than leaving one abrupt transformation unexplained.",
-      "why_here": "The metaphor makes Behe’s shift from visible differences to the unseen steps needed to produce them easier to follow.",
-      "remember": "An endpoint is not a demonstrated route.",
+      "added_value": "Molecular structure reveals whether the supposed intermediates would bridge the required changes.",
+      "simple": "The proposed changes must be small enough to occur successively. A large transformation does not itself establish the existence of such steps.",
+      "why_here": "Molecular structure reveals whether the supposed intermediates would bridge the required changes.",
+      "remember": "A plausible endpoint needs a plausible route.",
       "sourceDepthId": "source-depth-h345-jumps"
     },
     {
       "id": "h345-reset",
       "chapter": "ch3-4-5",
-      "passage": "A photon changes the shape of retinal, which changes the shape and activity of rhodopsin. The activated protein triggers a relay through transducin and phosphodiesterase. As the latter cuts cGMP, an ion channel closes, sodium entry falls, and the membrane’s electrical state changes. Behe’s sketch then follows a separate task: limiting the signal and restoring the components so another photon can be detected.",
+      "passage": "In darkness the ion channel admits sodium and calcium while pumps export them, maintaining their concentrations. A photon initiates a molecular relay. Vision requires both limiting the signal and restoring the components: otherwise retinal, cGMP and sodium would be depleted. A satisfactory account of a function must reach every relevant molecular step. Neither anatomical comparisons nor fossil gaps or continuity, biogeography, population biology, rudimentary organs or species abundance can determine whether those molecular interactions arose step by step. This does not deny mutation, microevolution or the value of those fields.",
       "text": "limiting the signal and restoring the components",
       "kind": "Contextual clarification",
-      "title": "Why does the cell need both processes?",
-      "explanation": "One prevents the first response from continuing indefinitely. The other replenishes what the cell used, so it can respond to the next flash.",
+      "title": "Why are termination and restoration distinct?",
+      "explanation": "One limits the amplified signal; the other replenishes cGMP and regenerates the light-sensitive form of retinal.",
       "source": {
         "author": "Michael J. Behe",
         "work": "Darwin’s Black Box: The Biochemical Challenge to Evolution",
@@ -8377,20 +8377,20 @@
           21
         ]
       },
-      "added_value": "Behe includes recovery to show that producing a signal is only part of making a repeatable visual response.",
-      "simple": "One prevents the first response from continuing indefinitely. The other replenishes what the cell used, so it can respond to the next flash.",
-      "why_here": "Behe includes recovery to show that producing a signal is only part of making a repeatable visual response.",
-      "remember": "A flash starts a response that has to stop and reset.",
+      "added_value": "A single response would exhaust components without restoration; stopping activation alone does not prepare the next cycle.",
+      "simple": "One limits the amplified signal; the other replenishes cGMP and regenerates the light-sensitive form of retinal.",
+      "why_here": "A single response would exhaust components without restoration; stopping activation alone does not prepare the next cycle.",
+      "remember": "Signal, stop, restore.",
       "sourceDepthId": "source-depth-h345-reset"
     },
     {
       "id": "h345-synthesis",
       "chapter": "ch3-4-5",
-      "passage": "Behe compares Darwin’s starting point for vision to Ernst Haeckel’s case for spontaneous generation. The hidden workings of the cell allowed Haeckel to picture it as a small, simple mass of material that could arise readily. Behe then turns to the evolutionary synthesis: it brought several biological fields together around Darwinian principles before modern biochemistry was available. He concludes that the synthesis must be reconsidered against molecular discoveries and states the book’s purpose: to show that Darwin’s theory does not account for life’s molecular structure.",
+      "passage": "Unknown mechanisms can be mistaken for simple ones. Haeckel imagined a cell as a small mass of albuminous carbon compounds, so spontaneous generation seemed plausible. Darwin's account likewise begins from a seemingly simple light-sensitive spot. The new biochemical knowledge removes that assumption of simplicity. The evolutionary synthesis united genetics, systematics, paleontology, comparative anatomy and embryology on Darwinian principles before modern biochemistry was available. These disciplines remain valuable, but their explanations do not establish how molecular machinery originated. The synthesis must therefore be reconsidered: Darwin’s theory does not account for life’s molecular structure.",
       "text": "before modern biochemistry was available",
       "kind": "Contextual clarification",
-      "title": "What is missing from the synthesis in Behe’s account?",
-      "explanation": "The groups that drew it up worked in biological fields that did not yet account for the molecular structure of living systems.",
+      "title": "Why does the timing of the synthesis matter?",
+      "explanation": "Its disciplines unified their evolutionary explanations before the molecular foundations of life had been disclosed by modern biochemistry.",
       "source": {
         "author": "Michael J. Behe",
         "work": "Darwin’s Black Box: The Biochemical Challenge to Evolution",
@@ -8400,10 +8400,10 @@
           25
         ]
       },
-      "added_value": "The chronology explains why Behe treats the molecular evidence as a new test, not simply another instance of what those fields already explained.",
-      "simple": "The groups that drew it up worked in biological fields that did not yet account for the molecular structure of living systems.",
-      "why_here": "The chronology explains why Behe treats the molecular evidence as a new test, not simply another instance of what those fields already explained.",
-      "remember": "The order of discoveries matters for the scope of the original theory.",
+      "added_value": "A unified account of nonmolecular patterns does not determine how molecular machinery originated.",
+      "simple": "Its disciplines unified their evolutionary explanations before the molecular foundations of life had been disclosed by modern biochemistry.",
+      "why_here": "A unified account of nonmolecular patterns does not determine how molecular machinery originated.",
+      "remember": "The synthesis preceded the molecular test.",
       "sourceDepthId": "source-depth-h345-synthesis"
     },
     {
