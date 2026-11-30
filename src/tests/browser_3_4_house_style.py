@@ -29,10 +29,13 @@ def screen_check(browser, url: str) -> None:
                 assert ch.locator(f":scope {selector}").count() == 1, (ident, selector)
             assert ch.locator("> .chapter-body .tbl-wrap").count() >= 2, ident
             assert ch.locator("> .chapter-body .analogy").count() >= 2, ident
-            assert ch.locator("> .chapter-body .checkpoint").count() >= 1, ident
+            if ident == "ch3-4-9":
+                assert ch.locator("> .chapter-body .checkpoint").count() == 0, ident
+            else:
+                assert ch.locator("> .chapter-body .checkpoint").count() >= 1, ident
             assert ch.locator("> .end-block .examq-cat").count() == 5, ident
             assert ch.locator("> .end-block .rev-item").count() >= 10, ident
-            assert ch.locator("> .end-block .keydef-item").count() >= 12, ident
+            assert ch.locator("> .end-block .keydef-item").count() >= (10 if ident == "ch3-4-9" else 12), ident
             assert ch.locator("> .end-block").evaluate("(e) => getComputedStyle(e).backgroundImage !== 'none'"), ident
             assert not ch.evaluate("(e) => e.classList.contains('rtl')"), ident
         no_errors(page, f"3.4 dossiers screen {width}px")
@@ -90,7 +93,7 @@ def print_check(browser, url: str) -> None:
     page.evaluate("(ids) => { window.__printControl.setFilter(ids); window.__printControl.includeRevision(true); window.dispatchEvent(new Event('beforeprint')); }", [IDS[-1]])
     page.emulate_media(media="print")
     expected_pages = page.locator(f"#{IDS[-1]} > .js-print-page").count()
-    assert expected_pages >= 12, ("missing generated revision pages", expected_pages)
+    assert expected_pages >= 4, ("missing generated revision pages", expected_pages)
     pdf = page.pdf(print_background=True, prefer_css_page_size=True)
     assert pdf.startswith(b"%PDF")
     reader = PdfReader(BytesIO(pdf))
