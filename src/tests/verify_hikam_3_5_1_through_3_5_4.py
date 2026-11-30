@@ -49,9 +49,8 @@ for n in range(1,5):
  w=Count();w.feed(DEPTH.sub('',body));a,b=w.n
  assert 650<=a<=850 and 850<=b<=1150 and 1500<=a+b<=2000,(key,a,b)
  cues=[c for c in manifest if c['chapter']==key]; blocks=list(DEPTH.finditer(body))
- # Refined 3.5.2–3.5.4 use independent local Source Depth alongside linked cues.
- if n in (2,3,4):assert len(cues)=={2:5,3:5,4:6}[n] and len(blocks)>=len(cues)
- else:assert len(cues)==len(blocks)>0
+ # All four refined dossiers use independent local Source Depth alongside linked cues.
+ assert len(cues)=={1:7,2:5,3:5,4:6}[n] and len(blocks)>=len(cues)
  for c in cues:
   assert all(a in c['source']['author'] for a in author[n])
   assert all(c.get(k) for k in ('simple','why_here','remember','sourceDepthId'))
