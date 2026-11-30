@@ -7762,33 +7762,34 @@
     {
       "id": "h338-path",
       "chapter": "ch3-3-8",
-      "passage": "Dawkins instead pictures a gentle route up Mount Improbable: small changes accumulate rather than the whole structure appearing at once. Lennox’s thought experiment assigns a thousand independent steps, each with one viable choice out of two. Dividing the climb into steps does not on its own make the right path likely. Brian Josephson adds a different concern: a continuous route of small changes favoured at each stage must be shown to exist rather than treated as logically necessary.",
-      "text": "Dividing the climb into steps",
+      "passage": "Dawkins proposes climbing Mount Improbable by accumulating manageable changes instead of gambling on the whole outcome. In a simplified climb of 1,000 independent steps, each offering two choices and only one viable continuation, the chance of taking the right route is one in 2¹⁰⁰⁰, roughly one in 10³⁰⁰. The probability is even smaller than for assembling the haemoglobin chain at once. Brian Josephson identifies a further assumption: a continuous path of small, selection-favoured steps is required, not logically guaranteed.",
+      "text": "a continuous path of small, selection-favoured steps",
       "kind": "Context first",
       "title": "Why does the route still matter?",
-      "explanation": "Smaller steps help only if they form a route that can actually be taken. Lennox separates naming many stages from showing that the needed viable choices are available at those stages.",
+      "explanation": "A series of small steps helps only if each viable continuation exists and can be reached. Dividing a difficult task into stages does not provide the needed route.",
       "source": {
         "author": "John C. Lennox",
         "work": "God’s Undertaker: Has Science Buried God?",
         "printedPages": [
+          163,
           164,
           165
         ]
       },
-      "added_value": "The phrase connects Dawkins’s mountain analogy to the separate questions of the assumed probabilities and the existence of a path.",
-      "simple": "Smaller steps help only if they form a route that can actually be taken. Lennox separates naming many stages from showing that the needed viable choices are available at those stages.",
-      "why_here": "The phrase connects Dawkins’s mountain analogy to the separate questions of the assumed probabilities and the existence of a path.",
-      "remember": "Splitting up the climb does not supply a path.",
+      "added_value": "The existence of a selectable path is a separate question from its probability under the simplified assumptions.",
+      "simple": "A series of small steps helps only if each viable continuation exists and can be reached. Dividing a difficult task into stages does not provide the needed route.",
+      "why_here": "The existence of a selectable path is a separate question from its probability under the simplified assumptions.",
+      "remember": "A smaller step is not evidence of a continuous path.",
       "sourceDepthId": "source-depth-h338-path"
     },
     {
       "id": "h338-goal",
       "chapter": "ch3-3-8",
-      "passage": "Under the model, matching a known target is how the program measures fitness. Dawkins reports reaching the phrase in 43 steps. Lennox argues that the target, the comparison and the preservation rule already supply the order that the simulation is meant to explain. This is why he calls the argument circular as an account of the origin of information. He distinguishes that criticism from a denial that evolutionary algorithms can solve engineering problems.",
-      "text": "matching a known target is how the program measures fitness",
+      "passage": "Fitness here is measured by distance from the known target, rather than by the present functioning of an organism. The procedure introduces a goal into a model of a process described as goalless, and intelligent mechanisms into a model of a mindless process. The target order must already be available for comparison and preservation; the explanation of its origin is circular. The success of genuine evolutionary algorithms does not remove this distinction.",
+      "text": "distance from the known target",
       "kind": "Context first",
-      "title": "What does “fitness” measure here?",
-      "explanation": "For the typing model, a better result is one closer to a phrase the program has been given. That measure tells us how well a guess matches the answer, rather than how a guess works on its own.",
+      "title": "What does fitness measure here?",
+      "explanation": "The program needs the exact desired sequence to decide whether a guess is closer to it. That is not the same as measuring a useful property without knowing the final solution.",
       "source": {
         "author": "John C. Lennox",
         "work": "God’s Undertaker: Has Science Buried God?",
@@ -7798,42 +7799,43 @@
           168
         ]
       },
-      "added_value": "The distinction explains what the 43-step result actually measures before Lennox considers a different use of optimization.",
-      "simple": "For the typing model, a better result is one closer to a phrase the program has been given. That measure tells us how well a guess matches the answer, rather than how a guess works on its own.",
-      "why_here": "The distinction explains what the 43-step result actually measures before Lennox considers a different use of optimization.",
-      "remember": "Distance from an answer is not the same as measured performance.",
+      "added_value": "The criterion of fitness determines whether the target information is already required by the search.",
+      "simple": "The program needs the exact desired sequence to decide whether a guess is closer to it. That is not the same as measuring a useful property without knowing the final solution.",
+      "why_here": "The criterion of fitness determines whether the target information is already required by the search.",
+      "remember": "A known target is different from a measurable objective.",
       "sourceDepthId": "source-depth-h338-goal"
     },
     {
       "id": "h338-function",
       "chapter": "ch3-3-8",
-      "passage": "Elliott Sober substitutes a letter-disc lock for the phrase. Michael Behe asks what a half-correct combination does: if the lock remains shut, being nearer to the answer confers no present function. Lennox applies Behe’s objection to the typing model. If the intermediate strings had to make sense before they could be retained, Lennox argues, the displayed run could not even get started.",
+      "passage": "Elliott Sober replaces the phrase with a combination lock. Michael Behe’s objection concerns function, the criterion needed for natural selection: half the correct letters do not open a lock. If reproduction depends on opening it, the intermediate combination confers no present function. In the weasel model, intermediate strings would similarly need to form meaningful words to earn retention. The displayed process could not even start under that requirement; it cannot account for irreducibly complex systems.",
       "text": "confers no present function",
       "kind": "Context first",
       "title": "How can a closer answer fail to help?",
-      "explanation": "The half-right combination is closer to the solution in the number of matching letters, but it still leaves the lock closed. In Behe’s objection the outcome that matters is opening it.",
+      "explanation": "A lock stays closed until the whole combination is correct. A partial match can be nearer to the final answer without helping the organism perform the function on which selection depends.",
       "source": {
         "author": "John C. Lennox",
         "work": "God’s Undertaker: Has Science Buried God?",
         "printedPages": [
           169,
-          170
+          170,
+          171
         ]
       },
-      "added_value": "Lennox uses this gap to show why present function and closeness to the final sequence are different tests.",
-      "simple": "The half-right combination is closer to the solution in the number of matching letters, but it still leaves the lock closed. In Behe’s objection the outcome that matters is opening it.",
-      "why_here": "Lennox uses this gap to show why present function and closeness to the final sequence are different tests.",
-      "remember": "Being closer is not the same as working.",
+      "added_value": "Behe’s objection separates a future target match from a currently selectable benefit.",
+      "simple": "A lock stays closed until the whole combination is correct. A partial match can be nearer to the final answer without helping the organism perform the function on which selection depends.",
+      "why_here": "Behe’s objection separates a future target match from a currently selectable benefit.",
+      "remember": "Nearer does not mean functional.",
       "sourceDepthId": "source-depth-h338-function"
     },
     {
       "id": "h338-information",
       "chapter": "ch3-3-8",
-      "passage": "As errors disappear the result looks newly produced, but Lennox distinguishes producing a copy of a sequence from generating the sequence’s information. Retention makes the known answer the only final outcome. He invokes Bernd-Olaf Küppers’s result, presented in a preceding chapter, that the output information is in the input or the structure of the machine. In his reading of this model, the order was supplied by the machine’s structure.",
-      "text": "producing a copy of a sequence from generating the sequence’s information",
+      "passage": "The appearance of the desired string is not the generation of its information. Correctly ordered letters are the real problem; the program has already incorporated their order in its comparison mechanism. By increasing probability until only the target is a possible final outcome, the program reduces complexity: the target’s probability is one and new information is zero. Küppers’s result locates the output information in the input or the machine’s informational structure; here it lies in the structure.",
+      "text": "the machine’s informational structure",
       "kind": "Context first",
-      "title": "What was already present before the run?",
-      "explanation": "The printed result is new on the screen, but its order was already needed to judge which letters to keep. Lennox treats that prior order as the information the procedure did not explain.",
+      "title": "Where does the order come from?",
+      "explanation": "The letters appear on the screen during the run, but the program must already possess their correct order to identify successful matches. The new display does not supply new information about that order.",
       "source": {
         "author": "John C. Lennox",
         "work": "God’s Undertaker: Has Science Buried God?",
@@ -7843,20 +7845,20 @@
           172
         ]
       },
-      "added_value": "It connects the retention procedure to the argument about whether its output contains anything new in the relevant sense.",
-      "simple": "The printed result is new on the screen, but its order was already needed to judge which letters to keep. Lennox treats that prior order as the information the procedure did not explain.",
-      "why_here": "It connects the retention procedure to the argument about whether its output contains anything new in the relevant sense.",
-      "remember": "The result can appear later than the information that fixes it.",
+      "added_value": "This distinguishes the production of an output string from the origin of the specification encoded in the selector.",
+      "simple": "The letters appear on the screen during the run, but the program must already possess their correct order to identify successful matches. The new display does not supply new information about that order.",
+      "why_here": "This distinguishes the production of an output string from the origin of the specification encoded in the selector.",
+      "remember": "A new copy need not contain new information.",
       "sourceDepthId": "source-depth-h338-information"
     },
     {
       "id": "h338-cake",
       "chapter": "ch3-3-8",
-      "passage": "The epilogue opens with Schrödinger on the difference between ordering observed facts and answering questions of value and meaning. Lennox calls the universe’s intelligibility and fine-tuning clues to a Mind. He compares them with Aunt Matilda’s cake: analysis may indicate that it was made for people to eat, but it cannot disclose why this cake was made on this occasion. The maker would have to tell us.",
-      "text": "it cannot disclose why this cake was made on this occasion",
+      "passage": "Erwin Schrödinger distinguishes science’s ordering of factual experience from its silence about value, meaning and ultimate questions. The rational intelligibility of the universe points to a Mind responsible for the world and our minds; cosmic and terrestrial fine-tuning is consistent with our being meant to be here. Analysis of Aunt Matilda’s cake may disclose a design suited to human needs, but its particular purpose requires disclosure by its maker. Searching only within the universe for its ultimate purpose is therefore a methodological error.",
+      "text": "its particular purpose requires disclosure by its maker",
       "kind": "Context first",
       "title": "What can analysis say about purpose?",
-      "explanation": "It may tell us that a thing looks suited to an end. It cannot give the maker’s reason for making this particular thing, which is what Lennox asks about in the cake example.",
+      "explanation": "The composition of something can reveal suitability for an end, but only the maker can tell us why this particular thing was made.",
       "source": {
         "author": "John C. Lennox",
         "work": "God’s Undertaker: Has Science Buried God?",
@@ -7866,10 +7868,10 @@
           209
         ]
       },
-      "added_value": "It prepares the move from what can be read from the universe to what a personal Creator might communicate directly.",
-      "simple": "It may tell us that a thing looks suited to an end. It cannot give the maker’s reason for making this particular thing, which is what Lennox asks about in the cake example.",
-      "why_here": "It prepares the move from what can be read from the universe to what a personal Creator might communicate directly.",
-      "remember": "Evidence of suitability does not state the maker’s intention.",
+      "added_value": "The distinction opens the question of communication from a Mind independent of the universe.",
+      "simple": "The composition of something can reveal suitability for an end, but only the maker can tell us why this particular thing was made.",
+      "why_here": "The distinction opens the question of communication from a Mind independent of the universe.",
+      "remember": "Clues to purpose are not the maker’s statement of purpose.",
       "sourceDepthId": "source-depth-h338-cake"
     },
     {
