@@ -1,0 +1,18 @@
+# 3.5.2 — Study-aid refinement and direct exposition
+
+30 November 2026. Baseline `2e553643bfcdf9ca10a0cb4db6a3af56e4a62a71`. أحمد إبراهيم، *اختراق عقل: دلائل الإيمان في مواجهة شبهات الملحدين والمتشككين*، pp. 272–284, 14 assigned leaves including cover. Prepared Word original used as primary (16,497 extracted characters), three distinct Total Recalls for organization and retrieval only, and supplied Arabic samples for language. The original PDF/Word page and figure collation is recorded in the earlier source-coverage register; this pass used the prepared Word text and its transcription of Fig. 41, not a fresh independent visual PDF collation. No private source files published.
+
+## Source-to-layer and direct-exposition review
+| Printed pages | Visible teaching and aid destination | Optional particulars |
+| --- | --- | --- |
+| 272–274 | §1, separate first four questions, divine attributes, good from confrontation, justice on chosen deeds, opposition versus reply; compact comparison axes | figure branches, benefit and punishment |
+| 274–275 | §§2–3, test as manifestation and proof, separate questions 6, 7 and 8, contradiction and open materialist challenge; all eight questions remain distinct | alternative Satan branch and final diagram loop |
+| 276–278 | §§4–5, compassion for people and animals, two wills, fitra/revelation, materialist argument on personal interest and sadism, tentative historical suggestion | exact scope of polemical argument, Q2 examples and reasoning |
+| 279–281 | §6, all four prophetic narratives, shared Qur'anic phrase, contrast with expected means; retain «وكأنها» and «والله أعلم» | details of each narrative and context |
+| 281–284 | §7, three benefits, all three kinds of patience, hadith and cited Qur'anic evidence including final verses of Al Imran | locally grouped witnesses with page and verse locators |
+| 284 | §8, beginning of Q4 only; implicit and explicit veneration of nature, near-equivalence with pantheism in this argument | cutoff «لا وجود», no continuation or conclusion fabricated |
+
+Primary teaching is direct; explicit source context, diagram's distinct objection, attributed scriptural and hadith evidence, and the scope of the materialist argument are retained. The polemical conclusion is presented as the argument in the assigned reading, not as a new general judgment about people or encouragement of harm; the historical connection remains tentative. Do not extend the unfinished fourth question from recall material. 6 exact quotations validated against the Word transcription (diacritics/whitespace normalization). No new independent reasoning, philosophical corrections, EL10 analogy or design roles. Replaced long two-column paragraphs with semantic comparison axes, retired tip and checkpoint, one opening concept, source-proportionate recall devices and complete six-function revision with all five exam categories. Preserved author, title, language, hue 88, navigation and all shared print/JS/CSS. Exact archive: `src/archive/pre-redevelopment-2026-11-21/dossier-3.5.2-before-2026-11-30-study-aid-refinement.html`. Stable Companion IDs retained; local source depth groups may be independent of cues. All displayed layers reviewed for direct exposition, source qualification and source attribution. No typography or body-bullet migration.
+
+## Measurements
+761 prose + 1215 visible aid words = 1976 (raw whitespace counts 767 + 1215). 12 main tables; 4 definition boxes (5 entries), 6 memory, 3 mistake, 3 high-yield, 6 quotations, eight objectives, 11 local disclosures with 34 records, five exact Companion cues and 20 examination questions. Source Depth has no quota. Targeted fork validation required before merge.
