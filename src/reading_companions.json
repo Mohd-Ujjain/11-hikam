@@ -8570,134 +8570,134 @@
     {
       "id": "h347-assembly",
       "chapter": "ch3-4-7",
-      "passage": "Ten years after Darwin's Black Box, Behe says he would change little of its argument but could add much to it. As genome sequencing spread from a free-living bacterium and baker's yeast to hundreds of organisms, biochemists found proteins working in teams and microRNAs regulating genes. Even the assembly of cilia and flagella turned out to depend on sophisticated machinery. Behe argues that the resulting increase in known intricacy strengthens the case for design, despite organized scientific criticism and the unsettled public reaction.",
+      "passage": "Ten years after Darwin’s Black Box, Behe separates the continuing public controversy from his assessment that the scientific case for design is stronger than ever. Sequencing expanded from the first free-living bacterium to hundreds of organisms. Protein teamwork, microRNAs and the assembly of cilia and flagella reveal new levels of cellular organization. Knowledge of the machinery now extends to the molecular systems that construct it.",
       "text": "the assembly of cilia and flagella",
       "kind": "Context first",
-      "title": "Why does the assembly process matter too?",
-      "explanation": "Studying a completed structure explains its operation. Its assembly systems are the other coordinated parts the cell uses to put that structure together.",
+      "title": "What is the second level of machinery?",
+      "explanation": "The cell contains not only finished molecular machines, but also sophisticated systems for building them.",
       "source": {
         "author": "Michael J. Behe",
-        "work": "Darwin’s Black Box",
+        "work": "Darwin’s Black Box: The Biochemical Challenge to Evolution",
         "printedPages": [
           256
         ]
       },
-      "added_value": "Behe uses the distinction to say what new biochemistry has added to the older picture.",
-      "simple": "Studying a completed structure explains its operation. Its assembly systems are the other coordinated parts the cell uses to put that structure together.",
-      "why_here": "Behe uses the distinction to say what new biochemistry has added to the older picture.",
-      "remember": "A machine and the machinery that builds it are two different things.",
+      "added_value": "The assembly system becomes another object of explanation, extending rather than reducing the complexity under discussion.",
+      "simple": "The cell contains not only finished molecular machines, but also sophisticated systems for building them.",
+      "why_here": "The assembly system becomes another object of explanation, extending rather than reducing the complexity under discussion.",
+      "remember": "A motor and its factory.",
       "sourceDepthId": "source-depth-h347-assembly"
     },
     {
       "id": "h347-routes",
       "chapter": "ch3-4-7",
-      "passage": "Behe calls a system irreducibly complex when several well-matched parts together perform its basic function and removing any one makes the system effectively stop performing that function. This is a claim about the assembled system, not the isolated pieces. Behe argues that irreducible complexity rules out a direct route of incremental improvement in the same function. He allows for an indirect route using different functions, but argues that it looks less likely as the complexity of the system increases.",
-      "text": "a direct route of incremental improvement",
+      "passage": "An irreducibly complex system needs several well-matched interacting parts for its basic function; removing any necessary part effectively stops that function. The criterion excludes a direct route of successive slight improvements to that function. It does not automatically exclude indirect routes through different functions. Their empirical likelihood decreases, in Behe’s argument, as complexity increases. Science compares explanatory success rather than proving rival explanations logically self-contradictory.",
+      "text": "It does not automatically exclude indirect routes",
       "kind": "Context first",
-      "title": "Which function stays the same along a direct route?",
-      "explanation": "A direct route works step by step on the same basic task. An indirect route goes through stages doing some other job before reaching the final task.",
+      "title": "Why is indirect evolution not excluded by definition?",
+      "explanation": "The removal criterion concerns the basic function of the present assembled system. A precursor might instead perform another function.",
       "source": {
         "author": "Michael J. Behe",
-        "work": "Darwin’s Black Box",
+        "work": "Darwin’s Black Box: The Biochemical Challenge to Evolution",
         "printedPages": [
           257,
           258
         ]
       },
-      "added_value": "This distinction explains why Behe challenges a direct route without making every possible history contradictory.",
-      "simple": "A direct route works step by step on the same basic task. An indirect route goes through stages doing some other job before reaching the final task.",
-      "why_here": "This distinction explains why Behe challenges a direct route without making every possible history contradictory.",
-      "remember": "Different routes need not preserve the same task.",
+      "added_value": "Whether such a precursor can lead to the actual system is an empirical question, not a consequence of the definition alone.",
+      "simple": "The removal criterion concerns the basic function of the present assembled system. A precursor might instead perform another function.",
+      "why_here": "Whether such a precursor can lead to the actual system is an empirical question, not a consequence of the definition alone.",
+      "remember": "Direct exclusion is not logical impossibility.",
       "sourceDepthId": "source-depth-h347-routes"
     },
     {
       "id": "h347-chronometer",
       "chapter": "ch3-4-7",
-      "passage": "Robert Pennock argues that neighboring variants can serve other functions and says Behe cannot exclude selectable intermediates by definition. Behe replies that he never excluded every conceivable route. He also objects that breaking a marine chronometer to produce a less precise timepiece explains neither the chronometer's origin nor how a simpler watch would develop into one.",
+      "passage": "Robert Pennock argues that nearby variants might perform other functions and that a definition cannot exclude all selectable intermediates. This objection substitutes a stronger claim for the actual criterion. His chronometer example moves from precision timekeeping at sea to ordinary timekeeping on land after damage. But breaking a marine chronometer presupposes the more complex device. Postulating that a watch could evolve into a chronometer does not supply the missing pathway.",
       "text": "breaking a marine chronometer",
       "kind": "Context first",
-      "title": "Why does the direction of the change matter?",
-      "explanation": "A broken ship's clock may still tell ordinary time on land. But this goes from the more specialized object to a less specialized one; it does not explain the origin of the specialized clock.",
+      "title": "What is the direction of Pennock’s example?",
+      "explanation": "Damaging a marine chronometer yields a less precise timepiece that can still work on land.",
       "source": {
         "author": "Michael J. Behe",
-        "work": "Darwin’s Black Box",
+        "work": "Darwin’s Black Box: The Biochemical Challenge to Evolution",
         "printedPages": [
           258,
           259
         ]
       },
-      "added_value": "It clarifies Behe's specific objection to Pennock's illustration, separate from the dispute about definitions.",
-      "simple": "A broken ship's clock may still tell ordinary time on land. But this goes from the more specialized object to a less specialized one; it does not explain the origin of the specialized clock.",
-      "why_here": "It clarifies Behe's specific objection to Pennock's illustration, separate from the dispute about definitions.",
-      "remember": "A broken chronometer does not explain a working chronometer.",
+      "added_value": "The direction matters: starting with the more elaborate device does not explain how it originally acquired that organization.",
+      "simple": "Damaging a marine chronometer yields a less precise timepiece that can still work on land.",
+      "why_here": "The direction matters: starting with the more elaborate device does not explain how it originally acquired that organization.",
+      "remember": "Loss of precision is not its origin.",
       "sourceDepthId": "source-depth-h347-chronometer"
     },
     {
       "id": "h347-otheruses",
       "chapter": "ch3-4-7",
-      "passage": "Kenneth Miller points to independent uses of parts, a point Sharon Begley repeats in her reporting. Behe grants those uses but answers that a holding bar used as a toothpick no longer holds a mousetrap together. Likewise, he had already acknowledged separate roles for tubulin and dynein; naming those roles does not explain the functioning arrangement of a cilium.",
+      "passage": "Kenneth Miller treats independent component functions as a refutation of irreducibility; Sharon Begley repeats that interpretation. Yet the criterion applies to the functioning system, not the usefulness of each isolated piece. Behe had already described separate roles for tubulin and dynein: structural support and intracellular cargo transport. Their reuse is consistent with an indirect route, but identifying those roles does not explain the assembly of a functioning cilium.",
       "text": "separate roles for tubulin and dynein",
       "kind": "Context first",
-      "title": "How can a protein serve a different job?",
-      "explanation": "A molecule's role in one assembly does not exhaust its uses. But knowing another use does not establish how the molecules came to do their shared work in a cilium.",
+      "title": "What does the reuse evidence establish?",
+      "explanation": "Tubulin and dynein are useful in other cellular jobs as well as in ciliary machinery.",
       "source": {
         "author": "Michael J. Behe",
-        "work": "Darwin’s Black Box",
+        "work": "Darwin’s Black Box: The Biochemical Challenge to Evolution",
         "printedPages": [
           260,
           261,
           262
         ]
       },
-      "added_value": "This makes the molecular example answer the same objection as the toothpick and trap.",
-      "simple": "A molecule's role in one assembly does not exhaust its uses. But knowing another use does not establish how the molecules came to do their shared work in a cilium.",
-      "why_here": "This makes the molecular example answer the same objection as the toothpick and trap.",
-      "remember": "A part's other job is not its original system's history.",
+      "added_value": "The evidence concerns the component proteins. An origin account must explain the coordinated system that makes ciliary motion possible.",
+      "simple": "Tubulin and dynein are useful in other cellular jobs as well as in ciliary machinery.",
+      "why_here": "The evidence concerns the component proteins. An origin account must explain the coordinated system that makes ciliary motion possible.",
+      "remember": "Part utility is not system assembly.",
       "sourceDepthId": "source-depth-h347-otheruses"
     },
     {
       "id": "h347-positive",
       "chapter": "ch3-4-7",
-      "passage": "For Behe, one feature of the same system supports two arguments: dependence on cooperating parts challenges gradual construction, and their purposeful arrangement supplies positive evidence of design. Richard Dawkins also describes living structures as appearing designed, though he ascribes that appearance to selection. Behe treats its strength as evidence-dependent: more parts and a more intricate function increase confidence. Given a strong appearance with no convincing alternative, he concludes that an intelligent agent designed aspects of life and puts the burden on anyone proposing an unintelligent cause.",
+      "passage": "The dependence of a system on cooperating parts challenges gradual construction; their purposeful arrangement supplies positive evidence of design. Dawkins likewise recognizes the overwhelming appearance of design, identifying structures that an engineer might build to achieve a function, even imperfectly. He attributes that appearance to selection. Behe’s inference is quantitative: the number of parts and intricacy of the function strengthen confidence, which can approach certitude. Given manifest design and no convincing alternative, the burden falls on the proposed unintelligent explanation.",
       "text": "their purposeful arrangement supplies positive evidence",
       "kind": "Context first",
-      "title": "What makes this evidence positive for Behe?",
-      "explanation": "The evidence he points to is something he believes he can see in the system: parts fit together and work toward a recognizable task. Saying an alternative has not explained it is a different claim.",
+      "title": "What is the positive evidence independent of the negative challenge?",
+      "explanation": "The physical arrangement of multiple components accomplishes an identifiable function, the same feature by which engineered objects are recognized.",
       "source": {
         "author": "Michael J. Behe",
-        "work": "Darwin’s Black Box",
+        "work": "Darwin’s Black Box: The Biochemical Challenge to Evolution",
         "printedPages": [
           263,
           264,
           265
         ]
       },
-      "added_value": "The phrase separates the reason Behe gives for inferring design from his criticism of gradual production.",
-      "simple": "The evidence he points to is something he believes he can see in the system: parts fit together and work toward a recognizable task. Saying an alternative has not explained it is a different claim.",
-      "why_here": "The phrase separates the reason Behe gives for inferring design from his criticism of gradual production.",
-      "remember": "Arrangement is the observation; design is the inference.",
+      "added_value": "Failure of a rival account is relevant, but the inference is grounded in the observed organization; Dawkins and Behe dispute its cause.",
+      "simple": "The physical arrangement of multiple components accomplishes an identifiable function, the same feature by which engineered objects are recognized.",
+      "why_here": "Failure of a rival account is relevant, but the inference is grounded in the observed organization; Dawkins and Behe dispute its cause.",
+      "remember": "Arrangement, function, inference.",
       "sourceDepthId": "source-depth-h347-positive"
     },
     {
       "id": "h347-similarity",
       "chapter": "ch3-4-7",
-      "passage": "For flagella, Behe distinguishes similarity to a type III secretion system from evidence that one apparatus gave rise to the other by a Darwinian process. The paper he discusses uses sequence comparisons. In the immunity example, the authors themselves call for experiments before their account can go beyond speculation. In research on clotting, Behe takes sequence comparisons to suggest relationships and the order of appearance, not to identify the process driving origin.",
+      "passage": "The flagellum contains a sophisticated protein-pumping mechanism; related pumps can occur separately as type III secretion systems. Macnab’s review distinguishes two uses of similar apparatus from the problem of their origin and notes a proposal placing the flagellum earlier. The non-flagellar secretion paper compares DNA sequences through three Darwinian axioms. The similarity to a type III secretion system establishes neither the direction nor the random-mutation-and-selection mechanism of the proposed transition.",
       "text": "similarity to a type III secretion system",
       "kind": "Context first",
-      "title": "What can resemblance tell us here?",
-      "explanation": "Two assemblies can share features without the resemblance itself revealing the changes that produced either one. That is the distinction Behe is using.",
+      "title": "Why is a shared pump not yet a historical explanation?",
+      "explanation": "Related apparatuses may contain common parts and perform different jobs; the relationship does not specify the process that produced either.",
       "source": {
         "author": "Michael J. Behe",
-        "work": "Darwin’s Black Box",
+        "work": "Darwin’s Black Box: The Biochemical Challenge to Evolution",
         "printedPages": [
           268,
           269
         ]
       },
-      "added_value": "The flagellum case applies his earlier distinction to a published molecular comparison.",
-      "simple": "Two assemblies can share features without the resemblance itself revealing the changes that produced either one. That is the distinction Behe is using.",
-      "why_here": "The flagellum case applies his earlier distinction to a published molecular comparison.",
-      "remember": "A resemblance is not a sequence of causal steps.",
+      "added_value": "Behe’s original criterion permits reusable subassemblies. A specific constructive pathway is the remaining explanatory demand.",
+      "simple": "Related apparatuses may contain common parts and perform different jobs; the relationship does not specify the process that produced either.",
+      "why_here": "Behe’s original criterion permits reusable subassemblies. A specific constructive pathway is the remaining explanatory demand.",
+      "remember": "Resemblance is not a demonstrated transition.",
       "sourceDepthId": "source-depth-h347-similarity"
     },
     {
