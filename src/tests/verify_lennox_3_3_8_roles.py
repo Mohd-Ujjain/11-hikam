@@ -38,7 +38,11 @@ for cell in re.findall(r'<t[hd](?:\s[^>]*)?>(.*?)</t[hd]>',sec,re.S):
     assert words(cell)<=20,(words(cell),cell)
 for item in re.findall(r'<li>(.*?)</li>',sec.split('<div class="chapter-body">')[0],re.S):
     assert item.startswith('<strong>') and 7<=words(item)<=15,item
-assert visible.count('class="tbl-wrap"')==6
+assert visible.count('class="tbl-wrap"')==7
+assert sec.count('class="tbl-wrap"')==8
+for table, (cols, rows) in zip(re.findall(r'<table class="comparison">([\s\S]*?)</table>',visible),[(3,6),(3,5),(3,3),(3,4),(3,4),(2,6),(3,4)]):
+    assert table.count('scope="col"')==cols and table.count('scope="row"')==rows
+assert all(words(c)<=10 for c in re.findall(r'<t[hd](?:\s[^>]*)?>(.*?)</t[hd]>',sec,re.S))
 assert visible.count('class="analogy"')==3
 assert sec.count('class="endh"')==6 and sec.count('class="examq-cat"')==5
 for term in ('Mount Improbable','Josephson','Rechenberg','Sober','Fisher','Küppers','Pennock','Kauffman','Schrödinger','Genesis','Logos','Schawlow','mindless matter','10<sup>1017</sup>','28(26/27)<sup>n</sup>'):
@@ -70,4 +74,5 @@ class Words(HTMLParser):
     def handle_data(self,d):
         self.count[any(v for _,v in self.stack)]+=sum(any(c.isalnum() for c in w) for w in d.split())
 w=Words();w.feed(visible)
+assert 650<=w.count[0]<=900 and 850<=w.count[1]<=1150 and 1500<=sum(w.count)<=2000,w.count
 print('PASS exact predecessor, source/role limits, roadmap, optional anchors, isolated chapter and records; visible prose/aids:',w.count)

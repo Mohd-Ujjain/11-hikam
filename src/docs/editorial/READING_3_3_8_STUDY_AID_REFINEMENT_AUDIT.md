@@ -19,13 +19,13 @@ John C. Lennox, *God’s Undertaker: Has Science Buried God?*, Chapter 10, pp. 1
 ## Role migration
 
 - Replace heading-only roadmap with five bold topic leads and previews (7–15 words each). One opening central concept (40–75 words); no administrative high-yield note.
-- Convert long paragraph-table cells into comparison axes and independent connected reasoning; preserve each relevant numerical assumption. Semantic row and column headers use the shared component.
+- Convert long paragraph-table cells into seven main comparison tables (six three-column, one two-column) and one three-column revision table, with independent connected reasoning. Preserve each relevant numerical assumption. Semantic row and column headers use the shared component.
 - Replace the former extended definition with concise source-specific definitions and a comparison table. Retire the tip and checkpoint; preserve cited witnesses in the relevant table and exercises in the independent revision.
 - Keep the watch, lock and cake as explicitly source-owned analogies. No compiler-added EL10 is needed. The prior false hierarchy is replaced by a procedure comparison; the concept map expresses the epilogue’s actual relation.
 - Rebuild all five contextual Companion fields and their adjacent closed Source Depth records while retaining stable IDs, source pages, and exact ordinary-prose anchors. Keep the main argument independently readable with all optional layers closed.
 - Maintain all six independent revision functions and five examination categories. Collect the actual three main memory cues, rather than adding unrelated cues.
 
-Preliminary visible-token count (HTML block-separated, includes meaningful labels and section headings; excludes frontmatter, optional layers and revision): 879 prose / 984 aids. Individual caps are checked separately. Source-proportionate planning bands are not hard limits; the scoped test records actual counts.
+Preliminary visible-token count (HTML block-separated, includes meaningful labels and section headings; excludes frontmatter, optional layers and revision): 879 prose / 984 aids. The modest prose variance preserves the mathematical reasoning and the separate epilogue; the combined visible text remains within the programme range. Individual caps are checked separately. Source-proportionate planning bands are not hard limits; the scoped test records actual counts.
 
 ## Separate acceptance review
 
