@@ -27,7 +27,7 @@
 - 7 short definitions, two high-yield distinctions, one common mistake, 7 memory aids, four source-owned analogies (including the explicitly attributed Tabarsi analogy), one exact source quotation, one relationship map and seven objectives. Existing chapter-local RTL order retained, no shared CSS change.
 - All seven Companion IDs and seven paragraph-adjacent native closed Source Depth IDs remain stable; anchors are exact plain text, passages include complete meaning, printed locators do not invent unnumbered pages. Preserve all required premises and conclusions in visible material; supplementary particulars are optional. No new Intellectual Journey markup.
 - Independent six-part revision and five examination categories aligned with actual teaching and actual recall cues.
-- Preliminary visible main-prose / aid counts: 738 / 1016 (1754 total), with legacy HTML counter 738 / 1020. Frontmatter, optional layers and independent revision excluded. Programme ranges are source-proportionate; individual caps binding.
+- Preliminary visible main-prose / aid counts after final semantic review: 770 / 1016 (1786 total), with legacy HTML counter 770 / 1020. Frontmatter, optional layers and independent revision excluded. The final review distinguishes enabling the benefit of worship from attaining it by choice, keeps the cited schools of vision and place visible, and explicitly retains the scope of the objection to partial indwelling. Individual caps remain binding.
 
 ## Separate acceptance gates
 
