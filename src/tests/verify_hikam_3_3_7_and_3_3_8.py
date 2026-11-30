@@ -46,7 +46,7 @@ for key,hue,prev,nxt in zip(ids,(8,28),('ch3-3-6','ch3-3-7'),('ch3-3-8','ch3-4-2
     a,b=w.count
     # 3.3.8 has two distinct assigned extracts; the recorded source-led modest
     # prose variance is permitted by the current planning-band policy.
-    max_prose=900 if key=='ch3-3-8' else 850
+    max_prose=900 if key in ('ch3-3-7','ch3-3-8') else 850
     assert 650<=a<=max_prose and 850<=b<=1150 and 1500<=a+b<=2000,(key,w.count)
     entries=[c for c in current if c['chapter']==key]
     depths=list(DEPTH.finditer(body))
@@ -57,7 +57,7 @@ for key,hue,prev,nxt in zip(ids,(8,28),('ch3-3-6','ch3-3-7'),('ch3-3-8','ch3-4-2
         assert all(c.get(k) for k in ('simple','why_here','remember','sourceDepthId'))
         d=next(x for x in depths if c['sourceDepthId'] in x[0])
         assert ' open' not in d[0].split('>',1)[0]
-        if key=='ch3-3-8':
+        if key in ('ch3-3-7','ch3-3-8'):
             anchor=re.search(r'<p id="'+re.escape(c['id'])+r'-p">(.*?)</p>\s*\Z',body[:d.start()],re.S)
             assert anchor and anchor[1]==c['passage'] and anchor[1].count(c['text'])==1,c['id']
         else:

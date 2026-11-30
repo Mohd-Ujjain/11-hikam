@@ -7599,81 +7599,86 @@
     {
       "id": "h337-violence",
       "chapter": "ch3-3-7",
-      "passage": "The McGraths reject Dawkins’s hostile picture of God but agree with him about the need to oppose religious violence. They ask whether violence is a necessary feature of religion. For them, Jesus reveals God and responds to violence without returning it. They see that ethic enacted in the Amish community’s forgiveness after the 2006 school murders. Alister’s own experience of Northern Ireland rules out denying religious violence. But the book also cites violence in the service of secular political worldviews, especially the Soviet campaign to eradicate religion. Humans can do great harm or great good under religious and nonreligious worldviews alike.",
-      "text": "violence is a necessary feature of religion",
-      "kind": "Contextual clarification",
-      "title": "What is at issue once religious violence is admitted?",
-      "explanation": "The authors accept that religious belief can motivate violence. What they reject is the claim that religion must generate violence or is the only kind of worldview that can do so.",
+      "passage": "Dawkins’s hostile caricature of God is not the God of Christian faith. His exposure of religious violence, especially jihadist fundamentalism, is right; its eradication is a shared moral task. But religions differ. For Christianity, God’s character is fully disclosed in Jesus of Nazareth, who suffered violence rather than inflicting it and taught the renunciation of retaliation. The Amish community’s forgiveness after the Pennsylvania school tragedy in 2006 exemplifies that ethic. Religious commitment can oppose the very harm it is accused of necessarily producing.",
+      "text": "the renunciation of retaliation",
+      "kind": "Context first",
+      "title": "Why does the Amish response matter?",
+      "explanation": "The community’s religious ethic called for forgiveness rather than revenge. The example shows that belief can restrain violence, not only provoke it.",
       "source": {
         "author": "Alister E. McGrath and Joanna Collicutt McGrath",
         "work": "The Dawkins Delusion? Atheist Fundamentalism and the Denial of the Divine",
         "printedPages": [
+          75,
           76,
           77,
           78,
           79
         ]
       },
-      "added_value": "This distinction lets them agree with Dawkins about a real evil without accepting the wider conclusion they attribute to him.",
-      "simple": "The authors accept that religious belief can motivate violence. What they reject is the claim that religion must generate violence or is the only kind of worldview that can do so.",
-      "why_here": "This distinction lets them agree with Dawkins about a real evil without accepting the wider conclusion they attribute to him.",
-      "remember": "Can produce violence does not mean must produce it.",
+      "added_value": "A counterexample to necessity differs from denying that religious violence exists.",
+      "simple": "The community’s religious ethic called for forgiveness rather than revenge. The example shows that belief can restrain violence, not only provoke it.",
+      "why_here": "A counterexample to necessity differs from denying that religious violence exists.",
+      "remember": "Admitting harm does not establish necessity.",
       "sourceDepthId": "source-depth-h337-violence"
     },
     {
       "id": "h337-groups",
       "chapter": "ch3-3-7",
-      "passage": "In answer to Dawkins’s account of suicide attacks after 9/11, the McGraths cite Robert Pape: in his study religious belief was neither necessary nor sufficient, and he stressed political goals connected with military occupation. The authors nevertheless identify a danger in religion: it can make a human conflict seem like a cosmic struggle, so ordinary compromise gives way. Secular ideals such as liberty can also be made unquestionable. Communities further distinguish insiders from outsiders and may devalue those they designate as the other. In Northern Ireland, the Catholic–Protestant distinction marked such a division. Eliminating religion would leave this process intact and allow other labels to take its place.",
-      "text": "may devalue those they designate as the other",
-      "kind": "Contextual clarification",
-      "title": "Why distinguish a group label from the forces that shape a division?",
-      "explanation": "A label can help people decide who belongs and who does not. Its presence does not by itself explain why a division began or why it took the form it did.",
+      "passage": "Group division has sociological roots. Communities define themselves by distinguishing insiders from outsiders; binary opposition can devalue outsiders as the other. The Catholic–Protestant boundary in Northern Ireland was historically conditioned by complex social forces and reinforced by media and cultural narratives. Religion was the dominant social demarcator, not a specifically religious origin of the whole opposition. Dawkins himself concedes that religion can be an in-group or out-group label alongside other labels. If religion disappeared, alternative boundaries and absolutized ideals would remain.",
+      "text": "the dominant social demarcator",
+      "kind": "Context first",
+      "title": "What is a social demarcator?",
+      "explanation": "A group label identifies who belongs and who does not. The same division can depend on historical and social causes that the label alone does not explain.",
       "source": {
         "author": "Alister E. McGrath and Joanna Collicutt McGrath",
         "work": "The Dawkins Delusion? Atheist Fundamentalism and the Denial of the Divine",
         "printedPages": [
+          79,
+          80,
           81,
           82,
-          83
+          83,
+          84
         ]
       },
-      "added_value": "The authors look at the social processes behind antagonism before asking what would change if one label disappeared.",
-      "simple": "A label can help people decide who belongs and who does not. Its presence does not by itself explain why a division began or why it took the form it did.",
-      "why_here": "The authors look at the social processes behind antagonism before asking what would change if one label disappeared.",
-      "remember": "Removing a label does not remove the process of exclusion.",
+      "added_value": "Removing one label cannot eliminate the wider process of creating group identities and outsiders.",
+      "simple": "A group label identifies who belongs and who does not. The same division can depend on historical and social causes that the label alone does not explain.",
+      "why_here": "Removing one label cannot eliminate the wider process of creating group identities and outsiders.",
+      "remember": "Label is not the whole cause.",
       "sourceDepthId": "source-depth-h337-groups"
     },
     {
       "id": "h337-neighbors",
       "chapter": "ch3-3-7",
-      "passage": "Dawkins follows John Hartung in assigning in-group hostility to Jesus and the welcome of Gentiles to Paul. The McGraths answer with Jesus’s command to love enemies and the Good Samaritan. Jesus gave Jews priority, but welcomed people excluded within Jewish society, including tax collectors and people considered ritually unclean. The authors describe his approach to Greco-Roman Gentiles as more cautious, not closed. Gentile conversions became widespread after his death, and Peter, John and Philip as well as Paul were involved. Jesus did reorder family loyalties, as Dawkins notes; the authors read this alongside teachings and actions that sustain family obligations.",
-      "text": "his approach to Greco-Roman Gentiles as more cautious, not closed",
-      "kind": "Contextual clarification",
-      "title": "Why distinguish Jewish priority from exclusion?",
-      "explanation": "Giving one group priority describes the order of a mission. It does not settle whether others can be welcomed. The authors read the Gospel encounters as evidence that they can.",
+      "passage": "John Hartung’s 1995 argument, endorsed by Dawkins, assigns in-group morality and hostility to Jesus and the Gentile mission to Paul. But Jesus expressly extends neighbor-love to enemy-love and makes the Good Samaritan an example of neighborliness. Jewish priority is not the same as exclusion: Jesus welcomes marginalized people within Judaism and those regarded as ritually unclean. His approach to Greco-Roman Gentiles is more cautious and open to persuasion. Mass Gentile conversion followed his death, but Paul did not initiate it alone; Peter, John and Philip participated. The early dispute concerned the rites required of converts, not their admissibility.",
+      "text": "Jewish priority is not the same as exclusion",
+      "kind": "Context first",
+      "title": "How can priority differ from exclusion?",
+      "explanation": "Jesus’s initial priority was the Jewish people, yet he welcomed excluded groups and responded to Gentiles. An initial focus does not imply a prohibition on outsiders.",
       "source": {
         "author": "Alister E. McGrath and Joanna Collicutt McGrath",
         "work": "The Dawkins Delusion? Atheist Fundamentalism and the Denial of the Divine",
         "printedPages": [
+          84,
           85,
           86,
           87
         ]
       },
-      "added_value": "This is their answer to the particular Hartung–Dawkins claim that welcome outside the group was entirely Paul’s innovation.",
-      "simple": "Giving one group priority describes the order of a mission. It does not settle whether others can be welcomed. The authors read the Gospel encounters as evidence that they can.",
-      "why_here": "This is their answer to the particular Hartung–Dawkins claim that welcome outside the group was entirely Paul’s innovation.",
-      "remember": "Priority is not a closed boundary.",
+      "added_value": "The distinction answers the Hartung–Dawkins claim that inclusion was a later invention.",
+      "simple": "Jesus’s initial priority was the Jewish people, yet he welcomed excluded groups and responded to Gentiles. An initial focus does not imply a prohibition on outsiders.",
+      "why_here": "The distinction answers the Hartung–Dawkins claim that inclusion was a later invention.",
+      "remember": "Priority is not hostility.",
       "sourceDepthId": "source-depth-h337-neighbors"
     },
     {
       "id": "h337-criterion",
       "chapter": "ch3-3-7",
-      "passage": "The McGraths distinguish belief in God from religion as a human institution, open to corruption and renewal. God’s justice and mercy provide a standard distinct from prevailing practice. Micah and Isaiah use it to challenge worship that coexists with exploitation or neglect of the vulnerable. Jesus’s challenge to Sabbath regulations continues this criticism when observance comes between God and the people. The authors agree with Dawkins that religion must be criticized. They deny that its only possible criticism comes from outside faith, and connect Jesus’s challenge to established forms with his crucifixion.",
+      "passage": "Faith in God and religion are not identical. The character of God provides a standard distinct from prevailing practice: justice, mercy and personal integrity. The Hebrew prophetic tradition judges worship that loses the spirit of the law while powerful people exploit the weak. Jesus continues this critique when ritual regulations obstruct the relationship between God and his people. Religion is a provisional human institution open to reform and renewal; challenging its established forms ultimately led to Jesus’s crucifixion. Criticism is necessary, but it can come from within faith itself.",
       "text": "a standard distinct from prevailing practice",
-      "kind": "Contextual clarification",
-      "title": "How can criticism be internal to faith yet independent of a practice?",
-      "explanation": "People inside a religion can judge one of its practices by a standard other than the practice itself. Here, what God demands is not settled by what worshippers happen to do.",
+      "kind": "Context first",
+      "title": "How can critique come from within faith?",
+      "explanation": "God’s character supplies a standard that is not defined by what religious authorities currently do. The practice can be corrected without rejecting God.",
       "source": {
         "author": "Alister E. McGrath and Joanna Collicutt McGrath",
         "work": "The Dawkins Delusion? Atheist Fundamentalism and the Denial of the Divine",
@@ -7682,20 +7687,20 @@
           89
         ]
       },
-      "added_value": "The authors appeal to the prophets and Jesus to show why accepting criticism need not mean giving up belief in God.",
-      "simple": "People inside a religion can judge one of its practices by a standard other than the practice itself. Here, what God demands is not settled by what worshippers happen to do.",
-      "why_here": "The authors appeal to the prophets and Jesus to show why accepting criticism need not mean giving up belief in God.",
-      "remember": "Faith can supply grounds for criticizing religious conduct.",
+      "added_value": "This explains the prophetic and Gospel resources for religious reform.",
+      "simple": "God’s character supplies a standard that is not defined by what religious authorities currently do. The practice can be corrected without rejecting God.",
+      "why_here": "This explains the prophetic and Gospel resources for religious reform.",
+      "remember": "Faith can judge its own institutions.",
       "sourceDepthId": "source-depth-h337-criterion"
     },
     {
       "id": "h337-reading",
       "chapter": "ch3-3-7",
-      "passage": "The authors acknowledge that culturally distant Hebrew texts can puzzle or appall modern readers. They situate the texts in a people trying to preserve its identity, with its understanding of God developing over a long period of transmission and editing. They also point to laws of compassion and limits on revenge that Dawkins passes over. They agree that interpretation needs an external criterion. The Christian criterion they name is the life and teaching of Jesus, who fulfills rather than abolishes the law. This Christological reading is why, on their account, Christians do not implement the ancient cultic law.",
+      "passage": "Cultural distance makes some ancient Hebrew texts puzzling or disturbing to modern readers. Their setting is a people struggling to preserve its identity while developing its understanding of God over a millennium of oral and written transmission. The evidence points to careful editing and re-editing, not Dawkins’s chaotic assembly. Selective attention to difficult laws ignores compassion in the Pentateuch, prophets and wisdom literature. Dawkins rightly demands an external criterion of interpretation. In Christianity, that criterion is Jesus, who fulfills rather than abolishes the law (Matthew 5:17).",
       "text": "fulfills rather than abolishes the law",
-      "kind": "Contextual clarification",
-      "title": "What does fulfillment do in the authors’ reading?",
-      "explanation": "The older law is neither set aside as wholly wrong nor applied unchanged. The authors understand it in the light of Jesus’s life and teaching, which they say transform it.",
+      "kind": "Context first",
+      "title": "What is the Christological criterion?",
+      "explanation": "Jesus’s life and teaching guide the Christian interpretation of the Hebrew Scriptures. Fulfillment means transforming the inherited law, not simply discarding it or applying every cultic provision literally.",
       "source": {
         "author": "Alister E. McGrath and Joanna Collicutt McGrath",
         "work": "The Dawkins Delusion? Atheist Fundamentalism and the Denial of the Divine",
@@ -7705,20 +7710,20 @@
           91
         ]
       },
-      "added_value": "This distinction answers Dawkins’s claim that taking the Bible seriously requires enforcing ancient penalties and ritual rules unchanged.",
-      "simple": "The older law is neither set aside as wholly wrong nor applied unchanged. The authors understand it in the light of Jesus’s life and teaching, which they say transform it.",
-      "why_here": "This distinction answers Dawkins’s claim that taking the Bible seriously requires enforcing ancient penalties and ritual rules unchanged.",
-      "remember": "Fulfillment is neither simple rejection nor literal reinstatement.",
+      "added_value": "The interpretive criterion answers the demand for a standard beyond isolated ancient provisions.",
+      "simple": "Jesus’s life and teaching guide the Christian interpretation of the Hebrew Scriptures. Fulfillment means transforming the inherited law, not simply discarding it or applying every cultic provision literally.",
+      "why_here": "The interpretive criterion answers the demand for a standard beyond isolated ancient provisions.",
+      "remember": "Fulfillment is neither rejection nor unchanged application.",
       "sourceDepthId": "source-depth-h337-reading"
     },
     {
       "id": "h337-wellbeing",
       "chapter": "ch3-3-7",
-      "passage": "The McGraths say observational studies suggest religious commitment may benefit well-being and longevity. They call for more work, not a conclusion that religion is true, and argue that spirituality merits attention in healthcare when it matters to patients. They contrast research on harmful and helpful religious experience, including Kenneth Pargament’s work, with Dawkins’s reliance on stereotypes and anecdote. Their fasting comparison separates the form of an action from its purpose, meaning and effects: harmful and beneficial patterns are possible under religious and nonreligious descriptions.",
-      "text": "observational studies suggest religious commitment may benefit well-being and longevity",
-      "kind": "Contextual clarification",
-      "title": "What is the force of “may benefit”?",
-      "explanation": "The studies are cited as evidence worth investigating. They do not warrant a universal claim that commitment will improve someone’s health, and they cannot settle whether a religious belief is true.",
+      "passage": "Growing observational evidence indicates that religious belief and commitment may have a generally positive influence on well-being and longevity. More research remains necessary; such benefits cannot prove religion true. Spirituality nevertheless deserves consideration in goal-centered healthcare when it matters to patients. Dawkins’s anecdotal treatment of mental health and religious guilt ignores the substantial research on both helpful and harmful religion, including Kenneth Pargament’s work. The fasting comparison separates the visible behavior from its purpose, meaning and effects.",
+      "text": "may have a generally positive influence",
+      "kind": "Context first",
+      "title": "What is the force of “may”?",
+      "explanation": "Observational studies indicate possible general benefits, but further research is needed. Neither this evidence nor the presence of harmful practices settles whether religious beliefs are true.",
       "source": {
         "author": "Alister E. McGrath and Joanna Collicutt McGrath",
         "work": "The Dawkins Delusion? Atheist Fundamentalism and the Denial of the Divine",
@@ -7730,20 +7735,20 @@
           95
         ]
       },
-      "added_value": "The authors use this distinction to ask that both beneficial and harmful effects be examined instead of assumed in advance.",
-      "simple": "The studies are cited as evidence worth investigating. They do not warrant a universal claim that commitment will improve someone’s health, and they cannot settle whether a religious belief is true.",
-      "why_here": "The authors use this distinction to ask that both beneficial and harmful effects be examined instead of assumed in advance.",
-      "remember": "A possible effect is not a proof of truth.",
+      "added_value": "The distinction prevents replacing Dawkins’s universal negative claim with an equally unsupported universal positive claim.",
+      "simple": "Observational studies indicate possible general benefits, but further research is needed. Neither this evidence nor the presence of harmful practices settles whether religious beliefs are true.",
+      "why_here": "The distinction prevents replacing Dawkins’s universal negative claim with an equally unsupported universal positive claim.",
+      "remember": "Benefit is not proof of truth.",
       "sourceDepthId": "source-depth-h337-wellbeing"
     },
     {
       "id": "h337-conclusion",
       "chapter": "ch3-3-7",
-      "passage": "The conclusion treats each worldview as vulnerable where experience strains its account. The authors name suffering for Christianity and, in their assessment of atheism, the unexpected persistence of belief in God. They interpret Dawkins’s polemic as a response to anxiety about that resurgence, and link fundamentalism to the defensiveness of a worldview that feels threatened. Its confidence and rhetoric, they argue, are more likely to reassure sympathetic readers than to engage believers or other inquirers fairly. It may even backfire by making atheism look as intolerant as the religion it attacks. The final question about atheism and delusion is posed as a reversal of Dawkins’s charge.",
-      "text": "It may even backfire",
-      "kind": "Contextual clarification",
-      "title": "What would it mean for the polemic to backfire?",
-      "explanation": "Readers may come away with a worse impression of atheism instead of being persuaded to accept it. The authors propose a possible reversal of the book’s intended effect.",
+      "passage": "Every worldview has a point where theory and experience strain against one another. Christianity faces suffering; atheism faces the persistence and resurgence of belief in God where supposedly no God exists. The unexpected revival of religion generates anxiety about atheism’s coherence. The God Delusion functions more as reassurance to unsettled atheists than fair inquiry; a threatened worldview lashes out in fundamentalism. Confident rhetoric can persuade without adequate evidence, but the book may backfire by making atheism seem as intolerant as the religion it attacks. The final question reverses the charge of delusion rather than announcing a demonstrated verdict.",
+      "text": "may backfire",
+      "kind": "Context first",
+      "title": "What does backfire mean here?",
+      "explanation": "An attack intended to discredit religion could make readers see the attacker’s worldview as dogmatic and intolerant instead.",
       "source": {
         "author": "Alister E. McGrath and Joanna Collicutt McGrath",
         "work": "The Dawkins Delusion? Atheist Fundamentalism and the Denial of the Divine",
@@ -7753,10 +7758,10 @@
           97
         ]
       },
-      "added_value": "The question follows their judgment that rhetorical assurance has taken the place of fair engagement with contrary evidence.",
-      "simple": "Readers may come away with a worse impression of atheism instead of being persuaded to accept it. The authors propose a possible reversal of the book’s intended effect.",
-      "why_here": "The question follows their judgment that rhetorical assurance has taken the place of fair engagement with contrary evidence.",
-      "remember": "Persuasive force and sound evidence are different.",
+      "added_value": "The final reversal follows the criticism of rhetoric, stereotypes and neglect of contrary evidence.",
+      "simple": "An attack intended to discredit religion could make readers see the attacker’s worldview as dogmatic and intolerant instead.",
+      "why_here": "The final reversal follows the criticism of rhetoric, stereotypes and neglect of contrary evidence.",
+      "remember": "Confidence is not evidence.",
       "sourceDepthId": "source-depth-h337-conclusion"
     },
     {
