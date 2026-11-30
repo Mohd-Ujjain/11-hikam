@@ -8813,11 +8813,11 @@
     {
       "id": "h349-stasis",
       "chapter": "ch3-4-9",
-      "passage": "Michael Denton contrasts a cell’s machinery with crystal or snowflake symmetry. He stresses the shared biochemical plan of bacteria and mammals: roles for DNA, messenger RNA and proteins, the meaning of the code and the machinery that translates it. Jacques Monod says the simplest known cells do not show what a primitive cell was like. Lennox calls this similarity cellular stasis, paralleling the previous chapter’s fossil discussion.",
-      "text": "Lennox calls this similarity cellular stasis",
+      "passage": "The inquiry begins with the unknown origin of the first reproducer, emphasized by Stuart Kauffman and Antony Flew. Michael Denton contrasts the molecular factory of a living cell with the regularity of a crystal or snowflake. Its basic biochemical plan is shared from bacteria to mammals. Jacques Monod likewise finds no vestiges of truly primitive structures in the simplest cells available for study. This cellular stasis parallels the stability discussed in the fossil record.",
+      "text": "This cellular stasis",
       "kind": "Context first",
-      "title": "What stays the same across these cells?",
-      "explanation": "The link is about the basic work done by DNA, messenger RNA and proteins, not about all cells looking alike. Denton is comparing the plan they use to do that work.",
+      "title": "What remains alike across known cells?",
+      "explanation": "The similarity concerns the basic biochemical plan and translation machinery, despite the diversity of cells.",
       "source": {
         "author": "John C. Lennox",
         "work": "God’s Undertaker: Has Science Buried God?",
@@ -8825,20 +8825,20 @@
           123
         ]
       },
-      "added_value": "The phrase names Lennox’s comparison with the stability he discussed in the previous chapter.",
-      "simple": "The link is about the basic work done by DNA, messenger RNA and proteins, not about all cells looking alike. Denton is comparing the plan they use to do that work.",
-      "why_here": "The phrase names Lennox’s comparison with the stability he discussed in the previous chapter.",
-      "remember": "Stasis here concerns the shared biochemical plan.",
+      "added_value": "The comparison leaves the actual structure of the first cell unknown; it does not identify any known cell as the first.",
+      "simple": "The similarity concerns the basic biochemical plan and translation machinery, despite the diversity of cells.",
+      "why_here": "The comparison leaves the actual structure of the first cell unknown; it does not identify any known cell as the first.",
+      "remember": "Shared plan, unknown first cell.",
       "sourceDepthId": "source-depth-h349-stasis"
     },
     {
       "id": "h349-direct",
       "chapter": "ch3-4-9",
-      "passage": "Bruce Alberts likens cellular protein machines to linked assembly lines. Michael Behe describes the bacterial flagellum’s motor as an assembly of about forty protein parts. He calls a system irreducibly complex if removing a necessary interacting part effectively stops its basic function. His mousetrap illustrates why such an incomplete precursor could not develop directly through improvements to the same working mechanism.",
+      "passage": "Bruce Alberts compares the cell to a factory with interlocking assembly lines. In Michael Behe’s example, the bacterial flagellar motor has about forty protein parts, including a rotor, stator, bushings and drive-shaft. Removing a necessary part stops its basic function. An incomplete precursor therefore cannot develop directly through improvements to the same working mechanism. Establishing that a particular machine is irreducible requires proving a negative, which is notoriously difficult.",
       "text": "develop directly through improvements to the same working mechanism",
       "kind": "Context first",
-      "title": "What does “directly” rule out?",
-      "explanation": "Behe is testing whether gradually improving the same mechanism could produce the final function. The immediately incomplete versions, as defined in the example, do not perform that function to begin with.",
+      "title": "Why does the word directly matter?",
+      "explanation": "The claim concerns successive improvements of a working precursor that uses the same mechanism. Missing a necessary part removes that basic function.",
       "source": {
         "author": "John C. Lennox",
         "work": "God’s Undertaker: Has Science Buried God?",
@@ -8847,20 +8847,20 @@
           125
         ]
       },
-      "added_value": "It explains the scope of the difficulty Behe draws from removing a part, before Lennox distinguishes that argument from its disputed application.",
-      "simple": "Behe is testing whether gradually improving the same mechanism could produce the final function. The immediately incomplete versions, as defined in the example, do not perform that function to begin with.",
-      "why_here": "It explains the scope of the difficulty Behe draws from removing a part, before Lennox distinguishes that argument from its disputed application.",
-      "remember": "Track the function and the mechanism before naming the route.",
+      "added_value": "It specifies Behe’s target: a direct route through functioning predecessors, rather than an automatic exclusion of every conceivable route.",
+      "simple": "The claim concerns successive improvements of a working precursor that uses the same mechanism. Missing a necessary part removes that basic function.",
+      "why_here": "It specifies Behe’s target: a direct route through functioning predecessors, rather than an automatic exclusion of every conceivable route.",
+      "remember": "Same function, same mechanism.",
       "sourceDepthId": "source-depth-h349-direct"
     },
     {
       "id": "h349-bonds",
       "chapter": "ch3-4-9",
-      "passage": "Stanley Miller tested A. I. Oparin’s picture of a strongly reducing early atmosphere and obtained amino acids. Lennox argues that later evidence about atmospheric composition, including evidence he cites for oxygen, points instead to conditions hostile to forming and preserving amino acids. He separates selecting the required handedness from forming the needed bonds. Chirality means mirror-image molecular form; most natural proteins use the L form. Reproducible folding also requires peptide bonds. Cells maintain both conditions with machinery not yet available before life.",
-      "text": "He separates selecting the required handedness from forming the needed bonds",
+      "passage": "A functional protein requires reproducible folding. Prebiotic simulations yield L and D forms in equal numbers, whereas most natural proteins contain L forms alone. No more than half the simulated bonds are peptide bonds. Selecting handedness and forming peptide bonds are separate probability events. Using the chapter’s approximate half-chance model for each of a hundred selections, the two estimates are about one in 10³⁰ each; jointly about one in 10⁶⁰. Living cells maintain these features through genetic machinery unavailable in the proposed prebiotic state.",
+      "text": "Selecting handedness and forming peptide bonds",
       "kind": "Context first",
-      "title": "Why can the forms be right while the links are wrong?",
-      "explanation": "Handedness concerns each individual amino acid as a building block. A peptide bond is a relation between building blocks. Choosing the required form is therefore not the same task as linking the selected forms.",
+      "title": "Why are two small probabilities combined?",
+      "explanation": "The right amino-acid form is one requirement; the right link is another. Each is counted separately in the simplified hundred-selection model.",
       "source": {
         "author": "John C. Lennox",
         "work": "God’s Undertaker: Has Science Buried God?",
@@ -8868,20 +8868,20 @@
           127
         ]
       },
-      "added_value": "Lennox has moved on from whether the early atmosphere supplied amino acids to what has to be true of a chain.",
-      "simple": "Handedness concerns each individual amino acid as a building block. A peptide bond is a relation between building blocks. Choosing the required form is therefore not the same task as linking the selected forms.",
-      "why_here": "Lennox has moved on from whether the early atmosphere supplied amino acids to what has to be true of a chain.",
-      "remember": "The form of a block is not the way blocks are joined.",
+      "added_value": "The joint estimate illustrates satisfying both requirements, before specifying the sequence. It is not a measured probability for life’s origin.",
+      "simple": "The right amino-acid form is one requirement; the right link is another. Each is counted separately in the simplified hundred-selection model.",
+      "why_here": "The joint estimate illustrates satisfying both requirements, before specifying the sequence. It is not a measured probability for life’s origin.",
+      "remember": "Form, link, then order.",
       "sourceDepthId": "source-depth-h349-bonds"
     },
     {
       "id": "h349-sequence",
       "chapter": "ch3-4-9",
-      "passage": "For Lennox, the largest problem is arrangement. Davies’s bricks and dynamite show why energy alone does not direct construction. A. G. Cairns-Smith compares letters and short words with a much longer ordered sequence. Treating the twenty amino acids as an alphabet, Lennox estimates the chance of one specified hundred-position sequence under uniform independent choices: (1/20)100, about one in 10130.",
+      "passage": "Protein construction is not simply mixing the correct ingredients in the right proportions. Energy must be coupled to their assembly in a controlled way. A. G. Cairns-Smith compares amino acids to letters; their positions determine the order of the long protein word. With twenty possible amino acids at each position, uniform independent selection gives a probability of (1/20)¹⁰⁰ for one specified hundred-position sequence, approximately one in 10¹³⁰. Blind chance cannot supply the required organization in this argument; the calculation introduces the question of self-organization.",
       "text": "one specified hundred-position sequence",
       "kind": "Context first",
-      "title": "What outcome is the calculation counting?",
-      "explanation": "Each location has one assigned amino acid in this illustration. A chain with all the right types present, but in a different order, would not count as the specified sequence whose probability the model calculates.",
+      "title": "What exactly is counted in the sequence calculation?",
+      "explanation": "One wanted amino acid at each of a hundred positions is counted, using twenty equally likely choices per position.",
       "source": {
         "author": "John C. Lennox",
         "work": "God’s Undertaker: Has Science Buried God?",
@@ -8890,20 +8890,20 @@
           129
         ]
       },
-      "added_value": "The phrase states the event counted before the argument compares the chain with letters in a verse.",
-      "simple": "Each location has one assigned amino acid in this illustration. A chain with all the right types present, but in a different order, would not count as the specified sequence whose probability the model calculates.",
-      "why_here": "The phrase states the event counted before the argument compares the chain with letters in a verse.",
-      "remember": "Count the required order, not just the ingredients.",
+      "added_value": "The event is different from selecting L forms or peptide bonds. The figure counts one specified order, not all potentially functional sequences.",
+      "simple": "One wanted amino acid at each of a hundred positions is counted, using twenty equally likely choices per position.",
+      "why_here": "The event is different from selecting L forms or peptide bonds. The figure counts one specified order, not all potentially functional sequences.",
+      "remember": "Twenty choices at each of a hundred positions.",
       "sourceDepthId": "source-depth-h349-sequence"
     },
     {
       "id": "h349-cycle",
       "chapter": "ch3-4-9",
-      "passage": "Robert Shapiro’s metabolism-first scenario starts with energy-driven chemical cycles. Leslie Orgel argues that catalysts for the wanted reactions are necessary but not sufficient because competing reactions could disrupt the cycle. Carefully designed laboratory inputs do not explain how the same inputs would arise unprepared. Orgel contrasts the complex mixtures yielded in prebiotic simulations with the relatively pure inputs that replication schemes require. He says that simplifying product mixtures or finding very simple replicating polymers would help close that gap.",
+      "passage": "Shapiro’s metabolism-first scenario treats local order produced by energy-driven cycles as a kind of life without initial heredity. Leslie Orgel argues that catalysts for the wanted reactions are necessary but not sufficient: disrupting side reactions must also be avoided. He doubts that a complete, sufficiently specific ensemble of catalysts would occur together. Ghadiri’s networks used carefully designed input peptides; their prebiotic synthesis remains to be explained. Complex product mixtures also contrast with the reasonably pure monomers required by proposed polymer replication schemes.",
       "text": "catalysts for the wanted reactions are necessary but not sufficient",
       "kind": "Context first",
-      "title": "What would stop a seemingly workable cycle?",
-      "explanation": "A substance might speed a reaction that the cycle needs, but another reaction could take away its materials or divert the chemistry. Orgel therefore asks whether the sequence can keep working as a whole.",
+      "title": "Why does catalysing each step not establish the cycle?",
+      "explanation": "All necessary reactions must proceed together without competing reactions disrupting the cycle. Individual catalysts do not guarantee that combined result.",
       "source": {
         "author": "John C. Lennox",
         "work": "God’s Undertaker: Has Science Buried God?",
@@ -8912,20 +8912,20 @@
           132
         ]
       },
-      "added_value": "This distinguishes a plausible step in the proposed metabolism from a cycle that could sustain itself in the proposed environment.",
-      "simple": "A substance might speed a reaction that the cycle needs, but another reaction could take away its materials or divert the chemistry. Orgel therefore asks whether the sequence can keep working as a whole.",
-      "why_here": "This distinguishes a plausible step in the proposed metabolism from a cycle that could sustain itself in the proposed environment.",
-      "remember": "A possible step does not establish a sustained cycle.",
+      "added_value": "The central difficulty is specificity, not simply reaction speed. It also matters how the selected starting substances arose.",
+      "simple": "All necessary reactions must proceed together without competing reactions disrupting the cycle. Individual catalysts do not guarantee that combined result.",
+      "why_here": "The central difficulty is specificity, not simply reaction speed. It also matters how the selected starting substances arose.",
+      "remember": "Desired steps, no disruptive side reactions.",
       "sourceDepthId": "source-depth-h349-cycle"
     },
     {
       "id": "h349-control",
       "chapter": "ch3-4-9",
-      "passage": "Davies contrasts order imposed by boundary conditions with order directed by genetic information inside a living cell. Lennox says convection does not exemplify the language-like ordering of amino acids. Stephen Meyer argues that explaining how order arises does not explain how information arises.",
+      "passage": "The core difficulty is not producing crystal symmetry or chemical periodicity, but language-like ordering in proteins. Davies contrasts order imposed by boundary conditions with internal direction from genetic information in DNA or RNA. Convection has no gene; its order derives from its environment. Living cells depend on encoded instructions. Self-organization has yet to explain that transition. For Stephen Meyer, the missing explanation is the origin of information, not the origin of order alone.",
       "text": "order imposed by boundary conditions",
       "kind": "Context first",
-      "title": "How is a convection pattern “imposed”?",
-      "explanation": "In Davies’s comparison, the conditions at the edges of the fluid help determine the pattern it forms. There is no coded set of directions within a convection cell that it must read to form the pattern.",
+      "title": "Where does direction come from?",
+      "explanation": "A convection pattern arises under external physical conditions. Genetic organization uses coded instructions inside living systems.",
       "source": {
         "author": "John C. Lennox",
         "work": "God’s Undertaker: Has Science Buried God?",
@@ -8934,10 +8934,10 @@
           134
         ]
       },
-      "added_value": "This is the contrast that lets Lennox turn from repeated physical order to the origin of genetic information.",
-      "simple": "In Davies’s comparison, the conditions at the edges of the fluid help determine the pattern it forms. There is no coded set of directions within a convection cell that it must read to form the pattern.",
-      "why_here": "This is the contrast that lets Lennox turn from repeated physical order to the origin of genetic information.",
-      "remember": "In this comparison, external conditions and encoded directions do different explanatory work.",
+      "added_value": "The comparison identifies the distinct explanatory problem remaining after spontaneous order has been demonstrated.",
+      "simple": "A convection pattern arises under external physical conditions. Genetic organization uses coded instructions inside living systems.",
+      "why_here": "The comparison identifies the distinct explanatory problem remaining after spontaneous order has been demonstrated.",
+      "remember": "External conditions versus internal instructions.",
       "sourceDepthId": "source-depth-h349-control"
     },
     {
