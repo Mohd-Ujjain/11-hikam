@@ -86,6 +86,10 @@ def print_a4(browser,url):
     assert data.startswith(b"%PDF") and len(data)>10000
     pages=PdfReader(BytesIO(data)).pages
     assert len(pages)>=n,(len(pages),n)
+    import re
+    text=re.sub(r'\s+', ' ', ' '.join(p.extract_text() or '' for p in pages))
+    assert 'Possible Examination Questions' in text and 'Chapter Summary' in text
+    assert 'Spontaneous generation retreats' not in text
     (ARTIFACTS/"behe-345-fine-tuning-a4.pdf").write_bytes(data)
     page.evaluate("window.dispatchEvent(new Event('afterprint'))")
     assert page.locator(".js-print-page").count()==0
