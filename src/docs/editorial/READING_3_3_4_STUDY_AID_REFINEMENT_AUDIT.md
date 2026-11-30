@@ -25,7 +25,7 @@
 - 8 concise definitions, two high-yield distinctions, one common mistake, 6 memory aids, three source analogies, one source quotation, one relationship map, and six objectives. Use the established chapter-local RTL map order, not shared CSS changes.
 - Six locally anchored native closed Source Depth disclosures and six context-first Companions retain existing stable IDs, exact plain-text passages, page locators and author. Supplementary glossary is grouped rather than using the main-definition role. Essential premises, all five composition answers, seven attributes and four identification grounds are visible; optional detail does not hold the conclusion hostage.
 - Six revision functions and five exam categories retrieve the actual teaching and six memory cues.
-- Preliminary visible counts: 956 prose / 1060 aids. Frontmatter, Companions, Source Depth and independent revision excluded. The planning bands are proportionate to the source; no quota padding or deletion of essential distinctions. Final verification records actual counts.
+- Preliminary visible counts after removing redundant prose: approximately 731 prose / 1,060 aid words. Frontmatter, Companions, Source Depth and independent revision excluded. All five composition responses, seven attributes, four identification grounds and the incomplete scientific-reply boundary remain intact. Final verified counters are recorded in verification.
 
 ## Independent acceptance
 
