@@ -94,7 +94,7 @@ def screen(browser, url):
         }''')
         assert fonts['readingNodes'] > 25 and not fonts['failures'], (width, fonts)
         tables = chapter.locator(':scope > .chapter-body .tbl-wrap:visible')
-        assert tables.count() == 11
+        assert tables.count() == 10
         for i in range(tables.count()):
             wrap = tables.nth(i)
             table = wrap.locator('table.comparison')

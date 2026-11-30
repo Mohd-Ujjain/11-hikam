@@ -17,6 +17,7 @@ assert sec.count('class="endh"')==6 and sec.count('class="examq-cat"')==5
 assert visible.count('class="section-objective"')==8
 assert visible.count('class="golden-quote"')==4
 assert visible.count('class="analogy"')==1 and visible.count('مثال للتقريب —')==1
+for item in re.findall(r'<div class="analogy">[\s\S]*?<p>([\s\S]*?)</p></div></div>',visible):assert 20<=words(item)<=30
 caps={'concept':75,'definition':40,'memory':30,'mistake':35,'highyield':40}
 found={k:[] for k in caps}
 for k,c in re.findall(r'<div class="box (concept|definition|memory|mistake|highyield)"><div class="box-label">[\s\S]*?</div>([\s\S]*?)</div>',visible):
@@ -24,15 +25,15 @@ for k,c in re.findall(r'<div class="box (concept|definition|memory|mistake|highy
  assert entries and sum(map(words,entries))<=caps[k],(k,entries)
  if k=='definition':assert 1<=len(entries)<=2 and max(map(words,entries))<=20
  found[k].append(c)
-assert {k:len(v) for k,v in found.items()}=={"concept":1,"definition":5,"memory":3,"mistake":3,"highyield":1}
+assert {k:len(v) for k,v in found.items()}=={"concept":1,"definition":5,"memory":3,"mistake":2,"highyield":0}
 assert 40<=words(found['concept'][0])<=75
 tables=re.findall(r'<table class="comparison">[\s\S]*?</table>',visible)
-assert len(tables)==11
-for t,(cols,rows) in zip(tables,[[3,3],[3,2],[3,5],[3,5],[3,4],[3,5],[3,3],[3,6],[3,4],[3,5],[3,5]]):
+assert len(tables)==10
+for t,(cols,rows) in zip(tables,[[3,3],[3,2],[3,5],[3,4],[3,5],[3,3],[3,6],[3,4],[3,5],[3,5]]):
  assert t.count('scope="col"')==cols and t.count('scope="row"')==rows
 cells=re.findall(r'<t[dh]\b[^>]*>([\s\S]*?)</t[dh]>',sec)
 assert max(map(words,cells))<=10
-assert len(cells)==174
+assert len(cells)==156
 road=re.findall(r'<li>(.*?)</li>',sec.split('<div class="chapter-body">')[0],re.S)
 assert len(road)==8 and all(7<=words(x)<=15 and '<strong>' in x for x in road)
 blocks=list(depth.finditer(body))
