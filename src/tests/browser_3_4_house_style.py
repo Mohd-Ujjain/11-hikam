@@ -29,13 +29,13 @@ def screen_check(browser, url: str) -> None:
                 assert ch.locator(f":scope {selector}").count() == 1, (ident, selector)
             assert ch.locator("> .chapter-body .tbl-wrap").count() >= 2, ident
             assert ch.locator("> .chapter-body .analogy").count() >= 2, ident
-            if ident in ("ch3-4-7","ch3-4-8","ch3-4-9"):
+            if ident in ("ch3-4-6","ch3-4-7","ch3-4-8","ch3-4-9"):
                 assert ch.locator("> .chapter-body .checkpoint").count() == 0, ident
             else:
                 assert ch.locator("> .chapter-body .checkpoint").count() >= 1, ident
             assert ch.locator("> .end-block .examq-cat").count() == 5, ident
             assert ch.locator("> .end-block .rev-item").count() >= 10, ident
-            assert ch.locator("> .end-block .keydef-item").count() >= ({"ch3-4-7":10,"ch3-4-9":10}.get(ident,12)), ident
+            assert ch.locator("> .end-block .keydef-item").count() >= ({"ch3-4-6":11,"ch3-4-7":10,"ch3-4-9":10}.get(ident,12)), ident
             assert ch.locator("> .end-block").evaluate("(e) => getComputedStyle(e).backgroundImage !== 'none'"), ident
             assert not ch.evaluate("(e) => e.classList.contains('rtl')"), ident
         no_errors(page, f"3.4 dossiers screen {width}px")
