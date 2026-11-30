@@ -8813,7 +8813,7 @@
     {
       "id": "h349-stasis",
       "chapter": "ch3-4-9",
-      "passage": "The inquiry begins with the unknown origin of the first reproducer, emphasized by Stuart Kauffman and Antony Flew. Michael Denton contrasts the molecular factory of a living cell with the regularity of a crystal or snowflake. Its basic biochemical plan is shared from bacteria to mammals. Jacques Monod likewise finds no vestiges of truly primitive structures in the simplest cells available for study. This cellular stasis parallels the stability discussed in the fossil record.",
+      "passage": "Kauffman stresses the unknown origin of the first reproducer; Flew, the difficulty of a naturalistic account. Michael Denton contrasts the molecular factory of a living cell with the regularity of a crystal or snowflake. Its basic biochemical plan is shared from bacteria to mammals. Jacques Monod likewise finds no vestiges of truly primitive structures in the simplest cells available for study. This cellular stasis parallels the stability discussed in the fossil record.",
       "text": "This cellular stasis",
       "kind": "Context first",
       "title": "What remains alike across known cells?",
@@ -8834,7 +8834,7 @@
     {
       "id": "h349-direct",
       "chapter": "ch3-4-9",
-      "passage": "Bruce Alberts compares the cell to a factory with interlocking assembly lines. In Michael Behe’s example, the bacterial flagellar motor has about forty protein parts, including a rotor, stator, bushings and drive-shaft. Removing a necessary part stops its basic function. An incomplete precursor therefore cannot develop directly through improvements to the same working mechanism. Establishing that a particular machine is irreducible requires proving a negative, which is notoriously difficult.",
+      "passage": "Bruce Alberts’s cellular factory contains interlocking assembly lines. In Michael Behe’s example, the bacterial flagellar motor has about forty protein parts, including a rotor, stator, bushings and drive-shaft. Removing a necessary part stops its basic function. An incomplete precursor therefore cannot develop directly through improvements to the same working mechanism. Establishing irreducibility requires proving a negative, a notoriously difficult task.",
       "text": "develop directly through improvements to the same working mechanism",
       "kind": "Context first",
       "title": "Why does the word directly matter?",
@@ -8921,7 +8921,7 @@
     {
       "id": "h349-control",
       "chapter": "ch3-4-9",
-      "passage": "The core difficulty is not producing crystal symmetry or chemical periodicity, but language-like ordering in proteins. Davies contrasts order imposed by boundary conditions with internal direction from genetic information in DNA or RNA. Convection has no gene; its order derives from its environment. Living cells depend on encoded instructions. Self-organization has yet to explain that transition. For Stephen Meyer, the missing explanation is the origin of information, not the origin of order alone.",
+      "passage": "The core difficulty is language-like protein ordering, not crystal symmetry or chemical periodicity. Davies contrasts order imposed by boundary conditions with internal direction from genetic information in DNA or RNA. Convection has no gene; its order derives from its environment. Living cells depend on encoded instructions. Self-organization has yet to explain that transition. Stephen Meyer identifies the missing explanation as the origin of information.",
       "text": "order imposed by boundary conditions",
       "kind": "Context first",
       "title": "Where does direction come from?",
