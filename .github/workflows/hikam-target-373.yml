@@ -74,3 +74,5 @@ jobs:
           path: test-artifacts/
           if-no-files-found: warn
 
+
+# Final source-depth wording verification; no change to test commands.
