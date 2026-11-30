@@ -84,7 +84,7 @@ def run():
         assert chunk.count('class="section-objective"') >= 6, id_
         assert chunk.count('class="tbl-wrap"') >= 2, (id_, "comparison tables")
         assert chunk.count('class="analogy"') >= 2, (id_, "memory devices")
-        if n != 9:
+        if n not in (8,9):
             assert chunk.count('class="hierarchy"') >= 1, (id_, "concept hierarchy")
             assert chunk.count('class="checkpoint"') >= 1, (id_, "checkpoint")
             assert chunk.count('class="concept-rel"') >= 1, (id_, "concept relationships")

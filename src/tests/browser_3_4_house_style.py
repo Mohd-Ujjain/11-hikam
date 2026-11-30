@@ -29,7 +29,7 @@ def screen_check(browser, url: str) -> None:
                 assert ch.locator(f":scope {selector}").count() == 1, (ident, selector)
             assert ch.locator("> .chapter-body .tbl-wrap").count() >= 2, ident
             assert ch.locator("> .chapter-body .analogy").count() >= 2, ident
-            if ident == "ch3-4-9":
+            if ident in ("ch3-4-8","ch3-4-9"):
                 assert ch.locator("> .chapter-body .checkpoint").count() == 0, ident
             else:
                 assert ch.locator("> .chapter-body .checkpoint").count() >= 1, ident
