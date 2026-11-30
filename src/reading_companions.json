@@ -8703,11 +8703,11 @@
     {
       "id": "h348-moths",
       "chapter": "ch3-4-8",
-      "passage": "The Galápagos finch changes reversed when rains returned. Lennox also discusses the peppered moth story, whose particulars Michael Majerus questioned. Even if the story holds, a change in the proportions of two kinds of moth already present is not the arrival of a new form. E. O. Wilson’s bird eye colours pose the same problem: changing frequencies do not explain where the birds came from.",
-      "text": "moth story, whose particulars Michael Majerus questioned",
+      "passage": "The Galápagos finches’ beak changes during the 1977 drought reversed after the 1983 rains. The peppered moth account, questioned by Michael Majerus, would even if correct concern proportions of existing colour forms. Antibiotic resistance likewise illustrates microevolution, not the origin of qualitatively new structures.",
+      "text": "proportions of existing colour forms",
       "kind": "Context first",
-      "title": "Why discuss doubts about the moth example?",
-      "explanation": "Lennox asks two questions separately: whether the story is accurate, and what it would show even if it were accurate. Only the second question bears on the jump from variation to innovation.",
+      "title": "What does the moth example measure?",
+      "explanation": "The classic account concerns changes in relative numbers of light and dark moths, both already present.",
       "source": {
         "author": "John C. Lennox",
         "work": "God’s Undertaker: Has Science Buried God?",
@@ -8716,20 +8716,20 @@
           102
         ]
       },
-      "added_value": "The chapter uses the moth example to distinguish the quality of evidence from the scope of the conclusion it could support.",
-      "simple": "Lennox asks two questions separately: whether the story is accurate, and what it would show even if it were accurate. Only the second question bears on the jump from variation to innovation.",
-      "why_here": "The chapter uses the moth example to distinguish the quality of evidence from the scope of the conclusion it could support.",
-      "remember": "An example can be disputed in its details and still have a limited scope if accepted.",
+      "added_value": "Even accepting the account would establish a shift within the population, not the arrival of a new body plan.",
+      "simple": "The classic account concerns changes in relative numbers of light and dark moths, both already present.",
+      "why_here": "Even accepting the account would establish a shift within the population, not the arrival of a new body plan.",
+      "remember": "Existing forms, changing proportions.",
       "sourceDepthId": "source-depth-h348-moths"
     },
     {
       "id": "h348-resources",
       "chapter": "ch3-4-8",
-      "passage": "Dawkins does not appeal to chance alone: selection is supposed to retain useful chance variations and shorten the search. Lennox asks what happens when scarcity of resources is lifted. If more offspring survive, there is less for selection to eliminate. Hooker had pressed the same distinction: variation could generate differences without selection creating them. Darwin agreed in principle, with conditions about adaptation and the preservation of variations against intercrossing.",
-      "text": "scarcity of resources is lifted",
+      "passage": "The filtering role diminishes when resources increase. Hooker argued in 1862 that variation could produce differences without selection creating them. Darwin agreed in principle, stipulating adaptation to conditions that change in the long run, and self-fertilization to retain minute differences against intercrossing. His emphasis on selection remained tied to explaining adaptation.",
+      "text": "The filtering role diminishes",
       "kind": "Context first",
-      "title": "What changes when resources are plentiful?",
-      "explanation": "In this thought experiment the variants still arise. As more survive, competition does less to determine which ones remain. Lennox uses the limiting case to ask how much of the claimed speed-up belongs to selection.",
+      "title": "Why change the amount of resources?",
+      "explanation": "With food available to all in the limiting case, fewer progeny are eliminated, so selection has less work to do.",
       "source": {
         "author": "John C. Lennox",
         "work": "God’s Undertaker: Has Science Buried God?",
@@ -8739,20 +8739,20 @@
           107
         ]
       },
-      "added_value": "This links the law-like speed-up claimed by Dawkins to the particular conditions that make differential survival matter.",
-      "simple": "In this thought experiment the variants still arise. As more survive, competition does less to determine which ones remain. Lennox uses the limiting case to ask how much of the claimed speed-up belongs to selection.",
-      "why_here": "This links the law-like speed-up claimed by Dawkins to the particular conditions that make differential survival matter.",
-      "remember": "The amount of selection changes; the source of variation is a separate question.",
+      "added_value": "This tests the argument that non-random selection helps chance find a faster route.",
+      "simple": "With food available to all in the limiting case, fewer progeny are eliminated, so selection has less work to do.",
+      "why_here": "This tests the argument that non-random selection helps chance find a faster route.",
+      "remember": "More survival, less filtering.",
       "sourceDepthId": "source-depth-h348-resources"
     },
     {
       "id": "h348-edge",
       "chapter": "ch3-4-8",
-      "passage": "Behe treats historical malaria research as a test case because the populations were enormous. He credits observed resistance as an instance of Darwinian change but estimates the rarity of the chloroquine-resistance event and calls a cluster of that degree a CCC. He expects no double CCC from the mechanism over the history of life, and argues that biological regulatory systems exceed this proposed limit. The claim about that wider range is an extrapolation, not another observation of resistance.",
-      "text": "The claim about that wider range is an extrapolation",
+      "passage": "Behe treats malaria as a test because enormous parasite populations provide many mutational opportunities. He recognizes resistance as successful Darwinian change, estimating the cited chloroquine-resistance event involving two amino-acid changes at about one in 10²⁰. From this estimate he predicts no double CCC through Darwinian processes over life’s history; features requiring such coordination likely did not arise that way. This wider inference is an extrapolation from the historical case.",
+      "text": "This wider inference is an extrapolation",
       "kind": "Context first",
-      "title": "Where does Behe move beyond what was observed?",
-      "explanation": "His starting case is the occurrence of a particular form of resistance. He uses the estimate for that case to reason about events that would require more coordination, then asks whether the same mechanism could have produced certain systems.",
+      "title": "What does Behe infer from the malaria comparison?",
+      "explanation": "The event’s estimated rarity and the large populations in which it arose are used to estimate opportunities for comparable or more complex changes.",
       "source": {
         "author": "John C. Lennox",
         "work": "God’s Undertaker: Has Science Buried God?",
@@ -8761,20 +8761,20 @@
           111
         ]
       },
-      "added_value": "It shows why the resistance evidence and the inference about a general boundary are distinct parts of his argument.",
-      "simple": "His starting case is the occurrence of a particular form of resistance. He uses the estimate for that case to reason about events that would require more coordination, then asks whether the same mechanism could have produced certain systems.",
-      "why_here": "It shows why the resistance evidence and the inference about a general boundary are distinct parts of his argument.",
-      "remember": "Keep the observed case separate from the reach claimed for the comparison.",
+      "added_value": "The wider conclusion about biological machinery depends on the proposed level of coordination, not simply the fact that resistance occurred.",
+      "simple": "The event’s estimated rarity and the large populations in which it arose are used to estimate opportunities for comparable or more complex changes.",
+      "why_here": "The wider conclusion about biological machinery depends on the proposed level of coordination, not simply the fact that resistance occurred.",
+      "remember": "Observed resistance, estimated rarity, inferred limit.",
       "sourceDepthId": "source-depth-h348-edge"
     },
     {
       "id": "h348-fossil",
       "chapter": "ch3-4-8",
-      "passage": "An intermediate can sit between two groups in a classification without being on their actual ancestral line. Lennox uses Archaeopteryx in that distinction. He recognizes incomplete preservation but follows Valentine in denying that it accounts for all missing ancestries. Conway Morris also allows that small genetic changes might trigger large changes of form once sufficiently complex organisms exist, while stressing how poorly the link between code and form is understood.",
+      "passage": "Patterson’s remarks about Archaeopteryx motivate a distinction: an intermediate form can sit between two groups in a classification; transitional status requires demonstrated ancestry and descent through an adequate mechanism. Valentine accepts incomplete preservation but denies it explains all cryptogenic branches. Conway Morris allows small genetic changes to trigger large morphological changes once sufficient complexity exists, yet emphasizes how little is known about form emerging from the genetic code.",
       "text": "sit between two groups in a classification",
       "kind": "Context first",
-      "title": "Why doesn’t an intermediate prove a particular ancestry?",
-      "explanation": "A fossil can combine features of two groups. That tells us where it fits by those criteria, not whether it descended from the first group and gave rise to the second.",
+      "title": "What turns an intermediate into a transitional form?",
+      "explanation": "Intermediate status follows from classificatory criteria. Transitional status requires particular historical ancestry and descent.",
       "source": {
         "author": "John C. Lennox",
         "work": "God’s Undertaker: Has Science Buried God?",
@@ -8782,20 +8782,20 @@
           116
         ]
       },
-      "added_value": "The difference explains why Lennox separates the usefulness of a fossil as a comparison from a claim about its precise genealogical position.",
-      "simple": "A fossil can combine features of two groups. That tells us where it fits by those criteria, not whether it descended from the first group and gave rise to the second.",
-      "why_here": "The difference explains why Lennox separates the usefulness of a fossil as a comparison from a claim about its precise genealogical position.",
-      "remember": "A place in a classification is not a place on a lineage.",
+      "added_value": "The distinction separates observable features from causal history and its mechanism.",
+      "simple": "Intermediate status follows from classificatory criteria. Transitional status requires particular historical ancestry and descent.",
+      "why_here": "The distinction separates observable features from causal history and its mechanism.",
+      "remember": "Between in form is not yet between in descent.",
       "sourceDepthId": "source-depth-h348-fossil"
     },
     {
       "id": "h348-smith",
       "chapter": "ch3-4-8",
-      "passage": "In the Smith thought experiment, a future researcher observes genetically related wheat but dismisses a record of deliberate alteration. The relatedness survives either reading. Lennox says the possibility of intentional input does not establish supernatural input: that requires further evidence. He presents Meyer’s comparison of the two historical hypotheses, Behe’s positive appeal to molecular organization, and Nagel’s judgment that the evidence does not rule out intelligence.",
+      "passage": "The thought experiment does not establish supernatural input; ruling that in requires further evidence, particularly concerning the edge and life’s origin. Meyer compares the methodological standing of common ancestry and common design. Behe’s inference rests on molecular organization rather than ignorance. Nagel regards the evidence as insufficient to exclude intelligence.",
       "text": "does not establish supernatural input",
       "kind": "Context first",
-      "title": "What does Smith show, and what does he not show?",
-      "explanation": "The evidence of similarity does not by itself tell us there was no intentional input. In the story a separate record points to human action. An actual case for supernatural intelligence would need evidence of its own.",
+      "title": "Why does the Smith example not settle the supernatural question?",
+      "explanation": "The fictional reconstruction illustrates that genetic similarity and a possible natural account cannot automatically exclude intentional input.",
       "source": {
         "author": "John C. Lennox",
         "work": "God’s Undertaker: Has Science Buried God?",
@@ -8804,10 +8804,10 @@
           120
         ]
       },
-      "added_value": "Lennox uses Smith to illustrate a limit on exclusion, then distinguishes it from the stronger conclusion that intelligence was involved.",
-      "simple": "The evidence of similarity does not by itself tell us there was no intentional input. In the story a separate record points to human action. An actual case for supernatural intelligence would need evidence of its own.",
-      "why_here": "Lennox uses Smith to illustrate a limit on exclusion, then distinguishes it from the stronger conclusion that intelligence was involved.",
-      "remember": "Not ruled out is not the same as established.",
+      "added_value": "To establish supernatural intelligence positively, Lennox demands more evidence, especially the edge argument and the origin of life.",
+      "simple": "The fictional reconstruction illustrates that genetic similarity and a possible natural account cannot automatically exclude intentional input.",
+      "why_here": "To establish supernatural intelligence positively, Lennox demands more evidence, especially the edge argument and the origin of life.",
+      "remember": "Possibility of input is not proof of its occurrence.",
       "sourceDepthId": "source-depth-h348-smith"
     },
     {

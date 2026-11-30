@@ -49,7 +49,7 @@ for n in range(2,10):
  w=Count();w.feed(DEPTH.sub('',body));a,b=w.n
  assert 650<=a<=850 and 850<=b<=1150 and 1500<=a+b<=2000,(key,a,b)
  cues=[c for c in manifest if c['chapter']==key]; blocks=list(DEPTH.finditer(body))
- if n==9:assert len(cues)==6 and len(blocks)>=len(cues)
+ if n in (8,9):assert len(cues)=={8:5,9:6}[n] and len(blocks)>=len(cues)
  else:assert len(cues)==len(blocks)>0
  for c in cues:
   assert c['source']['author']==author[n]
