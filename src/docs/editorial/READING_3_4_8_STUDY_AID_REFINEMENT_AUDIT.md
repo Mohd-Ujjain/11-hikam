@@ -15,3 +15,5 @@ Direct exposition reviewed across all teaching layers; the author’s positive a
 
 ## Measured candidate
 774 prose + 1076 aids = 1850 (legacy whitespace 774 + 1084). 7 main tables; 132 instructional cells including revision; maximum 7 words. 7 definition boxes (12 entries), 3 memory aids, 2 mistakes, 1 high-yield notes, 2 quotations, 3 source analogies, 9 objectives, 12 local disclosure groups with 55 Source Depth records, five exact Companion cues and 20 exam questions. Initial draft exceeded the prose target; the resource and Smith thought experiments are now source analogy presentations, with distinct in-context Companion explanations and no duplicated long exposition. Targeted verification required before upstream transfer.
+
+The first targeted build passed chapter scope, word pools, and the local aid and anchor contract, but the group parser caught twelve missing glossary item closing tags. Corrected these tags within 3.4.8 only; no content, word pool, CSS, JS or pagination changes. Strict full subtopic tag-stack preflight then passed.
