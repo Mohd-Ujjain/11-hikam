@@ -8409,11 +8409,11 @@
     {
       "id": "h346-function",
       "chapter": "ch3-4-6",
-      "passage": "William Paley contrasts a stone with a watch. The spring, chain and wheels work together to tell time; rearrange them enough and this function disappears. For Behe this organization of necessary parts is Paley’s strongest point. Brass wheels could be replaced and a cover removed without destroying the mechanism. Neither detail explains how the watch came to exist.",
+      "passage": "Paley’s watch differs from the stone because its spring, chain and wheels cooperate to tell time. The organization of necessary parts, rather than incidental materials, is the core of the inference. Brass wheels may be replaced; the entire cover may be removed. The heart’s pumping action needs valves, whereas examples of nesting, fetal timing and compensation do not identify the same necessity. Paley’s biological examples were largely black boxes. Dawkins admires their complexity but assigns selection the watchmaker’s role. Behe maintains that the core origin question remains unanswered.",
       "text": "organization of necessary parts",
       "kind": "Context first",
-      "title": "Which parts matter to the argument?",
-      "explanation": "Behe asks which parts have to work together to keep time. A convenient addition to a working watch is a different matter.",
+      "title": "What distinguishes a necessary part from an accessory?",
+      "explanation": "A necessary part contributes to the basic operation and its absence defeats that operation. An accessory can improve convenience without creating the basic function.",
       "source": {
         "author": "Michael J. Behe",
         "work": "Darwin’s Black Box: The Biochemical Challenge to Evolution",
@@ -8425,42 +8425,43 @@
           216
         ]
       },
-      "added_value": "The phrase isolates what Behe wants to save from Paley’s broader claims about the watch and about nature.",
-      "simple": "Behe asks which parts have to work together to keep time. A convenient addition to a working watch is a different matter.",
-      "why_here": "The phrase isolates what Behe wants to save from Paley’s broader claims about the watch and about nature.",
-      "remember": "Test the function, not the finish.",
+      "added_value": "Explaining an accessory assumes the underlying machine already exists; this is why the watch example must be kept separate from peripheral features.",
+      "simple": "A necessary part contributes to the basic operation and its absence defeats that operation. An accessory can improve convenience without creating the basic function.",
+      "why_here": "Explaining an accessory assumes the underlying machine already exists; this is why the watch example must be kept separate from peripheral features.",
+      "remember": "Function first, necessity second.",
       "sourceDepthId": "source-depth-h346-function"
     },
     {
       "id": "h346-analogy",
       "chapter": "ch3-4-6",
-      "passage": "Hume objects that organisms and watches differ too greatly to support an analogy. Elliott Sober replies that the watch illustrates an inference to the best explanation, which stands independently. Behe also defends a limited analogy: a car and an airplane differ but both serve transportation. What matters for design, he says, is the shared dependence of a function on particular interacting parts.",
+      "passage": "Hume first challenges the analogy between watches and organisms because their properties differ. Sober replies that design is an inference to the best explanation; the watch illustrates an argument that stands independently. Behe also defends limited analogy: conclusions must flow from relevant shared properties, not universal likeness. Modern biochemistry reveals timekeeping, gears, chains and feedback. Hume’s second objection requires observed manufacture of organisms to justify induction. Sober again rejects the classification; Behe adds that deliberate assembly of biochemical systems supplies relevant experience.",
       "text": "limited analogy",
       "kind": "Context first",
-      "title": "What does a limited analogy compare?",
-      "explanation": "A comparison can be useful without the two objects being generally alike. It must share the property that matters for the inference under discussion.",
+      "title": "How can dissimilar objects support an analogy?",
+      "explanation": "An analogy compares a restricted set of properties. Different materials or unrelated functions need not defeat a comparison of the shared property.",
       "source": {
         "author": "Michael J. Behe",
         "work": "Darwin’s Black Box: The Biochemical Challenge to Evolution",
         "printedPages": [
           217,
-          218
+          218,
+          219
         ]
       },
-      "added_value": "Behe uses this point to answer Hume without making his whole defense depend on Sober’s recasting.",
-      "simple": "A comparison can be useful without the two objects being generally alike. It must share the property that matters for the inference under discussion.",
-      "why_here": "Behe uses this point to answer Hume without making his whole defense depend on Sober’s recasting.",
-      "remember": "Check the relevant likeness.",
+      "added_value": "Behe compares irreducibly complex systems through their necessary interactions; Sober instead emphasizes competing explanations.",
+      "simple": "An analogy compares a restricted set of properties. Different materials or unrelated functions need not defeat a comparison of the shared property.",
+      "why_here": "Behe compares irreducibly complex systems through their necessary interactions; Sober instead emphasizes competing explanations.",
+      "remember": "Relevant similarity, not total resemblance.",
       "sourceDepthId": "source-depth-h346-analogy"
     },
     {
       "id": "h346-lock",
       "chapter": "ch3-4-6",
-      "passage": "Sober retells Dawkins’s selection analogy using spinning letter disks. Freezing each letter that matches a chosen phrase makes the disks reach it quickly. Behe objects that a partly correct combination does not open a real lock and that the operator supplies both target and retention rule. To Behe, the model illustrates direction rather than providing evidence of unguided functional stages in a cilium or the beginnings of vision.",
+      "passage": "Sober presents Dawkins’s cumulative-selection illustration as an explanation of how complexity could arise. Matching letters are frozen while others spin again, making the target phrase attainable in comparatively few iterations. A partly correct combination, however, does not open an actual lock. If opening it determines reproduction, partial matches provide no advantage. Moreover, the operator already knows the target and decides which letters to retain. Behe regards this as guided construction, not evidence of selectable biochemical intermediates.",
       "text": "partly correct combination",
       "kind": "Context first",
-      "title": "Why does a closer guess still fail?",
-      "explanation": "A judge who knows the code can count the right letters, but a real lock rewards no such score. Its door stays shut.",
+      "title": "Why does a partial match fail in Behe’s lock comparison?",
+      "explanation": "Similarity to a known code is not the operation of the lock. A wrong code still leaves the lock closed.",
       "source": {
         "author": "Michael J. Behe",
         "work": "Darwin’s Black Box: The Biochemical Challenge to Evolution",
@@ -8469,20 +8470,20 @@
           221
         ]
       },
-      "added_value": "This contrast makes Behe’s objection about intermediate function distinct from his further objection about who knows the target.",
-      "simple": "A judge who knows the code can count the right letters, but a real lock rewards no such score. Its door stays shut.",
-      "why_here": "This contrast makes Behe’s objection about intermediate function distinct from his further objection about who knows the target.",
-      "remember": "A better score is not an open lock.",
+      "added_value": "A cumulative process needs a presently selectable function. The target-matching rule instead uses information about the final answer.",
+      "simple": "Similarity to a known code is not the operation of the lock. A wrong code still leaves the lock closed.",
+      "why_here": "A cumulative process needs a presently selectable function. The target-matching rule instead uses information about the final answer.",
+      "remember": "Target proximity is not present function.",
       "sourceDepthId": "source-depth-h346-lock"
     },
     {
       "id": "h346-nonsequitur",
       "chapter": "ch3-4-6",
-      "passage": "Kenneth Miller regards the eye as effective but argues that wiring in front of its receptors and a blind spot where that wiring exits count against optimal design. Behe replies that even a capable designer need not optimize every feature and may have unknown reasons. He calls the move from an apparent flaw to Darwinian production a non sequitur: objecting to an arrangement does not establish how mutation and selection produced it. He maintains that the literature does not show how these processes produced the visual structures in question.",
+      "passage": "Miller points to retinal wiring in front of photoreceptors and the blind spot, while acknowledging effective vision. The argument assumes an intelligent designer would optimize the organ. But designers may pursue several aims; engineering excellence need not predominate. Unknown intentions cannot be reliably inferred from odd features. Most importantly, moving from the presence of a blind spot to Darwinian production is a non sequitur: a causal account of the eye’s formation requires evidence of that process.",
       "text": "a non sequitur",
       "kind": "Context first",
-      "title": "What conclusion has not been earned?",
-      "explanation": "Even if someone objects to the retina’s arrangement, that objection does not show how the eye was made. The cause still needs evidence.",
+      "title": "What conclusion does not follow from the premises?",
+      "explanation": "Even if a particular designer would avoid the blind spot, its existence does not demonstrate that mutation and selection made the eye.",
       "source": {
         "author": "Michael J. Behe",
         "work": "Darwin’s Black Box: The Biochemical Challenge to Evolution",
@@ -8493,20 +8494,20 @@
           225
         ]
       },
-      "added_value": "Behe separates a criticism about a designer’s supposed choices from positive evidence for the rival mechanism.",
-      "simple": "Even if someone objects to the retina’s arrangement, that objection does not show how the eye was made. The cause still needs evidence.",
-      "why_here": "Behe separates a criticism about a designer’s supposed choices from positive evidence for the rival mechanism.",
-      "remember": "A supposed flaw is not a history.",
+      "added_value": "A judgment about an imagined designer’s preferences is different from positive evidence for a competing causal mechanism.",
+      "simple": "Even if a particular designer would avoid the blind spot, its existence does not demonstrate that mutation and selection made the eye.",
+      "why_here": "A judgment about an imagined designer’s preferences is different from positive evidence for a competing causal mechanism.",
+      "remember": "An objection is not a constructive mechanism.",
       "sourceDepthId": "source-depth-h346-nonsequitur"
     },
     {
       "id": "h346-copy",
       "chapter": "ch3-4-6",
-      "passage": "Miller cites a sixth sequence in the beta-globin cluster that does not produce hemoglobin. Behe does not claim to know a function for it; he says absence of a known role is not proof of uselessness. Even if the sequence does nothing, copying a gene already requires working machinery. Explaining a damaged copy does not explain the copier. He makes the same distinction for vestigial organs: explaining the loss of an organ’s capacity does not explain how a functioning organ first developed.",
+      "passage": "Miller cites a sixth beta-globin sequence that lacks the signals for protein production, interpreting it as a failed duplication. A missing known use is not proof of no use; the suggested alternative roles remain hypothetical. Even granting complete uselessness, a pseudocopy presupposes sophisticated machinery to separate DNA strands, copy nucleotides and insert the copy. Explaining a damaged copy does not explain the copier. Vestigial organs likewise leave the original functioning organ to be explained.",
       "text": "Explaining a damaged copy does not explain the copier",
       "kind": "Context first",
-      "title": "What is left unexplained?",
-      "explanation": "A process that damages a copy already needs a way to make the copy. Behe asks how that working system arose in the first place.",
+      "title": "What prior system does the pseudogene explanation assume?",
+      "explanation": "Copying and reinserting a sequence requires coordinated molecular machinery, regardless of whether its product functions.",
       "source": {
         "author": "Michael J. Behe",
         "work": "Darwin’s Black Box: The Biochemical Challenge to Evolution",
@@ -8516,20 +8517,20 @@
           227
         ]
       },
-      "added_value": "The comparison distinguishes later change from initial origin, even if the sequence being discussed turns out to have no function.",
-      "simple": "A process that damages a copy already needs a way to make the copy. Behe asks how that working system arose in the first place.",
-      "why_here": "The comparison distinguishes later change from initial origin, even if the sequence being discussed turns out to have no function.",
-      "remember": "A defect in the product does not explain the machine.",
+      "added_value": "The question of how a sequence lost function is separate from the origin of the machinery capable of making that sequence.",
+      "simple": "Copying and reinserting a sequence requires coordinated molecular machinery, regardless of whether its product functions.",
+      "why_here": "The question of how a sequence lost function is separate from the origin of the machinery capable of making that sequence.",
+      "remember": "Loss presupposes an earlier capacity.",
       "sourceDepthId": "source-depth-h346-copy"
     },
     {
       "id": "h346-panda",
       "chapter": "ch3-4-6",
-      "passage": "Stephen Jay Gould takes the panda’s thumb, a wrist projection used in gripping bamboo, to be an evolutionary modification rather than the ideal design of an opposable digit. Behe asks for evidence about useful extension, behavior and feeding before the change. Even granting Gould’s story, he says, the change might have used existing systems for growth, nerves and movement, with selection favoring a new result. Common descent or a limited improvement does not by itself establish or exclude design of particular molecular systems. Where the interacting parts are unknown, Behe withholds the inference.",
+      "passage": "Gould treats the panda’s wrist projection, used for gripping bamboo, as an evolutionary compromise rather than an ideal thumb. Behe requests evidence concerning useful bone extension, behavioural changes and prior feeding. Even if the evolutionary story happened, the change might have used existing systems for bone, muscle, nerves and growth without requiring a new irreducibly complex molecular system. The panda’s thumb is a black box in this respect. Many causes may operate in life; design of some systems does not exclude selection or common descent.",
       "text": "the change might have used existing systems",
       "kind": "Context first",
-      "title": "Why does the panda case leave the molecular question open?",
-      "explanation": "The bone might change shape or size while the same basic systems still do the work of growing bone and moving the paw.",
+      "title": "What is Behe’s conditional concession?",
+      "explanation": "Already functioning molecular systems might generate an altered structure after a change, and selection might favour the result.",
       "source": {
         "author": "Michael J. Behe",
         "work": "Darwin’s Black Box: The Biochemical Challenge to Evolution",
@@ -8539,20 +8540,20 @@
           230
         ]
       },
-      "added_value": "Behe grants the story for argument’s sake to show that it would not necessarily answer the origin question he poses.",
-      "simple": "The bone might change shape or size while the same basic systems still do the work of growing bone and moving the paw.",
-      "why_here": "Behe grants the story for argument’s sake to show that it would not necessarily answer the origin question he poses.",
-      "remember": "Modification and initial assembly are different claims.",
+      "added_value": "The proposed origin of the wrist projection is distinct from the origin of the underlying molecular machinery. Design does not claim every change requires new design.",
+      "simple": "Already functioning molecular systems might generate an altered structure after a change, and selection might favour the result.",
+      "why_here": "The proposed origin of the wrist projection is distinct from the origin of the underlying molecular machinery. Design does not claim every change requires new design.",
+      "remember": "Existing mechanisms can produce modifications.",
       "sourceDepthId": "source-depth-h346-panda"
     },
     {
       "id": "h346-research",
       "chapter": "ch3-4-6",
-      "passage": "Behe would not invoke design at higher biological levels until molecular research establishes an effect there. He asks for detailed models rather than assuming one mechanism produced a feature. At the molecular level he proposes identifying components and roles, determining whether a system can be separated, and checking how specifically the parts fit. For borderline cases he asks whether a continuous pathway can be demonstrated or whether there are necessary breaks. He expects this inquiry to promote experiments, new hypotheses and more exacting demands for evidence.",
+      "passage": "At higher biological levels, design should not be invoked until molecular evidence establishes its effects. Specific causal claims need detailed models. Molecular inquiry requires identifying the components and their roles, determining whether a system can be separated, and assessing its specificity. Reducibility or little specificity supports a strong presumption of nondesign. Borderline cases require experimental or theoretical continuous-development models or demonstrations of necessary discontinuities. Further research could test dormant information, storage capacity and compound irreducibility. Behe expects intellectual competition to sharpen scientific analysis and stimulate experiments.",
       "text": "determining whether a system can be separated",
       "kind": "Context first",
-      "title": "What does it mean to test for separable systems?",
-      "explanation": "Ask whether the apparent single system is really several units that can do useful work apart. That changes what must be explained together.",
+      "title": "Why test whether the components form separable systems?",
+      "explanation": "Several interacting assemblies could be separable, so the larger apparent system may not be one irreducibly complex unit.",
       "source": {
         "author": "Michael J. Behe",
         "work": "Darwin’s Black Box: The Biochemical Challenge to Evolution",
@@ -8561,10 +8562,10 @@
           231
         ]
       },
-      "added_value": "It is one of Behe’s proposed tests, between identifying working parts and deciding whether they had to arise as one unit.",
-      "simple": "Ask whether the apparent single system is really several units that can do useful work apart. That changes what must be explained together.",
-      "why_here": "It is one of Behe’s proposed tests, between identifying working parts and deciding whether they had to arise as one unit.",
-      "remember": "Check whether the system is really one system.",
+      "added_value": "The criterion defines the actual object of explanation before inferring design or exploring a continuous developmental route.",
+      "simple": "Several interacting assemblies could be separable, so the larger apparent system may not be one irreducibly complex unit.",
+      "why_here": "The criterion defines the actual object of explanation before inferring design or exploring a continuous developmental route.",
+      "remember": "Parts, roles, separability, specificity.",
       "sourceDepthId": "source-depth-h346-research"
     },
     {
