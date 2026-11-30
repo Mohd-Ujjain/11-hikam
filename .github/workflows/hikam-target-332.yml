@@ -4,7 +4,7 @@ on:
     branches: ['verify-3-3-2-2026-11-30']
     paths: ['.github/workflows/hikam-target-332.yml']
 permissions:
-  contents: read
+  contents: write
 jobs:
   verify:
     runs-on: ubuntu-24.04
@@ -134,13 +134,13 @@ jobs:
                   }''')
                   assert fonts['readingNodes'] > 25 and not fonts['failures'], (width, fonts)
                   tables = chapter.locator(':scope > .chapter-body .tbl-wrap:visible')
-                  assert tables.count() == 4
+                  assert tables.count() == 10
                   for i in range(tables.count()):
                       wrap = tables.nth(i)
                       table = wrap.locator('table.comparison')
                       cols = table.locator('thead th[scope="col"]').count()
-                      assert cols == [3,3,3,3][i]
-                      assert table.locator('tbody tr').count() == [3,3,3,7][i]
+                      assert cols == [3,3,2,3,3,3,3,3,3,3][i]
+                      assert table.locator('tbody tr').count() == [3,5,4,3,3,5,3,4,5,7][i]
                       assert table.locator('tbody tr').count() == table.locator('tbody th[scope="row"]').count()
                       assert wrap.evaluate('(e)=>getComputedStyle(e).overflowX') == 'auto'
                       assert table.evaluate('(e)=>getComputedStyle(e).direction') == 'rtl'
@@ -152,7 +152,7 @@ jobs:
                   assert details.count() == 5
                   assert all(details.nth(i).get_attribute('open') is None for i in range(details.count()))
                   assert chapter.locator(':scope > .end-block .endh').count() == 6
-                  for selector, n in [[".box.concept",1],[".box.definition",2],[".box.memory",4],[".box.highyield",1],[".box.mistake",1],[".analogy",3],[".golden-quote",1],[".concept-rel",1],[".checkpoint",0],[".box.tip",0],[".hierarchy",0]]:
+                  for selector, n in [[".box.concept",1],[".box.definition",2],[".box.memory",4],[".box.highyield",0],[".box.mistake",1],[".analogy",3],[".golden-quote",1],[".concept-rel",1],[".checkpoint",0],[".box.tip",0],[".hierarchy",0]]:
                       assert chapter.locator(':scope > .chapter-body '+selector).count()==n,(selector,n)
                   assert chapter.locator(':scope > .end-block .examq-cat').count() == 5
                   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+2'), width
@@ -352,6 +352,15 @@ jobs:
         if: always()
         run: |
           PYTHONPATH=src/tests python -c 'from browser_ibrahim_3_3_2_aids import *; exec("with site() as url, sync_playwright() as p:\n b=launch(p)\n try: print_a4(b,url)\n finally: b.close()")'
+      - name: Commit verified generated reader assets
+        if: success()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html src/philosophy_study_notes.html service-worker.js
+          git diff --cached --quiet || git commit -m 'build: regenerate verified 3.3.2 reader outputs [skip ci]'
+          python src/build.py --check
+          git push origin HEAD:verify-3-3-2-2026-11-30
       - uses: actions/upload-artifact@v4
         if: always()
         with:
