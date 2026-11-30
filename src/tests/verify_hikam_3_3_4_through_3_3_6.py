@@ -64,7 +64,7 @@ for key,hue,prev,nxt in zip(ids,(308,328,348),('ch3-3-3','ch3-3-4','ch3-3-5'),('
         assert all(c.get(k) for k in ('simple','why_here','remember','sourceDepthId'))
         d=next(x for x in depths if c['sourceDepthId'] in x[0])
         assert ' open' not in d[0].split('>',1)[0]
-        if key in ('ch3-3-5','ch3-3-6'):
+        if key in ('ch3-3-4','ch3-3-5','ch3-3-6'):
             anchor=re.search(r'<p id="'+re.escape(c['id'])+r'-p">(.*?)</p>\s*\Z',body[:d.start()],re.S)
             assert anchor and html.unescape(re.sub(r'<[^>]+>','',anchor[1]))==c['passage'] and anchor[1].count(c['text'])==1,c['id']
         else:
