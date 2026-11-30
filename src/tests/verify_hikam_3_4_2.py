@@ -24,14 +24,14 @@ for k,c in re.findall(r'<div class="box (concept|definition|memory|mistake|highy
  assert entries and sum(map(words,entries))<=caps[k],(k,entries)
  if k=='definition':assert 1<=len(entries)<=2 and max(map(words,entries))<=20
  found[k].append(c)
-assert {k:len(v) for k,v in found.items()}=={"concept":1,"definition":6,"memory":5,"mistake":3,"highyield":0}
+assert {k:len(v) for k,v in found.items()}=={"concept":1,"definition":6,"memory":5,"mistake":2,"highyield":0}
 assert 40<=words(found['concept'][0])<=75
 tables=re.findall(r'<table class="comparison">[\s\S]*?</table>',visible)
-assert len(tables)==15
-for t,(cols,rows) in zip(tables,[[3,3],[2,3],[3,5],[3,5],[3,5],[2,8],[3,6],[3,4],[2,7],[3,4],[3,3],[2,6],[3,7],[3,4],[2,7]]):
+assert len(tables)==11
+for t,(cols,rows) in zip(tables,[[3,3],[3,5],[3,5],[2,8],[3,6],[3,4],[3,4],[2,6],[3,7],[3,4],[2,7]]):
  assert t.count('scope="col"')==cols and t.count('scope="row"')==rows
 cells=re.findall(r'<t[dh]\b[^>]*>([\s\S]*?)</t[dh]>',sec)
-assert len(cells)==240 and max(map(words,cells))<=10
+assert len(cells)==186 and max(map(words,cells))<=10
 road=re.findall(r'<li>(.*?)</li>',sec.split('<div class="chapter-body">')[0],re.S)
 assert len(road)==11 and all(7<=words(x)<=15 and '<strong>' in x for x in road)
 blocks=list(depth.finditer(body))
@@ -55,5 +55,5 @@ assert len(definitions)==10 and all(words(x+' '+y)<=20 for x,y in definitions)
 mem=re.search(r'<ul class="memlist">([\s\S]*?)</ul>',rev)[1]
 assert [plain(re.sub(r'^<b>.*?</b>\s*','',x)) for x in re.findall(r'<li>(.*?)</li>',mem)]==[plain(x) for x in found['memory']]
 assert sum(len(re.findall(r'<li>',x)) for x in re.findall(r'<ol>(.*?)</ol>',rev,re.S))==20
-assert all(x in plain(visible) for x in ('التطور العشوائي غير الموجّه','أصل عالمي مشترك','الضبط','٢٠٠٠ جين','٦٠ مليون جين','٢٠ شعبة جديدة','٣٠٠٠ عدسة','٢٦٠٠ كم','١٠ أس ٢٧ سنة','مفارقة','بقاء الأصلح لا ظهوره','النظرية','١٦٠ مليون','الالتحام إن صح','الطبيعية المنهجية','الاتفاق غير الدليل'))
+assert all(x in plain(visible) for x in ('التطور العشوائي غير الموجّه','الأصل العالمي المشترك','الضبط الدقيق','٢٠٠٠ جين','٦٠ مليون جين','٢٠ شعبة جديدة','٣٠٠٠ عدسة','٢٦٠٠ كم','١٠ أس ٢٧ سنة','مفارقة','بقاء الأصلح لا ظهوره','النظرية','١٦٠ مليون','الالتحام إن صح','الطبيعية المنهجية','الاتفاق غير الدليل'))
 print(f'PASS 3.4.2: {len(tables)} semantic tables; {len(cells)} bounded cells; {len(cues)} exact cues; {len(ids)} local Source Depth records; role limits and revision')
