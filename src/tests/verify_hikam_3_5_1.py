@@ -23,7 +23,7 @@ for k,c in re.findall(r'<div class="box (concept|definition|memory|mistake|highy
  assert entries and sum(map(words,entries))<=caps[k],(k,entries)
  if k=='definition':assert 1<=len(entries)<=2 and max(map(words,entries))<=20
  found[k].append(c)
-assert {k:len(v) for k,v in found.items()}=={"concept":1,"definition":4,"memory":4,"mistake":3,"highyield":1}
+assert {k:len(v) for k,v in found.items()}=={"concept":1,"definition":4,"memory":4,"mistake":3,"highyield":3}
 assert 40<=words(found['concept'][0])<=75
 tables=re.findall(r'<table class="comparison">[\s\S]*?</table>',visible)
 assert len(tables)==14

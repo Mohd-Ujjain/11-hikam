@@ -27,7 +27,7 @@ def screen(browser, url):
             assert wrap.evaluate("(e)=>getComputedStyle(e).overflowX")=="auto"
             assert table.evaluate("(e)=>getComputedStyle(e).direction")=="rtl"
         for selector,n in ((".hierarchy",0),(".box.mistake",3),
-                           (".box.definition",4),(".box.memory",4),(".box.concept",1),(".box.highyield",1),(".golden-quote",3),
+                           (".box.definition",4),(".box.memory",4),(".box.concept",1),(".box.highyield",3),(".golden-quote",3),
                            (".box.tip",0),(".analogy",0),
                            (".concept-rel",0),(".checkpoint",0)):
             got=chapter.locator(":scope > .chapter-body "+selector).count()

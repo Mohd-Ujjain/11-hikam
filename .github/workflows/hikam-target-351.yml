@@ -1,4 +1,4 @@
-name: Targeted 3.5.1 editorial verification
+name: Targeted 3.5.1 editorial verification (final budget pass)
 on:
   push:
     branches: ['editorial/3-5-1-study-aid-direct-exposition-2026-11-30']
