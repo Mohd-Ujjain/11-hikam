@@ -7487,33 +7487,34 @@
     {
       "id": "h336-prediction",
       "chapter": "ch3-3-6",
-      "passage": "The very existence of this extended attack prompts a question. If the confident forecasts of religion’s disappearance had come true, why would anyone still need to argue against it at such length? Alister remembers welcoming those forecasts in the late 1960s. Having experienced religious tension and violence in Northern Ireland, he thought removing religion would remove the conflict. The introduction identifies two changes: religion returned as a significant public reality, and Alister himself came to regard Christianity as more intellectually compelling than atheism.",
-      "text": "the confident forecasts of religion’s disappearance",
-      "kind": "Contextual clarification",
-      "title": "What is the force of the question about religion’s survival?",
-      "explanation": "The question challenges an expectation about the course of society. If religion had faded on its own, an extended effort to persuade people to abandon it would have seemed less necessary.",
+      "passage": "The very existence of a lengthy book declaring God a delusion challenges confident predictions that religion would disappear. In the late 1960s, a secular future seemed imminent. Alister McGrath, then an atheist who had experienced Northern Ireland’s religious tensions and violence, welcomed that expectation and assumed that removing religion would remove the conflict. Two things subsequently changed: religion returned as a significant public reality, and Christianity became for him a more intellectually exciting worldview than atheism.",
+      "text": "Two things subsequently changed",
+      "kind": "Context first",
+      "title": "Why distinguish the two changes?",
+      "explanation": "One change concerns the public persistence of religion; the other is Alister’s own reconsideration of atheism. They are different challenges to his former expectations.",
       "source": {
         "author": "Alister E. McGrath and Joanna Collicutt McGrath",
         "work": "The Dawkins Delusion? Atheist Fundamentalism and the Denial of the Divine",
         "printedPages": [
+          7,
           8,
           9
         ]
       },
-      "added_value": "The authors ask this before recounting the change in Alister’s own outlook, so the wider historical change and the personal change should be distinguished.",
-      "simple": "The question challenges an expectation about the course of society. If religion had faded on its own, an extended effort to persuade people to abandon it would have seemed less necessary.",
-      "why_here": "The authors ask this before recounting the change in Alister’s own outlook, so the wider historical change and the personal change should be distinguished.",
-      "remember": "The forecast was about what people would believe.",
+      "added_value": "Both reopen the question that a confident forecast of religion’s demise seemed to have settled.",
+      "simple": "One change concerns the public persistence of religion; the other is Alister’s own reconsideration of atheism. They are different challenges to his former expectations.",
+      "why_here": "Both reopen the question that a confident forecast of religion’s demise seemed to have settled.",
+      "remember": "Public resurgence; personal reconsideration.",
       "sourceDepthId": "source-depth-h336-prediction"
     },
     {
       "id": "h336-journeys",
       "chapter": "ch3-3-6",
-      "passage": "Dawkins and Alister are presented as Oxford academics with a love of the natural sciences and a commitment to proportioning belief to evidence. Both want to think they would revise their views if the evidence required it. Yet their judgments about God diverge. Dawkins describes evolutionary biology as carrying him toward atheism. Alister moved from atheism toward Christianity; he completed a doctorate in molecular biophysics in George Radda’s Oxford laboratory before leaving active scientific research to study theology.",
-      "text": "their judgments about God diverge",
-      "kind": "Contextual clarification",
-      "title": "Why compare journeys that ended in opposite conclusions?",
-      "explanation": "The comparison makes a difficulty for the idea of a single compulsory destination. Both men take the sciences and evidence seriously, but each understands the world differently.",
+      "passage": "Richard Dawkins and Alister McGrath are both Oxford academics who love the natural sciences, value evidence-based thinking and criticize beliefs held for inadequate reasons. Both would like to think that they would change their minds about God if evidence demanded it. Yet reflection on substantially the same world has led to opposite conclusions. For Dawkins, especially evolutionary biology provides a route to atheism; Alister began as an atheist and became a Christian, redirecting his career from scientific research to theology.",
+      "text": "reflection on substantially the same world",
+      "kind": "Context first",
+      "title": "Why does the shared starting point matter?",
+      "explanation": "Both academics value science and evidence, yet their conclusions about God differ. Their disagreement cannot be explained merely by saying that one studies science and the other does not.",
       "source": {
         "author": "Alister E. McGrath and Joanna Collicutt McGrath",
         "work": "The Dawkins Delusion? Atheist Fundamentalism and the Denial of the Divine",
@@ -7522,20 +7523,20 @@
           10
         ]
       },
-      "added_value": "The introduction establishes the shared commitments before asking how the disagreement can be explained.",
-      "simple": "The comparison makes a difficulty for the idea of a single compulsory destination. Both men take the sciences and evidence seriously, but each understands the world differently.",
-      "why_here": "The introduction establishes the shared commitments before asking how the disagreement can be explained.",
-      "remember": "Similar commitments, different conclusions.",
+      "added_value": "This contrast sets up the question of what the sciences actually require one to believe.",
+      "simple": "Both academics value science and evidence, yet their conclusions about God differ. Their disagreement cannot be explained merely by saying that one studies science and the other does not.",
+      "why_here": "This contrast sets up the question of what the sciences actually require one to believe.",
+      "remember": "Shared inquiry; divergent verdicts.",
       "sourceDepthId": "source-depth-h336-journeys"
     },
     {
       "id": "h336-compatible",
       "chapter": "ch3-3-6",
-      "passage": "Stephen Jay Gould offers the beginning of an answer, not an easy resolution. Though himself an atheist, he held that the natural sciences, including evolutionary theory, were consistent with both atheism and conventional religious belief. Gould had seen intelligent, informed colleagues reach different conclusions. To dismiss as fools whichever group disagreed with him would, in his view, fail to explain the actual range of judgments among his colleagues.",
+      "passage": "Stephen Jay Gould, himself an atheist, held that the natural sciences, including evolutionary theory, are consistent with both atheism and conventional religious belief. Intelligent and informed scientific colleagues reached different judgments about God. Declaring either half of the scientific community foolish would not responsibly explain this diversity. Gould’s position offers a promising beginning of an answer rather than an easy final resolution: it makes sense of opposing convictions and of those who doubt whether the question can be answered confidently.",
       "text": "consistent with both atheism and conventional religious belief",
-      "kind": "Contextual clarification",
-      "title": "What does Gould mean by “consistent with both”?",
-      "explanation": "He does not say a scientific finding establishes two opposite answers. He says accepting the sciences, including evolutionary theory, does not by itself rule out either of the two positions.",
+      "kind": "Context first",
+      "title": "What is compatibility?",
+      "explanation": "Evolutionary science can be accepted alongside either worldview. Gould’s own atheism does not require him to deny that a religious scientist can accept the same scientific account.",
       "source": {
         "author": "Alister E. McGrath and Joanna Collicutt McGrath",
         "work": "The Dawkins Delusion? Atheist Fundamentalism and the Denial of the Divine",
@@ -7545,55 +7546,57 @@
           11
         ]
       },
-      "added_value": "This offers the authors a way to understand why people who know the sciences can continue to disagree about God.",
-      "simple": "He does not say a scientific finding establishes two opposite answers. He says accepting the sciences, including evolutionary theory, does not by itself rule out either of the two positions.",
-      "why_here": "This offers the authors a way to understand why people who know the sciences can continue to disagree about God.",
-      "remember": "Compatible with is weaker than proves.",
+      "added_value": "The possibility of informed disagreement answers the claim that science invariably requires atheism.",
+      "simple": "Evolutionary science can be accepted alongside either worldview. Gould’s own atheism does not require him to deny that a religious scientist can accept the same scientific account.",
+      "why_here": "The possibility of informed disagreement answers the claim that science invariably requires atheism.",
+      "remember": "Compatibility does not mean proof.",
       "sourceDepthId": "source-depth-h336-compatible"
     },
     {
       "id": "h336-dismissal",
       "chapter": "ch3-3-6",
-      "passage": "The deeper concern is a framework that decides the result before the evidence is heard. According to the McGraths, disagreement by believers is dismissed on the ground that they are biased; leading scientists who speak favorably of religion are treated as not meaning what they say. The authors compare this certainty with a form of religious fundamentalism that will not allow its views to be examined. The comparison applies to dogmatic conviction in some sections of Western atheism, not to atheism as such.",
-      "text": "decides the result before the evidence is heard",
-      "kind": "Contextual clarification",
-      "title": "What makes the treatment of dissent dogmatic in this account?",
-      "explanation": "A contrary statement does not get assessed on its merits. It is set aside because the speaker is already classed as biased or is assumed not to mean what they say.",
+      "passage": "The deeper methodological defect is a framework in which conviction determines the handling of evidence. Believers’ criticisms are discounted in advance because they are presumed biased, while atheists are assumed objective and rational. Scientists who write in support of religion supposedly cannot mean what they say. Such dogmatic certainty parallels the religious fundamentalism that refuses examination of its own ideas. The criticism applies to some sections of Western atheism, not to all atheists. Dawkins’s treatment of religion in its worst light reproduces the very procedure of religious fundamentalists when they caricature atheism.",
+      "text": "conviction determines the handling of evidence",
+      "kind": "Context first",
+      "title": "Why is prior dismissal a problem?",
+      "explanation": "If a critic is rejected before the reasons are heard, no contrary argument can test the settled conviction. Evidence is made subordinate to the worldview.",
       "source": {
         "author": "Alister E. McGrath and Joanna Collicutt McGrath",
         "work": "The Dawkins Delusion? Atheist Fundamentalism and the Denial of the Divine",
         "printedPages": [
+          11,
           12,
           13,
           14
         ]
       },
-      "added_value": "The authors are explaining what goes wrong when confidence in an interpretation prevents contrary evidence from testing it.",
-      "simple": "A contrary statement does not get assessed on its merits. It is set aside because the speaker is already classed as biased or is assumed not to mean what they say.",
-      "why_here": "The authors are explaining what goes wrong when confidence in an interpretation prevents contrary evidence from testing it.",
-      "remember": "Test the claim before dismissing the speaker.",
+      "added_value": "This is the specific methodological parallel between the two forms of fundamentalism.",
+      "simple": "If a critic is rejected before the reasons are heard, no contrary argument can test the settled conviction. Evidence is made subordinate to the worldview.",
+      "why_here": "This is the specific methodological parallel between the two forms of fundamentalism.",
+      "remember": "Test conviction; do not filter dissent out.",
       "sourceDepthId": "source-depth-h336-dismissal"
     },
     {
       "id": "h336-response",
       "chapter": "ch3-3-6",
-      "passage": "A reply is needed because silence might suggest that there is no answer. But the McGraths reject a counterattack built on caricature, and they also reject an exhaustive list of corrections as tedious and unhelpful. Their stated procedure is to test representative points, assuming Dawkins has comparable confidence across the book, and let readers judge the reliability of his evidence and judgment for themselves.",
-      "text": "test representative points",
-      "kind": "Contextual clarification",
-      "title": "Why examine a selection rather than every disputed statement?",
-      "explanation": "The authors use a number of points from the book to give readers grounds for judging its reliability. A complete list of corrections is not the objective.",
+      "passage": "Silence might persuade readers that no reply to <em>The God Delusion</em> is possible. An equally aggressive caricature of atheism would be dishonest and counterproductive; a correction of every isolated misrepresentation would produce a tedious, reactive book. The chosen method is to examine representative points, assuming that Dawkins has comparable confidence throughout his book, and leave readers to judge the reliability of his evidence and judgment. The purpose is limited to assessing his critique of faith in God, not giving a comprehensive account of the intellectual resilience or spiritual power of Christianity.",
+      "text": "examine representative points",
+      "kind": "Context first",
+      "title": "Why examine selected arguments?",
+      "explanation": "A reply can test particular claims closely without answering every detail. If Dawkins is similarly confident throughout, those cases can help readers assess his judgment.",
       "source": {
         "author": "Alister E. McGrath and Joanna Collicutt McGrath",
         "work": "The Dawkins Delusion? Atheist Fundamentalism and the Denial of the Divine",
         "printedPages": [
           13,
+          14,
           15
         ]
       },
-      "added_value": "This decision answers the question of how to write a short and direct response after rejecting insult and exhaustive rebuttal.",
-      "simple": "The authors use a number of points from the book to give readers grounds for judging its reliability. A complete list of corrections is not the objective.",
-      "why_here": "This decision answers the question of how to write a short and direct response after rejecting insult and exhaustive rebuttal.",
-      "remember": "Inspect selected arguments; then judge what they show.",
+      "added_value": "This is a deliberate method of evaluating the critique, not a claim to have completed every possible argument for God.",
+      "simple": "A reply can test particular claims closely without answering every detail. If Dawkins is similarly confident throughout, those cases can help readers assess his judgment.",
+      "why_here": "This is a deliberate method of evaluating the critique, not a claim to have completed every possible argument for God.",
+      "remember": "Representative testing, not exhaustive correction.",
       "sourceDepthId": "source-depth-h336-response"
     },
     {
