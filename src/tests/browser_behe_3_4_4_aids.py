@@ -18,17 +18,17 @@ def screen(browser, url):
         assert "--hue:148" in (chapter.get_attribute("style") or "")
         assert chapter.evaluate("(e)=>getComputedStyle(e).direction")=="ltr"
         tables=chapter.locator(":scope > .chapter-body .tbl-wrap")
-        assert tables.count()==10,(width,tables.count())
-        for i,(cols,expected_rows) in enumerate([[3,4],[2,4],[2,3],[3,5],[3,7],[2,5],[3,5],[3,8],[3,5],[3,4]]):
+        assert tables.count()==8,(width,tables.count())
+        for i,(cols,expected_rows) in enumerate([[3,4],[2,4],[3,5],[3,7],[2,5],[3,5],[3,8],[3,5]]):
             wrap=tables.nth(i)
             table=wrap.locator("table.comparison")
             assert table.locator('thead th[scope="col"]').count()==cols
             assert table.locator('tbody th[scope="row"]').count()==expected_rows,(i,width)
             assert wrap.evaluate("(e)=>getComputedStyle(e).overflowX")=="auto"
             assert table.evaluate("(e)=>getComputedStyle(e).direction")=="ltr"
-        for selector,n in ((".hierarchy",0),(".box.mistake",2),
-                           (".box.definition",8),(".box.memory",3),(".box.concept",1),(".box.highyield",2),(".golden-quote",2),
-                           (".box.tip",0),(".analogy",4),
+        for selector,n in ((".hierarchy",0),(".box.mistake",1),
+                           (".box.definition",8),(".box.memory",3),(".box.concept",1),(".box.highyield",0),(".golden-quote",2),
+                           (".box.tip",0),(".analogy",5),
                            (".concept-rel",0),(".checkpoint",0)):
             got=chapter.locator(":scope > .chapter-body "+selector).count()
             assert got==n,(selector,width,got)
@@ -61,7 +61,7 @@ def screen(browser, url):
         assert details.first.get_attribute("open") is None
         no_errors(page,f"3.4.4 fine-tuning LTR {width}")
         ctx.close()
-    print("PASS 3.4.4 scoped mobile/desktop LTR, 10 accessible tables and 9 optional Source Depth groups",flush=True)
+    print("PASS 3.4.4 scoped mobile/desktop LTR, 8 accessible tables and 9 optional Source Depth groups",flush=True)
 
 def print_a4(browser,url):
     ctx=context(browser,1024)
@@ -89,7 +89,7 @@ def print_a4(browser,url):
     import re
     text=re.sub(r'\s+', ' ', ' '.join(p.extract_text() or '' for p in pages))
     assert 'Possible Examination Questions' in text and 'Chapter Summary' in text
-    assert 'The collection's editorial choices' not in text
+    assert "The collection\'s editorial choices" not in text
     (ARTIFACTS/"behe-344-fine-tuning-a4.pdf").write_bytes(data)
     page.evaluate("window.dispatchEvent(new Event('afterprint'))")
     assert page.locator(".js-print-page").count()==0

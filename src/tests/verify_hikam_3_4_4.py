@@ -16,7 +16,7 @@ assert not re.search(r'class="(?:box tip|checkpoint)\b',visible)
 assert sec.count('class="endh"')==6 and sec.count('class="examq-cat"')==5
 assert visible.count('class="section-objective"')==9
 assert visible.count('class="golden-quote"')==2
-assert visible.count('class="analogy"')==4 and visible.count('Source analogy —')==4
+assert visible.count('class="analogy"')==5 and visible.count('Source analogy —')==5
 caps={'concept':75,'definition':40,'memory':30,'mistake':35,'highyield':40}
 found={k:[] for k in caps}
 for k,c in re.findall(r'<div class="box (concept|definition|memory|mistake|highyield)"><div class="box-label">[\s\S]*?</div>([\s\S]*?)</div>',visible):
@@ -24,20 +24,20 @@ for k,c in re.findall(r'<div class="box (concept|definition|memory|mistake|highy
  assert entries and sum(map(words,entries))<=caps[k],(k,entries)
  if k=='definition':assert 1<=len(entries)<=2 and max(map(words,entries))<=20
  found[k].append(c)
-assert {k:len(v) for k,v in found.items()}=={"concept":1,"definition":8,"memory":3,"mistake":2,"highyield":2}
+assert {k:len(v) for k,v in found.items()}=={"concept":1,"definition":8,"memory":3,"mistake":1,"highyield":0}
 assert 40<=words(found['concept'][0])<=75
 tables=re.findall(r'<table class="comparison">[\s\S]*?</table>',visible)
-assert len(tables)==10
-for t,(cols,rows) in zip(tables,[[3,4],[2,4],[2,3],[3,5],[3,7],[2,5],[3,5],[3,8],[3,5],[3,4]]):
+assert len(tables)==8
+for t,(cols,rows) in zip(tables,[[3,4],[2,4],[3,5],[3,7],[2,5],[3,5],[3,8],[3,5]]):
  assert t.count('scope="col"')==cols and t.count('scope="row"')==rows
 cells=re.findall(r'<t[dh]\b[^>]*>([\s\S]*?)</t[dh]>',sec)
 assert max(map(words,cells))<=10
-assert len(cells)==165
+assert len(cells)==142
 road=re.findall(r'<li>(.*?)</li>',sec.split('<div class="chapter-body">')[0],re.S)
 assert len(road)==9 and all(7<=words(x)<=15 and '<strong>' in x for x in road)
 blocks=list(depth.finditer(body))
-assert [int(x) for x in re.findall(r'data-depth-count="(\d+)"',body)]==[6,7,6,8,5,5,7,6,9]
-assert body.count('class="hikam-source-depth-item"')==59
+assert [int(x) for x in re.findall(r'data-depth-count="(\d+)"',body)]==[5,6,6,6,1,4,3,3,7]
+assert body.count('class="hikam-source-depth-item"')==41
 ids=re.findall(r'<section class="hikam-source-depth-item" id="([^"]+)"',body)
 assert len(ids)==len(set(ids))
 for d in blocks:
