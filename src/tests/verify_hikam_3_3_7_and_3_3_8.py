@@ -58,9 +58,7 @@ for key,hue,prev,nxt in zip(ids,(8,28),('ch3-3-6','ch3-3-7'),('ch3-3-8','ch3-4-2
         d=next(x for x in depths if c['sourceDepthId'] in x[0])
         assert ' open' not in d[0].split('>',1)[0]
         if key=='ch3-3-8':
-            anchor=re.search(r'<p id="'+re.escape(c['id'])+r'-p">(.*?)</p>\s*
-    print(f'PASS {key}: prose {a} + aids {b} = {a+b} visible words; {len(entries)} anchored Companions and closed Depth')
-,body[:d.start()],re.S)
+            anchor=re.search(r'<p id="'+re.escape(c['id'])+r'-p">(.*?)</p>\s*\Z',body[:d.start()],re.S)
             assert anchor and anchor[1]==c['passage'] and anchor[1].count(c['text'])==1,c['id']
         else:
             i=body.rfind('<p>',0,d.start())
