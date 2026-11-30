@@ -8118,11 +8118,11 @@
     {
       "id": "h344-history",
       "chapter": "ch3-4-4",
-      "passage": "The introduction grants strong evidence consistent with descent with modification. Behe’s dispute is with the sufficiency of Darwin’s proposed mechanism. Earlier writers described descent but offered teleological accounts, invoking a guiding force or an inborn tendency. Darwin popularized a mechanical account in which selection acts on variations, specifying no DNA mechanism because the basis of heredity was then unknown.",
-      "text": "strong evidence consistent with descent with modification",
+      "passage": "By 2020, criticism by distinguished biologists and a debate in Nature reveal an advancing eclipse of Darwinism, despite its defenders. Self-organization, facilitated variation, symbiosis and complexity theory have not provided an accepted replacement. Intellectual inertia and the theory’s usefulness in answering public skepticism sustain textbook Darwinism. Yet there is terrific evidence consistent with descent with modification. Evidence of ancestry and evidence of a mechanism are different explanatory achievements. Darwin popularized a mechanical cause open to scientific investigation. Random variation was unspecified because its genetic basis was unknown.",
+      "text": "Evidence of ancestry and evidence of a mechanism",
       "kind": "Context",
-      "title": "Why can the pattern survive a dispute over the cause?",
-      "explanation": "Classification can use a pattern of expected relationships without yet settling what produced those relationships. Behe’s historical contrast explains why the descriptive framework mattered even when Darwin’s causal proposal temporarily lost favor.",
+      "title": "Why are descent and its cause separate questions?",
+      "explanation": "Historical relationships can be supported without demonstrating the process by which the changes occurred.",
       "source": {
         "author": "Michael J. Behe",
         "work": "A Mousetrap for Darwin: Michael J. Behe Answers His Critics (2020); locators are assigned PDF leaves",
@@ -8131,20 +8131,20 @@
           2
         ]
       },
-      "added_value": "Behe’s historical contrast explains why the descriptive framework mattered even when Darwin’s causal proposal temporarily lost favor.",
-      "simple": "Classification can use a pattern of expected relationships without yet settling what produced those relationships.",
-      "why_here": "Behe’s historical contrast explains why the descriptive framework mattered even when Darwin’s causal proposal temporarily lost favor.",
-      "remember": "A relationship is not a reconstruction of its cause.",
+      "added_value": "The same fossil or similarity evidence can support ancestry while leaving the constructive mechanism disputed.",
+      "simple": "Historical relationships can be supported without demonstrating the process by which the changes occurred.",
+      "why_here": "The same fossil or similarity evidence can support ancestry while leaving the constructive mechanism disputed.",
+      "remember": "Descent is a relationship; mechanism explains change.",
       "sourceDepthId": "source-depth-h344-history"
     },
     {
       "id": "h344-networks",
       "chapter": "ch3-4-4",
-      "passage": "After the Second World War, Behe says, the shapes of DNA and myoglobin and the decoding of genetic information challenged the image of a simple cell. He cites Michael Levine and Eric Davidson on regulatory circuits and Bruce Alberts on cellular assemblies. In Behe’s argument, the explanatory target is the coordinated arrangement of parts, not every defect in the system.",
-      "text": "regulatory circuits",
+      "passage": "Postwar discoveries reached the molecular foundation of life. The 1950s breakthroughs overturned the image of a primitive cell. Sophisticated genetic control networks coordinate the production of molecules at the right times and places; multiple levels of codes, programs and controls govern cellular activity. Darwinian selection acts on small random variations without foresight. No proposed mechanism accounts for the whole of this molecular sophistication. The dents and scratches of a fine automobile do not erase its functional arrangement, which is the primary explanatory problem.",
+      "text": "genetic control networks",
       "kind": "Context",
-      "title": "What do the regulatory circuits illustrate?",
-      "explanation": "The cited circuits govern which genes are turned on at particular places and times, not just which genes an organism possesses.",
+      "title": "What makes a regulatory network a control system?",
+      "explanation": "Several linked genes and their inputs determine when and where products are made; feedback can stabilize differentiation.",
       "source": {
         "author": "Michael J. Behe",
         "work": "A Mousetrap for Darwin: Michael J. Behe Answers His Critics (2020); locators are assigned PDF leaves",
@@ -8153,20 +8153,20 @@
           4
         ]
       },
-      "added_value": "The example expands Behe’s problem from making individual molecules to explaining their coordinated production.",
-      "simple": "The cited circuits govern which genes are turned on at particular places and times, not just which genes an organism possesses.",
-      "why_here": "The example expands Behe’s problem from making individual molecules to explaining their coordinated production.",
-      "remember": "Instructions and their regulation are distinct.",
+      "added_value": "The organization of the controls explains coordinated development, not merely the presence of genetic information.",
+      "simple": "Several linked genes and their inputs determine when and where products are made; feedback can stabilize differentiation.",
+      "why_here": "The organization of the controls explains coordinated development, not merely the presence of genetic information.",
+      "remember": "Genes, inputs, timing, feedback.",
       "sourceDepthId": "source-depth-h344-networks"
     },
     {
       "id": "h344-vision",
       "chapter": "ch3-4-4",
-      "passage": "At the molecular level, the lecture follows a light-triggered change in retinal and rhodopsin, changes involving transducin, and a fall in cGMP. An ion channel closes, changing the electrical state of the cell. For Behe, even the apparently simplest structure in the anatomical series already relies on biochemical machinery. He requires an evolutionary account to address those steps, not just line up functioning organs.",
-      "text": "the apparently simplest structure in the anatomical series",
+      "passage": "Darwin’s comparison of existing eyes made gradual anatomical improvement appear credible without discovering an actual evolutionary pathway. The earliest spot already detects light. How a nerve becomes sensitive to light was beyond nineteenth-century science, as were the mechanisms of movement, photosynthesis, energy extraction and immunity. The visual relay changes the explanatory target: apparently small anatomical steps are enormous leaps between tailored biochemical machines. A satisfactory explanation must reach every relevant molecular step.",
+      "text": "The earliest spot already detects light",
       "kind": "Context",
-      "title": "Where does the anatomical series leave an opening?",
-      "explanation": "The light-sensitive patch detects light and darkness, but its place as the first stage does not explain how it acquired sensitivity.",
+      "title": "Why is the light-sensitive spot not a complete starting explanation?",
+      "explanation": "A spot that detects light already performs a chemical operation. Curvature and lenses improve the optical result after that operation exists.",
       "source": {
         "author": "Michael J. Behe",
         "work": "A Mousetrap for Darwin: Michael J. Behe Answers His Critics (2020); locators are assigned PDF leaves",
@@ -8176,20 +8176,20 @@
           11
         ]
       },
-      "added_value": "Behe wants an explanation of the working starting point as well as a sequence of later forms.",
-      "simple": "The light-sensitive patch detects light and darkness, but its place as the first stage does not explain how it acquired sensitivity.",
-      "why_here": "Behe wants an explanation of the working starting point as well as a sequence of later forms.",
-      "remember": "The first visible stage already has an underlying mechanism.",
+      "added_value": "Comparisons of functioning anatomical forms leave the molecular origin of their shared light response unanswered.",
+      "simple": "A spot that detects light already performs a chemical operation. Curvature and lenses improve the optical result after that operation exists.",
+      "why_here": "Comparisons of functioning anatomical forms leave the molecular origin of their shared light response unanswered.",
+      "remember": "Optics presupposes photochemistry.",
       "sourceDepthId": "source-depth-h344-vision"
     },
     {
       "id": "h344-paths",
       "chapter": "ch3-4-4",
-      "passage": "Behe invokes Darwin’s failure criterion: the theory would break down if a complex organ could not arise through successive small changes. His mousetrap defines irreducible complexity by loss of a specified function when a required part is removed. A direct route through working stages missing such a part is therefore excluded on that definition. He does not claim that the removal test proves no indirect route exists. An indirect route remains logically possible, but it must account for changes beyond the direct sequence of precursors, and Behe argues that such routes become less likely as interacting complexity grows.",
+      "passage": "Darwin’s failure criterion concerns possible formation, not complexity alone. Natural selection can choose only already functioning systems. Direct construction through working precursors missing a required part is impossible: the integrated unit must exist before its function can be selected. But this is not a proof that no indirect route exists. The likelihood of an indirect, circuitous route drops precipitously as interacting complexity increases; accumulating unexplained cases increases confidence toward the maximum science allows.",
       "text": "no indirect route exists",
       "kind": "Context",
-      "title": "What does removing a part actually test?",
-      "explanation": "It tests whether a system lacking that part performs the same job as the complete system. It does not reconstruct every historical precursor.",
+      "title": "What does the removal test actually exclude?",
+      "explanation": "A direct sequence of working precursors missing a necessary part cannot produce the specified function gradually. Circuitous routes cannot be definitively excluded.",
       "source": {
         "author": "Michael J. Behe",
         "work": "A Mousetrap for Darwin: Michael J. Behe Answers His Critics (2020); locators are assigned PDF leaves",
@@ -8198,20 +8198,20 @@
           13
         ]
       },
-      "added_value": "Behe’s qualification leaves an indirect route possible while ruling out the direct route he defines.",
-      "simple": "It tests whether a system lacking that part performs the same job as the complete system. It does not reconstruct every historical precursor.",
-      "why_here": "Behe’s qualification leaves an indirect route possible while ruling out the direct route he defines.",
-      "remember": "Loss of the function is not proof against every route.",
+      "added_value": "Darwin’s failure criterion concerns the possibility of formation. The cumulative challenge depends on interacting complexity and the number of unexplained systems.",
+      "simple": "A direct sequence of working precursors missing a necessary part cannot produce the specified function gradually. Circuitous routes cannot be definitively excluded.",
+      "why_here": "Darwin’s failure criterion concerns the possibility of formation. The cumulative challenge depends on interacting complexity and the number of unexplained systems.",
+      "remember": "Direct excluded; indirect not definitively excluded.",
       "sourceDepthId": "source-depth-h344-paths"
     },
     {
       "id": "h344-bending",
       "chapter": "ch3-4-4",
-      "passage": "Cilia move fluid or propel cells. Behe describes dynein making microtubules slide and the linking structures limiting the slide, turning it into a bend. Removing the strands, motor or linkers removes the motion he is explaining. In the clotting example, linked activations produce fibrin, which forms a mesh. Clotting must be prompt and complete at the injury, but kept from spreading into the circulation. Behe uses these constraints to explain why he regards the cascade as integrated rather than merely complicated.",
+      "passage": "Cilia move fluid over cells or propel single cells. Dynein arms walk along neighboring microtubules, making them slide. Cross-links restrict this displacement, turning it into a bend of the axoneme. Without strands there is nothing to slide; without motors the strands remain stiff; without connectors the assembly cannot produce the bending stroke and would come apart. The cilium is therefore irreducibly complex.",
       "text": "turning it into a bend",
       "kind": "Context",
-      "title": "Why does the motor need the links?",
-      "explanation": "Dynein supplies sliding motion, but, without the links that restrain the strands, sliding is not yet the bending motion Behe wants explained.",
+      "title": "How can sliding generate a bending stroke?",
+      "explanation": "Dynein drives relative movement of adjacent microtubules; connecting proteins limit how far they slide. The constrained movement bends the bundle.",
       "source": {
         "author": "Michael J. Behe",
         "work": "A Mousetrap for Darwin: Michael J. Behe Answers His Critics (2020); locators are assigned PDF leaves",
@@ -8221,20 +8221,20 @@
           15
         ]
       },
-      "added_value": "The cilium illustrates why a part that does not generate motion can still be essential to the observed function.",
-      "simple": "Dynein supplies sliding motion, but, without the links that restrain the strands, sliding is not yet the bending motion Behe wants explained.",
-      "why_here": "The cilium illustrates why a part that does not generate motion can still be essential to the observed function.",
-      "remember": "A motor moves; the arrangement makes it bend.",
+      "added_value": "The motor produces displacement, but coordinated bending depends on both strands and their constraints.",
+      "simple": "Dynein drives relative movement of adjacent microtubules; connecting proteins limit how far they slide. The constrained movement bends the bundle.",
+      "why_here": "The motor produces displacement, but coordinated bending depends on both strands and their constraints.",
+      "remember": "Motor, tracks, links.",
       "sourceDepthId": "source-depth-h344-bending"
     },
     {
       "id": "h344-comparison",
       "chapter": "ch3-4-4",
-      "passage": "Reviewing the Journal of Molecular Evolution in the lecture, Behe says sequence comparisons can suggest descent but do not show how intermediate systems acquired a function. His audit reports no detailed models of that kind in the period he surveyed. He cites the same lack in other journals he checked and applies the academic maxim about publishing to the theory’s performance. This is his criticism of the literature at the time, not the definition of design.",
-      "text": "sequence comparisons can suggest descent",
+      "passage": "The Journal of Molecular Evolution was founded specifically to address molecular evolution. Comparing amino-acid or nucleotide sequences can suggest descent, but cannot show how complex biochemical systems acquired their functions. In the 1996 survey, no detailed models of intermediates were found in the preceding decade of that journal, nor in several other major journals; none was known in any scientific journal. Darwinian molecular evolution had not addressed the relevant question of constructive origins. A theory that generates no attempted explanation of its claimed phenomenon should perish, just as an academic who does not publish.",
+      "text": "can suggest descent",
       "kind": "Context",
-      "title": "Why is a match between sequences not a model of function?",
-      "explanation": "A comparison aligns letters and finds similarities. A model of function has to describe working steps that explain what the intermediate arrangement could do.",
+      "title": "Why does matching sequences not explain a system’s origin?",
+      "explanation": "Comparing protein or DNA letters can disclose similarities consistent with a relationship. A constructive explanation needs detailed intermediates with their relevant functions.",
       "source": {
         "author": "Michael J. Behe",
         "work": "A Mousetrap for Darwin: Michael J. Behe Answers His Critics (2020); locators are assigned PDF leaves",
@@ -8243,20 +8243,20 @@
           18
         ]
       },
-      "added_value": "The numerical journal audit matters because Behe looked for the second task, not for evidence that the first was valuable.",
-      "simple": "A comparison aligns letters and finds similarities. A model of function has to describe working steps that explain what the intermediate arrangement could do.",
-      "why_here": "The numerical journal audit matters because Behe looked for the second task, not for evidence that the first was valuable.",
-      "remember": "A sequence match may bear on lineage without explaining assembly.",
+      "added_value": "The 1996 survey counts research on such intermediates separately from analyses of sequences.",
+      "simple": "Comparing protein or DNA letters can disclose similarities consistent with a relationship. A constructive explanation needs detailed intermediates with their relevant functions.",
+      "why_here": "The 1996 survey counts research on such intermediates separately from analyses of sequences.",
+      "remember": "A match is not a working route.",
       "sourceDepthId": "source-depth-h344-comparison"
     },
     {
       "id": "h344-purpose",
       "chapter": "ch3-4-4",
-      "passage": "Behe argues positively from parts arranged for a purpose: to him, the coordinated work is what leads us to infer a mind, without an appeal to a sacred text. He appeals both to an assembly in a junkyard and to a trap built entirely of natural materials. Having natural constituents does not decide the origin of their arrangement. The lecture concludes that critical biochemical systems were designed, while cautioning that this claim does not displace descent, selection or other processes in explaining other features. His final parallels with astronomy, fossils and physics are meant to show that an unfamiliar conclusion can follow from opening a previously unexamined domain.",
-      "text": "a trap built entirely of natural materials",
+      "passage": "Only minds have purposes; purposeful arrangement therefore indicates a mind. Specific coordinated action distinguishes a functional assembly from a chance heap. Natural components can also be arranged for a purpose. The conclusion follows from biochemical data and ordinary inference, not sacred books or sectarian beliefs: life’s critical molecular systems are products of intelligent activity. This does not explain everything or exclude common descent, selection, migration, population size, founder effects, drift, gene flow, linkage, meiotic drive and transposition. The unfamiliarity of design is no objection: scientific progress has repeatedly disturbed accepted pictures of nature.",
+      "text": "Natural components can also be arranged for a purpose",
       "kind": "Context",
-      "title": "Why change from metal parts to materials found in the woods?",
-      "explanation": "The second example keeps the coordination but changes the materials. Behe uses it to show that he is inferring purpose from the arrangement, not from how the ingredients look.",
+      "title": "Why can natural materials still indicate design?",
+      "explanation": "Natural materials may be brought into a specific coordinated arrangement whose operation indicates purposeful activity.",
       "source": {
         "author": "Michael J. Behe",
         "work": "A Mousetrap for Darwin: Michael J. Behe Answers His Critics (2020); locators are assigned PDF leaves",
@@ -8265,10 +8265,10 @@
           20
         ]
       },
-      "added_value": "This is the positive side of his argument, distinct from the challenge to a direct gradual route.",
-      "simple": "The second example keeps the coordination but changes the materials. Behe uses it to show that he is inferring purpose from the arrangement, not from how the ingredients look.",
-      "why_here": "This is the positive side of his argument, distinct from the challenge to a direct gradual route.",
-      "remember": "Look at what the parts do together.",
+      "added_value": "The material from which a system is made and the origin of its functional organization are separate questions.",
+      "simple": "Natural materials may be brought into a specific coordinated arrangement whose operation indicates purposeful activity.",
+      "why_here": "The material from which a system is made and the origin of its functional organization are separate questions.",
+      "remember": "Natural parts can form an intended arrangement.",
       "sourceDepthId": "source-depth-h344-purpose"
     },
     {
