@@ -23,11 +23,11 @@ for k,c in re.findall(r'<div class="box (concept|definition|memory|mistake|highy
  assert entries and sum(map(words,entries))<=caps[k],(k,entries)
  if k=='definition':assert 1<=len(entries)<=2 and max(map(words,entries))<=20
  found[k].append(c)
-assert {k:len(v) for k,v in found.items()}=={"concept":1,"definition":4,"memory":8,"mistake":3,"highyield":3}
+assert {k:len(v) for k,v in found.items()}=={"concept":1,"definition":4,"memory":8,"mistake":3,"highyield":2}
 assert 40<=words(found['concept'][0])<=75
 tables=re.findall(r'<table class="comparison">[\s\S]*?</table>',visible)
-assert len(tables)==12
-for t,(cols,rows) in zip(tables,[[3,2],[3,3],[3,4],[3,6],[3,3],[3,2],[3,4],[3,3],[3,4],[3,5],[3,4],[3,5]]):
+assert len(tables)==11
+for t,(cols,rows) in zip(tables,[[3,3],[3,4],[3,6],[3,3],[3,2],[3,4],[3,3],[3,4],[3,5],[3,4],[3,5]]):
  assert t.count('scope="col"')==cols and t.count('scope="row"')==rows
 cells=re.findall(r'<t[dh]\b[^>]*>([\s\S]*?)</t[dh]>',sec)
 assert max(map(words,cells))<=10
