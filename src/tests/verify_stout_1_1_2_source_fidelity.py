@@ -58,6 +58,8 @@ assert "The faculty of intuition sounds like a fig leaf for mere opinion or prej
 assert "Source Example — Yellow (p. 854)." in body
 assert "Source Example — The tree surgeon (p. 866)." in body
 assert "EL10" not in body
+assert "a rights-capable holder’s interest grounds a right when sufficient" in body
+assert "person capable of holding rights has a right if their interest is sufficient reason" in body
 assert len(re.findall(r'<h2 class="sec">',body))==7
 assert all(f'class="{k}"' not in body for k in ("box tip","checkpoint","hierarchy"))
 visible=re.sub(r'<details class="hikam-source-depth-inline"[\s\S]*?</details>',"",body)
