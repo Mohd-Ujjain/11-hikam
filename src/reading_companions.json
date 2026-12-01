@@ -267,7 +267,7 @@
     {
       "id": "h112-sidgwick-phases",
       "chapter": "ch1-1-2",
-      "passage": "Sidgwick's three phases end at fundamental intuitive principles; why should further justification stop there? Moore broadens intrinsic goodness beyond happiness but retains maximizing good as the criterion of rightness. Ross rejects that single criterion: prima facie duties can conflict, making particular judgments fallible.",
+      "passage": "Sidgwick's three phases end at fundamental intuitive principles; why should further justification stop there? Moore broadens intrinsic goodness beyond happiness but retains maximizing good as the criterion of rightness. Ross rejects that single criterion: prima facie duties can conflict, making particular judgments fallible. Medical ethics illustrates this pluralism.",
       "text": "fundamental intuitive principles",
       "kind": "Contextual explanation",
       "title": "Why does justification stop?",
@@ -289,7 +289,7 @@
     {
       "id": "h112-ross-duties",
       "chapter": "ch1-1-2",
-      "passage": "Sidgwick's three phases end at fundamental intuitive principles; why should further justification stop there? Moore broadens intrinsic goodness beyond happiness but retains maximizing good as the criterion of rightness. Ross rejects that single criterion: prima facie duties can conflict, making particular judgments fallible.",
+      "passage": "Sidgwick's three phases end at fundamental intuitive principles; why should further justification stop there? Moore broadens intrinsic goodness beyond happiness but retains maximizing good as the criterion of rightness. Ross rejects that single criterion: prima facie duties can conflict, making particular judgments fallible. Medical ethics illustrates this pluralism.",
       "text": "duties can conflict",
       "kind": "Contextual explanation",
       "title": "Why are final judgments fallible?",
@@ -505,11 +505,11 @@
     {
       "id": "h112-ross-medicine",
       "chapter": "ch1-1-2",
-      "passage": "Sidgwick's three phases end at fundamental intuitive principles; why should further justification stop there? Moore broadens intrinsic goodness beyond happiness but retains maximizing good as the criterion of rightness. Ross rejects that single criterion: prima facie duties can conflict, making particular judgments fallible.",
-      "text": "prima facie duties",
+      "passage": "Sidgwick's three phases end at fundamental intuitive principles; why should further justification stop there? Moore broadens intrinsic goodness beyond happiness but retains maximizing good as the criterion of rightness. Ross rejects that single criterion: prima facie duties can conflict, making particular judgments fallible. Medical ethics illustrates this pluralism.",
+      "text": "Medical ethics",
       "kind": "Contextual explanation",
-      "title": "What is a prima facie duty?",
-      "explanation": "It is a morally relevant reason that may be outweighed by another reason. Plural duties help explain why medical decisions can involve several independent principles.",
+      "title": "Why does pluralism matter in medicine?",
+      "explanation": "Medical decisions can involve several independent principles, not one master principle. Beauchamp and Childress illustrate how Ross's plural approach can guide applied ethical practice.",
       "source": {
         "author": "Rowland Stout",
         "work": "Twentieth-Century Moral Philosophy",
@@ -518,9 +518,9 @@
         ]
       },
       "added_value": "Clarifies the immediate distinction and its role in the visible reasoning.",
-      "simple": "It is a morally relevant reason that may be outweighed by another reason.",
-      "why_here": "Plural duties help explain why medical decisions can involve several independent principles.",
-      "remember": "Several reasons, one decision.",
+      "simple": "Medical decisions can involve several independent principles, not one master principle.",
+      "why_here": "Beauchamp and Childress illustrate how Ross's plural approach can guide applied ethical practice.",
+      "remember": "Several principles, one decision.",
       "sourceDepthId": "source-depth-h112-ross-medicine"
     },
     {

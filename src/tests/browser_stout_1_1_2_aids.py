@@ -43,7 +43,9 @@ def screen(browser, url):
         if width==390:
             tables.nth(7).scroll_into_view_if_needed()
             tables.nth(7).screenshot(path=str(ARTIFACTS/"stout-112-tables-mobile-ltr.png"))
-        assert chapter.locator(".hikam-companion-trigger").count()==24
+        assert chapter.locator(".hikam-companion-trigger").count()==24, page.evaluate("window.__hikamReadingCompanions.failed()")
+        assert chapter.locator('[data-companion-id="h112-ross-medicine"]').count()==1
+        assert chapter.locator('[data-companion-id="h112-ross-duties"]').count()==1
         cue=chapter.locator(".hikam-companion-trigger").first
         cue.scroll_into_view_if_needed()
         cue.focus()
