@@ -134,15 +134,15 @@ for block in blocks:
     assert 'David Papineau' in block.group(0)
     assert body[:block.start()].rstrip().endswith('</p>'), 'Depth is not paragraph-adjacent'
     assert 'hikam-source-depth-citation' in block.group(0)
-# Gutting 1.1.4: 12 context-first explanations, nine independent local
+# Gutting 1.1.4: 12 context-first explanations, 18 independent local
 # source-depth records, author's exact attribution, correct hue and citations.
 begin = chapters.index('<section class="chapter" id="ch1-1-4"')
 after = chapters.find('<section class="chapter" id="', begin + 15)
 html = chapters[begin:after if after >= 0 else len(chapters)]
 body = html[html.index('<div class="chapter-body">'):html.index('<nav class="chapter-endnav"')]
 blocks = list(re.finditer(r'<details class="hikam-source-depth-inline"[\s\S]*?</details>', body))
-assert len(blocks) == 9, f'Gutting source disclosures {len(blocks)} != 9'
-assert body.count('class="hikam-source-depth-item"') == 9
+assert len(blocks) == 18, f'Gutting source disclosures {len(blocks)} != 18'
+assert body.count('class="hikam-source-depth-item"') == 18
 assert all(' open' not in block.group(0).split('>', 1)[0] for block in blocks)
 assert 'Original author: <strong>Gary Gutting</strong>' in html
 assert 'style="--hue:268;"' in html

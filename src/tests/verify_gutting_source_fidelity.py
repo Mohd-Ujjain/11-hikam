@@ -33,7 +33,7 @@ class CountLayers(HTMLParser):
                 self.stack = self.stack[:i]
                 break
     def handle_data(self, text):
-        n = len(re.findall(r"[\w’'-]+", text))
+        n = sum(any(c.isalnum() for c in word) for word in text.split())
         if any(depth for _, depth, _ in self.stack):
             self.counts["depth"] += n
         elif any(aid for _, _, aid in self.stack):
@@ -44,16 +44,20 @@ class CountLayers(HTMLParser):
 parser = CountLayers()
 parser.feed(body)
 counts = parser.counts
-# Programme planning bands are indicative; the 12-page reading requires source-proportionate coverage.
-assert all(v > 0 for v in counts.values()), counts
+# Strict user-approved ceilings; full-visible counts include meaningful headings and labels.
+assert 0 < counts["prose"] <= 850, counts
+assert 0 < counts["aids"] <= 1150, counts
+assert counts["prose"] + counts["aids"] <= 2000 and counts["depth"] > 0, counts
 assert counts["depth"] >= 400, counts
+assert "(الممارسات&nbsp;الخطابية)" not in body
+assert "(الممارسات&nbsp;غير&nbsp;الخطابية)" in body
 assert 'id="ch1-1-4" style="--hue:268;"' in chapter
 assert 'Original author: <strong>Gary Gutting</strong>' in chapter
 assert 'Blackwell Companion to Philosophy' in chapter
 assert 'Sartre, Foucault and Derrida' in chapter
 assert len(re.findall(r'<h3 class="subsec">', body)) == 11
-assert body.count('class="hikam-source-depth-inline"') == 9
-assert body.count('class="hikam-source-depth-item"') == 9
+assert body.count('class="hikam-source-depth-inline"') == 18
+assert body.count('class="hikam-source-depth-item"') == 18
 assert body.count('class="historical-timeline-event"') == 3
 
 # Exact source quotation fragments, with correct scholarly attribution.
@@ -79,7 +83,7 @@ for term in [
     "discipline", "surveillance", "self-scrutiny", "greek and roman",
     "centripetal", "presence to itself", "logocentrism",
     "opposition", "logical exclusion", "priority", "deconstruction",
-    "writing in the soul", "différance", "defer", "law", "justice",
+    "writing in the soul", "différance", "deferred", "law", "justice",
     "new, rational formulation",
 ]:
     assert term in plain, f"Gutting source-essential topic not visible: {term}"
@@ -99,7 +103,7 @@ for phrase in ("widespread, not inevitable", "largely axiomatic", "dostoyevskian
 for retired in ("box tip","checkpoint","hierarchy"):
     assert f'class="{retired}"' not in body
 blocks = re.findall(r'<details class="hikam-source-depth-inline"[\s\S]*?</details>', body)
-assert len(blocks)==9
+assert len(blocks)==18
 for block in blocks:
     assert " open" not in block.split(">",1)[0]
     assert body[:body.index(block)].rstrip().endswith("</p>")
@@ -125,7 +129,7 @@ for kind,label,payload in re.findall(r'<div class="box (concept|definition|mista
         assert 1<=len(paras)<=2 and all(words(x)<=20 for x in paras)
     if kind=="memory":
         mem.append((flat(label).removeprefix("MMemory — "),flat(paras[0])))
-assert {k:len(v) for k,v in inventory.items()}=={"concept":1,"definition":7,"mistake":2,"highyield":2,"memory":6},inventory
+assert {k:len(v) for k,v in inventory.items()}=={"concept":1,"definition":7,"memory":4,"highyield":2,"mistake":2},inventory
 assert 40<=inventory["concept"][0]<=75
 assert mem==[(flat(a),flat(b)) for a,b in re.findall(r"<li><b>(.*?)</b><span>(.*?)</span></li>",revision)]
 for term,definition in re.findall(r'<div class="kd-term">(.*?)</div><div class="kd-def">(.*?)</div>',revision):
@@ -135,7 +139,8 @@ assert "Source Example — Sartre's Café without Pierre (pp. 861–862)" in bod
 assert "Source Illustration — Plato's Speech/Writing Distinction (p. 870)" in body
 assert body.count('class="concept-rel"')==1
 assert body.count('class="golden-quote"')==3
-for region,shapes in ((body,[(3,3),(2,3),(2,3),(3,3)]),(revision,[(4,5)])):
+assert "EL10" not in body
+for region,shapes in ((body,[(3,3),(3,4),(2,3),(2,3),(3,3)]),(revision,[(4,5)])):
     tables=re.findall(r'<table class="comparison">([\s\S]*?)</table>',region)
     assert len(tables)==len(shapes)
     for table,(ncols,nrows) in zip(tables,shapes):
@@ -143,6 +148,9 @@ for region,shapes in ((body,[(3,3),(2,3),(2,3),(3,3)]),(revision,[(4,5)])):
         assert all(words(cell)<=20 for cell in re.findall(r'<t[dh](?: [^>]*)?>([\s\S]*?)</t[dh]>',table))
 archive=(ROOT/"src/archive/pre-redevelopment-2026-11-21/dossier-1.1.4-before-2026-12-01-study-aid-refinement.html").read_bytes()
 assert hashlib.sha1(f"blob {len(archive)}\0".encode()+archive).hexdigest()=="10f537e5b808c0faf8997709dc527859326cd243"
+new_archive=(ROOT/"src/archive/pre-redevelopment-2026-11-21/dossier-1.1.4-before-2026-12-01-concise-correction.html").read_text(encoding="utf-8")
+assert new_archive.startswith('<section class="chapter" id="ch1-1-4"')
+assert new_archive.endswith("</section>")
 assert revision.count('<h2 class="endh">')==6
 assert revision.count('class="examq-cat"')==5
 
@@ -167,6 +175,6 @@ all_sources = "\n".join(p.read_text(encoding="utf-8")
 assert len(re.findall(r'<section class="chapter(?: [^"]+)?" id="ch\d', all_sources)) == 62
 
 print("PASS: Gutting source argument, three exact quotations, eleven subsections,"
-      f" 12 contextual cues and nine source records; prose={counts['prose']},"
+      f" 12 contextual cues and 18 source records; prose={counts['prose']},"
       f" aids={counts['aids']}, optional depth={counts['depth']} words;"
       " all six revision sections and all 62 chapters retained")
