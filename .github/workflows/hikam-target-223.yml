@@ -64,3 +64,5 @@ jobs:
           path: test-artifacts/
           if-no-files-found: warn
           retention-days: 3
+
+# Rerun after scoped 2.2.3 source-subtitle clearance correction.
