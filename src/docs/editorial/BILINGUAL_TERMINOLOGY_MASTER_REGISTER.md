@@ -1,7 +1,7 @@
 # Takhassus Dossiers — Bilingual Terminology Master Register
 
 **توحيد المصطلحات الفلسفية والعلمية بين العربية والإنجليزية**  
-Version 0.2 · 1 December 2026 · Editorial working register  
+Version 0.4 · 1 December 2026 · Editorial working register  
 Suggested repository location: `src/docs/editorial/BILINGUAL_TERMINOLOGY_MASTER_REGISTER.md`
 
 ## 1. Binding rules for this pass
@@ -161,9 +161,9 @@ Codes are not claims that every occurrence in every dossier has been checked. Do
 | MET-041 | argument from providence | دليل العناية | Ibn Rushd-specific; distinguish divine providence from design arguments generally | 3.2.3 original | P |
 | MET-042 | ontological argument | البرهان الأنطولوجي | الدليل الوجودي only in this argument family; verify Arabic scholarly usage | 3.1.3 | P |
 | MET-043 | moral argument | البرهان الأخلاقي | الدليل الأخلاقي when same argument for God | 3.2.2 original | P |
-| MET-044 | fitrah | الفطرة | Innate human disposition when glossing; not mere instinct or already explicit acquired belief | 3.2.1 original | P |
+| MET-044 | innate nature | الفطرة | Innate human disposition when glossing; not mere instinct or already explicit acquired belief | 3.2.1 original | P |
 | MET-045 | innate disposition | النزوع الفطري | الفطرة only where context identifies the same sense; not all innate dispositions are the religious disposition | 3.2.1 original | P |
-| MET-046 | sensus divinitatis | الإحساس الإلهي | English explanation: sense of the divine; retain the established Latin technical phrase when appropriate | 3.2.1 original explicitly pairs Latin and Arabic | S |
+| MET-046 | sense of divinity | الإحساس الإلهي | English explanation: sense of the divine; retain the established Latin technical phrase when appropriate | 3.2.1 original explicitly pairs Latin and Arabic | S |
 | MET-047 | divine providence | العناية الإلهية | Preserve Avicennian definition, not interchangeable with every notion of divine intervention | 3.1.2; 3.5.4 original | I |
 | MET-048 | divine emanation | الفيض الإلهي | Not simply creation or grace | 3.5.4 | P |
 | MET-049 | divine omnipotence | القدرة الإلهية المطلقة | القدرة المطلقة in same context | 3.5.1–3.5.2 | P |
@@ -403,3 +403,86 @@ For each active dossier: (1) read its authored exposition and relevant aids, (2)
 ## 6. Scope and current limitations
 
 Baseline: previous active-tree inventory found 62 chapter blocks across 11 subtopics (43 in Section 3); archived versions excluded. The original-source checks in this version cover the 18 readings listed above. This register is a substantial seed, not a claim of a completed exhaustive term-by-term source concordance across all 62 dossiers. Proposed terms must not be deployed as if verified. No dossier HTML, original reading, or live reader feature has been modified by creation of this register. Future passes should extend the same single register, with source evidence and contextual restrictions, rather than generating competing chapter glossaries.
+
+
+## Section 3 implementation note (1 December 2026)
+
+The contextual pass uses preferred expressions at meaningful occurrences in 43 active dossiers. Grammatical variants (including plural forms) retain their number. Fitrah is rendered as **innate nature**, distinguished from the **innate disposition** (النزوع الفطري); sense of divinity is the English expression for the source’s Latin *sensus divinitatis*. Previously documented H entries remain unresolved and are not newly asserted. Existing source-attested parentheses are directionally isolated without reinterpretation. Local direct equivalents below are contextual renderings of the named dossier expressions, not claims of explicit primary-source bilingual attestation.
+
+| Dossier | Source expression | Inline equivalent |
+|---|---|---|
+| 3.1.1 | natural and moral evil | الشر الطبيعي والشر الأخلاقي |
+| 3.1.2 | categorial systems | الأنظمة المقولية |
+| 3.1.2 | logical necessity | الضرورة المنطقية |
+| 3.1.2 | logical possibility | الإمكان المنطقي |
+| 3.1.2 | probabilistic laws | القوانين الاحتمالية |
+| 3.1.2 | systematic philosophy | الفلسفة النسقية |
+| 3.1.3 | modal reasoning | الاستدلال الموجهي |
+| 3.1.3 | secondary causes | العلل الثانوية |
+| 3.2.7 | الحدوث الذاتي | essential origination |
+| 3.2.8 | practical reason | العقل العملي |
+| 3.3.4 | إله الفجوات | God of the gaps |
+| 3.3.6 | dogmatic conviction | القناعة الدوغمائية |
+| 3.3.6 | scientific exposition | العرض العلمي |
+| 3.3.7 | binary opposition | التقابل الثنائي |
+| 3.3.7 | transcendentalization | إضفاء الطابع المتعالي |
+| 3.4.4 | black box | الصندوق الأسود |
+| 3.4.4 | phototransduction | التحويل الضوئي |
+| 3.4.4 | sequence comparison | مقارنة التسلسلات |
+| 3.4.5 | biochemistry | الكيمياء الحيوية |
+| 3.4.5 | black box | الصندوق الأسود |
+| 3.4.5 | macroevolution | التطور الكبروي |
+| 3.4.5 | metabolism | الأيض |
+| 3.4.5 | microevolution | التطور الصغروي |
+| 3.4.5 | phototransduction | التحويل الضوئي |
+| 3.4.6 | argument from imperfection | الاستدلال من عدم الكمال |
+| 3.4.7 | direct route | المسار المباشر |
+| 3.4.7 | positive design argument | الحجة الإيجابية على التصميم |
+| 3.4.7 | type III secretion system | نظام الإفراز من النوع الثالث |
+| 3.4.8 | macroevolution | التطور الكبروي |
+| 3.4.8 | microevolution | التطور الصغروي |
+| 3.4.8 | stasis | الثبات التطوري |
+| 3.4.9 | autocatalysis | التحفيز الذاتي |
+| 3.4.9 | chirality | الكيرالية |
+| 3.4.9 | protein sequence | تسلسل البروتين |
+| 3.5.1 | مغالطة التشييء | reification fallacy |
+| 3.5.4 | الشر بالذات | evil in itself |
+| 3.5.4 | الشر بالعرض | incidental evil |
+| 3.6.2 | العصمة | infallibility |
+| 3.6.2 | المعاد | afterlife |
+| 3.6.3 | الزكاة | obligatory almsgiving |
+| 3.6.5 | الكمال المطلق | absolute perfection |
+| 3.6.6 | العصمة | infallibility |
+| 3.6.6 | النبوة التشريعية | legislative prophethood |
+| 3.6.6 | النسخ | abrogation |
+| 3.7.1 | الجبرية المادية | materialistic determinism |
+| 3.7.3 | معيار الحسن والقبح | moral criterion |
+| 3.8.2 | التعارض | conflict |
+| 3.8.2 | التمايز | independence |
+| 3.8.3 | الرؤية الكونية التوحيدية | monotheistic worldview |
+
+
+### Context-review refinements
+
+Opposite-language aliases were reconciled to the preferred entries rather than presenting competing translations. In particular: worldview = الرؤية الكونية; natural selection = الانتخاب الطبيعي; common descent = الانحدار من أصل مشترك; genetic information = المعلومات الجينية; necessary existent = واجب الوجود. Adjectival material/physical expressions are not annotated as philosophical materialism/physicalism; الرسالة is not glossed as messengership when it denotes the message itself. Longer technical expressions are kept whole. The following additional local contextual equivalents are used in the final review.
+
+| Dossier | Source expression | Inline equivalent |
+|---|---|---|
+| 3.1.2 | necessarily exists independently | وجود مستقل بالضرورة |
+| 3.1.3 | ontological and causal proofs | البراهين الأنطولوجية والسببية |
+| 3.2.1 | النزوع الديني | religious disposition |
+| 3.2.1 | «الإحساس الإلهي» | sense of divinity |
+| 3.2.2 | العدمية | moral nihilism |
+| 3.2.2 | الإلزام | moral obligation |
+| 3.2.3 | الثوابت | physical constants |
+| 3.2.3 | الحالة الأولى | initial state |
+| 3.2.3 | الضرورة | necessity |
+| 3.2.4 | الكوني أو الكوزمولوجي | cosmological argument |
+| 3.2.4 | المحرّك الأول | first mover |
+| 3.2.4 | دليلا الحدوث والإمكان | origination/contingency arguments |
+| 3.2.5 | المادية الاختزالية | reductive materialism |
+| 3.3.3 | الحلول | indwelling |
+| 3.3.3 | التنزيه | divine transcendence |
+| 3.4.4 | Mere evolution | مجرد التطور |
+| 3.4.9 | replicator-first | الناسخ الذاتي أولًا |
+| 3.6.3 | التكافل | social solidarity |

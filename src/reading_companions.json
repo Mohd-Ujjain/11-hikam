@@ -5201,7 +5201,7 @@
     {
       "id": "h311-freedom",
       "chapter": "ch3-1-1",
-      "passage": "Philosophical reflection examines commonplace realities such as knowledge, moral rightness and love. Awe, discovering mistaken knowledge and bereavement provoke reflection, including on life after bodily death. A further tension arises between scientific laws that seem to determine our actions in advance and our inward sense of free choice. Religious philosophical questions emerge from the same human condition.",
+      "passage": "Philosophical reflection examines commonplace realities such as knowledge, moral rightness and love. Awe, discovering mistaken knowledge and bereavement provoke reflection, including on life after bodily death. A further tension arises between scientific laws that seem to determine our actions in advance and our inward sense of free choice (حرية الاختيار). Religious philosophical questions emerge from the same human condition.",
       "text": "our inward sense of free choice",
       "kind": "Contextual explanation",
       "title": "External laws and inward freedom",
@@ -5281,7 +5281,7 @@
     {
       "id": "h311-evil",
       "chapter": "ch3-1-1",
-      "passage": "The Religious Problem of Evil arises for religions affirming an all-good, all-powerful God, such as traditional Christianity and Judaism. How can such a God exist while allowing natural and moral evil? Anyone rejecting God because of evil must examine proposed explanations and be confident that they fail and that no sufficient divine reason for allowing evil could exist.",
+      "passage": "The Religious Problem of Evil arises for religions affirming an all-good, all-powerful God, such as traditional Christianity and Judaism. How can such a God exist while allowing natural and moral evil (الشر الطبيعي والشر الأخلاقي)? Anyone rejecting God because of evil must examine proposed explanations and be confident that they fail and that no sufficient divine reason for allowing evil could exist.",
       "text": "no sufficient divine reason for allowing evil could exist",
       "kind": "Contextual explanation",
       "title": "What must evil-based rejection show?",
@@ -5381,7 +5381,7 @@
     {
       "id": "h311-plurality",
       "chapter": "ch3-1-1",
-      "passage": "Theism can mean belief in one or several gods, or specifically one God. Judaism, Christianity and Islam are monotheistic despite different conceptions of God. Some Hindu traditions are polytheistic, others non-theistic. Many traditional Buddhists following Gautama Buddha seek enlightenment without belief in God. Can all religions be true? If one is true, must others be false?",
+      "passage": "Theism can mean belief in one or several gods, or specifically one God. Judaism, Christianity and Islam are monotheistic (توحيدي) despite different conceptions of God. Some Hindu traditions are polytheistic, others non-theistic. Many traditional Buddhists following Gautama Buddha seek enlightenment without belief in God. Can all religions be true? If one is true, must others be false?",
       "text": "Some Hindu traditions are polytheistic, others non-theistic",
       "kind": "Contextual explanation",
       "title": "Why Hinduism appears in two categories",
@@ -5421,7 +5421,7 @@
     {
       "id": "h312-systems",
       "chapter": "ch3-1-2",
-      "passage": "Philosophy is the construction and assessment of categorial systems. Cultural and common-sense beliefs already contain commitments about what exists, what can be known and what is good. Philosophy makes these commitments explicit and examines their reasons; no noncontroversial definition of philosophy is possible.",
+      "passage": "Philosophy is the construction and assessment of categorial systems (الأنظمة المقولية). Cultural and common-sense beliefs already contain commitments about what exists, what can be known and what is good. Philosophy makes these commitments explicit and examines their reasons; no noncontroversial definition of philosophy is possible.",
       "text": "construction and assessment of categorial systems",
       "kind": "Contextual explanation",
       "title": "Why construction and assessment?",
@@ -5442,7 +5442,7 @@
     {
       "id": "h312-particular",
       "chapter": "ch3-1-2",
-      "passage": "Systematic philosophy seeks an integrated account of reality, knowledge and ethics. Particularist philosophy begins with specific problems, but its answers commit it to wider claims that must be consistent. Even this approach is implicitly general.",
+      "passage": "Systematic philosophy (الفلسفة النسقية) seeks an integrated account of reality, knowledge and ethics. Particularist philosophy begins with specific problems, but its answers commit it to wider claims that must be consistent. Even this approach is implicitly general.",
       "text": "wider claims that must be consistent",
       "kind": "Contextual explanation",
       "title": "Why local problems have wider implications",
@@ -5463,7 +5463,7 @@
     {
       "id": "h312-cure",
       "chapter": "ch3-1-2",
-      "passage": "A religion diagnoses humanity’s basic shared predicament and proposes a permanent, desirable cure. The remedy answers the diagnosis; the combination commits the tradition to a worldview. When different cures presuppose contradictory accounts of human nature, the correctness of one entails the incorrectness of the others.",
+      "passage": "A religion diagnoses humanity’s basic shared predicament and proposes a permanent, desirable cure. The remedy answers the diagnosis; the combination commits the tradition to a worldview (الرؤية الكونية). When different cures presuppose contradictory accounts of human nature, the correctness of one entails the incorrectness of the others.",
       "text": "proposes a permanent, desirable cure",
       "kind": "Contextual explanation",
       "title": "Why must the remedy fit?",
@@ -5545,7 +5545,7 @@
     {
       "id": "h312-independence",
       "chapter": "ch3-1-2",
-      "passage": "Generic philosophical monotheism identifies God as ultimate reality. God necessarily exists independently in the sense that God cannot depend on anything if God exists. This is distinct from logical necessity of existence. Greek, Semitic and Hindu monotheisms exemplify different ways of understanding God’s relation to the world; these are not exhaustive.",
+      "passage": "Generic philosophical monotheism identifies God as ultimate reality. God necessarily exists independently (وجود مستقل بالضرورة) in the sense that God cannot depend on anything if God exists. This is distinct from logical necessity (الضرورة المنطقية) of existence. Greek, Semitic and Hindu monotheisms exemplify different ways of understanding God’s relation to the world; these are not exhaustive.",
       "text": "cannot depend on anything if God exists",
       "kind": "Contextual explanation",
       "title": "Does independence imply necessity?",
@@ -5588,7 +5588,7 @@
     {
       "id": "h312-frog",
       "chapter": "ch3-1-2",
-      "passage": "Tim says there are frogs; Tom denies it. Tex agrees with Tim that frogs exist but insists a frogless world is logically impossible. The Tim–Tom dispute concerns fact; the Tex–Tim dispute concerns modality. Logical possibility means absence of self-contradiction, not uncertainty.",
+      "passage": "Tim says there are frogs; Tom denies it. Tex agrees with Tim that frogs exist but insists a frogless world is logically impossible. The Tim–Tom dispute concerns fact; the Tex–Tim dispute concerns modality (الجهة المنطقية). Logical possibility (الإمكان المنطقي) means absence of self-contradiction, not uncertainty.",
       "text": "Tim says there are frogs",
       "kind": "Contextual explanation",
       "title": "Which disagreement is modal?",
@@ -5630,7 +5630,7 @@
     {
       "id": "h312-laws",
       "chapter": "ch3-1-2",
-      "passage": "Created persons and physical objects are distinct from ultimate reality. Persons, as self-conscious agents capable of love, moral action, worship and rebellion, most resemble God among created things. Necessary conditionals, essential dispositions, approximate generalizations and probabilistic laws offer different accounts of nature; their implications for determinism, freedom and responsibility require further consideration.",
+      "passage": "Created persons and physical objects are distinct from ultimate reality. Persons, as self-conscious agents capable of love, moral action, worship and rebellion, most resemble God among created things. Necessary conditionals, essential dispositions, approximate generalizations and probabilistic laws (القوانين الاحتمالية) offer different accounts of nature; their implications for determinism (الحتمية), freedom and responsibility require further consideration.",
       "text": "probabilistic laws",
       "kind": "Contextual explanation",
       "title": "Probability and laws",
@@ -5697,7 +5697,7 @@
     {
       "id": "h313-mill",
       "chapter": "ch3-1-3",
-      "passage": "John Stuart Mill rejects ontological and causal proofs but grants design some evidential weight: adaptation makes creation by intelligence substantially probable. An omnipotent being would not need adaptation of means to ends. The amount of evil rules out omnipotent goodness.",
+      "passage": "John Stuart Mill rejects ontological and causal proofs (البراهين الأنطولوجية والسببية) but grants design some evidential weight: adaptation (التكيف) makes creation by intelligence substantially probable. An omnipotent being would not need adaptation of means to ends. The amount of evil rules out omnipotent goodness.",
       "text": "some evidential weight",
       "kind": "Contextual explanation",
       "title": "Why not infer omnipotence?",
@@ -5719,7 +5719,7 @@
     {
       "id": "h313-darwin",
       "chapter": "ch3-1-3",
-      "passage": "Darwin’s opposition to special creation does not entail opposition to creation itself. Descent from created forms through secondary causes is compatible with a creator. Non-literal Genesis can accommodate an ancient earth; original sin presents a harder problem, since death preceded humanity.",
+      "passage": "Darwin’s opposition to special creation does not entail opposition to creation itself. Descent from created forms through secondary causes (العلل الثانوية) is compatible with a creator. Non-literal Genesis can accommodate an ancient earth; original sin presents a harder problem, since death preceded humanity.",
       "text": "opposition to special creation",
       "kind": "Contextual explanation",
       "title": "What does the distinction protect?",
@@ -5785,7 +5785,7 @@
     {
       "id": "h313-newman-conscience",
       "chapter": "ch3-1-3",
-      "passage": "Newman’s further argument rests on the emotional colouring of conscience, not moral judgement itself. Natural reason can explain moral judgements; feelings may be appropriate only if there is a Father in heaven, but cannot guarantee their appropriateness without reason.",
+      "passage": "Newman’s further argument rests on the emotional colouring of conscience (الضمير), not moral judgement itself. Natural reason can explain moral judgements; feelings may be appropriate only if there is a Father in heaven, but cannot guarantee their appropriateness without reason.",
       "text": "emotional colouring of conscience",
       "kind": "Contextual explanation",
       "title": "What part of conscience matters?",
@@ -5990,7 +5990,7 @@
     {
       "id": "h315-evidence",
       "chapter": "ch3-1-5",
-      "passage": "ذهب الناقدون إلى أن الإنسان عاش أولًا بلا دين، ثم صنعه نتيجة النقص والجهل؛ فمنهم فولتير القائل بسبق الحياة المادية، وفرويد القائل بعهد الإحيائية قبل معرفة الخالق. واستندوا إلى بقايا المجتمعات القديمة، مع أن العثور على أثر لممارسة يختلف عن معرفة المعنى الذي قصده أصحابها.",
+      "passage": "ذهب الناقدون إلى أن الإنسان عاش أولًا بلا دين، ثم صنعه نتيجة النقص والجهل؛ فمنهم فولتير القائل بسبق الحياة المادية، وفرويد القائل بعهد الإحيائية (animism) قبل معرفة الخالق. واستندوا إلى بقايا المجتمعات القديمة، مع أن العثور على أثر لممارسة يختلف عن معرفة المعنى الذي قصده أصحابها.",
       "text": "العثور على أثر لممارسة",
       "kind": "إيضاح سياقي",
       "title": "ماذا يدل الأثر، وماذا لا يدل؟",
@@ -6037,7 +6037,7 @@
     {
       "id": "h315-gap",
       "chapter": "ch3-1-5",
-      "passage": "أخطأ بعض المؤمنين حين علّقوا الاستدلال على عجز العلم عن تفسير الظواهر، فحصروا الدليل في مناطق ضيقة. ووقع الناقدون في الخطأ نفسه حين جعلوا تفسير السبب نفيًا للخالق. فالمؤمن يستدل بالحدوث وضبط القوانين، لا بمجرد جهله بالكيفية.",
+      "passage": "أخطأ بعض المؤمنين حين علّقوا الاستدلال على عجز العلم عن تفسير الظواهر، فحصروا الدليل في مناطق ضيقة. ووقع الناقدون في الخطأ نفسه حين جعلوا تفسير السبب نفيًا للخالق. فالمؤمن يستدل بالحدوث (coming into existence) وضبط القوانين، لا بمجرد جهله بالكيفية.",
       "text": "تفسير السبب نفيًا للخالق",
       "kind": "إيضاح سياقي",
       "title": "كيف يقع الطرفان في الخطأ نفسه؟",
@@ -6114,7 +6114,7 @@
     {
       "id": "h315-bio",
       "chapter": "ch3-1-5",
-      "passage": "في التفسير البيولوجي نشأ الميل الديني، بحسب أصحابه، نتيجة عرضية في التطور البيولوجي، إذ أنتج الانتخاب الطبيعي الجين المتعلق بالتدين، فمال الإنسان إلى الممارسات الدينية. ويواجه هذا التفسير اعتراضين في حدود الدرس المقرر.",
+      "passage": "في التفسير البيولوجي نشأ الميل الديني، بحسب أصحابه، نتيجة عرضية في التطور البيولوجي، إذ أنتج الانتخاب الطبيعي (natural selection) الجين المتعلق بالتدين، فمال الإنسان إلى الممارسات الدينية. ويواجه هذا التفسير اعتراضين في حدود الدرس المقرر.",
       "text": "نتيجة عرضية في التطور البيولوجي",
       "kind": "إيضاح سياقي",
       "title": "لماذا يشكل وصف النتيجة بالعرض؟",
@@ -6157,7 +6157,7 @@
     {
       "id": "h321-layers",
       "chapter": "ch3-2-1",
-      "passage": "ثلاثة معان لفطرية الإيمان: دوام البحث عن الله، وحضور إدراكه في النفس، والافتقار الدافع إلى التوجه إليه عند الملمّات. وتقوم إحدى صيغ البرهان على تواتر التدين وقصور التفسير التطوري عنه، وعلى أن النزوع أصيل وأن الشك فيه يفتح الشك في بقية الضروريات. فإذا لزم التصديق بحاجتنا الفطرية إلى الإله، دلّت تلك الحاجة على وجوده. ولا توجد صيغة كلاسيكية متفق عليها؛ لاختلاف تعريف الفطرة.",
+      "passage": "ثلاثة معان لفطرية الإيمان: دوام البحث عن الله، وحضور إدراكه في النفس، والافتقار الدافع إلى التوجه إليه عند الملمّات. وتقوم إحدى صيغ البرهان على تواتر التدين وقصور التفسير التطوري عنه، وعلى أن النزوع أصيل وأن الشك فيه يفتح الشك في بقية الضروريات. فإذا لزم التصديق (assent) بحاجتنا الفطرية إلى الإله، دلّت تلك الحاجة على وجوده. ولا توجد صيغة كلاسيكية متفق عليها؛ لاختلاف تعريف الفطرة.",
       "text": "ثلاثة معان لفطرية الإيمان",
       "kind": "إيضاح سياقي",
       "title": "لماذا لا تكفي كثرة المؤمنين لفهم البرهان؟",
@@ -6201,7 +6201,7 @@
     {
       "id": "h321-evidence",
       "chapter": "ch3-2-1",
-      "passage": "تعترف الأبحاث النفسية بأصالة النزوع الديني في البنية العصبية والذهنية، وتحملها هيمنة التصور الإلحادي على تفسيره ماديًا وإنكار صدقه الموضوعي. ومن الشواهد تفسير الأطفال للموجودات من جهة الغاية، واستمرار هذا الميل عند البالغين في تجارب عُرضت فيها صور بسرعات متفاوتة، ووصف وقائع الحياة بلغة المقصد. وثورة الملحد على الإله عند المصائب صرخة عجز عن الجمع بين إحساسه بوجود إله وما يراه من شرور، لا يقين بعدم وجوده.",
+      "passage": "تعترف الأبحاث النفسية بأصالة النزوع الديني (religious disposition) في البنية العصبية والذهنية، وتحملها هيمنة التصور الإلحادي على تفسيره ماديًا وإنكار صدقه الموضوعي. ومن الشواهد تفسير الأطفال للموجودات من جهة الغاية، واستمرار هذا الميل عند البالغين في تجارب عُرضت فيها صور بسرعات متفاوتة، ووصف وقائع الحياة بلغة المقصد. وثورة الملحد على الإله عند المصائب صرخة عجز عن الجمع بين إحساسه بوجود إله وما يراه من شرور، لا يقين بعدم وجوده.",
       "text": "استمرار هذا الميل",
       "kind": "إيضاح سياقي",
       "title": "ما الذي تكشفه الصور عند تفاوت سرعة عرضها؟",
@@ -6223,7 +6223,7 @@
     {
       "id": "h321-kant",
       "chapter": "ch3-2-1",
-      "passage": "وفي أول صياغة حجة كانط مقدمتان: الخير الأقصى يجمع السعادة وأداء الواجبات، والناس مطالبون بالسعي إليه. وإلى هاتين المقدمتين تقتصر القراءة المقررة، دون تتمة القياس في بقية الكتاب. وهذا المسلك غير البرهان الأخلاقي في الدرس التالي.",
+      "passage": "وفي أول صياغة حجة كانط مقدمتان: الخير الأقصى (highest good) يجمع السعادة وأداء الواجبات، والناس مطالبون بالسعي إليه. وإلى هاتين المقدمتين تقتصر القراءة المقررة، دون تتمة القياس في بقية الكتاب. وهذا المسلك غير البرهان الأخلاقي (moral argument) في الدرس التالي.",
       "text": "يجمع السعادة وأداء الواجبات",
       "kind": "إيضاح سياقي",
       "title": "ما الخير الأقصى في أول الصياغة؟",
@@ -6244,7 +6244,7 @@
     {
       "id": "h322-preamble",
       "chapter": "ch3-2-2",
-      "passage": "في الصيغة المفصلة لا تكفي الطبيعة ولا المواضعات الاجتماعية لتفسير الالتزامات؛ بل تقتضي مصدرًا شخصيًا له سلطان الإلزام. والصيغة الموجزة: لو لم يوجد الله لم توجد قيم أخلاقية موضوعية؛ لكنها موجودة، فالله موجود. وهذا غير سؤال كانط عن تحقق العدل والخير الأقصى. ولا يتوقف سلطان البرهان في النفس على معرفة نظرية دقيقة؛ إذ يبدأ مما يشهده المرء من لزوم الواجب. وهو سبيل إلى معرفة الله من جهة كماله الأخلاقي، وإلى تمييز النبوة الصادقة بوجه من دلالتها الأخلاقية.",
+      "passage": "في الصيغة المفصلة لا تكفي الطبيعة ولا المواضعات الاجتماعية لتفسير الالتزامات؛ بل تقتضي مصدرًا شخصيًا له سلطان الإلزام (moral obligation). والصيغة الموجزة: لو لم يوجد الله لم توجد قيم أخلاقية موضوعية؛ لكنها موجودة، فالله موجود. وهذا غير سؤال كانط عن تحقق العدل والخير الأقصى. ولا يتوقف سلطان البرهان في النفس على معرفة نظرية دقيقة؛ إذ يبدأ مما يشهده المرء من لزوم الواجب. وهو سبيل إلى معرفة الله من جهة كماله الأخلاقي، وإلى تمييز النبوة الصادقة بوجه من دلالتها الأخلاقية.",
       "text": "مصدرًا شخصيًا له سلطان الإلزام",
       "kind": "إيضاح سياقي",
       "title": "ما الذي تزيده الصيغة المفصّلة؟",
@@ -6266,7 +6266,7 @@
     {
       "id": "h322-judgement",
       "chapter": "ch3-2-2",
-      "passage": "الموضوعية أن يصدق الحكم أو يكذب بصرف النظر عن ذوق الحاكم. فإن قال أحدهما إن فعلًا حسن وقال الآخر إنه قبيح، كان بينهما خلاف على الفعل إذا طلبا معيارًا مستقلًا؛ أما إذا حكيا عن ميليهما وحدهما فيمكن أن يصدقا معًا في وصف نفسيهما. ويتجلى هذا الفرق في العتاب والاعتذار واستقباح الشر.",
+      "passage": "الموضوعية (moral objectivity) أن يصدق الحكم أو يكذب بصرف النظر عن ذوق الحاكم. فإن قال أحدهما إن فعلًا حسن وقال الآخر إنه قبيح، كان بينهما خلاف على الفعل إذا طلبا معيارًا مستقلًا؛ أما إذا حكيا عن ميليهما وحدهما فيمكن أن يصدقا معًا في وصف نفسيهما. ويتجلى هذا الفرق في العتاب والاعتذار واستقباح الشر.",
       "text": "خلاف على الفعل",
       "kind": "إيضاح سياقي",
       "title": "متى يكون الاختلاف أكثر من اختلاف ميلين؟",
@@ -6354,7 +6354,7 @@
     {
       "id": "h323-scope",
       "chapter": "ch3-2-3",
-      "passage": "تبدو بنية الكون لفريمان دايسون كأنها تتهيأ لقدومنا. وفي وجوه النظم اختلاف موضع السؤال؛ فدليل العناية عند ابن رشد يصل توافق أجزاء العالم لوجود الإنسان بتوجهها نحو غاية. ويختص الضبط الدقيق بالنظر في ضيق المقادير التي تقوم عليها الحياة ضمن وجوه برهان النظم العام.",
+      "passage": "تبدو بنية الكون لفريمان دايسون كأنها تتهيأ لقدومنا. وفي وجوه النظم اختلاف موضع السؤال؛ فدليل العناية عند ابن رشد يصل توافق أجزاء العالم لوجود الإنسان بتوجهها نحو غاية. ويختص الضبط الدقيق (fine-tuning) بالنظر في ضيق المقادير التي تقوم عليها الحياة ضمن وجوه برهان النظم (argument from design) العام.",
       "text": "ضيق المقادير التي تقوم عليها الحياة",
       "kind": "إيضاح سياقي",
       "title": "أين يختص الضبط بوجه من وجوه النظم؟",
@@ -6399,7 +6399,7 @@
     {
       "id": "h323-constants",
       "chapter": "ch3-2-3",
-      "passage": "الثوابت هي المقادير التي تعيّن صورة عمل القوانين. فمنها ما ضاق مداه على وجه بالغ، ومنها ما اتسع عنه لكنه يحتاج إلى التناسب مع غيره. فالثابت الكوني مثال لأثر مقدار واحد في التوسّع، ونسبة القوّة الكهرومغناطيسية إلى الجاذبية مثال لأثر تغيّر العلاقة بين مقدارين.",
+      "passage": "الثوابت (physical constants) هي المقادير التي تعيّن صورة عمل القوانين. فمنها ما ضاق مداه على وجه بالغ، ومنها ما اتسع عنه لكنه يحتاج إلى التناسب مع غيره. فالثابت الكوني مثال لأثر مقدار واحد في التوسّع، ونسبة القوّة الكهرومغناطيسية إلى الجاذبية مثال لأثر تغيّر العلاقة بين مقدارين.",
       "text": "التناسب مع غيره",
       "kind": "إيضاح سياقي",
       "title": "لماذا لا يحفظ القارئ قائمة القيم منفصلة؟",
@@ -6421,7 +6421,7 @@
     {
       "id": "h323-initial",
       "chapter": "ch3-2-3",
-      "passage": "انتظام القوى الأربع في أواخر الثانية الأولى على خلاف ما يتوقع من انفجار يبدد ما كان مجتمعًا. وموضع الاستدلال ندرة انتظام الحالة الأولى، كما في تقدير بنروز. وتتجلى المفارقة في انخفاض الإنتروبيا ابتداءً مع ميل العمليات الطبيعية إلى ارتفاعها؛ ومن هنا سؤال فن وايلن عن منشأ ذلك النظام.",
+      "passage": "انتظام القوى الأربع في أواخر الثانية الأولى على خلاف ما يتوقع من انفجار يبدد ما كان مجتمعًا. وموضع الاستدلال ندرة انتظام الحالة الأولى (initial state)، كما في تقدير بنروز. وتتجلى المفارقة في انخفاض الإنتروبيا ابتداءً مع ميل العمليات الطبيعية إلى ارتفاعها؛ ومن هنا سؤال فن وايلن عن منشأ ذلك النظام.",
       "text": "ندرة انتظام الحالة الأولى",
       "kind": "إيضاح سياقي",
       "title": "ماذا يقدّر المثال المنقول عن بنروز؟",
@@ -6509,7 +6509,7 @@
     {
       "id": "h324-causation",
       "chapter": "ch3-2-4",
-      "passage": "الحواس نواقل معرفية؛ وبها يُعرف حدوث المشاهد. أما أن لكل حادث محدثًا فضرورة عقلية هي مبدأ السببية. فلا يُطلب برهان نظري على أصل تقوم عليه البراهين؛ إذ الدليل نفسه سبب للعلم بمدلوله. والقسمة الآتية توضح افتقار الحادث إلى مرجّح خارج عنه، ولا تجعل البداهة متوقفة على ما هو أخفى منها؛ فهذا تفكيك لمعنى القضية وتنبيه إليها.",
+      "passage": "الحواس نواقل معرفية؛ وبها يُعرف حدوث المشاهد. أما أن لكل حادث محدثًا فضرورة عقلية هي مبدأ السببية (causal principle). فلا يُطلب برهان نظري على أصل تقوم عليه البراهين؛ إذ الدليل نفسه سبب للعلم بمدلوله. والقسمة الآتية توضح افتقار الحادث إلى مرجّح خارج عنه، ولا تجعل البداهة متوقفة على ما هو أخفى منها؛ فهذا تفكيك لمعنى القضية وتنبيه إليها.",
       "text": "تفكيك لمعنى القضية",
       "kind": "إيضاح سياقي",
       "title": "شرح البداهة غير إقامة البرهان عليها",
@@ -6532,7 +6532,7 @@
     {
       "id": "h324-choice",
       "chapter": "ch3-2-4",
-      "passage": "تنتهي الأسباب المفتقرة إلى سبب غير حادث، واجب أزلي؛ لأن تسلسل العلل بلا سبب غير مفتقر يمنع وقوع الحادث، وإغلاقها في دائرة لا يزيل الافتقار. وهنا يظهر الفرق بين الموجب بالذات والفاعل المختار. فالموجب بالذات علة يلزم عنها أثرها دون إرادة؛ ولو كانت أزلية لاقترن بها أثرها أزلًا. ولا يتأخر أثر العلة الموجبة عنها إلى وقت معين بلا مرجّح. لكن الحوادث تتجدد شيئًا بعد شيء، فتدل على فاعل مختار يخصص بإرادته وقت كل حادث.",
+      "passage": "تنتهي الأسباب المفتقرة إلى سبب غير حادث، واجب أزلي؛ لأن تسلسل العلل بلا سبب غير مفتقر يمنع وقوع الحادث، وإغلاقها في دائرة لا يزيل الافتقار. وهنا يظهر الفرق بين الموجب بالذات (necessitating cause by its essence) والفاعل المختار (voluntary agent). فالموجب بالذات علة يلزم عنها أثرها دون إرادة؛ ولو كانت أزلية لاقترن بها أثرها أزلًا. ولا يتأخر أثر العلة الموجبة عنها إلى وقت معين بلا مرجّح. لكن الحوادث تتجدد شيئًا بعد شيء، فتدل على فاعل مختار يخصص بإرادته وقت كل حادث.",
       "text": "يلزم عنها أثرها دون إرادة",
       "kind": "إيضاح سياقي",
       "title": "لماذا يدل تجدد الآثار على الاختيار؟",
@@ -6621,7 +6621,7 @@
     {
       "id": "h325-positions",
       "chapter": "ch3-2-5",
-      "passage": "ولا يستوي نفي الأديان مع نفي الخالق؛ فقد يجتمع وصف اللادينية مع أكثر من موقف في وجوده. وهذه مواقف نهائية من القضية، فاللاأدري يحكم بتعذر المعرفة، وليس مجرد متحيّر في أثناء البحث. ولا يجعل إثباتُ الربوبي خالقًا موقفَه أقرب إلى أتباع الأديان؛ بل يشتد عداؤه للأديان وأهلها، ويقرب من الملاحدة ميلًا وتعاطفًا.",
+      "passage": "ولا يستوي نفي الأديان مع نفي الخالق؛ فقد يجتمع وصف اللادينية (nonreligion) مع أكثر من موقف في وجوده. وهذه مواقف نهائية من القضية، فاللاأدري (agnostic) يحكم بتعذر المعرفة، وليس مجرد متحيّر في أثناء البحث. ولا يجعل إثباتُ الربوبي (deist) خالقًا موقفَه أقرب إلى أتباع الأديان؛ بل يشتد عداؤه للأديان وأهلها، ويقرب من الملاحدة ميلًا وتعاطفًا.",
       "text": "مواقف نهائية من القضية",
       "kind": "إيضاح سياقي",
       "title": "لماذا يميّز موقف اللاأدري من حيرة الباحث؟",
@@ -6731,7 +6731,7 @@
     {
       "id": "h325-knowledge",
       "chapter": "ch3-2-5",
-      "passage": "في الكون محكمات واضحة الدلالة على علم الله وحكمته وعنايته، وأمور تخفى حكمتها. فالمؤمن يرد المتشابه إلى المحكم، ويفهم ما خفي في ضوء العلم والحكمة الثابتين؛ أما الملحد فيرد المحكمات إلى ما يوهم الفوضى والخلل. وهذا القلب مخالف لقواعد النظر العقلي.",
+      "passage": "في الكون محكمات واضحة الدلالة على علم الله وحكمته وعنايته، وأمور تخفى حكمتها. فالمؤمن يرد المتشابه إلى المحكم، ويفهم ما خفي في ضوء العلم والحكمة الثابتين؛ أما الملحد (atheist) فيرد المحكمات إلى ما يوهم الفوضى والخلل. وهذا القلب مخالف لقواعد النظر العقلي.",
       "text": "يرد المتشابه إلى المحكم",
       "kind": "إيضاح سياقي",
       "title": "كيف يكون الواضح أصلًا لفهم ما خفي؟",
@@ -6865,7 +6865,7 @@
     {
       "id": "h326-inquiry",
       "chapter": "ch3-2-6",
-      "passage": "إنضاج الموقف قبل التعجّل به يقتضي الاستعداد للرجوع عن الخطأ. وأنتوني فلو (1923–2010م) أعلن رجوعه عن الإلحاد سنة 2004م، في قناعة عقلية ساعد عليها الوقوف على تعقيد الجينوم. ولم يقر بالنبوة والبقاء بعد الموت؛ فتجربته شاهد على مراجعة الرأي لا حجة مستقلة على الخالق.",
+      "passage": "إنضاج الموقف قبل التعجّل به يقتضي الاستعداد للرجوع عن الخطأ. وأنتوني فلو (1923–2010م) أعلن رجوعه عن الإلحاد (atheism) سنة 2004م، في قناعة عقلية ساعد عليها الوقوف على تعقيد الجينوم. ولم يقر بالنبوة (prophethood) والبقاء بعد الموت؛ فتجربته شاهد على مراجعة الرأي لا حجة مستقلة على الخالق.",
       "text": "إنضاج الموقف قبل التعجّل به",
       "kind": "إيضاح سياقي",
       "title": "الشاهد المنهجي في رجوع فلو",
@@ -6890,7 +6890,7 @@
     {
       "id": "h326-cause",
       "chapter": "ch3-2-6",
-      "passage": "وفي برهان النظم يجب التمييز بين انتظام أشياء غير عاقلة ووجود كائن عاقل بقدرات متميزة. فالنظم والتقنين في غير العاقل لا يكونان من غير مدبر عاقل، لكن العقل لا ينفي وجود عاقل متميز من غير عاقل آخر وراءه، وإليه تنتهي مظاهر المعرفة والتدبير في الكون.",
+      "passage": "وفي برهان النظم (argument from design) يجب التمييز بين انتظام أشياء غير عاقلة ووجود كائن عاقل بقدرات متميزة. فالنظم والتقنين في غير العاقل لا يكونان من غير مدبر عاقل، لكن العقل لا ينفي وجود عاقل متميز من غير عاقل آخر وراءه، وإليه تنتهي مظاهر المعرفة والتدبير في الكون.",
       "text": "انتظام أشياء غير عاقلة",
       "kind": "إيضاح سياقي",
       "title": "نوعا التميز",
@@ -6980,7 +6980,7 @@
     {
       "id": "h327-nature",
       "chapter": "ch3-2-7",
-      "passage": "لو سُلّم بأن الطبيعة هي الناظم، فهي إما مدركة وواعية لفعلها أو غير مدركة. وعلى الأول يتحقق المطلوب من برهان النظم، وهو افتقار كل نظم إلى ناظم مدرك، وإن بقي السؤال عن حقيقة ذلك الناظم. وعلى الثاني لا يصدر هذا النظم المذهل عن غير واعٍ ولا مدرك.",
+      "passage": "لو سُلّم بأن الطبيعة هي الناظم، فهي إما مدركة وواعية لفعلها أو غير مدركة. وعلى الأول يتحقق المطلوب من برهان النظم (argument from design)، وهو افتقار كل نظم إلى ناظم مدرك، وإن بقي السؤال عن حقيقة ذلك الناظم. وعلى الثاني لا يصدر هذا النظم المذهل عن غير واعٍ ولا مدرك.",
       "text": "وإن بقي السؤال عن حقيقة ذلك الناظم",
       "kind": "إيضاح سياقي",
       "title": "وجود الناظم وحقيقته",
@@ -7067,7 +7067,7 @@
     {
       "id": "h328-myth",
       "chapter": "ch3-2-8",
-      "passage": "The Greeks distinguished mythos and logos as complementary ways of knowing, neither superior to the other. Each has its own sphere. Logos must correspond accurately to external reality and is indispensable to survival; mythos addresses the obscure, tragic dimensions of human life that practical reason cannot resolve.",
+      "passage": "The Greeks distinguished mythos (الميثوس) and logos as complementary ways of knowing, neither superior to the other. Each has its own sphere. Logos must correspond accurately to external reality and is indispensable to survival; mythos addresses the obscure, tragic dimensions of human life that practical reason (العقل العملي) cannot resolve.",
       "text": "complementary ways of knowing",
       "kind": "Context-first companion",
       "title": "Two spheres of competence",
@@ -7113,7 +7113,7 @@
     {
       "id": "h328-modern",
       "chapter": "ch3-2-8",
-      "passage": "Historically, atheism has rarely denied the sacred as such; it generally rejects a particular conception of divinity. Pagan contemporaries called early Christians and Muslims atheists because their conceptions of God seemed blasphemous. Atheism is therefore a reverse mirror image of the theism it opposes. The modern literalist framework produces related, though opposed, reactions.",
+      "passage": "Historically, atheism (الإلحاد) has rarely denied the sacred as such; it generally rejects a particular conception of divinity. Pagan contemporaries called early Christians and Muslims atheists because their conceptions of God seemed blasphemous. Atheism is therefore a reverse mirror image of the theism it opposes. The modern literalist framework produces related, though opposed, reactions.",
       "text": "rejects a particular conception of divinity",
       "kind": "Context-first companion",
       "title": "Which conception of God is at issue?",
@@ -7181,7 +7181,7 @@
     {
       "id": "h332-possible",
       "chapter": "ch3-3-2",
-      "passage": "تتعلّق القدرة بكل ما يصح أن يسمّى شيئًا؛ أما المستحيل لذاته فطلبٌ يتناقض وصفه، فلا يعيّن شيئًا حتى يُسأل عن إيجاده. فالقول بخلق إله غير مخلوق يجمع بين الحدوث ونفي الحدوث، كما يجمع سؤال الصخرة بين قدرة غير محدودة وحدّ تعجز عنده. وليس امتناع هذا التناقض عجزًا في القدرة؛ لأن المطلوب لم يثبت له معنى متّسق أصلًا.",
+      "passage": "تتعلّق القدرة بكل ما يصح أن يسمّى شيئًا؛ أما المستحيل لذاته فطلبٌ يتناقض وصفه، فلا يعيّن شيئًا حتى يُسأل عن إيجاده. فالقول بخلق إله غير مخلوق يجمع بين الحدوث (coming into existence) ونفي الحدوث، كما يجمع سؤال الصخرة بين قدرة غير محدودة وحدّ تعجز عنده. وليس امتناع هذا التناقض عجزًا في القدرة؛ لأن المطلوب لم يثبت له معنى متّسق أصلًا.",
       "text": "أما المستحيل لذاته فطلبٌ يتناقض وصفه",
       "kind": "إيضاح سياقي",
       "title": "ما الخلل في سؤال الصخرة؟",
@@ -7225,7 +7225,7 @@
     {
       "id": "h332-proof",
       "chapter": "ch3-3-2",
-      "passage": "الموت على الإسلام غير الولادة في بيئة مسلمة؛ فالنجاة ليست مكافأة للتقليد، وإنما يتجاوز المؤمن فتن التكليف بتوفيق الله وما يتاح له من سبل الثبات. ولا تنحصر تلك السبل في المناظرة والاستدلال المتكلّف؛ فالفطرة السوية وتعظيم الخالق ومواقف العناية وإجابة الدعاء من أسباب الإيمان، ويكون التعمّق العقلي أنفع عند دفع الشبهات. ويختلف الحكم بين من لم تبلغه الحجة فيُعذر ويُختبر يوم القيامة، وبين من فهمها غير مشوّهة ثم أعرض باختياره.",
+      "passage": "الموت على الإسلام غير الولادة في بيئة مسلمة؛ فالنجاة ليست مكافأة للتقليد، وإنما يتجاوز المؤمن فتن التكليف بتوفيق الله وما يتاح له من سبل الثبات. ولا تنحصر تلك السبل في المناظرة والاستدلال المتكلّف؛ فالفطرة (innate nature) السوية وتعظيم الخالق ومواقف العناية وإجابة الدعاء من أسباب الإيمان، ويكون التعمّق العقلي أنفع عند دفع الشبهات. ويختلف الحكم بين من لم تبلغه الحجة فيُعذر ويُختبر يوم القيامة، وبين من فهمها غير مشوّهة ثم أعرض باختياره.",
       "text": "من فهمها غير مشوّهة ثم أعرض باختياره",
       "kind": "إيضاح سياقي",
       "title": "متى يختلف حكم بلوغ الحجة؟",
@@ -7368,7 +7368,7 @@
     {
       "id": "h333-place",
       "chapter": "ch3-3-3",
-      "passage": "في مقابل حمل السلفية نصوص السماء والعرش على ظاهرها، يمتنع التحيز؛ إذ يفتقر المتحيز إلى الحيز، والافتقار علامة الممكن. وكان الله تعالى ولا مكان، ثم أوجد المكان وهو على ما كان. ولو فرض تحيزه في آن أول، فإما أن يبقى في المكان في الآن الثاني فيكون ساكنًا، أو ينتقل فيكون متحركًا. والحركة والسكون وصفان حادثان، فيلزم كونه محلًا للحوادث ومسبوقًا بالعدم أو الغير، وذلك ينافي وجوب الوجود. وأما المعية في كل مكان فمعية العلم لا حلول الذات.",
+      "passage": "في مقابل حمل السلفية نصوص السماء والعرش على ظاهرها، يمتنع التحيز؛ إذ يفتقر المتحيز إلى الحيز، والافتقار علامة الممكن. وكان الله تعالى ولا مكان، ثم أوجد المكان وهو على ما كان. ولو فرض تحيزه في آن أول، فإما أن يبقى في المكان في الآن الثاني فيكون ساكنًا، أو ينتقل فيكون متحركًا. والحركة والسكون وصفان حادثان، فيلزم كونه محلًا للحوادث ومسبوقًا بالعدم أو الغير، وذلك ينافي وجوب الوجود (necessary existence). وأما المعية في كل مكان فمعية العلم لا حلول الذات.",
       "text": "الحركة والسكون وصفان حادثان",
       "kind": "Context first",
       "title": "كيف يستدل بالحركة والسكون على نفي التحيز؟",
@@ -7438,7 +7438,7 @@
     {
       "id": "h334-begun",
       "chapter": "ch3-3-4",
-      "passage": "شبهة «فمن خلق الله؟» اعتراض على الدليل الكوسمولوجي. فمقدمة دليل الحدوث أن كل حادث يحتاج إلى محدث، بينما تقوم صيغة الاعتراض على أن كل شيء يحتاج إلى محدث. ويطلب برتراند راسل لذلك سببًا لله، أو يجيز أزلية العالم إذا جاز وجود شيء بلا سبب. ويختار كارل ساغان أزلية الكون، ويجعل ريتشارد داوكنز فرض المصمم منشأ للسؤال عن مصممه.",
+      "passage": "شبهة «فمن خلق الله؟» اعتراض على الدليل الكوني (cosmological argument). فمقدمة دليل الحدوث أن كل حادث يحتاج إلى محدث، بينما تقوم صيغة الاعتراض على أن كل شيء يحتاج إلى محدث. ويطلب برتراند راسل لذلك سببًا لله، أو يجيز أزلية العالم إذا جاز وجود شيء بلا سبب. ويختار كارل ساغان أزلية الكون، ويجعل ريتشارد داوكنز فرض المصمم منشأ للسؤال عن مصممه.",
       "text": "كل حادث يحتاج إلى محدث",
       "kind": "Context first",
       "title": "أين وقع التغيير في المقدمة؟",
@@ -7468,7 +7468,7 @@
     {
       "id": "h334-time",
       "chapter": "ch3-3-4",
-      "passage": "الخلق في معنى السؤال مرهون بالزمان، ولإبطال الشبهة طريقان: ثبوت أن الزمان مخلوق، فيتعالى الخالق عليه، أو ثبوت أن الله تعالى واجب الوجود، فلا يخلو الوجود منه ولا يتوقف وجوده على زمان. وليست أسبقية الخالق وجوده في زمان أقدم. فالمطلوب في دليل الحدوث إثبات ابتداء الزمن، وفي دليل الإمكان إثبات الأول الذي يستحيل عدمه.",
+      "passage": "الخلق في معنى السؤال مرهون بالزمان، ولإبطال الشبهة طريقان: ثبوت أن الزمان مخلوق، فيتعالى الخالق عليه، أو ثبوت أن الله تعالى واجب الوجود (necessary existent)، فلا يخلو الوجود منه ولا يتوقف وجوده على زمان. وليست أسبقية الخالق وجوده في زمان أقدم. فالمطلوب في دليل الحدوث إثبات ابتداء الزمن، وفي دليل الإمكان إثبات الأول الذي يستحيل عدمه.",
       "text": "لإبطال الشبهة طريقان",
       "kind": "Context first",
       "title": "كيف ينفي الوجهان الخلق عن الله؟",
@@ -7493,10 +7493,10 @@
     {
       "id": "h334-category",
       "chapter": "ch3-3-4",
-      "passage": "السؤال عن لون الرائحة ينسب إليها وصفًا لا يلائم فئتها، وكذلك سؤال سبب السبب الأول الذي لا سبب لوجوده خارج ذاته. لكن بيان فساد السؤال لا يثبت بنفسه وجود الله تعالى أو أزليته، بل يبين التلازم بين الألوهية الخالقة والأزلية: إن وجد الخالق بهذا المعنى فلا يكون حادثًا.",
+      "passage": "السؤال عن لون الرائحة ينسب إليها وصفًا لا يلائم فئتها، وكذلك سؤال سبب العلة الأولى الذي لا سبب لوجوده خارج ذاته. لكن بيان فساد السؤال لا يثبت بنفسه وجود الله تعالى أو أزليته، بل يبين التلازم بين الألوهية الخالقة والأزلية: إن وجد الخالق بهذا المعنى فلا يكون حادثًا.",
       "text": "بيان فساد السؤال لا يثبت بنفسه",
       "kind": "Context first",
-      "title": "ما الذي يثبته كشف أغلوطة الفئة؟",
+      "title": "ما الذي يثبته كشف مغالطة الفئة؟",
       "explanation": "يبين أن سؤال خالق الأول يناقض المعنى المقصود بالأول. ولا ينتج من تصحيح معنى الألوهية أن الواجب موجود بالفعل دون برهان.",
       "source": {
         "author": "سامي عامري",
@@ -7565,7 +7565,7 @@
     {
       "id": "h334-gaps",
       "chapter": "ch3-3-4",
-      "passage": "يعترض داوكنز بأن الانتقال من السبب الأول إلى إله القرآن قفزة إيمانية. والدليل الكوسمولوجي لا يعين بمفرده الخالق كما جاء خبره في القرآن، بل هو مقدمة منطقية للإيمان بالله تعالى. والاستدلال من حدوث الكون لا من الجهل بتفسيره. وفي مقابل إله الفجوات يكون التزام التفسير المادي مع غياب دليله وانتظار ظهوره مستقبلًا إلحاد الفجوات.",
+      "passage": "يعترض داوكنز بأن الانتقال من العلة الأولى إلى إله القرآن قفزة إيمانية. والدليل الكوني لا يعين بمفرده الخالق كما جاء خبره في القرآن، بل هو مقدمة منطقية للإيمان بالله تعالى. والاستدلال من حدوث الكون لا من الجهل بتفسيره. وفي مقابل إله الفجوات (God of the gaps) يكون التزام التفسير المادي مع غياب دليله وانتظار ظهوره مستقبلًا إلحاد الفجوات.",
       "text": "مقدمة منطقية للإيمان بالله تعالى",
       "kind": "Context first",
       "title": "لماذا لا يكفي دليل الحدوث وحده لتعيين الخالق؟",
@@ -7591,7 +7591,7 @@
     {
       "id": "h335-competence",
       "chapter": "ch3-3-5",
-      "passage": "تجري السيرة العقلائية على رجوع من لا يعلم إلى العالم المختص، فلا يحكم المهندس في الطب بمجرد اختصاصه في الهندسة. ولدوكينز مكانته في الأحياء التطورية وسلوك الحيوان والأبحاث الجينية، ولكن ذلك لا يكسبه الاختصاص في الفلسفة الإلهية. فإن بين العلوم الطبيعية وعلوم ما وراء الطبيعة اختلافًا في الموضوع والمنهج والغاية، ويحتاج الحكم في الثانية إلى تحصيل أصولها المستقلة. فمن ههنا يلزم رعاية هذه السيرة في المنطق والفلسفة والدين كما تراعى في سائر العلوم.",
+      "passage": "تجري السيرة العقلائية على رجوع من لا يعلم إلى العالم المختص، فلا يحكم المهندس في الطب بمجرد اختصاصه في الهندسة. ولدوكينز مكانته في الأحياء التطورية وسلوك الحيوان والأبحاث الجينية، ولكن ذلك لا يكسبه الاختصاص في الفلسفة الإلهية. فإن بين العلوم الطبيعية (natural sciences) وعلوم ما وراء الطبيعة اختلافًا في الموضوع والمنهج والغاية، ويحتاج الحكم في الثانية إلى تحصيل أصولها المستقلة. فمن ههنا يلزم رعاية هذه السيرة في المنطق والفلسفة والدين كما تراعى في سائر العلوم.",
       "text": "اختلافًا في الموضوع والمنهج والغاية",
       "kind": "Context first",
       "title": "ما وجه استقلال الاختصاص؟",
@@ -7745,7 +7745,7 @@
     {
       "id": "h336-prediction",
       "chapter": "ch3-3-6",
-      "passage": "The very existence of a lengthy book declaring God a delusion challenges confident predictions that religion would disappear. In the late 1960s, a secular future seemed imminent. Alister McGrath, then an atheist who had experienced Northern Ireland’s religious tensions and violence, welcomed that expectation and assumed that removing religion would remove the conflict. Two things subsequently changed: religion returned as a significant public reality, and Christianity became for him a more intellectually exciting worldview than atheism.",
+      "passage": "The very existence of a lengthy book declaring God a delusion challenges confident predictions that religion would disappear. In the late 1960s, a secular future seemed imminent. Alister McGrath, then an atheist who had experienced Northern Ireland’s religious tensions and violence, welcomed that expectation and assumed that removing religion would remove the conflict. Two things subsequently changed: religion returned as a significant public reality, and Christianity became for him a more intellectually exciting worldview (الرؤية الكونية) than atheism.",
       "text": "Two things subsequently changed",
       "kind": "Context first",
       "title": "Why distinguish the two changes?",
@@ -7768,7 +7768,7 @@
     {
       "id": "h336-journeys",
       "chapter": "ch3-3-6",
-      "passage": "Richard Dawkins and Alister McGrath are both Oxford academics who love the natural sciences, value evidence-based thinking and criticize beliefs held for inadequate reasons. Both would like to think that they would change their minds about God if evidence demanded it. Yet reflection on substantially the same world has led to opposite conclusions. For Dawkins, especially evolutionary biology provides a route to atheism; Alister began as an atheist and became a Christian, redirecting his career from scientific research to theology.",
+      "passage": "Richard Dawkins and Alister McGrath are both Oxford academics who love the natural sciences (العلوم الطبيعية), value evidence-based thinking and criticize beliefs held for inadequate reasons. Both would like to think that they would change their minds about God if evidence demanded it. Yet reflection on substantially the same world has led to opposite conclusions. For Dawkins, especially evolutionary biology provides a route to atheism; Alister began as an atheist and became a Christian, redirecting his career from scientific research to theology.",
       "text": "reflection on substantially the same world",
       "kind": "Context first",
       "title": "Why does the shared starting point matter?",
@@ -7813,7 +7813,7 @@
     {
       "id": "h336-dismissal",
       "chapter": "ch3-3-6",
-      "passage": "The deeper methodological defect is a framework in which conviction determines the handling of evidence. Believers’ criticisms are discounted in advance because they are presumed biased, while atheists are assumed objective and rational. Scientists who write in support of religion supposedly cannot mean what they say. Such dogmatic certainty parallels the religious fundamentalism that refuses examination of its own ideas. The criticism applies to some sections of Western atheism, not to all atheists. Dawkins’s treatment of religion in its worst light reproduces the very procedure of religious fundamentalists when they caricature atheism.",
+      "passage": "The deeper methodological defect is a framework in which conviction determines the handling of evidence. Believers’ criticisms are discounted in advance because they are presumed biased, while atheists are assumed objective and rational. Scientists who write in support of religion supposedly cannot mean what they say. Such dogmatic certainty parallels the religious fundamentalism (الأصولية) that refuses examination of its own ideas. The criticism applies to some sections of Western atheism, not to all atheists. Dawkins’s treatment of religion in its worst light reproduces the very procedure of religious fundamentalists when they caricature atheism.",
       "text": "conviction determines the handling of evidence",
       "kind": "Context first",
       "title": "Why is prior dismissal a problem?",
@@ -7860,7 +7860,7 @@
     {
       "id": "h337-violence",
       "chapter": "ch3-3-7",
-      "passage": "Dawkins’s hostile caricature of God is not the God of Christian faith. His exposure of religious violence, especially jihadist fundamentalism, is right; its eradication is a shared moral task. But religions differ. For Christianity, God’s character is fully disclosed in Jesus of Nazareth, who suffered violence rather than inflicting it and taught the renunciation of retaliation. The Amish community’s forgiveness after the Pennsylvania school tragedy in 2006 exemplifies that ethic. Religious commitment can oppose the very harm it is accused of necessarily producing.",
+      "passage": "Dawkins’s hostile caricature of God is not the God of Christian faith. His exposure of religious violence, especially jihadist fundamentalism (الأصولية), is right; its eradication is a shared moral task. But religions differ. For Christianity, God’s character is fully disclosed in Jesus of Nazareth, who suffered violence rather than inflicting it and taught the renunciation of retaliation. The Amish community’s forgiveness after the Pennsylvania school tragedy in 2006 exemplifies that ethic. Religious commitment can oppose the very harm it is accused of necessarily producing.",
       "text": "the renunciation of retaliation",
       "kind": "Context first",
       "title": "Why does the Amish response matter?",
@@ -7885,7 +7885,7 @@
     {
       "id": "h337-groups",
       "chapter": "ch3-3-7",
-      "passage": "Group division has sociological roots. Communities define themselves by distinguishing insiders from outsiders; binary opposition can devalue outsiders as the other. The Catholic–Protestant boundary in Northern Ireland was historically conditioned by complex social forces and reinforced by media and cultural narratives. Religion was the dominant social demarcator, not a specifically religious origin of the whole opposition. Dawkins himself concedes that religion can be an in-group or out-group label alongside other labels. If religion disappeared, alternative boundaries and absolutized ideals would remain.",
+      "passage": "Group division has sociological roots. Communities define themselves by distinguishing insiders from outsiders; binary opposition (التقابل الثنائي) can devalue outsiders as the other. The Catholic–Protestant boundary in Northern Ireland was historically conditioned by complex social forces and reinforced by media and cultural narratives. Religion was the dominant social demarcator, not a specifically religious origin of the whole opposition. Dawkins himself concedes that religion can be an in-group or out-group label alongside other labels. If religion disappeared, alternative boundaries and absolutized ideals would remain.",
       "text": "the dominant social demarcator",
       "kind": "Context first",
       "title": "What is a social demarcator?",
@@ -8005,7 +8005,7 @@
     {
       "id": "h337-conclusion",
       "chapter": "ch3-3-7",
-      "passage": "Every worldview has a point where theory and experience strain against one another. Christianity faces suffering; atheism faces the persistence and resurgence of belief in God where supposedly no God exists. The unexpected revival of religion generates anxiety about atheism’s coherence. The God Delusion functions more as reassurance to unsettled atheists than fair inquiry; a threatened worldview lashes out in fundamentalism. Confident rhetoric can persuade without adequate evidence, but the book may backfire by making atheism seem as intolerant as the religion it attacks. The final question reverses the charge of delusion rather than announcing a demonstrated verdict.",
+      "passage": "Every worldview (الرؤية الكونية) has a point where theory and experience strain against one another. Christianity faces suffering; atheism faces the persistence and resurgence of belief in God where supposedly no God exists. The unexpected revival of religion generates anxiety about atheism’s coherence. The God Delusion functions more as reassurance to unsettled atheists than fair inquiry; a threatened worldview lashes out in fundamentalism. Confident rhetoric can persuade without adequate evidence, but the book may backfire by making atheism seem as intolerant as the religion it attacks. The final question reverses the charge of delusion rather than announcing a demonstrated verdict.",
       "text": "may backfire",
       "kind": "Context first",
       "title": "What does backfire mean here?",
@@ -8143,7 +8143,7 @@
     {
       "id": "h342-meaning",
       "chapter": "ch3-4-2",
-      "passage": "لفظ التطور مشترك بين ثلاثة معانٍ: التغير مع الزمن، والأصل العالمي المشترك، والتطور العشوائي غير الموجّه. فاختلاف أطوال الكلاب أو فقد الطيور الطيران لا يدل على تحول نوع إلى آخر. ولا يلزم من السلف المشترك نفي التدبير. وإنما يقع النزاع في المعنى الثالث؛ إذ يقتضي الانتقال من البكتيريا إلى الإنسان إضافة معلومات جديدة، لا مجرد تغير تردد الجينات أو فقد بعضها. ويحتاج الطبيعياني لتجاوز المعجزة إلى بساطة أولى وتدرج طويل وانتخاب يثبت النافع بالتوريث.",
+      "passage": "لفظ التطور مشترك بين ثلاثة معانٍ: التغير مع الزمن، والأصل العالمي المشترك، والتطور العشوائي غير الموجّه. فاختلاف أطوال الكلاب أو فقد الطيور الطيران لا يدل على تحول نوع إلى آخر. ولا يلزم من السلف المشترك (common ancestor) نفي التدبير. وإنما يقع النزاع في المعنى الثالث؛ إذ يقتضي الانتقال من البكتيريا إلى الإنسان إضافة معلومات جديدة، لا مجرد تغير تردد الجينات أو فقد بعضها. ويحتاج الطبيعياني لتجاوز المعجزة إلى بساطة أولى وتدرج طويل وانتخاب يثبت النافع بالتوريث.",
       "text": "التطور العشوائي غير الموجّه",
       "kind": "توضيح سياقي",
       "title": "أي معنى ينازع برهان النظم؟",
@@ -8266,7 +8266,7 @@
     {
       "id": "h343-cell",
       "chapter": "ch3-4-3",
-      "passage": "عصر ما بعد الخلية هو نطاق البحث الدارويني، لا كيفية اكتساب المادة الجامدة سر الحياة. وفي قراءة عمرو شريف كان داروين يؤمن بخالق الخلية الأولى ثم بتطوير الطبيعة لها، وجعلها التلامذة رمزًا للإلحاد. وعند جورج حنّا تتناول النظرية وصول الإنسان إلى صورته الحالية بالتحول والارتقاء والاصطفاء الطبيعي، لا أصل الحياة ولا إثبات الخالق أو نفيه.",
+      "passage": "عصر ما بعد الخلية هو نطاق البحث الدارويني، لا كيفية اكتساب المادة الجامدة سر الحياة. وفي قراءة عمرو شريف كان داروين يؤمن بخالق الخلية الأولى ثم بتطوير الطبيعة لها، وجعلها التلامذة رمزًا للإلحاد. وعند جورج حنّا تتناول النظرية وصول الإنسان إلى صورته الحالية بالتحول والارتقاء والانتخاب الطبيعي، لا أصل الحياة (origin of life) ولا إثبات الخالق أو نفيه.",
       "text": "عصر ما بعد الخلية",
       "kind": "إيضاح سياقي",
       "title": "لِمَ لا يجيب التطور عن ابتداء الحياة؟",
@@ -8375,7 +8375,7 @@
     {
       "id": "h343-accounts",
       "chapter": "ch3-4-3",
-      "passage": "لا يستلزم تقارب الخلقة بين الإنسان والقرد انحدارهما من أصل واحد، ولا سيما مع تفاوت النوعين. ولعل الشبه راجع إلى صورة الإنسان الممسوخ؛ فالآيات في تحول بعض العصاة إلى قردة، لا العكس. وفي التفسير المنسوب للإمام العسكري عليه السلام خبر موت الممسوخين بعد ثلاثة أيام، وأن القردة المشاهدة أشباههم وليست من نسلهم. ومع احتمال صحة هذا التفسير الديني لا يصح الجزم بدلالة الشبه الجيني على السلف المشترك، خصوصًا أن الحلقة المتوسطة المفترضة بينهما لا تزال مفقودة.",
+      "passage": "لا يستلزم تقارب الخلقة بين الإنسان والقرد انحدارهما من أصل واحد، ولا سيما مع تفاوت النوعين. ولعل الشبه راجع إلى صورة الإنسان الممسوخ؛ فالآيات في تحول بعض العصاة إلى قردة، لا العكس. وفي التفسير المنسوب للإمام العسكري عليه السلام خبر موت الممسوخين بعد ثلاثة أيام، وأن القردة المشاهدة أشباههم وليست من نسلهم. ومع احتمال صحة هذا التفسير الديني لا يصح الجزم بدلالة الشبه الجيني على السلف المشترك (common ancestor)، خصوصًا أن الحلقة المتوسطة المفترضة بينهما لا تزال مفقودة.",
       "text": "أشباههم وليست من نسلهم",
       "kind": "إيضاح سياقي",
       "title": "لماذا لا يكفي التشابه لإثبات النسب؟",
@@ -8398,7 +8398,7 @@
     {
       "id": "h344-history",
       "chapter": "ch3-4-4",
-      "passage": "By 2020, criticism by distinguished biologists and a debate in Nature reveal an advancing eclipse of Darwinism, despite its defenders. Self-organization, facilitated variation, symbiosis and complexity theory have not provided an accepted replacement. Intellectual inertia and the theory’s usefulness in answering public skepticism sustain textbook Darwinism. Yet there is terrific evidence consistent with descent with modification. Evidence of ancestry and evidence of a mechanism are different explanatory achievements. Darwin popularized a mechanical cause open to scientific investigation. Random variation was unspecified because its genetic basis was unknown.",
+      "passage": "By 2020, criticism by distinguished biologists and a debate in Nature reveal an advancing eclipse of Darwinism (الداروينية), despite its defenders. Self-organization (التنظيم الذاتي), facilitated variation, symbiosis and complexity theory have not provided an accepted replacement. Intellectual inertia and the theory’s usefulness in answering public skepticism sustain textbook Darwinism. Yet there is terrific evidence consistent with descent with modification (الانحدار مع التغير). Evidence of ancestry and evidence of a mechanism are different explanatory achievements. Darwin popularized a mechanical cause open to scientific investigation. Random variation was unspecified because its genetic basis was unknown.",
       "text": "Evidence of ancestry and evidence of a mechanism",
       "kind": "Context",
       "title": "Why are descent and its cause separate questions?",
@@ -8465,7 +8465,7 @@
     {
       "id": "h344-paths",
       "chapter": "ch3-4-4",
-      "passage": "Darwin’s failure criterion concerns possible formation, not complexity alone. Natural selection can choose only already functioning systems. Direct construction through working precursors missing a required part is impossible: the integrated unit must exist before its function can be selected. But this is not a proof that no indirect route exists. The likelihood of an indirect, circuitous route drops precipitously as interacting complexity increases; accumulating unexplained cases increases confidence toward the maximum science allows.",
+      "passage": "Darwin’s failure criterion concerns possible formation, not complexity alone. Natural selection (الانتخاب الطبيعي) can choose only already functioning systems. Direct construction through working precursors missing a required part is impossible: the integrated unit must exist before its function can be selected. But this is not a proof that no indirect route exists. The likelihood of an indirect, circuitous route drops precipitously as interacting complexity increases; accumulating unexplained cases increases confidence toward the maximum science allows.",
       "text": "no indirect route exists",
       "kind": "Context",
       "title": "What does the removal test actually exclude?",
@@ -8487,7 +8487,7 @@
     {
       "id": "h344-bending",
       "chapter": "ch3-4-4",
-      "passage": "Cilia move fluid over cells or propel single cells. Dynein arms walk along neighboring microtubules, making them slide. Cross-links restrict this displacement, turning it into a bend of the axoneme. Without strands there is nothing to slide; without motors the strands remain stiff; without connectors the assembly cannot produce the bending stroke and would come apart. The cilium is therefore irreducibly complex.",
+      "passage": "Cilia (الأهداب) move fluid over cells or propel single cells. Dynein arms walk along neighboring microtubules, making them slide. Cross-links restrict this displacement, turning it into a bend of the axoneme. Without strands there is nothing to slide; without motors the strands remain stiff; without connectors the assembly cannot produce the bending stroke and would come apart. The cilium (الهدب) is therefore irreducibly complex.",
       "text": "turning it into a bend",
       "kind": "Context",
       "title": "How can sliding generate a bending stroke?",
@@ -8532,7 +8532,7 @@
     {
       "id": "h344-purpose",
       "chapter": "ch3-4-4",
-      "passage": "Only minds have purposes; purposeful arrangement therefore indicates a mind. Specific coordinated action distinguishes a functional assembly from a chance heap. Natural components can also be arranged for a purpose. The conclusion follows from biochemical data and ordinary inference, not sacred books or sectarian beliefs: life’s critical molecular systems are products of intelligent activity. This does not explain everything or exclude common descent, selection, migration, population size, founder effects, drift, gene flow, linkage, meiotic drive and transposition. The unfamiliarity of design is no objection: scientific progress has repeatedly disturbed accepted pictures of nature.",
+      "passage": "Only minds have purposes; purposeful arrangement therefore indicates a mind. Specific coordinated action distinguishes a functional assembly from a chance (الصدفة) heap. Natural components can also be arranged for a purpose. The conclusion follows from biochemical data and ordinary inference, not sacred books or sectarian beliefs: life’s critical molecular systems are products of intelligent activity. This does not explain everything or exclude common descent (الانحدار من أصل مشترك), selection, migration, population size, founder effects, drift, gene flow (التدفق الجيني), linkage, meiotic drive and transposition. The unfamiliarity of design is no objection: scientific progress has repeatedly disturbed accepted pictures of nature.",
       "text": "Natural components can also be arranged for a purpose",
       "kind": "Context",
       "title": "Why can natural materials still indicate design?",
@@ -8554,7 +8554,7 @@
     {
       "id": "h345-literature",
       "chapter": "ch3-4-5",
-      "passage": "Darwin's mechanism starts with chance variations, limited resources and differential survival. Organisms with an advantage tend to leave more offspring; inherited variations accumulate over generations. This principle explains many observable adaptations, and its influence extends across biology. Yet a successful explanation at one level cannot settle the question at every deeper level. Biochemical discoveries disclose machinery that performs the cell's work. At the time of this book, the scientific literature offers no account of the evolutionary construction of those molecular machines. Their origin, rather than their mere existence or operation, is the challenge to universal Darwinism.",
+      "passage": "Darwin's mechanism starts with chance (الصدفة) variations, limited resources and differential survival. Organisms with an advantage tend to leave more offspring; inherited variations accumulate over generations. This principle explains many observable adaptations, and its influence extends across biology. Yet a successful explanation at one level cannot settle the question at every deeper level. Biochemical discoveries disclose machinery that performs the cell's work. At the time of this book, the scientific literature offers no account of the evolutionary construction of those molecular machines. Their origin, rather than their mere existence or operation, is the challenge to universal Darwinism (الداروينية).",
       "text": "evolutionary construction of those molecular machines",
       "kind": "Contextual clarification",
       "title": "What does a molecular origin account establish?",
@@ -8598,7 +8598,7 @@
     {
       "id": "h345-structure",
       "chapter": "ch3-4-5",
-      "passage": "The chemical divide between living and nonliving matter collapsed with Wöhler's synthesis of urea. Knowing the ingredients did not establish their arrangement. Protein structures lay beyond electron microscopy; X-ray diffraction made atomic positions accessible. The structural work of Kendrew and of Watson and Crick inaugurated modern biochemistry, assisted by advances in physics and chemistry. Molecules mark the bedrock of biological explanation, even though many details and surprises remain.",
+      "passage": "The chemical divide between living and nonliving matter collapsed with Wöhler's synthesis of urea. Knowing the ingredients did not establish their arrangement. Protein structures lay beyond electron microscopy; X-ray diffraction made atomic positions accessible. The structural work of Kendrew and of Watson and Crick inaugurated modern biochemistry (الكيمياء الحيوية), assisted by advances in physics and chemistry. Molecules mark the bedrock of biological explanation, even though many details and surprises remain.",
       "text": "Knowing the ingredients did not establish their arrangement",
       "kind": "Contextual clarification",
       "title": "Why is identifying protein ingredients not enough?",
@@ -8644,7 +8644,7 @@
     {
       "id": "h345-reset",
       "chapter": "ch3-4-5",
-      "passage": "In darkness the ion channel admits sodium and calcium while pumps export them, maintaining their concentrations. A photon initiates a molecular relay. Vision requires both limiting the signal and restoring the components: otherwise retinal, cGMP and sodium would be depleted. A satisfactory account of a function must reach every relevant molecular step. Neither anatomical comparisons nor fossil gaps or continuity, biogeography, population biology, rudimentary organs or species abundance can determine whether those molecular interactions arose step by step. This does not deny mutation, microevolution or the value of those fields.",
+      "passage": "In darkness the ion channel admits sodium and calcium while pumps export them, maintaining their concentrations. A photon initiates a molecular relay. Vision requires both limiting the signal and restoring the components: otherwise retinal, cGMP and sodium would be depleted. A satisfactory account of a function must reach every relevant molecular step. Neither anatomical comparisons nor fossil gaps or continuity, biogeography (الجغرافيا الحيوية), population biology, rudimentary organs or species abundance can determine whether those molecular interactions arose step by step. This does not deny mutation, microevolution (التطور الصغروي) or the value of those fields.",
       "text": "limiting the signal and restoring the components",
       "kind": "Contextual clarification",
       "title": "Why are termination and restoration distinct?",
@@ -8714,7 +8714,7 @@
     {
       "id": "h346-analogy",
       "chapter": "ch3-4-6",
-      "passage": "Hume first challenges the analogy between watches and organisms because their properties differ. Sober replies that design is an inference to the best explanation; the watch illustrates an argument that stands independently. Behe also defends limited analogy: conclusions must flow from relevant shared properties, not universal likeness. Modern biochemistry reveals timekeeping, gears, chains and feedback. Hume’s second objection requires observed manufacture of organisms to justify induction. Sober again rejects the classification; Behe adds that deliberate assembly of biochemical systems supplies relevant experience.",
+      "passage": "Hume first challenges the analogy between watches and organisms because their properties differ. Sober replies that design is an inference to the best explanation (الاستدلال إلى أفضل تفسير); the watch illustrates an argument that stands independently. Behe also defends limited analogy: conclusions must flow from relevant shared properties, not universal likeness. Modern biochemistry reveals timekeeping, gears, chains and feedback. Hume’s second objection requires observed manufacture of organisms to justify induction. Sober again rejects the classification; Behe adds that deliberate assembly of biochemical systems supplies relevant experience.",
       "text": "limited analogy",
       "kind": "Context first",
       "title": "How can dissimilar objects support an analogy?",
@@ -8806,7 +8806,7 @@
     {
       "id": "h346-panda",
       "chapter": "ch3-4-6",
-      "passage": "Gould treats the panda’s wrist projection, used for gripping bamboo, as an evolutionary compromise rather than an ideal thumb. Behe requests evidence concerning useful bone extension, behavioural changes and prior feeding. Even if the evolutionary story happened, the change might have used existing systems for bone, muscle, nerves and growth without requiring a new irreducibly complex molecular system. The panda’s thumb is a black box in this respect. Many causes may operate in life; design of some systems does not exclude selection or common descent.",
+      "passage": "Gould treats the panda’s wrist projection, used for gripping bamboo, as an evolutionary compromise rather than an ideal thumb. Behe requests evidence concerning useful bone extension, behavioural changes and prior feeding. Even if the evolutionary story happened, the change might have used existing systems for bone, muscle, nerves and growth without requiring a new irreducibly complex molecular system. The panda’s thumb is a black box in this respect. Many causes may operate in life; design of some systems does not exclude selection or common descent (الانحدار من أصل مشترك).",
       "text": "the change might have used existing systems",
       "kind": "Context first",
       "title": "What is Behe’s conditional concession?",
@@ -8872,7 +8872,7 @@
     {
       "id": "h347-routes",
       "chapter": "ch3-4-7",
-      "passage": "An irreducibly complex system needs several well-matched interacting parts for its basic function; removing any necessary part effectively stops that function. The criterion excludes a direct route of successive slight improvements to that function. It does not automatically exclude indirect routes through different functions. Their empirical likelihood decreases, in Behe’s argument, as complexity increases. Science compares explanatory success rather than proving rival explanations logically self-contradictory.",
+      "passage": "An irreducibly complex system needs several well-matched interacting parts for its basic function; removing any necessary part effectively stops that function. The criterion excludes a direct route (المسار المباشر) of successive slight improvements to that function. It does not automatically exclude indirect routes through different functions. Their empirical likelihood decreases, in Behe’s argument, as complexity increases. Science compares explanatory success rather than proving rival explanations logically self-contradictory.",
       "text": "It does not automatically exclude indirect routes",
       "kind": "Context first",
       "title": "Why is indirect evolution not excluded by definition?",
@@ -8962,7 +8962,7 @@
     {
       "id": "h347-similarity",
       "chapter": "ch3-4-7",
-      "passage": "The flagellum contains a sophisticated protein-pumping mechanism; related pumps can occur separately as type III secretion systems. Macnab’s review distinguishes two uses of similar apparatus from the problem of their origin and notes a proposal placing the flagellum earlier. The non-flagellar secretion paper compares DNA sequences through three Darwinian axioms. The similarity to a type III secretion system establishes neither the direction nor the random-mutation-and-selection mechanism of the proposed transition.",
+      "passage": "The flagellum contains a sophisticated protein-pumping mechanism; related pumps can occur separately as type III secretion systems. Macnab’s review distinguishes two uses of similar apparatus from the problem of their origin and notes a proposal placing the flagellum earlier. The non-flagellar secretion paper compares DNA sequences through three Darwinian axioms. The similarity to a type III secretion system (نظام الإفراز من النوع الثالث) establishes neither the direction nor the random-mutation-and-selection mechanism of the proposed transition.",
       "text": "similarity to a type III secretion system",
       "kind": "Context first",
       "title": "Why is a shared pump not yet a historical explanation?",
@@ -9094,7 +9094,7 @@
     {
       "id": "h349-stasis",
       "chapter": "ch3-4-9",
-      "passage": "Kauffman stresses the unknown origin of the first reproducer; Flew, the difficulty of a naturalistic account. Michael Denton contrasts the molecular factory of a living cell with the regularity of a crystal or snowflake. Its basic biochemical plan is shared from bacteria to mammals. Jacques Monod likewise finds no vestiges of truly primitive structures in the simplest cells available for study. This cellular stasis parallels the stability discussed in the fossil record.",
+      "passage": "Kauffman stresses the unknown origin of the first reproducer; Flew, the difficulty of a naturalistic account. Michael Denton contrasts the molecular factory of a living cell with the regularity of a crystal or snowflake. Its basic biochemical plan is shared from bacteria to mammals. Jacques Monod likewise finds no vestiges of truly primitive structures in the simplest cells available for study. This cellular stasis parallels the stability discussed in the fossil record (السجل الأحفوري).",
       "text": "This cellular stasis",
       "kind": "Context first",
       "title": "What remains alike across known cells?",
@@ -9158,7 +9158,7 @@
     {
       "id": "h349-sequence",
       "chapter": "ch3-4-9",
-      "passage": "Protein construction is not simply mixing the correct ingredients in the right proportions. Energy must be coupled to their assembly in a controlled way. A. G. Cairns-Smith compares amino acids to letters; their positions determine the order of the long protein word. With twenty possible amino acids at each position, uniform independent selection gives a probability of (1/20)¹⁰⁰ for one specified hundred-position sequence, approximately one in 10¹³⁰. Blind chance cannot supply the required organization in this argument; the calculation introduces the question of self-organization.",
+      "passage": "Protein construction is not simply mixing the correct ingredients in the right proportions. Energy must be coupled to their assembly in a controlled way. A. G. Cairns-Smith compares amino acids to letters; their positions determine the order of the long protein word. With twenty possible amino acids at each position, uniform independent selection gives a probability of (1/20)¹⁰⁰ for one specified hundred-position sequence, approximately one in 10¹³⁰. Blind chance cannot supply the required organization in this argument; the calculation introduces the question of self-organization (التنظيم الذاتي).",
       "text": "one specified hundred-position sequence",
       "kind": "Context first",
       "title": "What exactly is counted in the sequence calculation?",
@@ -9202,7 +9202,7 @@
     {
       "id": "h349-control",
       "chapter": "ch3-4-9",
-      "passage": "The core difficulty is language-like protein ordering, not crystal symmetry or chemical periodicity. Davies contrasts order imposed by boundary conditions with internal direction from genetic information in DNA or RNA. Convection has no gene; its order derives from its environment. Living cells depend on encoded instructions. Self-organization has yet to explain that transition. Stephen Meyer identifies the missing explanation as the origin of information.",
+      "passage": "The core difficulty is language-like protein ordering, not crystal symmetry or chemical periodicity. Davies contrasts order imposed by boundary conditions with internal direction from genetic information (المعلومات الجينية) in DNA or RNA. Convection has no gene; its order derives from its environment. Living cells depend on encoded instructions. Self-organization has yet to explain that transition. Stephen Meyer identifies the missing explanation as the origin of information.",
       "text": "order imposed by boundary conditions",
       "kind": "Context first",
       "title": "Where does direction come from?",
@@ -9224,7 +9224,7 @@
     {
       "id": "h351-defense",
       "chapter": "ch3-5-1",
-      "passage": "مشكلة الشر أبرز اعتراض إلحادي في السجال الغربي؛ إذ يدّعي المعترض منافاة وجود الشر لكمال العلم والقدرة والرحمة، لأن كلًّا منها في زعمه يقتضي منع الشر. وفي تمييز ألفن بلنتنجا، يكفي الدفاع عن إمكان الاجتماع بذكر حكمة ممكنة لدفع التناقض؛ والثيوديسيا تطلب بيان الحكم التي لأجلها أذن الله بالشر، ولو جزئيًا.",
+      "passage": "مشكلة الشر (problem of evil) أبرز اعتراض إلحادي في السجال الغربي؛ إذ يدّعي المعترض منافاة وجود الشر لكمال العلم والقدرة والرحمة، لأن كلًّا منها في زعمه يقتضي منع الشر. وفي تمييز ألفن بلنتنجا، يكفي الدفاع عن إمكان الاجتماع بذكر حكمة ممكنة لدفع التناقض؛ والثيوديسيا (theodicy) تطلب بيان الحكم التي لأجلها أذن الله بالشر، ولو جزئيًا.",
       "text": "الدفاع عن إمكان الاجتماع",
       "kind": "إيضاح سياقي",
       "title": "لماذا لا يكفي الدفاع في الثيوديسيا؟",
@@ -9269,7 +9269,7 @@
     {
       "id": "h351-privation",
       "chapter": "ch3-5-1",
-      "passage": "تتعدد مسائل الشبهة: نسبة الشر إلى الله، والتناقض، والشر الأخلاقي والمادي والمجاني، والعالم الأقل شرًا أو الخالي منه، ومقارنة العالمين. والشر صفة انتزاعية لا ذات مستقلة، كالجرح والصدأ. وهو فقدٌ للخير أو سببٌ موجود يضاده؛ وترجع جهة الشر في السبب الموجود عند ابن القيم إلى ما يتضمنه من عدم الضروري أو النافع، لا إلى محض وجوده.",
+      "passage": "تتعدد مسائل الشبهة: نسبة الشر إلى الله، والتناقض، والشر الأخلاقي (moral evil) والمادي والمجاني، والعالم الأقل شرًا أو الخالي منه، ومقارنة العالمين. والشر صفة انتزاعية لا ذات مستقلة، كالجرح والصدأ. وهو فقدٌ للخير أو سببٌ موجود يضاده؛ وترجع جهة الشر في السبب الموجود عند ابن القيم إلى ما يتضمنه من عدم الضروري أو النافع، لا إلى محض وجوده.",
       "text": "جهة الشر في السبب الموجود",
       "kind": "إيضاح سياقي",
       "title": "كيف يكون المرض موجودًا والشر عدميًا؟",
@@ -9360,7 +9360,7 @@
     {
       "id": "h351-integration",
       "chapter": "ch3-5-1",
-      "passage": "ثيوديسيا الحكم التكاملية تفسير إيجابي. ومشكلة الشر في أقوى صورها لا تنفي الخالق، بل تستهدف صفاته الثلاث؛ وقد سقطت المشكلة المنطقية باعتراف أئمة الإلحاد، وبقي من البرهانية نزاع الشر المجاني. ولا يلزم من عدم الوجدان عدم الوجود؛ ووجود الخالق ثابت بأدلته فيلزم نفي مجانية الشر. ولا تكفي حكمة واحدة لتعدد الأسئلة والأجناس؛ وإنما يلزم المعترض إخراج الواقعة عن جميع أسباب الحكمة.",
+      "passage": "ثيوديسيا الحكم التكاملية تفسير إيجابي. ومشكلة الشر في أقوى صورها لا تنفي الخالق، بل تستهدف صفاته الثلاث؛ وقد سقطت المشكلة المنطقية (logical problem of evil) باعتراف أئمة الإلحاد، وبقي من البرهانية نزاع الشر المجاني (gratuitous evil). ولا يلزم من عدم الوجدان عدم الوجود؛ ووجود الخالق ثابت بأدلته فيلزم نفي مجانية الشر. ولا تكفي حكمة واحدة لتعدد الأسئلة والأجناس؛ وإنما يلزم المعترض إخراج الواقعة عن جميع أسباب الحكمة.",
       "text": "ثيوديسيا الحكم التكاملية",
       "kind": "إيضاح سياقي",
       "title": "لماذا لا يكفي نفي حكمة واحدة في واقعة؟",
@@ -9405,7 +9405,7 @@
     {
       "id": "h352-possible",
       "chapter": "ch3-5-2",
-      "passage": "خلق كون بلا شر ممكن؛ فالجواب عن السؤال السادس نعم. وأما سبب عدم خلقه كذلك فالاختبار وحرية الاختيار وسائر الحكم المتقدمة. ويقع الإشكال في السؤال الثامن، إذ يجمع بين حرية الاختيار وعدم الشر، ومعناه في هذا الاحتجاج إثبات حرية اختيار الشر ثم نفيها. فلا يصح جوابه بنعم أو لا؛ لأن المسؤول عنه بهذا المعنى متناقض مستحيل في ذاته، لا شيء يعجز الله عنه.",
+      "passage": "خلق كون بلا شر ممكن؛ فالجواب عن السؤال السادس نعم. وأما سبب عدم خلقه كذلك فالاختبار وحرية الاختيار (free choice) وسائر الحكم المتقدمة. ويقع الإشكال في السؤال الثامن، إذ يجمع بين حرية الاختيار وعدم الشر، ومعناه في هذا الاحتجاج إثبات حرية اختيار الشر ثم نفيها. فلا يصح جوابه بنعم أو لا؛ لأن المسؤول عنه بهذا المعنى متناقض مستحيل في ذاته، لا شيء يعجز الله عنه.",
       "text": "خلق كون بلا شر",
       "kind": "إيضاح سياقي",
       "title": "لماذا يختلف السؤال السادس عن الثامن؟",
@@ -9427,7 +9427,7 @@
     {
       "id": "h352-wills",
       "chapter": "ch3-5-2",
-      "passage": "يتألم الإنسان لما يرى من عذاب الناس والحيوان، معنويًّا أو حسّيًّا، ويرغب في دفعه ولو على حساب مصلحته؛ لما فطره الله عليه من الرحمة ومحبة الخير. والله أرحم بعباده، فهو خالق الرحمة فيهم. لكن الإرادة الشرعية ما يحبه الله، والإرادة الكونية ما قدّر وقوعه؛ فقد يقدّر الله وقوع ما لا يحبّه لحكمة، منها ابتلاء الناس وتمكينهم من حرية الاختيار التي يترتب عليها الحساب والجزاء.",
+      "passage": "يتألم الإنسان لما يرى من عذاب الناس والحيوان، معنويًّا أو حسّيًّا، ويرغب في دفعه ولو على حساب مصلحته؛ لما فطره الله عليه من الرحمة ومحبة الخير. والله أرحم بعباده، فهو خالق الرحمة فيهم. لكن الإرادة الشرعية (divine legislative will) ما يحبه الله، والإرادة الكونية (divine creative will) ما قدّر وقوعه؛ فقد يقدّر الله وقوع ما لا يحبّه لحكمة، منها ابتلاء الناس وتمكينهم من حرية الاختيار التي يترتب عليها الحساب والجزاء.",
       "text": "قد يقدّر الله وقوع ما لا يحبّه",
       "kind": "إيضاح سياقي",
       "title": "كيف يجتمع تقدير المكروه وعدم محبته؟",
@@ -9537,7 +9537,7 @@
     {
       "id": "h353-choice",
       "chapter": "ch3-5-3",
-      "passage": "الشبهة الأولى في الدرس السادس: لماذا خلق الله أناسًا يصدر عنهم الظلم والطغيان والقتل؟ يقتضي تكامل الإنسان واستحقاقه التكريم اختياره، وتدفعه الفطرة إلى تمييز الحق والخير واختيارهما والنفور من الباطل والشر. ولا يتحقق اختبار اختياره إلا في نشأة تتزاحم فيها المنافع، هي نشأة الدنيا، نشأة القوة والفعل والوجدان والفقدان. ولم يخلق الله الأشرار أشرارًا ابتداءً، بل خلقوا على فطرة سليمة وبلغتهم الهداية، فأعرضوا عنها وتسافلوا باختيارهم.",
+      "passage": "الشبهة الأولى في الدرس السادس: لماذا خلق الله أناسًا يصدر عنهم الظلم والطغيان والقتل؟ يقتضي تكامل الإنسان واستحقاقه التكريم اختياره، وتدفعه الفطرة (innate nature) إلى تمييز الحق والخير واختيارهما والنفور من الباطل والشر. ولا يتحقق اختبار اختياره إلا في نشأة تتزاحم فيها المنافع، هي نشأة الدنيا، نشأة القوة والفعل والوجدان والفقدان. ولم يخلق الله الأشرار أشرارًا ابتداءً، بل خلقوا على فطرة سليمة وبلغتهم الهداية، فأعرضوا عنها وتسافلوا باختيارهم.",
       "text": "لم يخلق الله الأشرار أشرارًا ابتداءً",
       "kind": "إيضاح سياقي",
       "title": "ما الفرق بين الخلقة واكتساب الشر؟",
@@ -9648,7 +9648,7 @@
     {
       "id": "h354-arad",
       "chapter": "ch3-5-4",
-      "passage": "ينقسم الشر بحسب الإدراك إلى سلبي نقصي كالجهل والضعف وفقد العضو، وإيجابي كالألم والحزن؛ وبحسب سبب الفقد إلى متصل كالنار ومباين كالغيم. وبحسب جهة الوصف، الشر بالذات فقد الكمال كالعمى، وبالعرض موجود له وجه خير كالحرارة. وبحسب زمن النقص يكون ابتدائيًا منذ الخلقة أو عارضيًا بعد حصول الكمال. والعارضي إما مانع للاتصال بالمكمّل وإما ماحٍ للموجود. وكل الشرور تفضي إلى العدم؛ فلا تحتاج إلى مبدأ إيجاد مستقل يقابل مبدأ الخير.",
+      "passage": "ينقسم الشر بحسب الإدراك إلى سلبي نقصي كالجهل والضعف وفقد العضو، وإيجابي كالألم والحزن؛ وبحسب سبب الفقد إلى متصل كالنار ومباين كالغيم. وبحسب جهة الوصف، الشر بالذات (evil in itself) فقد الكمال كالعمى، وبالعرض موجود له وجه خير كالحرارة. وبحسب زمن النقص يكون ابتدائيًا منذ الخلقة أو عارضيًا بعد حصول الكمال. والعارضي إما مانع للاتصال بالمكمّل وإما ماحٍ للموجود. وكل الشرور تفضي إلى العدم؛ فلا تحتاج إلى مبدأ إيجاد مستقل يقابل مبدأ الخير.",
       "text": "عارضيًا بعد حصول الكمال",
       "kind": "توضيح سياقي",
       "title": "العارضي وبالعرض",
@@ -9714,7 +9714,7 @@
     {
       "id": "h354-ikhtiyar",
       "chapter": "ch3-5-4",
-      "passage": "ينشأ الشر الخلقي من اختيار الإنسان الموهوب له. والأفعال المذمومة والاعتقادات الباطلة والأخلاق السيئة أمور وجودية من لوازم العالم المادي؛ وشرّها في فقد كمال النفس أو البدن. فالظلم شر للمظلوم وللظالم الذي فقد كمالًا معنويًا، وخير لقوته الغضبية من جهة تحقق فعلها. والمقصود في النظام هو اختيار الإنسان، لا تعيين الإيمان أو الكفر والعمل الصالح أو القبيح؛ فالأفعال تقع في طول الإرادة الإلهية، والاختيار كمال، والشرّ المخصوص مقتضى القضاء بالعرض.",
+      "passage": "ينشأ الشر الأخلاقي (moral evil) من اختيار الإنسان الموهوب له. والأفعال المذمومة والاعتقادات الباطلة والأخلاق السيئة أمور وجودية من لوازم العالم المادي؛ وشرّها في فقد كمال النفس أو البدن. فالظلم شر للمظلوم وللظالم الذي فقد كمالًا معنويًا، وخير لقوته الغضبية من جهة تحقق فعلها. والمقصود في النظام هو اختيار الإنسان، لا تعيين الإيمان أو الكفر والعمل الصالح أو القبيح؛ فالأفعال تقع في طول الإرادة الإلهية، والاختيار كمال، والشرّ المخصوص مقتضى القضاء بالعرض.",
       "text": "المقصود في النظام هو اختيار الإنسان",
       "kind": "توضيح سياقي",
       "title": "الاختيار والمختار",
@@ -9760,7 +9760,7 @@
     {
       "id": "h361-p2",
       "chapter": "ch3-6-1",
-      "passage": "الحاجة إلى الوحي معرفية وعملية؛ فليس للعقل استقلال بما غاب عن الحس، ولا بأحكام المعاش. ودلالة حسن نظام الخلق على الحكمة تنافي ترك البشر لسطوة القوي؛ إذ يهدر ذلك معنى الجمال والعدل. والمعرفة بالله من طريق كلامه أبلغ في المحبة والطاعة. وبالبلاغ تقام الحجة على من تختلف أفهامهم، وبالتأييد والقدوة يتيسر اتباع الحق.",
+      "passage": "الحاجة إلى الوحي (revelation) معرفية وعملية؛ فليس للعقل استقلال بما غاب عن الحس، ولا بأحكام المعاش. ودلالة حسن نظام الخلق على الحكمة تنافي ترك البشر لسطوة القوي؛ إذ يهدر ذلك معنى الجمال والعدل. والمعرفة بالله من طريق كلامه أبلغ في المحبة والطاعة. وبالبلاغ تقام الحجة على من تختلف أفهامهم، وبالتأييد والقدوة يتيسر اتباع الحق.",
       "text": "تقام الحجة على من تختلف أفهامهم",
       "kind": "توضيح سياقي",
       "title": "البلاغ وإقامة الحجة",
@@ -9826,7 +9826,7 @@
     {
       "id": "h361-p5",
       "chapter": "ch3-6-1",
-      "passage": "المعجزة عند هيوم خرق لقوانين الطبيعة، وخبرها الشاذ لا يقاوم عنده اطراد السنن. ولكن الإطار المفاهيمي سابق على الحكم بالإمكان: في التصور الألوهي القانون والخارق كلاهما خلق لله، وفي التصور المادي المنغلق لا مجال لفعل خارج المادة. وإذا ثبت وجود الله صح إمكان المعجزة ضرورة. ويلزم التمييز بين مخالفة التجربة ومناقضة العقل. فالتكرار يشهد بالمألوف لا بالاستحالة؛ ونفي لزوم الاطراد غير نفي السببية. وافتراض كذب أخبار الخوارق لإثبات الاطراد ثم الاحتجاج به لتكذيبها دور، كما بيّن سي. أس. لويس.",
+      "passage": "المعجزة عند هيوم خرق لقوانين الطبيعة (laws of nature)، وخبرها الشاذ لا يقاوم عنده اطراد السنن. ولكن الإطار المفاهيمي سابق على الحكم بالإمكان: في التصور الألوهي القانون والخارق كلاهما خلق لله، وفي التصور المادي المنغلق لا مجال لفعل خارج المادة. وإذا ثبت وجود الله صح إمكان المعجزة ضرورة. ويلزم التمييز بين مخالفة التجربة ومناقضة العقل. فالتكرار يشهد بالمألوف لا بالاستحالة؛ ونفي لزوم الاطراد غير نفي السببية (causality). وافتراض كذب أخبار الخوارق لإثبات الاطراد ثم الاحتجاج به لتكذيبها دور، كما بيّن سي. أس. لويس.",
       "text": "مخالفة التجربة ومناقضة العقل",
       "kind": "توضيح سياقي",
       "title": "الندرة ليست استحالة",
@@ -9894,7 +9894,7 @@
     {
       "id": "h362-p1",
       "chapter": "ch3-6-2",
-      "passage": "الربوبية تعريب لكلمة Deism؛ وهي في تعريف روبرت س. سولومون إقرار بخالق العالم وقوانينه، مع نفي التبرير العقلي للاعتقاد بعنايته الخاصة بالإنسان والعدالة الإنسانية. ويعتمد الربوبيون العقل والطبيعة دون الوحي، ويميل معظمهم إلى نفي التدخل الإلهي. والإقرار بالرب مشترك لا يميّزهم، والرب يقتضي دوام التدبير لا مجرد الإيجاد ثم الانقطاع؛ ولا مشاحة في الاصطلاح.",
+      "passage": "الربوبية (deism) تعريب لكلمة Deism؛ وهي في تعريف روبرت س. سولومون إقرار بخالق العالم وقوانينه، مع نفي التبرير العقلي للاعتقاد بعنايته الخاصة بالإنسان والعدالة الإنسانية. ويعتمد الربوبيون (deists) العقل والطبيعة دون الوحي، ويميل معظمهم إلى نفي التدخل الإلهي. والإقرار بالرب مشترك لا يميّزهم، والرب يقتضي دوام التدبير لا مجرد الإيجاد ثم الانقطاع؛ ولا مشاحة في الاصطلاح.",
       "text": "دوام التدبير",
       "kind": "توضيح سياقي",
       "title": "الإيجاد والتدبير",
@@ -9987,7 +9987,7 @@
     {
       "id": "h362-p5",
       "chapter": "ch3-6-2",
-      "passage": "في المعاد مسألتان: إثبات النشأة الأخرى ومعرفة ما يضمن السعادة فيها. فإن أقرّ الربوبي بالمعاد، فالعقل وإن قيل بإدراكه ضرورة يوم الحساب لا يحيط بكنه الغيب وموازينه وزاد الرحلة إليه. والعلم لا يستقل بذلك؛ وقد لا يثبت نشأة أخرى، ولا يستطيع نفيها. وإن أنكر المعاد لاستحالته، فإن القادر على الإيجاد قادر على الإعادة. وإن كان لانعدام الدليل عنده، بقيت أسئلة المصير ملحّة لا يسوغ إهمالها.",
+      "passage": "في المعاد (afterlife) مسألتان: إثبات النشأة الأخرى ومعرفة ما يضمن السعادة فيها. فإن أقرّ الربوبي (deist) بالمعاد، فالعقل وإن قيل بإدراكه ضرورة يوم الحساب لا يحيط بكنه الغيب وموازينه وزاد الرحلة إليه. والعلم لا يستقل بذلك؛ وقد لا يثبت نشأة أخرى، ولا يستطيع نفيها. وإن أنكر المعاد لاستحالته، فإن القادر على الإيجاد قادر على الإعادة. وإن كان لانعدام الدليل عنده، بقيت أسئلة المصير ملحّة لا يسوغ إهمالها.",
       "text": "فإن القادر على الإيجاد قادر على الإعادة",
       "kind": "توضيح سياقي",
       "title": "إمكان المعاد ومعرفة طريقه",
@@ -10209,7 +10209,7 @@
     {
       "id": "h364-p2",
       "chapter": "ch3-6-4",
-      "passage": "في تلخيص الفخر الرازي لدليل ابن سينا، يفضي تنازع الناس على الخيرات والمطالب الجسمانية إلى الخصومات والفتن، فلا يكمل الاجتماع إلا بشريعة ضابطة. ويعترض الرازي على لزوم وجود الشارع بثلاثة احتمالات للوجوب. فإذا لم يعتمد البرهان على قاعدتي اللطف والأصلح انتفت هذه المناقشات. والفرق الجوهري بين الوجوب عن الله والوجوب على الله أنّ تلبية الحاجات الأساسية والمصيرية تلزم بالقياس إلى الفيض الإلهي وإرادة الخير والكمالات اللامتناهية، لا على جهة التكليف الحقوقي.",
+      "passage": "في تلخيص الفخر الرازي لدليل ابن سينا، يفضي تنازع الناس على الخيرات والمطالب الجسمانية إلى الخصومات والفتن، فلا يكمل الاجتماع إلا بشريعة ضابطة. ويعترض الرازي على لزوم وجود الشارع بثلاثة احتمالات للوجوب. فإذا لم يعتمد البرهان على قاعدتي اللطف والأصلح انتفت هذه المناقشات. والفرق الجوهري بين الوجوب عن الله والوجوب على الله أنّ تلبية الحاجات الأساسية والمصيرية تلزم بالقياس إلى الفيض الإلهي (divine emanation) وإرادة الخير والكمالات اللامتناهية، لا على جهة التكليف الحقوقي.",
       "text": "الوجوب عن الله والوجوب على الله",
       "kind": "توضيح سياقي",
       "title": "معنى الوجوب في البرهان",
@@ -10231,7 +10231,7 @@
     {
       "id": "h364-p3",
       "chapter": "ch3-6-4",
-      "passage": "يقوم دليل مصباح اليزدي على اختيار الإنسان وحكمة الله وقصور وسائل المعرفة عن بلوغ الكمال. والاعتراض الأول: لِمَ كانت غاية الخلق كمال الإنسان تحديدًا؟ واجب الوجود مستجمع للكمالات منزّه عن النقائص؛ فالحكمة تستلزم غاية فاعلية وغاية فعلية. ولو أراد الكامل المحض نقص فعله لعاد النقص إلى ذاته؛ فلا يريد إلا الكمال. وأما احتمال الهداية الباطنية وغيرها، فقصور الوسائل التي أُعطيت للبشر بالفعل لا يستلزم نفي كل وسيلة متصوّرة. لما كانت معرفة السعادة المؤدية إلى المعاد لا تحصل بتلك الوسائل، لزم الوحي وواسطة إبلاغه، وهي النبوّة.",
+      "passage": "يقوم دليل مصباح اليزدي على اختيار الإنسان وحكمة الله وقصور وسائل المعرفة عن بلوغ الكمال. والاعتراض الأول: لِمَ كانت غاية الخلق كمال الإنسان تحديدًا؟ واجب الوجود (necessary existent) مستجمع للكمالات منزّه عن النقائص؛ فالحكمة تستلزم غاية فاعلية وغاية فعلية. ولو أراد الكامل المحض نقص فعله لعاد النقص إلى ذاته؛ فلا يريد إلا الكمال. وأما احتمال الهداية الباطنية وغيرها، فقصور الوسائل التي أُعطيت للبشر بالفعل لا يستلزم نفي كل وسيلة متصوّرة. لما كانت معرفة السعادة المؤدية إلى المعاد لا تحصل بتلك الوسائل، لزم الوحي (revelation) وواسطة إبلاغه، وهي النبوّة.",
       "text": "غاية فاعلية وغاية فعلية",
       "kind": "توضيح سياقي",
       "title": "لماذا غاية الفعل هي الكمال؟",
@@ -10255,7 +10255,7 @@
     {
       "id": "h364-p4",
       "chapter": "ch3-6-4",
-      "passage": "يُعترض بخاتمية محمّد صلى الله عليه وآله وتأخر بلوغ رسالته أقوامًا ماتوا قبل سماعها، مع تحريف الكتب السابقة. والجواب أن البرهان العقلي لا ينقض إلا بنقض كبراه أو صغراه، بخلاف الاستقراء. وإرسال الهداية غير حصول الاهتداء بالفعل؛ فقد يحجب المعاندون الدعوة أو يرفضها المخاطب، ولا يقتضي البرهان بعثة متجددة كل لحظة أو اهتداء الأكثر. فإن ثبت عدم الإرسال في موضع أو زمان وجب بحث فقد المقتضي أو وجود المانع. ولا يتم الإشكال إلا بثبوت حرمان القاصر لا المقصّر. وللهداية مراتب: فمن التزم بدعوة سابقة وفق العقل والفطرة نال قسطًا منها؛ وفي البرزخ يمكن استمرار الترقي، ويتصل بذلك مبحث الأعواض.",
+      "passage": "يُعترض بخاتمية محمّد صلى الله عليه وآله وتأخر بلوغ رسالته أقوامًا ماتوا قبل سماعها، مع تحريف الكتب السابقة. والجواب أن البرهان العقلي لا ينقض إلا بنقض كبراه أو صغراه، بخلاف الاستقراء (induction). وإرسال الهداية غير حصول الاهتداء بالفعل؛ فقد يحجب المعاندون الدعوة أو يرفضها المخاطب، ولا يقتضي البرهان بعثة متجددة كل لحظة أو اهتداء الأكثر. فإن ثبت عدم الإرسال في موضع أو زمان وجب بحث فقد المقتضي أو وجود المانع. ولا يتم الإشكال إلا بثبوت حرمان القاصر لا المقصّر. وللهداية مراتب: فمن التزم بدعوة سابقة وفق العقل والفطرة نال قسطًا منها؛ وفي البرزخ يمكن استمرار الترقي، ويتصل بذلك مبحث الأعواض.",
       "text": "إرسال الهداية غير حصول الاهتداء بالفعل",
       "kind": "توضيح سياقي",
       "title": "الإرسال والنتيجة",
@@ -10281,7 +10281,7 @@
     {
       "id": "h364-p5",
       "chapter": "ch3-6-4",
-      "passage": "المعجزة خارق للعادة مطابق لدعوى النبوّة، مقرون بالتحدّي مع عدم المعارضة؛ وقد يكون إيجابيًا كصيرورة العصا ثعبانًا، أو سلبيًا كعجز بطل عن حمل سيف. والمطابقة شرط مستقل: فقد جفّ ماء البئر حين ألقى مسيلمة لعابه فيها زاعمًا الشفاء، فكان الخارق فضحًا له. وتشترك الكرامة مع المعجزة في الخرق بلا معارض، ولكنها لا تقترن بدعوى النبوّة. أما خوارق السحرة والمرتاضين فلها نظائر ويمكن تعلّمها ونقلها. وأنكر بعض المعتزلة كرامات الأولياء بتأويلها إرهاصات أو تتميمًا للمعجزات؛ والإمامية يثبتون إمكان الكرامة وفضح المتنبّي بخارق.",
+      "passage": "المعجزة خارق للعادة (extraordinary event) مطابق لدعوى النبوّة، مقرون بالتحدّي مع عدم المعارضة؛ وقد يكون إيجابيًا كصيرورة العصا ثعبانًا، أو سلبيًا كعجز بطل عن حمل سيف. والمطابقة شرط مستقل: فقد جفّ ماء البئر حين ألقى مسيلمة لعابه فيها زاعمًا الشفاء، فكان الخارق فضحًا له. وتشترك الكرامة (saintly miracle) مع المعجزة في الخرق بلا معارض، ولكنها لا تقترن بدعوى النبوّة. أما خوارق السحرة والمرتاضين فلها نظائر ويمكن تعلّمها ونقلها. وأنكر بعض المعتزلة كرامات الأولياء بتأويلها إرهاصات أو تتميمًا للمعجزات؛ والإمامية يثبتون إمكان الكرامة وفضح المتنبّي بخارق.",
       "text": "والمطابقة شرط مستقل",
       "kind": "توضيح سياقي",
       "title": "لماذا لا يكفي الخارق؟",
@@ -10328,7 +10328,7 @@
     {
       "id": "h365-p1",
       "chapter": "ch3-6-5",
-      "passage": "الأصول الكلية ليست الأدلة العقلية المفردة على وجود الله، بل المعاني التي يتأسس منها الإيمان الصحيح. فالإيمان بوجود الله حقيقة يقينية عقلية فطرية؛ وأدلة الإيجاد والإتقان مرتبطة بمبدأ السببية، والإقرار بالخالق مستقر في نفس السويّ الفطرة. ولا تستقيم المعرفة الإنسانية إلا بانقسامها إلى ضرورية ونظرية؛ إذ يستلزم تعليق كل نظر على نظر قبله التسلسل، وإثبات القضية بما يتوقف عليها الدور. ومن ثم لا بد من انتهاء الاستدلال إلى مقدمات ضرورية. ولما كانت الضرورات مطلقة، استحال استنادها إلى النسبي؛ ولا مطلق في الوجود إلا الله.",
+      "passage": "الأصول الكلية ليست الأدلة العقلية المفردة على وجود الله، بل المعاني التي يتأسس منها الإيمان الصحيح. فالإيمان بوجود الله حقيقة يقينية عقلية فطرية؛ وأدلة الإيجاد والإتقان مرتبطة بمبدأ السببية (causal principle)، والإقرار بالخالق مستقر في نفس السويّ الفطرة (innate nature). ولا تستقيم المعرفة الإنسانية إلا بانقسامها إلى ضرورية ونظرية؛ إذ يستلزم تعليق كل نظر على نظر قبله التسلسل، وإثبات القضية بما يتوقف عليها الدور. ومن ثم لا بد من انتهاء الاستدلال إلى مقدمات ضرورية. ولما كانت الضرورات مطلقة، استحال استنادها إلى النسبي؛ ولا مطلق في الوجود إلا الله.",
       "text": "انتهاء الاستدلال إلى مقدمات ضرورية",
       "kind": "توضيح سياقي",
       "title": "ما الذي يبدأ منه الاستدلال؟",
@@ -10514,7 +10514,7 @@
     {
       "id": "h366-p2",
       "chapter": "ch3-6-6",
-      "passage": "يحصر بعض المفكرين الماديين العلم فيما يقبل التحقق التجريبي، ويجعلون الغيب أقرب إلى المجاز، مفترضين انحصار الوجود في المادة. لكن الحكم بالوجود أو العدم يحتاج إلى دليل، ولا تساوي دعوى الجهل دعوى العلم بالعدم. ولا تتحقق التجربة من وجود غير المادة ولا من عدمه؛ فلا يصح نفي وجود الله أو العالم الآخر بها. وأداة البحث في قضايا الدين الماورائية البرهان العقلي المعتمد على البديهيات العقلية التي قد لا تكون حسية.",
+      "passage": "يحصر بعض المفكرين الماديين العلم فيما يقبل التحقق التجريبي، ويجعلون الغيب أقرب إلى المجاز، مفترضين انحصار الوجود في المادة. لكن الحكم بالوجود أو العدم يحتاج إلى دليل، ولا تساوي دعوى الجهل دعوى العلم بالعدم. ولا تتحقق التجربة من وجود غير المادة ولا من عدمه؛ فلا يصح نفي وجود الله أو العالم الآخر بها. وأداة البحث في قضايا الدين الماورائية البرهان العقلي (rational demonstration) المعتمد على البديهيات العقلية التي قد لا تكون حسية.",
       "text": "لا تساوي دعوى الجهل دعوى العلم بالعدم",
       "kind": "توضيح سياقي",
       "title": "حالتان معرفيتان",
@@ -10537,7 +10537,7 @@
     {
       "id": "h366-p3",
       "chapter": "ch3-6-6",
-      "passage": "في رواية هشام بن الحكم عن الإمام الصادق عليه السلام، يلزم من ثبوت الخالق الحكيم المتعالي عن مباشرة خلقه وجودُ سفراء يعبّرون عنه ويدلونهم على مصالحهم. والنبوّة حالة إلهية غيبية تُدرك بها المعارف الرافعة للاختلاف والتناقض في الحياة الإنسانية؛ وتلقيها من الغيب هو الوحي. والنبي حامل النبأ الذي يبيّن صلاح المعاش والمعاد، والرسول حامل رسالة خاصة مشتملة على إتمام حجة تستتبع مخالفتها الهلاك أو العذاب أو نحوهما؛ فللنبي شرف العلم، وللرسول شرف الطاعة.",
+      "passage": "في رواية هشام بن الحكم عن الإمام الصادق عليه السلام، يلزم من ثبوت الخالق الحكيم المتعالي عن مباشرة خلقه وجودُ سفراء يعبّرون عنه ويدلونهم على مصالحهم. والنبوّة حالة إلهية غيبية تُدرك بها المعارف الرافعة للاختلاف والتناقض في الحياة الإنسانية؛ وتلقيها من الغيب هو الوحي (revelation). والنبي حامل النبأ الذي يبيّن صلاح المعاش والمعاد، والرسول حامل رسالة خاصة مشتملة على إتمام حجة تستتبع مخالفتها الهلاك أو العذاب أو نحوهما؛ فللنبي شرف العلم، وللرسول شرف الطاعة.",
       "text": "رسالة خاصة مشتملة على إتمام حجة",
       "kind": "توضيح سياقي",
       "title": "النبأ والرسالة",
@@ -10580,7 +10580,7 @@
     {
       "id": "h366-p5",
       "chapter": "ch3-6-6",
-      "passage": "إذا كانت النبوّة لازمة للهداية إلى الكمال، فلماذا خُتمت بعد محمد صلى الله عليه وآله؟ خُتمت النبوّة التشريعية بنزول أكمل الرسالات وأتمها، فانتفت الحاجة إليها. وأما بيان التعاليم وتطبيقاتها الحقة فتتابعه الإمامة وتستكمله بإيصال الناس إلى التحقق بالدين. والإمامة هداية بأمر الله، لا مطلق إراءة الطريق؛ فالأمر الإلهي الملكوتي هو الوجه الآخر للخلق، المنزه عن قيود الزمان والمكان والتغير. ولا يخلو زمان من إمام، ولا يقوم هذا المقام إلا بسعيد الذات المهتدي بنفسه بتأييد الله وتسديده، المعصوم عن الضلال والمعصية؛ إذ لو احتاج إلى هداية غيره لم يكن مهتديًا بنفسه.",
+      "passage": "إذا كانت النبوّة لازمة للهداية إلى الكمال، فلماذا خُتمت بعد محمد صلى الله عليه وآله؟ خُتمت النبوّة التشريعية (legislative prophethood) بنزول أكمل الرسالات وأتمها، فانتفت الحاجة إليها. وأما بيان التعاليم وتطبيقاتها الحقة فتتابعه الإمامة (imamate) وتستكمله بإيصال الناس إلى التحقق بالدين. والإمامة هداية بأمر الله، لا مطلق إراءة الطريق؛ فالأمر الإلهي الملكوتي هو الوجه الآخر للخلق، المنزه عن قيود الزمان والمكان والتغير. ولا يخلو زمان من إمام، ولا يقوم هذا المقام إلا بسعيد الذات المهتدي بنفسه بتأييد الله وتسديده، المعصوم عن الضلال والمعصية؛ إذ لو احتاج إلى هداية غيره لم يكن مهتديًا بنفسه.",
       "text": "هداية بأمر الله، لا مطلق إراءة الطريق",
       "kind": "توضيح سياقي",
       "title": "الهداية بعد الختم",
@@ -10671,7 +10671,7 @@
     {
       "id": "h371-p2",
       "chapter": "ch3-7-1",
-      "passage": "للإنسان في التصور الإسلامي إرادة ومشيئة يختار بهما أفعاله، وعليهما يقوم التكليف؛ فهو مسؤول عن مراقبتها وإصلاحها. ويقابل هذا الأصل نفي حرية الإرادة الذي ينسبه البحث إلى أكثر أتباع الاتجاه الإلحادي؛ ومن شواهده قول ستيفن هوكينج إن الإرادة الحرة وهم. وإذا كان الإنسان مجبورًا على أفعاله، سقط مسوغ الجزاء والمحاسبة. وإذا اختزلت أفعاله في تفاعلات المادة الكيميائية الخالية من الغاية والإرادة، سقط مسوغ التمييز بين قيم الأفعال.",
+      "passage": "للإنسان في التصور الإسلامي إرادة ومشيئة يختار بهما أفعاله، وعليهما يقوم التكليف؛ فهو مسؤول عن مراقبتها وإصلاحها. ويقابل هذا الأصل نفي حرية الإرادة (free will) الذي ينسبه البحث إلى أكثر أتباع الاتجاه الإلحادي؛ ومن شواهده قول ستيفن هوكينج إن حرية الإرادة وهم. وإذا كان الإنسان مجبورًا على أفعاله، سقط مسوغ الجزاء والمحاسبة. وإذا اختزلت أفعاله في تفاعلات المادة الكيميائية الخالية من الغاية والإرادة، سقط مسوغ التمييز بين قيم الأفعال.",
       "text": "سقط مسوغ الجزاء والمحاسبة",
       "kind": "توضيح سياقي",
       "title": "وجهان لنقد الجبر",
@@ -10875,7 +10875,7 @@
     {
       "id": "h372-p5",
       "chapter": "ch3-7-2",
-      "passage": "يعم مبدأ الأخلاق الخالق وسائر الكائنات العاقلة التي يخبر عنها الدين كالملائكة. فالله يتعامل مع الكائنات بالعدل والرحمة والعفو والفضل والمودة، ويعد إنفاق الإنسان على بني نوعه إقراضًا له، ويرعى الحقوق بين الناس ويجازي المحسن والمسيء. ويعتني بالإنسان لما يميزه من ضمير يدعوه إلى أداء الفاضل لفضله لا لمصلحته. ولا يقتضي اتصاف الله بالأخلاق تماثل السلوك اللائق بالخالق والمخلوق؛ إذ تختلف الاعتبارات لإحاطته بفعله وجهلنا بالغايات التي تتبلور في النشأة الأخرى.",
+      "passage": "يعم مبدأ الأخلاق الخالق وسائر الكائنات العاقلة التي يخبر عنها الدين كالملائكة. فالله يتعامل مع الكائنات بالعدل والرحمة والعفو والفضل والمودة، ويعد إنفاق الإنسان على بني نوعه إقراضًا له، ويرعى الحقوق (rights) بين الناس ويجازي المحسن والمسيء. ويعتني بالإنسان لما يميزه من ضمير يدعوه إلى أداء الفاضل لفضله لا لمصلحته. ولا يقتضي اتصاف الله بالأخلاق تماثل السلوك اللائق بالخالق والمخلوق؛ إذ تختلف الاعتبارات لإحاطته بفعله وجهلنا بالغايات التي تتبلور في النشأة الأخرى.",
       "text": "لا يقتضي اتصاف الله بالأخلاق تماثل السلوك اللائق بالخالق والمخلوق",
       "kind": "توضيح سياقي",
       "title": "عموم القيمة واختلاف الموقع",
@@ -10920,7 +10920,7 @@
     {
       "id": "h372-p7",
       "chapter": "ch3-7-2",
-      "passage": "تقوم دعوى المثالية المفرطة على جعل الدين بعض غير الملزم ملزمًا، وعلى ملاحقة مخالفات لا تضر المجتمع بالجزاء الدنيوي. لكن عناية الشرع تناسب أهمية الفضيلة في الفطرة وآثارها الأخروية ومقتضيات التربية. ولا تستلزم مخالفة كل حكم إلزامي عقوبة دنيوية؛ فلا عقوبة على مجرد الكذب والغيبة وكتمان الشهادة أو ترك بعض الفرائض كالصلاة والصيام والحج عمدًا. ومورد العقوبة هتك اجتماعي للدين كالإفطار المعلن أو إضرار عملي بالآخرين. وتشترط في بعض المخالفات شهادة مخصوصة لا تقوم مقامها الأمارات العقلائية ولو أقنعت القاضي؛ والتجسس منهي عنه. فالنظام متصف بالوسطية والتسهيل والأناة.",
+      "passage": "تقوم دعوى المثالية المفرطة على جعل الدين بعض غير الملزم ملزمًا، وعلى ملاحقة مخالفات لا تضر المجتمع بالجزاء الدنيوي. لكن عناية الشرع تناسب أهمية الفضيلة في الفطرة (innate nature) وآثارها الأخروية ومقتضيات التربية. ولا تستلزم مخالفة كل حكم إلزامي عقوبة دنيوية؛ فلا عقوبة على مجرد الكذب والغيبة وكتمان الشهادة أو ترك بعض الفرائض كالصلاة والصيام والحج عمدًا. ومورد العقوبة هتك اجتماعي للدين كالإفطار المعلن أو إضرار عملي بالآخرين. وتشترط في بعض المخالفات شهادة مخصوصة لا تقوم مقامها الأمارات العقلائية ولو أقنعت القاضي؛ والتجسس منهي عنه. فالنظام متصف بالوسطية والتسهيل والأناة.",
       "text": "لا تستلزم مخالفة كل حكم إلزامي عقوبة دنيوية",
       "kind": "توضيح سياقي",
       "title": "الإلزام والجزاء وطريق الثبوت",
@@ -10985,7 +10985,7 @@
     {
       "id": "h373-p2",
       "chapter": "ch3-7-3",
-      "passage": "لا يحيط العقل بجميع الحقوق الواقعية المتعلقة بالنفس والآخرين، وإن استقل بمعرفة أصول الفضائل. ومن هنا تقتضي العدالة الفردية والاجتماعية دينًا يبين النظام الحقوقي التفصيلي، وتنسجم أصوله وأحكامه الكلية مع الفطرة. والاختلاف ليس في الحاجة إلى التفاصيل، بل في صاحب الصلاحية وأساس تعيينها: يعتمد الاتجاه العلماني القوانين الوضعية ومبادئ اللذة والمنفعة والعرف والمصلحة، بينما الخالق وحده يملك صلاحية التشريع لأنه أعلم بصنعته. فالدين يتمم مكارم الأخلاق، لا يفرض التسلط على الناس أو يحرمهم متاع الحياة.",
+      "passage": "لا يحيط العقل بجميع الحقوق (rights) الواقعية المتعلقة بالنفس والآخرين، وإن استقل بمعرفة أصول الفضائل. ومن هنا تقتضي العدالة الفردية والاجتماعية دينًا يبين النظام الحقوقي التفصيلي، وتنسجم أصوله وأحكامه الكلية مع الفطرة. والاختلاف ليس في الحاجة إلى التفاصيل، بل في صاحب الصلاحية وأساس تعيينها: يعتمد الاتجاه العلماني القوانين الوضعية ومبادئ اللذة والمنفعة والعرف والمصلحة، بينما الخالق وحده يملك صلاحية التشريع لأنه أعلم بصنعته. فالدين يتمم مكارم الأخلاق، لا يفرض التسلط على الناس أو يحرمهم متاع الحياة.",
       "text": "الخالق وحده يملك صلاحية التشريع لأنه أعلم بصنعته",
       "kind": "توضيح سياقي",
       "title": "وجه الصلاحية",
@@ -11029,7 +11029,7 @@
     {
       "id": "h373-p4",
       "chapter": "ch3-7-3",
-      "passage": "يسأل دوكينز عن ضرورة المراقبة للكف عن الأنانية والإجرام. وحضور الشرطة والقضاء يردع كثيرًا ممن لا يكفيهم الضمير، وكذلك الاعتقاد بمراقبة الله إذا صدق الإيمان. لكن إرادة الله التكوينية تعلقت باستكمال الإنسان باختياره لا بالقسر؛ فلا يستلزم الاعتقاد بالدين صلاح صاحبه دائمًا، كما لا يستلزم الإقرار بمشروعية الدولة احترام قوانينها. وقد يغلب الهوى والمصلحة على المؤمن فيخالف حتى القيم العقلية المشتركة، وقد يحترمها غير المتدين فيكون أفضل منه سلوكًا. فلا يثبت هذا التفاوت نفي الخالق أو بطلان الدين.",
+      "passage": "يسأل دوكينز عن ضرورة المراقبة للكف عن الأنانية والإجرام. وحضور الشرطة والقضاء يردع كثيرًا ممن لا يكفيهم الضمير (conscience)، وكذلك الاعتقاد بمراقبة الله إذا صدق الإيمان. لكن إرادة الله التكوينية تعلقت باستكمال الإنسان باختياره لا بالقسر؛ فلا يستلزم الاعتقاد بالدين صلاح صاحبه دائمًا، كما لا يستلزم الإقرار بمشروعية الدولة احترام قوانينها. وقد يغلب الهوى والمصلحة على المؤمن فيخالف حتى القيم العقلية المشتركة، وقد يحترمها غير المتدين فيكون أفضل منه سلوكًا. فلا يثبت هذا التفاوت نفي الخالق أو بطلان الدين.",
       "text": "استكمال الإنسان باختياره لا بالقسر",
       "kind": "توضيح سياقي",
       "title": "الردع غير الإلجاء",
@@ -11051,7 +11051,7 @@
     {
       "id": "h373-p5",
       "chapter": "ch3-7-3",
-      "passage": "غاية الدين إعطاء الله حقه في العبادة والشكر، والنفس حقها الطبيعي، والناس حقوقهم الواقعية، ليتم التكامل اختيارًا وتظهر آثاره في المعاد. ومنطقة الفراغ العقلي هي التشريعات الحقوقية التفصيلية لا الفيزياء والرياضيات. ولتحقيق هذه الغاية قاعدتان: التثبت من الصدور بالتواتر القطعي أو الاطمئنان بنقل الثقات في سلسلة متصلة؛ ثم الفهم بالطرق العرفية العقلائية. وما خالف الأحكام العقلية الضرورية أو العقلائية المشهورة الراسخة يُرد أو يؤول بما يوافقها؛ إذ يمتنع صدور ما يناقض الحكمة والفطرة والكرامة الإنسانية عن المبدأ الإلهي الحكيم. وهذا غير الانتقاء بالهوى.",
+      "passage": "غاية الدين إعطاء الله حقه في العبادة والشكر، والنفس حقها الطبيعي، والناس حقوقهم الواقعية، ليتم التكامل اختيارًا وتظهر آثاره في المعاد. ومنطقة الفراغ العقلي هي التشريعات الحقوقية التفصيلية لا الفيزياء والرياضيات. ولتحقيق هذه الغاية قاعدتان: التثبت من الصدور بالتواتر القطعي (conclusive mass transmission) أو الاطمئنان بنقل الثقات في سلسلة متصلة؛ ثم الفهم بالطرق العرفية العقلائية. وما خالف الأحكام العقلية الضرورية أو العقلائية المشهورة الراسخة يُرد أو يؤول بما يوافقها؛ إذ يمتنع صدور ما يناقض الحكمة والفطرة والكرامة الإنسانية عن المبدأ الإلهي الحكيم. وهذا غير الانتقاء بالهوى.",
       "text": "يُرد أو يؤول بما يوافقها",
       "kind": "توضيح سياقي",
       "title": "حد الرد والتأويل",
@@ -11097,7 +11097,7 @@
     {
       "id": "h373-p7",
       "chapter": "ch3-7-3",
-      "passage": "يسأل دوكينز كيف يخرج الناس للحرب بسبب عدم الإيمان بشيء. والجواب أن النفي يقترن بإثبات: فالمؤمن يثبت الخالق الحكيم واليوم الآخر وينفي الصدفة وأصالة المادة والفناء؛ ويقابله التصور الإلحادي المادي المثبت لخالقية الكون وأصالة المادة والانتخاب الطبيعي. ويربط المصري ازدياد الميل إلى الجريمة باجتماع طلب اللذات المادية مع إنكار الرقيب والجزاء بعد الموت وإمكان الهروب من القانون، كما في احتجاجه بشعار دوكينز الداعي إلى الاستمتاع بالحياة. ويستثني أصحاب الضمائر الحية والنفوس الشريفة، الذين يردعهم وازعهم ولو غاب الرقيب الخارجي.",
+      "passage": "يسأل دوكينز كيف يخرج الناس للحرب بسبب عدم الإيمان بشيء. والجواب أن النفي يقترن بإثبات: فالمؤمن يثبت الخالق الحكيم واليوم الآخر وينفي الصدفة وأصالة المادة والفناء؛ ويقابله التصور الإلحادي المادي المثبت لخالقية الكون وأصالة المادة والانتخاب الطبيعي (natural selection). ويربط المصري ازدياد الميل إلى الجريمة باجتماع طلب اللذات المادية مع إنكار الرقيب والجزاء بعد الموت وإمكان الهروب من القانون، كما في احتجاجه بشعار دوكينز الداعي إلى الاستمتاع بالحياة. ويستثني أصحاب الضمائر الحية والنفوس الشريفة، الذين يردعهم وازعهم ولو غاب الرقيب الخارجي.",
       "text": "النفي يقترن بإثبات",
       "kind": "توضيح سياقي",
       "title": "النفي والمنظومة",
@@ -11187,7 +11187,7 @@
     {
       "id": "h382-p4",
       "chapter": "ch3-8-2",
-      "passage": "العلم المطلوب مطابق للواقع، والموجود يمتزج فيه الحق والباطل، وكذلك المعرفة الدينية. فلا تعارض حقيقي بين المطلوبين، وإن وقع بين المعارف الموجودة. والعلم في طول الدين، يكشف الكيفية، والدين العلل والأسباب والغايات. وتعضد العلاقة الإلهامات واستيحاء التقنيات من الخلقة. ويعتمد العلم مقدمات ميتافيزيقية كالعلية؛ والاستقراء مفيد للظن ما لم ينضم إليه برهان عقلي صحيح يفيد أحكامًا دائمة أو أكثرية. ويحث القرآن على التفكر في الطبيعة، ويعد عزيزي إخباره بحقائق اكتشفت لاحقًا من خدماته للعلم.",
+      "passage": "العلم المطلوب مطابق للواقع، والموجود يمتزج فيه الحق والباطل، وكذلك المعرفة الدينية. فلا تعارض حقيقي بين المطلوبين، وإن وقع بين المعارف الموجودة. والعلم في طول الدين، يكشف الكيفية، والدين العلل والأسباب والغايات. وتعضد العلاقة الإلهامات واستيحاء التقنيات من الخلقة. ويعتمد العلم مقدمات ميتافيزيقية كالعلية؛ والاستقراء (induction) مفيد للظن ما لم ينضم إليه برهان عقلي صحيح يفيد أحكامًا دائمة أو أكثرية. ويحث القرآن على التفكر في الطبيعة، ويعد عزيزي إخباره بحقائق اكتشفت لاحقًا من خدماته للعلم.",
       "text": "فلا تعارض حقيقي بين المطلوبين، وإن وقع بين المعارف الموجودة",
       "kind": "توضيح سياقي",
       "title": "مستويان للمعرفة",
@@ -11299,7 +11299,7 @@
     {
       "id": "h383-p1",
       "chapter": "ch3-8-3",
-      "passage": "اتخذ اتجاهان التعارض بين العلم والدين أساسًا لموقفهما. فالأول قوم يتظاهرون بالتدين، يستغلون الدين وجهل الناس للارتزاق، ويبقونهم في الجهالة ويسترون عيوبهم باسم الدين، ويردون العلم بدعوى منافاته للدين. والثاني شريحة من المثقفين نبذت القيم الإنسانية والأخلاقية، فتتخذ العلم حاجزًا عن التقرب إلى الدين وذريعة لعدم الالتزام. أما الاتجاه الثالث فينتفع بالعلم والدين معًا وينفي التنافي بينهما؛ فموضوع النظر الخدمات المتبادلة بينهما ومدى تعاضدهما.",
+      "passage": "اتخذ اتجاهان التعارض بين العلم والدين (conflict between science and religion) أساسًا لموقفهما. فالأول قوم يتظاهرون بالتدين، يستغلون الدين وجهل الناس للارتزاق، ويبقونهم في الجهالة ويسترون عيوبهم باسم الدين، ويردون العلم بدعوى منافاته للدين. والثاني شريحة من المثقفين نبذت القيم الإنسانية والأخلاقية، فتتخذ العلم حاجزًا عن التقرب إلى الدين وذريعة لعدم الالتزام. أما الاتجاه الثالث فينتفع بالعلم والدين معًا وينفي التنافي بينهما؛ فموضوع النظر الخدمات المتبادلة بينهما ومدى تعاضدهما.",
       "text": "الخدمات المتبادلة بينهما",
       "kind": "توضيح سياقي",
       "title": "جهتا الخدمة",
@@ -11320,7 +11320,7 @@
     {
       "id": "h383-p2",
       "chapter": "ch3-8-3",
-      "passage": "يكشف تطور العلوم أبعادًا جديدة من الإعجاز العلمي للقرآن؛ إذ أخبر عن حركة الأرض ولقاح النباتات وأطوار الجنين قبل أربعة عشر قرنًا، وبإثبات بعض هذه الحقائق حسيًا يتبين للمقتصرين على التجربة أحقية القرآن وعظمة الله. وتكشف العلوم الروابط الدقيقة بين أجزاء الشيء وبين الأشياء، فتتهيأ الصغرى في برهان النظم. وبضم الكبرى الكلية إليها يستدل على الناظم الحكيم القادر العليم. وإذا طلب الإنسان الحداثي بالعلم الرفاه والراحة واللذة، انتفع به المؤمن لترسيخ اعتقاده بالله وحكمته وإتقان صنعه.",
+      "passage": "يكشف تطور العلوم أبعادًا جديدة من الإعجاز العلمي للقرآن؛ إذ أخبر عن حركة الأرض ولقاح النباتات وأطوار الجنين قبل أربعة عشر قرنًا، وبإثبات بعض هذه الحقائق حسيًا يتبين للمقتصرين على التجربة أحقية القرآن وعظمة الله. وتكشف العلوم الروابط الدقيقة بين أجزاء الشيء وبين الأشياء، فتتهيأ الصغرى في برهان النظم (argument from design). وبضم الكبرى الكلية إليها يستدل على الناظم الحكيم القادر العليم. وإذا طلب الإنسان الحداثي بالعلم الرفاه والراحة واللذة، انتفع به المؤمن لترسيخ اعتقاده بالله وحكمته وإتقان صنعه.",
       "text": "الصغرى في برهان النظم",
       "kind": "توضيح سياقي",
       "title": "دور الكشف في القياس",
@@ -11364,7 +11364,7 @@
     {
       "id": "h383-p4",
       "chapter": "ch3-8-3",
-      "passage": "يضع الدين للعلم موازين أخلاقية وإيمانية ومعنوية؛ فخروجه عن القيم قد يؤدي إلى ارتكاب الجرائم باسمه وبسببه، والإيمان ينير طريقه ويعين له الغايات. ومع تقدم العلوم الطبيعية لم تفِ بالجواب عن منشأ العالم وغايته، وسبب خلق الإنسان ومكانته ومصيره، ومعنى الحياة ومصدرها، والوظائف والحقوق، والحسن والقبيح. وظهرت أضرار العلم بلا إيمان وتجلت العودة إلى الدين والمعنوية في منتصف القرن العشرين. فالدين يجيب عن الأسئلة المبدئية التي يقصر العلم الطبيعي عن جوابها.",
+      "passage": "يضع الدين للعلم موازين أخلاقية وإيمانية ومعنوية؛ فخروجه عن القيم قد يؤدي إلى ارتكاب الجرائم باسمه وبسببه، والإيمان ينير طريقه ويعين له الغايات. ومع تقدم العلوم الطبيعية (natural sciences) لم تفِ بالجواب عن منشأ العالم وغايته، وسبب خلق الإنسان ومكانته ومصيره، ومعنى الحياة ومصدرها، والوظائف والحقوق، والحسن والقبيح. وظهرت أضرار العلم بلا إيمان وتجلت العودة إلى الدين والمعنوية في منتصف القرن العشرين. فالدين يجيب عن الأسئلة المبدئية التي يقصر العلم الطبيعي عن جوابها.",
       "text": "الأسئلة المبدئية التي يقصر العلم الطبيعي عن جوابها",
       "kind": "توضيح سياقي",
       "title": "المعرفة والغاية",
@@ -11493,7 +11493,7 @@
     {
       "id": "h312-pluralism",
       "chapter": "ch3-1-2",
-      "passage": "Reducing religion to private feelings is false. Respect for diversity requires serious examination of religious claims. Avoiding it in the name of politeness is a failure of intellectual nerve. Religious Pluralism, in the specific form that treats doctrines as false or meaningless and evaluates traditions only by its own moral ideal, is self-refuting and self-contradictory.",
+      "passage": "Reducing religion to private feelings is false. Respect for diversity requires serious examination of religious claims. Avoiding it in the name of politeness is a failure of intellectual nerve. Religious Pluralism (التعددية الدينية), in the specific form that treats doctrines as false or meaningless and evaluates traditions only by its own moral ideal, is self-refuting and self-contradictory.",
       "text": "self-refuting and self-contradictory",
       "kind": "Contextual explanation",
       "title": "Which Religious Pluralism is at issue?",
