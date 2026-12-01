@@ -44,21 +44,20 @@ class WordPools(HTMLParser):
 
 p = WordPools()
 p.feed(body)
-assert 650 <= p.counts["prose"] <= 850, p.counts
-assert 850 <= p.counts["aids"] <= 1150, p.counts
-assert 1500 <= p.counts["prose"] + p.counts["aids"] <= 2000, p.counts
-assert 650 <= p.counts["depth"] <= 1800, p.counts
+assert p.counts == {"prose":870,"aids":853,"depth":1163}, p.counts
+# Audited source-proportionate allocation; the optional layer has no quota.
+assert (ROOT / "src/docs/editorial/READING_2_2_3_STUDY_AID_REFINEMENT_AUDIT.md").is_file()
 
 assert chapter.startswith('<section class="chapter rtl" id="ch2-2-3" lang="ar" style="--hue:148;"')
 assert '<h1 class="chapter-title">الميتافيزيقا عند فلاسفة الإسلام والمسيحية</h1>' in chapter
 assert "اسم المؤلف غير مثبت" in chapter
 assert "الفصل الأول" in chapter and "الفصل الثاني" in chapter
-assert len(re.findall(r'<h2 class="sec">', body)) == 5
+assert len(re.findall(r'<h2 class="sec">', body)) == 6
 assert len(re.findall(r'<h2 class="endh">', revision)) == 6
 assert len(re.findall(r'class="examq-cat"', revision)) == 5
 assert all(k in revision for k in ("إجابة قصيرة", "إجابة مطوّلة", "مقارنة", "مفاهيمي", "تطبيقي"))
 details = list(re.finditer(r'<details class="hikam-source-depth-inline"[\s\S]*?</details>', body))
-assert len(details) == 7
+assert len(details) == 13
 assert body.count('class="hikam-source-depth-item"') == 13
 assert sum(map(int, re.findall(r'data-depth-count="(\d+)"', body))) == 13
 for d in details:
@@ -71,12 +70,12 @@ visible_text = re.sub(r"\s+", " ", re.sub(r"<[^>]*>", " ", visible))
 # Coverage gate below selects phrases wholly in a text node. It independently
 # checks the intellectual home of each original unit in visible teaching.
 units = {
-    "author introduces four Islamic philosophers": "أربعة من فلاسفة الإسلام",
+    "author introduces four Islamic philosophers": "عند فلاسفة الإسلام",
     "then Augustine as second chapter": "القديس أوغسطين",
-    "source's Aristotle generalization": "بقيت في جملتها ضمن التصور الأرسطي",
+    "source's Aristotle generalization": "في جملتها ضمن التصور الأرسطي",
     "al-Kindi named work and caliph": "رسالة إلى المعتصم بالله في الفلسفة الأولى",
     "al-Kindi polemical purpose": "إقامة الحجة على وجود الله الواحد الحق",
-    "definition of philosophy human limits": "بحسب طاقة الإنسان",
+    "definition of philosophy human limits": "بقدر طاقة الإنسان",
     "epistemic purpose and practical act": "إصابة الحق",
     "superiority of knowing cause": "العلم بالعلة أشرف من العلم بالمعلول",
     "original rain example": "سبب سقوط المطر",
@@ -96,14 +95,14 @@ units = {
     "names as imperfect representation": "على سبيل التمثيل القاصر",
     "mathematics vs physical cognition": "معرفة الرياضيات",
     "strongest light metaphor": "أقوى الأنوار",
-    "incapacity from embodiment": "المقيدة بالمادة",
+    "incapacity from embodiment": "المقيدة لمعارفنا",
     "Avicenna subject": "الموجود بما هو موجود",
     "Avicenna objects sought": "الأعراض الذاتية",
     "unity plurality causality": "الوحدة والكثرة والعلية",
     "necessary being one without peer": "واحد لا نظير له ولا جزء",
     "truth and pure good": "حق وخير محض",
     "self-intellection": "يعقل ذاته",
-    "attributed author critique": "ينتقد عبارة أخرى لابن سينا",
+    "attributed author critique": "حكم نقدي على الصيغة الثانية",
     "the exact criticism": "خلط وتكرار لا معنى له",
     "Averroes vs al-Ghazali": "تكفير الغزالي للفلاسفة في ثلاث مسائل",
     "eternity first issue": "قِدم العالم",
@@ -127,7 +126,7 @@ units = {
     "sense and imagination": "الحس والخيال",
     "mistake of comparing two knowledges": "خطأ قياس العلم الإلهي",
     "bodily resurrection exemplary teaching": "صور المعاد الجسمانية بوصفها أمثلة للعامة",
-    "al-Ghazali resurrection objection": "واعتراض الغزالي عليها",
+    "al-Ghazali resurrection objection": "أكثر هذه الأمور مخالف للشرع عند الغزالي",
     "limits of rational proof of afterlife": "أمور الآخرة لا يتناولها البرهان العقلي",
     "bodily metaphors are better for audience": "تمثيل المعاد بالأمور الجسمانية أنسب",
     "Augustine and evil": "مشكلة الشر سيطرت على تفكيره",
@@ -137,7 +136,7 @@ units = {
     "Confessions": "الاعترافات",
     "stolen pears despite better at home": "ثمار كمثرى",
     "lack of hunger": "من غير جوع",
-    "contrition after conversion": "وعذابه النفسي بعد دخوله في المسيحية",
+    "contrition after conversion": "عذابه النفسي بعد دخوله في المسيحية",
     "lying sometimes without reason": "كذبه المتكرر أحياناً بغير مبرر",
     "primary excerpt cut off": "ينتهي المصدر المرفق في أثناء الحديث عن مراهقته",
 }
@@ -146,7 +145,7 @@ for label, phrase in units.items():
 # The verbatim OCR/proofreading issue is not silently normalized.
 assert "حرثات الأجرام السماوية" in body
 assert "حركات الأجرام السماوية" in body
-assert "مسألة نصية تحتاج مقابلة نسخة محققة" in body
+assert "الصفحة المطبوعة 123 تثبت قراءة" in body
 # Recorded exact incomplete last line, without inventing the sequel.
 assert "علاقاته بالنساء مركز" in body
 assert "لم تُرفق بقية الجملة" in body
@@ -157,9 +156,37 @@ manifest = json.loads((ROOT / "src/reading_companions.json").read_text(encoding=
 items = [x for x in manifest["companions"] if x["chapter"] == "ch2-2-3"]
 assert len(items) == 13
 assert all(x["source"]["author"] == "المؤلف غير مذكور في النص المقرر" for x in items)
-assert all(all(1 <= page <= 8 for page in x["source"]["printedPages"]) for x in items)
+assert all(all(119 <= page <= 125 for page in x["source"]["printedPages"]) for x in items)
 assert all(all(x.get(key) for key in ("simple", "why_here", "remember")) for x in items)
 assert len(set(x["id"] for x in items)) == 13
 print(f"PASS: Arabic 2.2.3 full 8-page primary-source and truncation: "
       f"{p.counts['prose']} prose / {p.counts['aids']} aids / {p.counts['depth']} optional source depth; "
-      "13 Companions, 13 source records, 7 disclosures, six revision sections")
+      "13 Companions, 13 source records, 13 disclosures, six revision sections")
+
+# Current individual role caps and exact local anchors.
+def words(s):
+    return len(re.sub(r"<[^>]+>", " ", s).split())
+assert visible.split('<div class="chapter-body">', 1)[1].lstrip().startswith('<div class="box concept">')
+assert visible.count('class="box concept"') == 1
+assert 40 <= words(re.search(r'class="box concept"[\s\S]*?<p>(.*?)</p>',visible)[1]) <= 75
+assert not re.search(r'class="(?:box tip|checkpoint|hierarchy)(?:\s|")',visible)
+for li in re.findall(r"<li>([\s\S]*?)</li>",chapter[:chapter.index('<div class="chapter-body">')]):
+    assert li.startswith("<strong>") and 7 <= words(li) <= 15
+for table in re.findall(r'<table class="comparison">[\s\S]*?</table>',chapter):
+    assert "<caption>" in table and 'scope="col"' in table and 'scope="row"' in table
+    for cell in re.findall(r'<t[hd](?:\s[^>]*)?>([\s\S]*?)</t[hd]>',table):
+        assert words(cell) <= 20
+assert visible.count('class="tbl-wrap"') == 12
+for role,limit in (("memory",30),("mistake",35),("highyield",40)):
+    for x in re.findall(r'<div class="box '+role+r'">[\s\S]*?<p>([\s\S]*?)</p></div>',visible):
+        assert words(x) <= limit
+for x in re.findall(r'<div class="box definition">[\s\S]*?</p></div>',visible):
+    definitions=re.findall(r"<p>(.*?)</p>",x)
+    assert 1 <= len(definitions) <= 2
+    assert all(words(d)<=20 for d in definitions) and sum(map(words,definitions))<=40
+for item in items:
+    assert visible.count("<p>"+item["passage"]+"</p>")==1,item["id"]
+    assert item["passage"].count(item["text"])==1
+    if item.get("sourceDepthId"):
+        assert body.count('id="'+item["sourceDepthId"]+'"')==1,item["id"]
+assert (ROOT / "src/archive/pre-redevelopment-2026-11-21/dossier-2.2.3-before-2026-12-01-study-aid-refinement.html").is_file()

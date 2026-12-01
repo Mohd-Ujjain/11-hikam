@@ -441,12 +441,12 @@ assert "اسم المؤلف غير مثبت" in d223
 assert len(re.findall(r'<h2 class="endh">', d223)) == 6
 assert len(re.findall(r'class="examq-cat"', d223)) == 5
 d223_depths = list(re.finditer(r'<details class="hikam-source-depth-inline"[\s\S]*?</details>', d223_body))
-assert len(d223_depths) == 7
+assert len(d223_depths) == 13
 assert d223_body.count('class="hikam-source-depth-item"') == 13
 assert sum(map(int, re.findall(r'data-depth-count="(\d+)"', d223_body))) == 13
 for entry in d223_items:
     assert entry['source']['author'] == 'المؤلف غير مذكور في النص المقرر'
-    assert all(1 <= page <= 8 for page in entry['source']['printedPages'])
+    assert all(119 <= page <= 125 for page in entry['source']['printedPages'])
     assert all(entry.get(k) for k in ('simple', 'why_here', 'remember'))
 for disclosure in d223_depths:
     assert d223_body[:disclosure.start()].rstrip().endswith('</p>'), "2.2.3 Source Depth must immediately follow prose"
