@@ -27,20 +27,20 @@ def screen(browser, url):
             assert wrap.evaluate("(e)=>getComputedStyle(e).overflowX")=="auto"
             assert table.evaluate("(e)=>getComputedStyle(e).direction")=="ltr"
         for selector,n in ((".hierarchy",0),(".box.mistake",1),
-                           (".box.definition",5),(".box.memory",5),(".box.concept",1),(".box.highyield",2),(".golden-quote",3),
+                           (".box.definition",4),(".box.memory",2),(".box.concept",1),(".box.highyield",1),(".golden-quote",3),
                            (".box.tip",0),(".analogy",1),
                            (".concept-rel",1),(".checkpoint",0)):
             got=chapter.locator(":scope > .chapter-body "+selector).count()
             assert got==n,(selector,width,got)
         details=chapter.locator(":scope > .chapter-body details.hikam-source-depth-inline")
-        assert details.count()==5
-        assert all(details.nth(i).get_attribute("open") is None for i in range(5))
+        assert details.count()==12
+        assert all(details.nth(i).get_attribute("open") is None for i in range(12))
         assert chapter.locator(":scope > .end-block .endh").count()==6
         assert chapter.locator(":scope > .end-block .examq-cat").count()==5
         assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2"), width
         if width==390:
             tables.nth(4).scroll_into_view_if_needed()
-            tables.nth(3).screenshot(path=str(ARTIFACTS/"critchley-115-tables-mobile-ltr.png"))
+            tables.nth(4).screenshot(path=str(ARTIFACTS/"critchley-115-tables-mobile-ltr.png"))
         assert chapter.locator(".hikam-companion-trigger").count()==9
         cue=chapter.locator(".hikam-companion-trigger").first
         cue.scroll_into_view_if_needed()
@@ -61,7 +61,7 @@ def screen(browser, url):
         assert details.first.get_attribute("open") is None
         no_errors(page,f"1.1.5 fine-tuning LTR {width}")
         ctx.close()
-    print("PASS 1.1.5 scoped mobile/desktop LTR, 5 accessible comparisons and 5 optional Source Depth groups",flush=True)
+    print("PASS 1.1.5 scoped mobile/desktop LTR, 5 accessible comparisons and 12 optional Source Depth groups",flush=True)
 
 def print_a4(browser,url):
     ctx=context(browser,1024)
