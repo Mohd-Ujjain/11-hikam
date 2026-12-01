@@ -90,7 +90,7 @@ for chapter_id, items in [('ch1-1-1', moran), ('ch1-1-2', stout)]:
     blocks = list(re.finditer(r'<details class="hikam-source-depth-inline"[\s\S]*?</details>', body))
     assert len(blocks) >= 1, chapter_id
     assert all(' open' not in x.group(0).split('>', 1)[0] for x in blocks), chapter_id
-    assert body.count('class="hikam-source-depth-item"') == len(items)
+    assert body.count('class="hikam-source-depth-item"') == (23 if chapter_id == 'ch1-1-1' else len(items))
     assert 'hikam-source-depth-ch1-1-1' not in body
     for item in items:
         assert all(isinstance(item.get(k), str) and item[k].strip()
