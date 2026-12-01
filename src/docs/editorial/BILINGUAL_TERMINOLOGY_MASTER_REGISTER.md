@@ -552,7 +552,7 @@ Source baseline: d53d0c57997ad99f4642d87306119cf4b15379be. All nineteen active a
 | falsifiability | القابلية للتفنيد | 1.1.3 |
 | token identity | هوية الحالات الفردية | 1.1.3 |
 | screening off | حجب الارتباط | 1.1.3 |
-| epistemology | نظرية المعرفة | 1.1.3, 1.1.5, 2.2.2 |
+| epistemology | نظرية المعرفة | 1.1.3, 1.1.5 |
 | demarcation | التمييز بين العلم واللاعلم | 1.1.3 |
 | explanandum | المفسَّر | 1.1.3 |
 | induction | الاستقراء | 1.1.3 |
@@ -677,7 +677,7 @@ Source baseline: d53d0c57997ad99f4642d87306119cf4b15379be. All nineteen active a
 | world of Forms | عالم المثل | 2.1.8 |
 | tyranny | الطاغوتية | 2.1.8 |
 | monarchy | الملكية | 2.1.8 |
-| epistemology | الإبستمولوجيا | 2.2.1 |
+| epistemology | الإبستمولوجيا | 2.2.1, 2.2.2 (technical headword retained to avoid making its definition tautological) |
 | being qua being | الوجود بما هو وجود | 2.2.1, 2.2.3, 2.2.6 |
 | presupposition | الافتراض السابق | 2.2.1 |
 | first philosophy | الفلسفة الأولى | 2.2.1, 2.2.3, 2.2.4 |
