@@ -1,7 +1,7 @@
 # Takhassus Dossiers — Bilingual Terminology Master Register
 
 **توحيد المصطلحات الفلسفية والعلمية بين العربية والإنجليزية**  
-Version 0.4 · 1 December 2026 · Editorial working register  
+Version 0.5 · 1 December 2026 · Editorial working register  
 Suggested repository location: `src/docs/editorial/BILINGUAL_TERMINOLOGY_MASTER_REGISTER.md`
 
 ## 1. Binding rules for this pass
@@ -486,3 +486,270 @@ Opposite-language aliases were reconciled to the preferred entries rather than p
 | 3.4.4 | Mere evolution | مجرد التطور |
 | 3.4.9 | replicator-first | الناسخ الذاتي أولًا |
 | 3.6.3 | التكافل | social solidarity |
+
+
+## Sections 1–2 contextual terminology supplement (1 December 2026)
+
+Source baseline: d53d0c57997ad99f4642d87306119cf4b15379be. All nineteen active assigned readings were retrieved through Drive (six Arabic Word texts and thirteen English PDF text extractions). The following additional contextual placements in the authored dossiers supplement, rather than supersede, the earlier Section 3 register. Original Arabic terminology and existing register equivalents were preferred; local technical translations are editorial equivalents restricted to the indicated dossier sense. They are not evidence of a universal bilingual synonym. Exact quotations, source depth, bibliography, and existing cue paragraphs were protected. See the implementation audit for actual placements and held candidates. The limited lexical changes in this branch do not establish a universal replacement rule outside the reviewed context.
+
+| English | Arabic | Dossier placement(s) |
+|---|---|---|
+| Continental philosophy | الفلسفة القارية | 1.1.1, 1.1.5 |
+| transcendental inquiry | البحث الترانسندنتالي | 1.1.1 |
+| scheme/content dualism | ثنائية المخطط والمحتوى | 1.1.1 |
+| analytic philosophy | الفلسفة التحليلية | 1.1.1 |
+| professionalization | إضفاء الطابع المهني | 1.1.1 |
+| confirmation holism | كلانية التأييد | 1.1.1 |
+| anti-psychologism | مناهضة النزعة النفسانية | 1.1.1 |
+| context principle | مبدأ السياق | 1.1.1 |
+| logical identity | الهوية المنطقية | 1.1.1 |
+| verificationism | مذهب التحقق | 1.1.1 |
+| grand narrative | السردية الكبرى | 1.1.1 |
+| social identity | الهوية الاجتماعية | 1.1.1 |
+| temporal logic | المنطق الزماني | 1.1.1 |
+| existentialism | الوجودية | 1.1.1 |
+| phenomenology | الظاهراتية | 1.1.1 |
+| psychologism | النزعة النفسانية | 1.1.1 |
+| logical form | الصورة المنطقية | 1.1.1 |
+| reductionism | الاختزالية | 1.1.1 |
+| grammatology | علم الكتابة | 1.1.1 |
+| modal logic | منطق الجهات | 1.1.1 |
+| naturalism | الطبيعيانية | 1.1.1 |
+| empiricism | التجريبية | 1.1.1 |
+| intuition | الحدس | 1.1.1 |
+| ecosophy | الفلسفة البيئية | 1.1.1 |
+| idealism | المثالية | 1.1.1, 2.1.8 |
+| rule-utilitarianism | نفعية القاعدة | 1.1.2 |
+| act-utilitarianism | نفعية الفعل | 1.1.2 |
+| alternative possibilities | الإمكانات البديلة | 1.1.2 |
+| preference utilitarianism | نفعية التفضيلات | 1.1.2 |
+| open question argument | حجة السؤال المفتوح | 1.1.2 |
+| reflective equilibrium | التوازن التأملي | 1.1.2 |
+| naturalistic fallacy | المغالطة الطبيعيانية | 1.1.2 |
+| homeostatic cluster | عنقود متوازن ذاتيًا | 1.1.2 |
+| universalizability | القابلية للتعميم | 1.1.2 |
+| Humean internalism | الداخلانية الهيومية | 1.1.2 |
+| reactive attitudes | المواقف الانفعالية | 1.1.2 |
+| prima facie duty | الواجب المبدئي | 1.1.2 |
+| consequentialism | العواقبية | 1.1.2 |
+| non-cognitivism | اللامعرفية الأخلاقية | 1.1.2 |
+| internal reason | السبب الداخلي | 1.1.2 |
+| contractualism | التعاقدية | 1.1.2 |
+| utilitarianism | مذهب المنفعة | 1.1.2, 2.1.5 |
+| prescriptivism | المذهب التوجيهي | 1.1.2 |
+| particularism | الجزئية الأخلاقية | 1.1.2 |
+| thin concepts | المفاهيم الأخلاقية الرقيقة | 1.1.2 |
+| error theory | نظرية الخطأ | 1.1.2 |
+| emotivism | المذهب الانفعالي | 1.1.2 |
+| naturalized epistemology | نظرية المعرفة المؤطّرة طبيعيًا | 1.1.3 |
+| conditional probability | الاحتمال الشرطي | 1.1.3 |
+| underdetermination | عدم كفاية الأدلة لتعيين النظرية | 1.1.3 |
+| incommensurability | عدم القابلية للقياس المشترك | 1.1.3 |
+| Bayesian updating | التحديث البايزي | 1.1.3 |
+| theory-dependence | الاعتماد على النظرية | 1.1.3 |
+| falsificationism | مذهب التفنيد | 1.1.3 |
+| instrumentalism | الأداتية | 1.1.3 |
+| falsifiability | القابلية للتفنيد | 1.1.3 |
+| token identity | هوية الحالات الفردية | 1.1.3 |
+| screening off | حجب الارتباط | 1.1.3 |
+| epistemology | نظرية المعرفة | 1.1.3, 1.1.5 |
+| demarcation | التمييز بين العلم واللاعلم | 1.1.3 |
+| explanandum | المفسَّر | 1.1.3 |
+| induction | الاستقراء | 1.1.3 |
+| deduction | الاستنباط | 1.1.3 |
+| reduction | الاختزال | 1.1.3 |
+| explanans | المفسِّر | 1.1.3 |
+| existential phenomenology | الظاهراتية الوجودية | 1.1.4 |
+| poststructuralism | ما بعد البنيوية | 1.1.4 |
+| being-for-itself | الوجود لأجل ذاته | 1.1.4, 2.2.2 |
+| being-in-itself | الوجود في ذاته | 1.1.4, 2.2.2 |
+| power-knowledge | السلطة والمعرفة | 1.1.4 |
+| intentionality | القصدية | 1.1.4 |
+| deconstruction | التفكيك | 1.1.4 |
+| consciousness | الوعي | 1.1.4 |
+| authenticity | الأصالة | 1.1.4 |
+| logocentrism | المركزية اللوغوسية | 1.1.4 |
+| archaeology | أركيولوجيا المعرفة | 1.1.4 |
+| nothingness | العدم | 1.1.4 |
+| nihilation | الإعدام | 1.1.4 |
+| différance | الاختلاف والإرجاء | 1.1.4 |
+| bad faith | سوء النية | 1.1.4 |
+| genealogy | الجينالوجيا | 1.1.4 |
+| episteme | الإبستيمي | 1.1.4 |
+| final causes | العلل الغائية | 1.1.5 |
+| naturalistic ontology | أنطولوجيا طبيعيانية | 1.1.5 |
+| causal knowledge | المعرفة السببية | 1.1.5 |
+| explanatory gap | الفجوة التفسيرية | 1.1.5 |
+| natural science | العلم الطبيعي | 1.1.5 |
+| contemplation | التأمل | 1.1.5 |
+| obscurantism | الظلامية | 1.1.5 |
+| teleology | الغائية | 1.1.5 |
+| scientism | العلموية | 1.1.5 |
+| felt gap | الفجوة الوجدانية | 1.1.5 |
+| wisdom | الحكمة | 1.1.5 |
+| passive voice of politics | صيغة المبني للمجهول في السياسة | 2.1.1 |
+| political philosophy | الفلسفة السياسية | 2.1.1 |
+| theory and practice | النظرية والممارسة | 2.1.1 |
+| practice concepts | مفاهيم الممارسة | 2.1.1 |
+| ethical ideals | المثل الأخلاقية | 2.1.1 |
+| justification | التبرير | 2.1.1, 2.1.3 |
+| legitimacy | المشروعية | 2.1.1 |
+| value-conferring justice | العدالة المانحة للقيمة | 2.1.2 |
+| political community | الجماعة السياسية | 2.1.2 |
+| positive morality | الأخلاق الوضعية | 2.1.2 |
+| de jure warrant | المسوغ القانوني | 2.1.2 |
+| de facto power | السلطة الفعلية | 2.1.2 |
+| civic parity | التكافؤ المدني | 2.1.2 |
+| common good | الصالح العام | 2.1.2 |
+| res publica | الشأن العام | 2.1.2 |
+| common bad | الشر العام | 2.1.2 |
+| justice | العدالة | 2.1.2, 2.1.6, 2.1.8 |
+| self-defence | الدفاع عن النفس | 2.1.3 |
+| cosmopolitan just cause | المسوغ العادل الكوسموبوليتي | 2.1.3 |
+| cultivation of enmity | تنمية العداوة | 2.1.3 |
+| noncombatant immunity | حصانة غير المقاتلين | 2.1.3 |
+| statist just cause | المسوغ العادل الدولتي | 2.1.3 |
+| supreme emergency | حالة الطوارئ القصوى | 2.1.3 |
+| just-war pacifism | السلمية القائمة على الحرب العادلة | 2.1.3 |
+| jus ad bellum | عدالة اللجوء إلى الحرب | 2.1.3 |
+| sliding scale | المقياس المتدرج | 2.1.3 |
+| jus in bello | العدالة في إدارة الحرب | 2.1.3 |
+| sovereignty | السيادة | 2.1.3 |
+| pacifism | مذهب السلم | 2.1.3 |
+| excuse | العذر | 2.1.3 |
+| majority tyranny | طغيان الأغلبية | 2.1.4 |
+| representative democracy | الديمقراطية التمثيلية | 2.1.4 |
+| mixed-motivation voting | التصويت بدوافع مختلطة | 2.1.4 |
+| political authority | السلطة السياسية | 2.1.4 |
+| descriptive inquiry | البحث الوصفي | 2.1.4 |
+| instrumental value | القيمة الأداتية | 2.1.4 |
+| normative inquiry | البحث المعياري | 2.1.4 |
+| direct democracy | الديمقراطية المباشرة | 2.1.4 |
+| political power | القوة السياسية | 2.1.4, 2.1.7 |
+| intrinsic value | القيمة الذاتية | 2.1.4 |
+| craft analogy | قياس الحكم على الصنعة | 2.1.4 |
+| guardianship | حكم الأوصياء | 2.1.4 |
+| jury theorem | مبرهنة هيئة المحلفين | 2.1.4 |
+| democracy | الديمقراطية | 2.1.4, 2.1.8 |
+| infallibility assumption | افتراض العصمة | 2.1.5 |
+| tyranny of the majority | طغيان الأغلبية | 2.1.5 |
+| other-regarding action | الفعل المتعلق بالغير | 2.1.5 |
+| rights-based interests | المصالح القائمة على الحقوق | 2.1.5 |
+| utilitarian legislator | المشرّع النفعي | 2.1.5 |
+| self-regarding action | الفعل المتعلق بالذات | 2.1.5 |
+| liberty principle | مبدأ الحرية | 2.1.5 |
+| general utility | المنفعة العامة | 2.1.5 |
+| harm principle | مبدأ الضرر | 2.1.5 |
+| natural rights | الحقوق الطبيعية | 2.1.5, 2.1.6 |
+| paternalism | الوصائية | 2.1.5 |
+| fallibility | قابلية الخطأ | 2.1.5 |
+| dead dogma | العقيدة الجامدة | 2.1.5 |
+| coercion | الإكراه | 2.1.5 |
+| offence | الإساءة | 2.1.5 |
+| extreme liberal individualism | الفردانية الليبرالية المتطرفة | 2.1.6 |
+| liberal individualism | الفردانية الليبرالية | 2.1.6 |
+| primacy of justice | أولوية العدالة | 2.1.6 |
+| human flourishing | الازدهار الإنساني | 2.1.6 |
+| communitarianism | الجماعاتية | 2.1.6 |
+| extreme holism | الكلانية المتطرفة | 2.1.6 |
+| individualism | الفردانية | 2.1.6 |
+| holism | الكلانية | 2.1.6 |
+| rational positive politics | السياسة العقلية الوضعية | 2.1.7 |
+| legal school | المدرسة القانونية | 2.1.7, 2.1.8 |
+| historical school | المدرسة التاريخية | 2.1.7 |
+| institutional school | المدرسة المؤسسية | 2.1.7 |
+| unrestricted public interest | المصلحة المرسلة | 2.1.7 |
+| Sharia-based governance | السياسة الشرعية | 2.1.7 |
+| post-behavioralism | ما بعد السلوكية | 2.1.7 |
+| feedback | التغذية الراجعة | 2.1.7 |
+| political science | علم السياسة | 2.1.7 |
+| behavioralism | السلوكية | 2.1.7 |
+| inputs | المعطيات | 2.1.7 |
+| outputs | النتائج | 2.1.7 |
+| imamate | الإمامة | 2.1.7 |
+| ideal city | المدينة الفاضلة | 2.1.8 |
+| philosopher-king | الملك الفيلسوف | 2.1.8 |
+| Plato's communism | شيوعية أفلاطون | 2.1.8 |
+| mixed constitution | النظام المختلط | 2.1.8 |
+| law of procreation | قانون التوالد | 2.1.8 |
+| aristocracy | الأريستقراطية | 2.1.8 |
+| oligarchy | الأوليجاركية | 2.1.8 |
+| world of Forms | عالم المثل | 2.1.8 |
+| tyranny | الطاغوتية | 2.1.8 |
+| monarchy | الملكية | 2.1.8 |
+| epistemology | الإبستمولوجيا | 2.2.1, 2.2.2 (technical headword retained to avoid making its definition tautological) |
+| being qua being | الوجود بما هو وجود | 2.2.1, 2.2.3, 2.2.6 |
+| presupposition | الافتراض السابق | 2.2.1 |
+| first philosophy | الفلسفة الأولى | 2.2.1, 2.2.3, 2.2.4 |
+| a priori thinking | التفكير القبلي | 2.2.1 |
+| facticity | وقائعية الوجود | 2.2.1 |
+| limit situations | المواقف الحدية | 2.2.1 |
+| special sciences | العلوم الجزئية | 2.2.1 |
+| concrete existence | الوجود العيني | 2.2.1 |
+| existential anxiety | القلق الوجودي | 2.2.1 |
+| metaphysics | الميتافيزيقا | 2.2.1, 2.2.2, 2.2.3, 2.2.4 |
+| ontology | الأنطولوجيا | 2.2.1, 2.2.2, 2.2.6 |
+| category | المقولة | 2.2.1 |
+| finitude | التناهي | 2.2.1 |
+| religious experience | التجربة الدينية | 2.2.2 |
+| moral evil | الشر الأخلاقي | 2.2.2 |
+| dogmatic metaphysics | الميتافيزيقا الدجماطيقية | 2.2.2 |
+| rational psychology | السيكولوجيا العقلية | 2.2.2 |
+| deists | الطبيعيون الإلهيون | 2.2.2 |
+| natural theology | اللاهوت الطبيعي | 2.2.2 |
+| Dasein | الوجود المتعين | 2.2.2 |
+| actual existence | الوجود الواقعي | 2.2.2 |
+| rational theology | اللاهوت العقلي | 2.2.2 |
+| physical evil | الشر الفيزيقي | 2.2.2 |
+| cosmology | الكسمولوجيا | 2.2.2 |
+| essential attributes | صفات الذات | 2.2.2 |
+| attributes of action | صفات الفعل | 2.2.2 |
+| agnosticism | اللاأدرية | 2.2.2 |
+| eternity | السرمدية | 2.2.2 |
+| self-subsistence | القيومية | 2.2.2 |
+| theism | التأليه | 2.2.2 |
+| atheism | الإلحاد | 2.2.2 |
+| beginningless eternity | الأزل | 2.2.2 |
+| endless duration | الأبد | 2.2.2 |
+| essential accidents | الأعراض الذاتية | 2.2.3 |
+| material cause | العلة المادية | 2.2.3 |
+| formal cause | العلة الصورية | 2.2.3 |
+| efficient cause | العلة الفاعلة | 2.2.3 |
+| completing cause | العلة المتممة | 2.2.3 |
+| first existent | الموجود الأول | 2.2.3 |
+| divine science | العلم الإلهي | 2.2.3 |
+| contingent existent | ممكن الوجود | 2.2.3 |
+| necessary existent | واجب الوجود | 2.2.3 |
+| problem of evil | مشكلة الشر | 2.2.3 |
+| particulars | الجزئيات | 2.2.3, 2.2.6 |
+| universals | الكليات | 2.2.3, 2.2.6 |
+| eternity | القِدم | 2.2.3 |
+| being qua being | الوجود بما هو كذلك | 2.2.4 |
+| mathematical entities | الموجودات الرياضية | 2.2.4 |
+| inductive method | المنهج الاستقرائي | 2.2.4 |
+| matter and form | المادة والصورة | 2.2.4, 2.2.6 |
+| causes and principles | العلل والمبادئ | 2.2.4 |
+| final cause | العلة الغائية | 2.2.4 |
+| first mover | المحرك الأول | 2.2.4 |
+| natural philosophy | الطبيعيات | 2.2.4 |
+| form | الصورة | 2.2.4 |
+| unity | الوحدة | 2.2.4 |
+| cross-references | الإحالات المتبادلة | 2.2.5 |
+| connecting particle | أداة الربط | 2.2.5 |
+| outlying book | الكتاب الخارج عن التسلسل | 2.2.5 |
+| chronology | التسلسل الزمني | 2.2.5 |
+| catchword | الكلمة الرابطة | 2.2.5 |
+| insertion | الإقحام النصي | 2.2.5 |
+| substance | الجوهر | 2.2.5, 2.2.6 |
+| aporiai | الإشكالات | 2.2.5 |
+| doublet | النص المكرر | 2.2.5 |
+| potential persistent | الباقي بالقوة | 2.2.6 |
+| hylemorphism | مذهب المادة والصورة | 2.2.6 |
+| special substance | الجوهر النوعي | 2.2.6 |
+| intelligibility | المعقولية | 2.2.6 |
+| esoteric text | النص الخاص بالمدرسة | 2.2.6 |
+| exoteric text | النص الموجَّه للجمهور | 2.2.6 |
+| definition | الحد | 2.2.6 |
+| thisness | الهوية الفردية | 2.2.6 |
+| essence | الماهية | 2.2.6 |
+| species | النوع | 2.2.6 |
