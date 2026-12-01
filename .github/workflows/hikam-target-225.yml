@@ -1,0 +1,66 @@
+name: Targeted 2.2.5 editorial verification
+on:
+  push:
+    branches: ['refine-2-2-5-2026-12-01']
+    paths: ['.github/workflows/hikam-target-225.yml']
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Canonical build and reproducibility
+        run: |
+          python src/build.py
+          python src/build.py --check
+      - name: Scoped source and anchor checks, isolation, publication
+        run: |
+          python src/tests/verify_metaphysics_structure_2_2_5.py
+          python src/tests/verify_reading_companions.py
+          python src/tests/verify_dossier_archive.py
+          python src/tests/verify_publication.py
+          python src/tests/validate_structure.py
+          python - <<'PY'
+          import json, re, subprocess
+          from pathlib import Path
+          path = "src/chapters/subtopic-2-2.html"
+          old = subprocess.check_output(["git","show","2fe082133f5a514633f4d36b1ebe43014f683460:"+path]).decode()
+          new = Path(path).read_text()
+          rx = re.compile(r'^<section class="chapter" id="ch2-2-5"[\s\S]*?^</section>', re.M)
+          assert rx.sub("",old) == rx.sub("",new)
+          assert Path("src/archive/pre-redevelopment-2026-11-21/dossier-2.2.5-before-2026-12-01-study-aid-refinement.html").read_text() == rx.search(old)[0]+"\n"
+          prev = json.loads(subprocess.check_output(["git","show","2fe082133f5a514633f4d36b1ebe43014f683460:src/reading_companions.json"]))
+          curr = json.loads(Path("src/reading_companions.json").read_text())
+          assert [c for c in prev["companions"] if c["chapter"] != "ch2-2-5"] == [c for c in curr["companions"] if c["chapter"] != "ch2-2-5"]
+          print("PASS isolated chapter, complete predecessor and unrelated companions")
+          PY
+      - name: Browser and PDF dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install --no-install-recommends -y fonts-hosny-amiri fonts-noto-core
+          python -m pip install playwright==1.57.0 pypdf==5.9.0
+          python -m playwright install chromium
+      - name: English mobile, desktop, keyboard, native depth and actual A4
+        run: python src/tests/browser_ross_2_2_5_aids.py
+      - name: Commit verified reader outputs
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html src/philosophy_study_notes.html service-worker.js
+          git diff --cached --quiet || git commit -m 'build: regenerate verified 2.2.5 reader outputs [skip ci]'
+          python src/build.py --check
+          git push origin HEAD:refine-2-2-5-2026-12-01
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ross-225-evidence
+          path: test-artifacts/
+          if-no-files-found: warn
+          retention-days: 3

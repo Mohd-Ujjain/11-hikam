@@ -466,7 +466,7 @@ assert d225.count('class="examq-cat"') == 5
 d225_disclosures = list(re.finditer(
     r'<details class="hikam-source-depth-inline"[\s\S]*?</details>', d225_body
 ))
-assert len(d225_disclosures) == 4, "2.2.5 has four paragraph-adjacent optional disclosures"
+assert len(d225_disclosures) == 7, "2.2.5 has seven paragraph-adjacent optional disclosures"
 assert sum(int(re.search(r'data-depth-count="(\d+)"', block.group()).group(1))
            for block in d225_disclosures) == 7
 assert d225_body.count('class="hikam-source-depth-item"') == 7

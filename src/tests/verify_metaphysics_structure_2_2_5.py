@@ -31,33 +31,21 @@ assert chapter.count('class="end-block"') == 1
 assert chapter.count('<h2 class="endh">') == 6
 assert chapter.count('class="examq-cat"') == 5
 assert all(t in chapter for t in (
-    "two different orders to reconstruct",
-    "continuity of thought",
-    "four preliminary problems",
-    "the formal element of sensible substances",
-    "A–B–Γ–E",
-    "Z–H–Θ",
-    "M–N–I",
-    "α (little alpha)",
-    "Δ (Delta)",
-    "K (Kappa)",
-    "Λ (Lambda)",
-    "Book B",
-    "Jaeger",
-    "Asclepius",
-    "Andronicus",
-    "Nicolaus of Damascus",
-    "seven rolls containing two books each",
-    "Socrates, Plato, and the Platonists",
+    "two different orders to reconstruct", "Continuity of thought",
+    "four preliminary problems", "formal element of sensible substances",
+    "A–B–Γ–E", "Z–H–Θ", "M–N–I",
+    "α (little alpha)", "Δ (Delta)", "K (Kappa)", "Λ (Lambda)",
+    "Book B", "Jaeger", "Asclepius", "Andronicus", "Nicolaus of Damascus",
+    "seven rolls containing two books each", "Socrates, Plato, and the Platonists",
 )), "Missing a required original-source unit"
 
 main = chapter[chapter.index('<div class="chapter-body">'):chapter.index('<nav class="chapter-endnav"')]
 disclosures = list(re.finditer(
     r'<details class="hikam-source-depth-inline"[\s\S]*?</details>', main
 ))
-assert len(disclosures) == 4, "Expected four closed inline Source Depth groups"
+assert len(disclosures) == 7, "Expected seven locally placed closed Source Depth groups"
 assert [int(re.search(r'data-depth-count="(\d+)"', x.group()).group(1))
-        for x in disclosures] == [1, 2, 2, 2]
+        for x in disclosures] == [1] * 7
 assert main.count('class="hikam-source-depth-item"') == 7
 for x in disclosures:
     assert main[:x.start()].rstrip().endswith("</p>"), "Source Depth must be paragraph adjacent"
@@ -106,9 +94,21 @@ class CountWords(HTMLParser):
 counter = CountWords()
 counter.feed(visible)
 words = counter.words
-assert 700 <= words["prose"] <= 1000, f"Unexpected 2.2.5 prose pool: {words}"
-assert 800 <= words["aids"] <= 1250, f"Unexpected 2.2.5 aids pool: {words}"
-assert 1500 <= sum(words.values()) <= 2200, f"Unexpected 2.2.5 visible total: {words}"
+# Planning bands are source-proportionate; this edition is pinned to the audited allocation.
+assert words == {"prose": 890, "aids": 1181}, words
+assert (SRC / "docs/editorial/READING_2_2_5_STUDY_AID_REFINEMENT_AUDIT.md").is_file()
+assert visible.split('<div class="chapter-body">',1)[1].lstrip().startswith('<div class="box concept">')
+assert visible.count('class="box concept"') == 1
+assert not re.search(r'class="(?:box tip|checkpoint|hierarchy)(?:\s|")', visible)
+tables = re.findall(r'<table class="comparison">[\s\S]*?</table>', visible)
+assert len(tables) == 13
+for table in re.findall(r'<table class="comparison">[\s\S]*?</table>', chapter):
+    assert 'scope="col"' in table and 'scope="row"' in table
+    for cell in re.findall(r'<t[hd](?:\s[^>]*)?>([\s\S]*?)</t[hd]>', table):
+        assert len(re.findall(r"[^\W_]+(?:['’\-][^\W_]+)*", re.sub(r'<[^>]+>', '', cell))) <= 20
+assert len(re.findall(r'<tr><th scope="row">14\*</th>', visible)) == 1
+for p in [str(n) for n in range(1,15)]:
+    assert f'<tr><th scope="row">{p}</th>' in visible
 assert '<span class="tt">The Structure of Aristotle\'s Metaphysics</span>' in (
     SRC / "main.html"
 ).read_text(encoding="utf-8")
