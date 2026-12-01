@@ -997,11 +997,11 @@
     {
       "id": "h114-intentionality",
       "chapter": "ch1-1-4",
-      "passage": "For Sartre, intentionality means consciousness is directed toward something, as Husserl taught. It stores no objects or ideas and is neither a physical substance nor a soul. Imagined objects are not literally inside the mind.",
+      "passage": "Existential phenomenology draws on Husserl and Heidegger to understand human existence through concrete experience. In Sartre's Being and Nothingness, consciousness is always of something, but is not itself a thing. Intentionality is this directedness. It differs from ordinary relations between two things: consciousness is neither material substance nor immaterial soul, and has no independent content or structure. Its existence is exhausted by its relation to objects. Imagined objects are not literally inside the mind.",
       "text": "Imagined objects are not literally inside the mind.",
       "kind": "Contextual explanation",
       "title": "Why is consciousness not a container?",
-      "explanation": "Consciousness refers to an object; it does not hold a little copy of that object inside itself. Gutting begins Sartre's argument here because the difference between awareness and a thing makes his account of freedom possible. Directedness is not storage.",
+      "explanation": "Even an imagined object is not a thing stored inside consciousness. Consciousness exists as directedness toward its object. This distinguishes intentionality from an ordinary relation between two independently existing things.",
       "source": {
         "author": "Gary Gutting",
         "work": "Sartre, Foucault and Derrida",
@@ -1010,19 +1010,19 @@
           861
         ]
       },
-      "added_value": "Clarifies the immediate question in Gutting's currently visible argument without introducing a separate philosophical branch.",
-      "simple": "Consciousness refers to an object; it does not hold a little copy of that object inside itself.",
-      "why_here": "Gutting begins Sartre's argument here because the difference between awareness and a thing makes his account of freedom possible.",
-      "remember": "Directedness is not storage."
+      "added_value": "Explains the immediate concept and its argumentative role.",
+      "simple": "Even an imagined object is not a thing stored inside consciousness. Consciousness exists as directedness toward its object.",
+      "why_here": "This distinguishes intentionality from an ordinary relation between two independently existing things.",
+      "remember": "Directedness, not a container."
     },
     {
       "id": "h114-self",
       "chapter": "ch1-1-4",
-      "passage": "Consciousness knows itself without becoming another object: being-for-itself. Objects have being-in-itself: solid existence without self-awareness. Even the psychological self—habits, traits and beliefs—is an object of consciousness, not something stored inside it.",
+      "passage": "Consciousness is directly and immediately aware of itself without turning itself into a second object. This self-awareness is being-for-itself. Objects, by contrast, have the intrinsic content and solidity of being-in-itself. Even the psychological self—with its habits, character, beliefs and inclinations—is an object of consciousness, a part of the world rather than its inner container.",
       "text": "Even the psychological self",
       "kind": "Contextual explanation",
-      "title": "Why is my personality an object of awareness?",
-      "explanation": "Sartre says I can notice and describe my habits, beliefs and character, just as I notice other things. So the self I describe is not identical to the transparent act of being conscious. My identity is something consciousness observes.",
+      "title": "Why is the psychological self an object?",
+      "explanation": "Habits, beliefs and character can themselves be noticed and described. The self that is described is not identical to the immediate awareness that notices it.",
       "source": {
         "author": "Gary Gutting",
         "work": "Sartre, Foucault and Derrida",
@@ -1030,20 +1030,20 @@
           861
         ]
       },
-      "added_value": "Clarifies the immediate question in Gutting's currently visible argument without introducing a separate philosophical branch.",
-      "simple": "Sartre says I can notice and describe my habits, beliefs and character, just as I notice other things.",
-      "why_here": "So the self I describe is not identical to the transparent act of being conscious.",
-      "remember": "My identity is something consciousness observes.",
+      "added_value": "Explains the immediate concept and its argumentative role.",
+      "simple": "Habits, beliefs and character can themselves be noticed and described.",
+      "why_here": "The self that is described is not identical to the immediate awareness that notices it.",
+      "remember": "The described self belongs to the world.",
       "sourceDepthId": "source-depth-h114-self"
     },
     {
       "id": "h114-nihilation",
       "chapter": "ch1-1-4",
-      "passage": "Looking for Pierre in a café, I notice every person as “not-Pierre.” I directly experience his absence rather than merely forming a later verbal judgment. Sartre calls the introduction of negation into perception nihilation. The resulting nothingness comes from consciousness withdrawing from, not destroying, what exists.",
-      "text": "I directly experience his absence",
+      "passage": "A missing person can be directly encountered as an absence, not merely as the subject of a subsequent judgment. Nihilation is the introduction of negation into immediate perception. The concrete reality of the resulting negation is nothingness, a distinct ontological category alongside being-in-itself and being-for-itself. Nothingness cannot arise from itself or from inert being-in-itself; it derives from consciousness negating being. Withdrawal, not physical annihilation, makes negation possible.",
+      "text": "A missing person can be directly encountered as an absence",
       "kind": "Contextual explanation",
-      "title": "Why can an absence be experienced?",
-      "explanation": "When searching for Pierre, you notice the café specifically as a place where Pierre is missing. Gutting uses this everyday experience to show what Sartre means by consciousness introducing negation without destroying anything. Expectation makes absence noticeable.",
+      "title": "How can absence be experienced?",
+      "explanation": "Searching for Pierre makes everything in the café appear in relation to his absence. Expectation permits concrete negation without the physical destruction of anything.",
       "source": {
         "author": "Gary Gutting",
         "work": "Sartre, Foucault and Derrida",
@@ -1052,19 +1052,19 @@
           862
         ]
       },
-      "added_value": "Clarifies the immediate question in Gutting's currently visible argument without introducing a separate philosophical branch.",
-      "simple": "When searching for Pierre, you notice the café specifically as a place where Pierre is missing.",
-      "why_here": "Gutting uses this everyday experience to show what Sartre means by consciousness introducing negation without destroying anything.",
-      "remember": "Expectation makes absence noticeable."
+      "added_value": "Explains the immediate concept and its argumentative role.",
+      "simple": "Searching for Pierre makes everything in the café appear in relation to his absence.",
+      "why_here": "Expectation permits concrete negation without the physical destruction of anything.",
+      "remember": "Perceived absence, not annihilation."
     },
     {
       "id": "h114-freedom",
       "chapter": "ch1-1-4",
-      "passage": "For Sartre, freedom determines the meaning of events, not the events themselves. I cannot stop a flood by deciding otherwise, but I determine what that event means for my life. A mountain becomes an obstacle only after I choose to climb it; its height is not created by my decision.",
-      "text": "I cannot stop a flood by deciding otherwise",
+      "passage": "Sartrean freedom is consciousness's capacity to withdraw from, revise or reject its existing self. Causal laws belong to being-in-itself; consciousness transcends their determinism through its power to give existence new meaning. Freedom determines the meaning of events, not the events themselves. I cannot prevent a flood by deciding otherwise, but I determine absolutely what its consequences mean for my existence. A mountain is an obstacle only if I decide to climb it. Even fatigue becomes a constraint through my choice of whether to continue at any cost.",
+      "text": "I cannot prevent a flood by deciding otherwise",
       "kind": "Contextual explanation",
-      "title": "How can freedom be absolute if events constrain me?",
-      "explanation": "Sartre is not promising control over floods or other physical causes. Freedom concerns the meaning I give those events. This prevents us from confusing his radical freedom with unlimited physical power. Meaning can be chosen; events cannot always be chosen.",
+      "title": "How can freedom be radical if events constrain me?",
+      "explanation": "A flood is a physical event outside my choice; its meaning for my existence is what consciousness determines. The distinction separates radical existential freedom from unlimited power over causes.",
       "source": {
         "author": "Gary Gutting",
         "work": "Sartre, Foucault and Derrida",
@@ -1073,20 +1073,20 @@
           863
         ]
       },
-      "added_value": "Clarifies the immediate question in Gutting's currently visible argument without introducing a separate philosophical branch.",
-      "simple": "Sartre is not promising control over floods or other physical causes. Freedom concerns the meaning I give those events.",
-      "why_here": "This prevents us from confusing his radical freedom with unlimited physical power.",
-      "remember": "Meaning can be chosen; events cannot always be chosen.",
+      "added_value": "Explains the immediate concept and its argumentative role.",
+      "simple": "A flood is a physical event outside my choice; its meaning for my existence is what consciousness determines.",
+      "why_here": "The distinction separates radical existential freedom from unlimited power over causes.",
+      "remember": "Events and their meaning differ.",
       "sourceDepthId": "source-depth-h114-ethics"
     },
     {
       "id": "h114-centrifugal",
       "chapter": "ch1-1-4",
-      "passage": "Structuralism replaced Sartre's subject-centered approach with structures beyond awareness. Poststructuralism retained its methods but rejected the promise of final truth. Gutting calls Foucault centrifugal: he leaves timeless definitions for histories showing other possible ways of living.",
-      "text": "he leaves timeless definitions for histories",
+      "passage": "Sartre, Simone de Beauvoir and Maurice Merleau-Ponty dominated French thought from the end of the Second World War until about 1960. Structuralism then sought rigorous, scientific accounts of objective structures outside conscious awareness. Poststructuralism retains this technical style while rejecting the promise of deep or final truth. Both Foucault and Derrida reject the traditional philosophical project. Foucault's approach is centrifugal: historical inquiries replace the search for essential truths with cases revealing their contingency. Derrida's approach is centripetal: close readings return continually to philosophical texts.",
+      "text": "historical inquiries replace the search for essential truths",
       "kind": "Contextual explanation",
       "title": "What does centrifugal mean here?",
-      "explanation": "Foucault moves outward from traditional philosophical questions into the history of institutions and categories. Gutting contrasts that movement with Derrida's return inward to reading philosophical texts closely. Foucault: outward into historical cases.",
+      "explanation": "The inquiry moves outward from traditional philosophical problems to historical formations of knowledge. Historical contingency opens possibilities of being otherwise, in contrast to Derrida's return to philosophical texts.",
       "source": {
         "author": "Gary Gutting",
         "work": "Sartre, Foucault and Derrida",
@@ -1094,19 +1094,19 @@
           864
         ]
       },
-      "added_value": "Clarifies the immediate question in Gutting's currently visible argument without introducing a separate philosophical branch.",
-      "simple": "Foucault moves outward from traditional philosophical questions into the history of institutions and categories.",
-      "why_here": "Gutting contrasts that movement with Derrida's return inward to reading philosophical texts closely.",
-      "remember": "Foucault: outward into historical cases."
+      "added_value": "Explains the immediate concept and its argumentative role.",
+      "simple": "The inquiry moves outward from traditional philosophical problems to historical formations of knowledge.",
+      "why_here": "Historical contingency opens possibilities of being otherwise, in contrast to Derrida's return to philosophical texts.",
+      "remember": "Foucault: outward into histories."
     },
     {
       "id": "h114-episteme",
       "chapter": "ch1-1-4",
-      "passage": "Foucault's archaeology looks underneath an author's intentions for historically specific rules governing what can be said. An episteme is this “epistemic unconscious.” Like grammar or logic, it governs discourse, but it also explains why some grammatically possible statements were not accepted in a particular era.",
-      "text": "Like grammar or logic",
+      "passage": "In The Order of Things, Renaissance, classical and modern disciplines possess distinct epistemic structures. Earlier human sciences are autonomous alternatives, not merely imperfect anticipations of modern ones; this supports the contingency and replaceability of the modern human sciences. Archaeology goes beneath conscious intentions to disclose the historical rules of discourse. An episteme is the underlying epistemic structure making diverse, even conflicting, theories and methods possible. Grammar, logic and archaeology delimit different ranges of possible statements: classical discourse about madness, for example, could not formulate the modern claim that madness is simply a disease of the mind.",
+      "text": "Grammar, logic and archaeology delimit different ranges of possible statements",
       "kind": "Contextual explanation",
       "title": "What is hidden about an episteme?",
-      "explanation": "People can follow the rules of a discourse without being able to state those rules explicitly. Gutting introduces archaeology to uncover conditions of knowledge that ordinary accounts of an author's intentions miss. The rules shape what can be said.",
+      "explanation": "A statement can be meaningful and logically consistent yet unavailable within a particular historical discourse. Archaeology discovers historical rules of permissibility beyond grammar and logic.",
       "source": {
         "author": "Gary Gutting",
         "work": "Sartre, Foucault and Derrida",
@@ -1115,20 +1115,20 @@
           866
         ]
       },
-      "added_value": "Clarifies the immediate question in Gutting's currently visible argument without introducing a separate philosophical branch.",
-      "simple": "People can follow the rules of a discourse without being able to state those rules explicitly.",
-      "why_here": "Gutting introduces archaeology to uncover conditions of knowledge that ordinary accounts of an author's intentions miss.",
-      "remember": "The rules shape what can be said.",
+      "added_value": "Explains the immediate concept and its argumentative role.",
+      "simple": "A statement can be meaningful and logically consistent yet unavailable within a particular historical discourse.",
+      "why_here": "Archaeology discovers historical rules of permissibility beyond grammar and logic.",
+      "remember": "Meaningful, consistent, historically permissible.",
       "sourceDepthId": "source-depth-h114-archaeology"
     },
     {
       "id": "h114-power",
       "chapter": "ch1-1-4",
-      "passage": "Foucault's genealogy studies the relation between systems of knowledge and social practices controlling bodies. He rejects the view that neutral knowledge simply develops first and is later applied as power. But he also does not identify knowledge with mere domination: knowledge can be objective and may even threaten the power that helped produce it.",
-      "text": "knowledge can be objective and may even threaten the power that helped produce it",
+      "passage": "With Discipline and Punish, Foucault's genealogy connects non-discursive practices, especially control of bodies, with systems of discourse or knowledge. Against the Baconian sequence, knowledge does not first arise independently and only later become an instrument of power. Their deployment is simultaneous from the beginning. Yet the two are not identical: knowledge can be objective (and perhaps universally valid), while regimes of power necessarily generate knowledge of their objects. Such knowledge may outgrow and even threaten the domination from which it arose. Foucault's intended generalization is broad, but his specific commitment and defence concern particular modern disciplines.",
+      "text": "knowledge can be objective",
       "kind": "Contextual explanation",
       "title": "Can knowledge be true if it develops with power?",
-      "explanation": "Yes, in Gutting's account Foucault distinguishes a knowledge claim's possible truth from the practices that helped it arise. This matters because the historical link does not turn knowledge into mere propaganda or control. Linked is not identical.",
+      "explanation": "The truth of a claim need not be exhausted by the power relations that helped produce it. Objective knowledge may even undermine the domination that gave rise to it.",
       "source": {
         "author": "Gary Gutting",
         "work": "Sartre, Foucault and Derrida",
@@ -1137,20 +1137,20 @@
           867
         ]
       },
-      "added_value": "Clarifies the immediate question in Gutting's currently visible argument without introducing a separate philosophical branch.",
-      "simple": "Yes, in Gutting's account Foucault distinguishes a knowledge claim's possible truth from the practices that helped it arise.",
-      "why_here": "This matters because the historical link does not turn knowledge into mere propaganda or control.",
-      "remember": "Linked is not identical.",
+      "added_value": "Explains the immediate concept and its argumentative role.",
+      "simple": "The truth of a claim need not be exhausted by the power relations that helped produce it.",
+      "why_here": "Objective knowledge may even undermine the domination that gave rise to it.",
+      "remember": "Interrelated, not identical.",
       "sourceDepthId": "source-depth-h114-power"
     },
     {
       "id": "h114-selfscrutiny",
       "chapter": "ch1-1-4",
-      "passage": "In The History of Sexuality, control also works through self-scrutiny: people evaluate their desires using scientific norms they have absorbed. Foucault's final studies of Greek and Roman ethics then explore other ways of forming a self, exposing the historical limits once mistaken for necessities.",
+      "passage": "In the first volume of The History of Sexuality, sex, like crime, becomes an object of allegedly scientific disciplines. Power operates not only through others' knowledge of individuals, but also through self-scrutiny: people evaluate their desires using scientific norms and fashion themselves to conform. The seemingly liberating discovery and expression of one's sexual nature can thus reinforce social control, replacing one system of constraints with another. Foucault's late studies of Greek and Roman ethics explore alternatives to historically contingent limits that masquerade as necessary a priori constraints.",
       "text": "people evaluate their desires using scientific norms",
       "kind": "Contextual explanation",
-      "title": "How can I supervise myself without a guard watching?",
-      "explanation": "A person learns social and scientific categories, then measures their own behavior and desires against them. Foucault uses sexuality to show that discipline can work through self-examination, not only external observation. The watcher can be internalized.",
+      "title": "How does control operate through self-scrutiny?",
+      "explanation": "A person absorbs the categories of the sciences of sexuality and evaluates their own desires against those norms. Discipline works through self-forming subjects as well as through external observers.",
       "source": {
         "author": "Gary Gutting",
         "work": "Sartre, Foucault and Derrida",
@@ -1159,20 +1159,20 @@
           868
         ]
       },
-      "added_value": "Clarifies the immediate question in Gutting's currently visible argument without introducing a separate philosophical branch.",
-      "simple": "A person learns social and scientific categories, then measures their own behavior and desires against them.",
-      "why_here": "Foucault uses sexuality to show that discipline can work through self-examination, not only external observation.",
+      "added_value": "Explains the immediate concept and its argumentative role.",
+      "simple": "A person absorbs the categories of the sciences of sexuality and evaluates their own desires against those norms.",
+      "why_here": "Discipline works through self-forming subjects as well as through external observers.",
       "remember": "The watcher can be internalized.",
       "sourceDepthId": "source-depth-h114-sexuality"
     },
     {
       "id": "h114-logocentrism",
       "chapter": "ch1-1-4",
-      "passage": "Western philosophy seeks perfectly present truth: logocentrism. Gutting organizes this thinking into three principles—his labels, not Derrida's stated formula:",
-      "text": "Western philosophy seeks perfectly present truth",
+      "passage": "Despite this failure to attain perfect meaning, thought and language presuppose and strive for it. The critique of logocentrism challenges the priority of pure presence—positive, complete, simple, independent and fundamental reality—over what is absent, dependent or derivative. The following three principles are Gary Gutting's reconstruction of logocentric thinking, not a formula stated by Derrida.",
+      "text": "thought and language presuppose and strive for it",
       "kind": "Contextual explanation",
-      "title": "What does pure presence mean here?",
-      "explanation": "It is the hope of grasping a completely clear meaning or reality without anything mediating or altering it. Gutting introduces this ideal so we can understand what Derrida's close reading challenges. Pure presence means perfect self-identity of meaning.",
+      "title": "Why is pure presence central to logocentrism?",
+      "explanation": "Thinking seeks perfectly clear, self-identical meaning even though it never fully attains it. Binary priorities express that drive by privileging presence over dependent or derivative terms.",
       "source": {
         "author": "Gary Gutting",
         "work": "Sartre, Foucault and Derrida",
@@ -1181,19 +1181,19 @@
           869
         ]
       },
-      "added_value": "Clarifies the immediate question in Gutting's currently visible argument without introducing a separate philosophical branch.",
-      "simple": "It is the hope of grasping a completely clear meaning or reality without anything mediating or altering it.",
-      "why_here": "Gutting introduces this ideal so we can understand what Derrida's close reading challenges.",
-      "remember": "Pure presence means perfect self-identity of meaning."
+      "added_value": "Explains the immediate concept and its argumentative role.",
+      "simple": "Thinking seeks perfectly clear, self-identical meaning even though it never fully attains it.",
+      "why_here": "Binary priorities express that drive by privileging presence over dependent or derivative terms.",
+      "remember": "An ideal that cannot be fully attained."
     },
     {
       "id": "h114-deconstruction",
       "chapter": "ch1-1-4",
-      "passage": "Deconstruction reads a text to show how its preferred term depends on the term it excludes. Plato, for example, describes thought as “writing in the soul” while privileging speech over writing. The text's own language unsettles the claimed opposition; Derrida does not simply replace it with the reverse hierarchy.",
+      "passage": "Deconstruction reveals how texts founded on binary opposition violate their own claims to logical exclusion and priority. A text can introduce one term into the definition of its opposite or reverse the declared priority. Plato privileges speech over writing yet describes the thought expressed by speech as “writing in the soul.” The text's own language unsettles the claimed opposition. Metaphysical presence likewise loses its purity: Plato's Forms participate in non-being; Christian thought conceives God as incarnate. Deconstruction does not merely reverse a hierarchy or substitute a new final system.",
       "text": "The text's own language unsettles the claimed opposition",
       "kind": "Contextual explanation",
-      "title": "How does a text undermine its own claim?",
-      "explanation": "A text may insist that speech is primary, then explain speech using the supposedly secondary idea of writing. This shows how the text depends on what it excludes, the central move in Gutting's account of deconstruction. Read for a tension inside the text.",
+      "title": "How does a text undo its own distinction?",
+      "explanation": "Plato privileges speech but explains thought through the supposedly subordinate notion of writing. The excluded term enters the preferred term's definition, undermining exclusion and priority.",
       "source": {
         "author": "Gary Gutting",
         "work": "Sartre, Foucault and Derrida",
@@ -1201,19 +1201,19 @@
           869
         ]
       },
-      "added_value": "Clarifies the immediate question in Gutting's currently visible argument without introducing a separate philosophical branch.",
-      "simple": "A text may insist that speech is primary, then explain speech using the supposedly secondary idea of writing.",
-      "why_here": "This shows how the text depends on what it excludes, the central move in Gutting's account of deconstruction.",
-      "remember": "Read for a tension inside the text."
+      "added_value": "Explains the immediate concept and its argumentative role.",
+      "simple": "Plato privileges speech but explains thought through the supposedly subordinate notion of writing.",
+      "why_here": "The excluded term enters the preferred term's definition, undermining exclusion and priority.",
+      "remember": "Read the tension within the text."
     },
     {
       "id": "h114-differance",
       "chapter": "ch1-1-4",
-      "passage": "Derrida's term différance combines “to differ” with “to defer.” Actual phenomena do not fit conceptual oppositions perfectly; every attempt to make a final distinction can be postponed through another distinction. Différance names this continuing movement without becoming a higher concept that solves it.",
-      "text": "every attempt to make a final distinction can be postponed",
+      "passage": "Derrida's différance, from French différer, evokes both difference and deferral. Actual phenomena never perfectly fit the sharp binary distinctions imposed on them. When a distinction fails, it can be reinstated at another level; every attempt to make a final distinction can be indefinitely deferred as the new boundary also fails. The neologism names this continuing play without providing a standpoint outside dichotomies. Unlike Hegel's Absolute, it is not a synthesis that makes opposites fully intelligible. It exposes conceptual limits without overcoming them.",
+      "text": "every attempt to make a final distinction can be indefinitely deferred",
       "kind": "Contextual explanation",
       "title": "What is being deferred?",
-      "explanation": "A sharp division fails, so the thinker replaces it with another division; that one can also fail. Gutting uses this chain to explain why Derrida's différance is an ongoing process rather than a final solution. The boundary moves instead of closing.",
+      "explanation": "A failed binary distinction can be restored at another level, where it may fail again. This continuing deferral explains why différance is not a final conceptual solution.",
       "source": {
         "author": "Gary Gutting",
         "work": "Sartre, Foucault and Derrida",
@@ -1221,20 +1221,20 @@
           870
         ]
       },
-      "added_value": "Clarifies the immediate question in Gutting's currently visible argument without introducing a separate philosophical branch.",
-      "simple": "A sharp division fails, so the thinker replaces it with another division; that one can also fail.",
-      "why_here": "Gutting uses this chain to explain why Derrida's différance is an ongoing process rather than a final solution.",
+      "added_value": "Explains the immediate concept and its argumentative role.",
+      "simple": "A failed binary distinction can be restored at another level, where it may fail again.",
+      "why_here": "This continuing deferral explains why différance is not a final conceptual solution.",
       "remember": "The boundary moves instead of closing.",
       "sourceDepthId": "source-depth-h114-differance"
     },
     {
       "id": "h114-justice",
       "chapter": "ch1-1-4",
-      "passage": "Later Derrida asks how rules can guide a just decision in a unique case. No legal system, even one claimed to be universal or divine, settles every application. But justice is not a private intuition outside law. Deconstruction exposes a law's limits so that a decision can be made—and justified through a new, rational formulation of law.",
+      "passage": "After about 1980, ethics and religion become major themes for Derrida. Justice is in one sense the rule of law, yet literal application of law is generally unjust. No human, natural or divine system of laws can by itself determine adequately what is just in every situation. Even a coherent system can break down at a point of application. But justice is not a private intuition outside law; ethical obligations are necessarily conceptualized through laws. Deconstruction clears the ground for a decision where existing rules provide no adequate justification. The leap cannot derive authority from those rules or from privileged insight into justice. It must justify itself through a new, rational formulation of law, itself open to further deconstruction. Reason and awareness of its limitations thus remain in tension.",
       "text": "justice is not a private intuition outside law",
       "kind": "Contextual explanation",
-      "title": "Why can Derrida not simply ignore the law?",
-      "explanation": "Because there is no privileged insight that tells us what justice requires without relying on concepts and rules. The decision must challenge an inadequate rule but then justify a more adequate rational rule. Beyond this law is not beyond all reason.",
+      "title": "Why can justice not simply abandon law?",
+      "explanation": "Ethical obligations are necessarily conceptualized in laws, even when existing laws are inadequate. A decision beyond an inadequate law must justify itself by constructing a new rational law.",
       "source": {
         "author": "Gary Gutting",
         "work": "Sartre, Foucault and Derrida",
@@ -1242,10 +1242,10 @@
           871
         ]
       },
-      "added_value": "Clarifies the immediate question in Gutting's currently visible argument without introducing a separate philosophical branch.",
-      "simple": "Because there is no privileged insight that tells us what justice requires without relying on concepts and rules.",
-      "why_here": "The decision must challenge an inadequate rule but then justify a more adequate rational rule.",
-      "remember": "Beyond this law is not beyond all reason.",
+      "added_value": "Explains the immediate concept and its argumentative role.",
+      "simple": "Ethical obligations are necessarily conceptualized in laws, even when existing laws are inadequate.",
+      "why_here": "A decision beyond an inadequate law must justify itself by constructing a new rational law.",
+      "remember": "Beyond one law, not beyond reason.",
       "sourceDepthId": "source-depth-h114-justice"
     },
     {
