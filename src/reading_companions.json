@@ -1438,11 +1438,11 @@
     {
       "id": "h211-two-faces",
       "chapter": "ch2-1-1",
-      "passage": "Politics has two contrasting faces, like the weather",
+      "passage": "Politics has two contrasting faces, like the weather. Sometimes public agreement, accepted rules, bureaucratic procedures, honoured passports, upheld wills, enforced contracts and peaceful administration of justice create stable, predictable routines. At other times politics involves coups, revolutions, warfare, coercion, surveillance, confiscation, interrogation and torture. A tempting Jekyll-and-Hyde picture equates the first face with good politics and the second with bad politics.",
       "text": "two contrasting faces",
       "kind": "Contextual explanation",
-      "title": "Why does Bird compare politics with weather?",
-      "explanation": "Politics may appear routine and predictable or threatening and disruptive, just as weather changes. This establishes two appearances that Bird will refuse to equate automatically with moral goodness or badness.",
+      "title": "What are the two contrasting faces of politics?",
+      "explanation": "Political life can be stable and predictable or disruptive and threatening, like changing weather. The two appearances raise a question that cannot be settled by appearance alone: which practices are justified?",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, “Introduction” (supplied source PDF page indices)",
@@ -1451,19 +1451,19 @@
           2
         ]
       },
-      "added_value": "Explains this exact phrase and its role in Bird's present argument without a new external claim.",
-      "simple": "Politics may appear routine and predictable or threatening and disruptive, just as weather changes.",
-      "why_here": "This establishes two appearances that Bird will refuse to equate automatically with moral goodness or badness.",
-      "remember": "Two faces, but no automatic verdict."
+      "added_value": "Clarifies the immediate phrase and its role in the argument; optional source detail is separately located.",
+      "simple": "Political life can be stable and predictable or disruptive and threatening, like changing weather.",
+      "why_here": "The two appearances raise a question that cannot be settled by appearance alone: which practices are justified?",
+      "remember": "Two faces, no automatic verdict."
     },
     {
       "id": "h211-jekyll",
       "chapter": "ch2-1-1",
-      "passage": "Bird calls the temptation to label the first face good and the second bad the Jekyll-and-Hyde picture of politics",
+      "passage": "Politics has two contrasting faces, like the weather. Sometimes public agreement, accepted rules, bureaucratic procedures, honoured passports, upheld wills, enforced contracts and peaceful administration of justice create stable, predictable routines. At other times politics involves coups, revolutions, warfare, coercion, surveillance, confiscation, interrogation and torture. A tempting Jekyll-and-Hyde picture equates the first face with good politics and the second with bad politics.",
       "text": "Jekyll-and-Hyde picture",
       "kind": "Contextual explanation",
       "title": "What is wrong with the Jekyll-and-Hyde picture?",
-      "explanation": "It assumes that calm politics is good and violent politics bad merely because they look different. Bird is introducing that easy division so he can challenge it with cases of unjust routines and sometimes defensible disruptions.",
+      "explanation": "It treats order as good and disruption as bad merely because the two look different. Stable injustices and potentially justified disruptions make this moral division too simple.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, “Introduction” (supplied source PDF page indices)",
@@ -1472,19 +1472,19 @@
           3
         ]
       },
-      "added_value": "Explains this exact phrase and its role in Bird's present argument without a new external claim.",
-      "simple": "It assumes that calm politics is good and violent politics bad merely because they look different.",
-      "why_here": "Bird is introducing that easy division so he can challenge it with cases of unjust routines and sometimes defensible disruptions.",
+      "added_value": "Clarifies the immediate phrase and its role in the argument; optional source detail is separately located.",
+      "simple": "It treats order as good and disruption as bad merely because the two look different.",
+      "why_here": "Stable injustices and potentially justified disruptions make this moral division too simple.",
       "remember": "Appearance is not justification."
     },
     {
       "id": "h211-violence",
       "chapter": "ch2-1-1",
-      "passage": "be defended as justified for a legitimate political end",
+      "passage": "That picture is too simple. Even a terrible act of violence might in some circumstances be justified for a legitimate political end. Few, if any, significant political achievements have been entirely bloodless. In the context of the 2006 reading, the bombings of Hiroshima, Nagasaki, Tokyo, Dresden and Hamburg were no longer widely defended, yet almost nobody would have preferred leaving the Nazis unopposed. Many still defended Cold War nuclear deterrence despite its threats to innocent civilians on a vast scale. Even if such drastic violence can never be justified, the coercion involved in ordinary criminal punishment may be more readily defensible.",
       "text": "justified for a legitimate political end",
       "kind": "Contextual explanation",
-      "title": "Is Bird saying political violence is good?",
-      "explanation": "No. He says an act's destructive character does not by itself answer whether it could be defended for a legitimate political purpose. He then weighs different types of warfare, deterrence and punishment without endorsing them all.",
+      "title": "Can political violence ever be justified?",
+      "explanation": "The terrible effects of an act on its victims do not by themselves establish that it could never be justified. Different judgments of resistance, deterrence and punishment raise the question of what means and ends can be defended.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, “Introduction” (supplied source PDF page indices)",
@@ -1492,20 +1492,20 @@
           2
         ]
       },
-      "added_value": "Explains this exact phrase and its role in Bird's present argument without a new external claim.",
-      "simple": "No. He says an act's destructive character does not by itself answer whether it could be defended for a legitimate political purpose.",
-      "why_here": "He then weighs different types of warfare, deterrence and punishment without endorsing them all.",
-      "remember": "Ask for the reasons in the particular case.",
+      "added_value": "Clarifies the immediate phrase and its role in the argument; optional source detail is separately located.",
+      "simple": "The terrible effects of an act on its victims do not by themselves establish that it could never be justified.",
+      "why_here": "Different judgments of resistance, deterrence and punishment raise the question of what means and ends can be defended.",
+      "remember": "Assess the particular means and ends.",
       "sourceDepthId": "source-depth-h211-violence"
     },
     {
       "id": "h211-choice",
       "chapter": "ch2-1-1",
-      "passage": "They can be understood as alterable objects of choice",
+      "passage": "For Aristotle, humans are political animals in a different sense from instinct-driven ants and bees. Their communities take incompatible forms: democracies, monarchies, theocracies, aristocracies and oligarchies, each with defenders and opponents. This variability makes our arrangements alterable objects of choice, even if we recognise that choice only retrospectively. Why continue organising ourselves this way when we could have done otherwise?",
       "text": "alterable objects of choice",
       "kind": "Contextual explanation",
-      "title": "How can an inherited institution be a choice?",
-      "explanation": "Even a long-standing arrangement could have been organized differently. Recognizing alternatives allows people to question whether it should continue. This connects historical diversity with Bird's demand for political justification.",
+      "title": "How can inherited institutions be objects of choice?",
+      "explanation": "A political arrangement could have taken another form, even when alternatives are recognised only retrospectively. The variety of arrangements makes it possible to ask why one rather than another should be maintained.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, “Introduction” (supplied source PDF page indices)",
@@ -1513,19 +1513,19 @@
           4
         ]
       },
-      "added_value": "Explains this exact phrase and its role in Bird's present argument without a new external claim.",
-      "simple": "Even a long-standing arrangement could have been organized differently. Recognizing alternatives allows people to question whether it should continue.",
-      "why_here": "This connects historical diversity with Bird's demand for political justification.",
+      "added_value": "Clarifies the immediate phrase and its role in the argument; optional source detail is separately located.",
+      "simple": "A political arrangement could have taken another form, even when alternatives are recognised only retrospectively.",
+      "why_here": "The variety of arrangements makes it possible to ask why one rather than another should be maintained.",
       "remember": "Alternatives make criticism possible."
     },
     {
       "id": "h211-sincerity",
       "chapter": "ch2-1-1",
-      "passage": "Sincerity is not the same thing as justification",
-      "text": "Sincerity is not the same thing as justification.",
+      "passage": "Judgments of political forms also change. Almost everyone now professes support for democracy, but until the last couple of centuries “democracy” was often a term of abuse, much as “fascist” was in 2006. Not every historical adherent of fascism resembled a stereotypical power-crazed villain; at least some were serious, well-intentioned intellectuals who sincerely hoped to improve the world. The diversity of political arrangements and judgments makes the demand for justification unavoidable.",
+      "text": "well-intentioned intellectuals",
       "kind": "Contextual explanation",
-      "title": "Why distinguish intention from justification?",
-      "explanation": "Someone may earnestly believe a political programme will improve society, yet that belief still needs critical examination. Bird uses changing judgments and historical self-understandings to show why sincerity alone cannot settle the issue.",
+      "title": "Why does historical variation matter?",
+      "explanation": "Some adherents sincerely believed they were improving society; political forms have had different defenders and detractors across time. Differences in political judgments accompany the diversity of arrangements, so their continuation requires justification.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, “Introduction” (supplied source PDF page indices)",
@@ -1533,20 +1533,20 @@
           4
         ]
       },
-      "added_value": "Explains this exact phrase and its role in Bird's present argument without a new external claim.",
-      "simple": "Someone may earnestly believe a political programme will improve society, yet that belief still needs critical examination.",
-      "why_here": "Bird uses changing judgments and historical self-understandings to show why sincerity alone cannot settle the issue.",
-      "remember": "Good intentions are not a proof.",
+      "added_value": "Clarifies the immediate phrase and its role in the argument; optional source detail is separately located.",
+      "simple": "Some adherents sincerely believed they were improving society; political forms have had different defenders and detractors across time.",
+      "why_here": "Differences in political judgments accompany the diversity of arrangements, so their continuation requires justification.",
+      "remember": "Different judgments call for reasons.",
       "sourceDepthId": "source-depth-h211-history"
     },
     {
       "id": "h211-wejustdo",
       "chapter": "ch2-1-1",
-      "passage": "“We just do” cannot adequately explain",
+      "passage": "The demand for justification seems misplaced when behaviour is determined by reflex or instinct: swarming bees or frightened wildebeest fleeing a predator do not demand reasons for what they do. Human political activity can also be habitual and unreflective, but it is not wholly mindless. “We just do” cannot adequately answer why we enslave people, tolerate enormous disparities in global wealth or sacrifice innocent lives in war. Such questions require well-reasoned answers. If proposed justifications do not convince us, we may conclude that the relevant practice should be changed or eliminated. The possibility of rational criticism and choice grounds the project of political philosophy.",
       "text": "“We just do”",
       "kind": "Contextual explanation",
-      "title": "Why is 'We just do' insufficient here?",
-      "explanation": "A taste can be personal and need no defence. A political practice such as slavery or war affects a community and invites questions about the reasons for maintaining it. Bird's strawberry comparison marks the move from habit to rational political justification.",
+      "title": "Why is “We just do” insufficient?",
+      "explanation": "A taste may need no further defence, but maintaining slavery, enormous inequalities or war requires well-reasoned answers. An unconvincing justification can give grounds for altering or ending the practice.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, “Introduction” (supplied source PDF page indices)",
@@ -1554,20 +1554,20 @@
           5
         ]
       },
-      "added_value": "Explains this exact phrase and its role in Bird's present argument without a new external claim.",
-      "simple": "A taste can be personal and need no defence. A political practice such as slavery or war affects a community and invites questions about the reasons for maintaining it.",
-      "why_here": "Bird's strawberry comparison marks the move from habit to rational political justification.",
-      "remember": "Habit cannot justify everything.",
+      "added_value": "Clarifies the immediate phrase and its role in the argument; optional source detail is separately located.",
+      "simple": "A taste may need no further defence, but maintaining slavery, enormous inequalities or war requires well-reasoned answers.",
+      "why_here": "An unconvincing justification can give grounds for altering or ending the practice.",
+      "remember": "Habit does not settle justification.",
       "sourceDepthId": "source-depth-h211-choice"
     },
     {
       "id": "h211-ideals",
       "chapter": "ch2-1-1",
-      "passage": "Some name ethical ideals appealed to",
-      "text": "ethical ideals",
+      "passage": "Unlike ants, bees and wildebeest, humans speak and use concepts in political life. Two kinds of concept play distinct roles in justification. Ethical ideals such as justice and the common good are invoked to defend or condemn practices: slavery as unjust, democracy in the name of equality and justice, resistance to dictatorships in the name of freedom. Concepts such as authority, representation, rights, property, coercion and sovereignty identify aspects of political practice that themselves stand in need of justification.",
+      "text": "Ethical ideals",
       "kind": "Contextual explanation",
       "title": "What makes these concepts ethical ideals?",
-      "explanation": "They express standards such as justice, freedom or the common good, to which people appeal when arguing for or against political practices. Bird distinguishes these standards from the institutional features that people wish to defend.",
+      "explanation": "Justice, freedom and the common good are standards invoked to defend or oppose practices. Their requirements and capacity to justify practices are central questions of political philosophy.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, “Introduction” (supplied source PDF page indices)",
@@ -1575,19 +1575,19 @@
           6
         ]
       },
-      "added_value": "Explains this exact phrase and its role in Bird's present argument without a new external claim.",
-      "simple": "They express standards such as justice, freedom or the common good, to which people appeal when arguing for or against political practices.",
-      "why_here": "Bird distinguishes these standards from the institutional features that people wish to defend.",
+      "added_value": "Clarifies the immediate phrase and its role in the argument; optional source detail is separately located.",
+      "simple": "Justice, freedom and the common good are standards invoked to defend or oppose practices.",
+      "why_here": "Their requirements and capacity to justify practices are central questions of political philosophy.",
       "remember": "Ideals are invoked in evaluation."
     },
     {
       "id": "h211-authority",
       "chapter": "ch2-1-1",
-      "passage": "we must understand what political authority is",
+      "passage": "What does justice require? What would a truly free society look like, and what undermines the common good? Answering requires reflection on what appeals to these ideals involve, whether they can justify anything, and how to establish what they justify. Before judging the legitimacy of authority, we must also understand what political authority is. Does it differ from power? Why has a judge authority over us rather than a next-door neighbour? Is political authority like an expert archaeologist's authority? Such questions clarify what is to be justified; they need answers even when they are not themselves direct demands for justification.",
       "text": "what political authority is",
       "kind": "Contextual explanation",
-      "title": "Why does Bird stop to ask what authority means?",
-      "explanation": "Before deciding whether political authority is justified, we must know what kind of relationship the word picks out. The judge, neighbour and archaeologist examples reveal a puzzle; Bird has not supplied a finished definition here.",
+      "title": "Why clarify political authority first?",
+      "explanation": "To decide whether an institution's authority is justified, we must understand the kind of relationship involved. The judge, neighbour and archaeologist comparisons reveal open conceptual questions that must be answered before evaluation.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, “Introduction” (supplied source PDF page indices)",
@@ -1595,20 +1595,20 @@
           7
         ]
       },
-      "added_value": "Explains this exact phrase and its role in Bird's present argument without a new external claim.",
-      "simple": "Before deciding whether political authority is justified, we must know what kind of relationship the word picks out.",
-      "why_here": "The judge, neighbour and archaeologist examples reveal a puzzle; Bird has not supplied a finished definition here.",
+      "added_value": "Clarifies the immediate phrase and its role in the argument; optional source detail is separately located.",
+      "simple": "To decide whether an institution's authority is justified, we must understand the kind of relationship involved.",
+      "why_here": "The judge, neighbour and archaeologist comparisons reveal open conceptual questions that must be answered before evaluation.",
       "remember": "Clarify the practice before judging it.",
       "sourceDepthId": "source-depth-h211-authority"
     },
     {
       "id": "h211-of-piece",
       "chapter": "ch2-1-1",
-      "passage": "A vote is of a piece with one's beliefs",
+      "passage": "A vote is of a piece with beliefs about why a candidate deserves support and why voting is worthwhile at all. Political actions and beliefs about their ends are usually inseparable. If the beliefs on which we act do not make sense, our actions may not make sense either. Philosophical reflection can expose confused activities and show why we ought to act differently. The important contrast is between activity guided by relatively sophisticated, defensible beliefs and activity guided by confused or indefensible ones.",
       "text": "of a piece",
       "kind": "Contextual explanation",
-      "title": "What does 'of a piece' mean for voting?",
-      "explanation": "Voting and the judgments behind it belong together: supporting a candidate already expresses beliefs about political goals and participation. This explains why Bird rejects a clean separation between political thought and political action.",
+      "title": "What does “of a piece” mean for voting?",
+      "explanation": "Voting and the beliefs behind it belong together, including reasons for supporting a candidate and voting at all. If the beliefs are confused, the action may also be confused. Reflection can therefore have practical consequences.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, “Introduction” (supplied source PDF page indices)",
@@ -1616,19 +1616,19 @@
           9
         ]
       },
-      "added_value": "Explains this exact phrase and its role in Bird's present argument without a new external claim.",
-      "simple": "Voting and the judgments behind it belong together: supporting a candidate already expresses beliefs about political goals and participation.",
-      "why_here": "This explains why Bird rejects a clean separation between political thought and political action.",
+      "added_value": "Clarifies the immediate phrase and its role in the argument; optional source detail is separately located.",
+      "simple": "Voting and the beliefs behind it belong together, including reasons for supporting a candidate and voting at all.",
+      "why_here": "If the beliefs are confused, the action may also be confused. Reflection can therefore have practical consequences.",
       "remember": "Actions carry beliefs."
     },
     {
       "id": "h211-passive",
       "chapter": "ch2-1-1",
-      "passage": "Much political experience arrives in the passive voice",
+      "passage": "Political involvement does not depend on volunteering. Much political experience comes in the passive voice: we are ordered, required, regulated, manipulated, coerced or recruited. The modern state taxes, authorises, regulates and conscripts people for its reproduction, functions, goals and wars. It transforms us into agents of its projects despite ourselves. We often comply through habits learned through socialization, encouraged to believe that the state serves justice and the common good, deserves obedience, represents us or embodies collective self-government. These beliefs purport to justify the state and its collective activities. Asking whether they make sense is also asking whether the forms of collective action and organisation that partly constitute our lives make sense. This is hardly a purely abstract question.",
       "text": "passive voice",
       "kind": "Contextual explanation",
-      "title": "Why does Bird use the grammatical passive voice?",
-      "explanation": "He is describing people who are ordered, regulated, taxed or recruited, rather than always initiating political activity themselves. The wording prepares his claim that the state makes people politically involved without their prior choice.",
+      "title": "Why the passive voice in politics?",
+      "explanation": "Being ordered, taxed, regulated or recruited describes political involvement that people do not necessarily initiate. The state draws people into collective action independently of their decision to volunteer.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, “Introduction” (supplied source PDF page indices)",
@@ -1636,20 +1636,20 @@
           10
         ]
       },
-      "added_value": "Explains this exact phrase and its role in Bird's present argument without a new external claim.",
-      "simple": "He is describing people who are ordered, regulated, taxed or recruited, rather than always initiating political activity themselves.",
-      "why_here": "The wording prepares his claim that the state makes people politically involved without their prior choice.",
+      "added_value": "Clarifies the immediate phrase and its role in the argument; optional source detail is separately located.",
+      "simple": "Being ordered, taxed, regulated or recruited describes political involvement that people do not necessarily initiate.",
+      "why_here": "The state draws people into collective action independently of their decision to volunteer.",
       "remember": "Politics can act on you.",
       "sourceDepthId": "source-depth-h211-state"
     },
     {
       "id": "h211-socialization",
       "chapter": "ch2-1-1",
-      "passage": "We often comply through habits learned through socialization",
+      "passage": "Political involvement does not depend on volunteering. Much political experience comes in the passive voice: we are ordered, required, regulated, manipulated, coerced or recruited. The modern state taxes, authorises, regulates and conscripts people for its reproduction, functions, goals and wars. It transforms us into agents of its projects despite ourselves. We often comply through habits learned through socialization, encouraged to believe that the state serves justice and the common good, deserves obedience, represents us or embodies collective self-government. These beliefs purport to justify the state and its collective activities. Asking whether they make sense is also asking whether the forms of collective action and organisation that partly constitute our lives make sense. This is hardly a purely abstract question.",
       "text": "habits learned through socialization",
       "kind": "Contextual explanation",
-      "title": "Why can people obey without examining state power?",
-      "explanation": "People grow accustomed to a state's rules and learn claims about its legitimacy while growing up. Bird lists such beliefs as possible justifications that philosophy must examine, not as facts proving the state is just.",
+      "title": "Why does habitual state compliance invite examination?",
+      "explanation": "People grow accustomed to institutions and learn beliefs that purport to justify them. The soundness of beliefs about justice, obligation, representation and self-government bears on the worth of state arrangements.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, “Introduction” (supplied source PDF page indices)",
@@ -1658,9 +1658,9 @@
           11
         ]
       },
-      "added_value": "Explains this exact phrase and its role in Bird's present argument without a new external claim.",
-      "simple": "People grow accustomed to a state's rules and learn claims about its legitimacy while growing up.",
-      "why_here": "Bird lists such beliefs as possible justifications that philosophy must examine, not as facts proving the state is just.",
+      "added_value": "Clarifies the immediate phrase and its role in the argument; optional source detail is separately located.",
+      "simple": "People grow accustomed to institutions and learn beliefs that purport to justify them.",
+      "why_here": "The soundness of beliefs about justice, obligation, representation and self-government bears on the worth of state arrangements.",
       "remember": "Habitual obedience still raises questions.",
       "sourceDepthId": "source-depth-h211-state"
     },
