@@ -1251,7 +1251,7 @@
     {
       "id": "h115-ancient-form",
       "chapter": "ch1-1-5",
-      "passage": "Philosophy is the love of wisdom. For Socrates and nearly all later ancient philosophers, wisdom concerns what it means to lead a good human life. For much ancient philosophy, such a life is necessarily happy. Aristotle gives the definitive expression of an ideal also assumed by the Stoics: the highest happiness consists in disinterested contemplation. The philosophical life is reflective and examined. Philosophy should form human beings, not just inform them.",
+      "passage": "For Socrates and nearly all later ancient philosophers, wisdom concerns the good human life, necessarily happy for much ancient philosophy. Aristotle (أرسطو) and the Stoics identify highest happiness with disinterested contemplation. The examined life belongs within the practical life of the polis: philosophy should form human beings, not just inform them.",
       "text": "form human beings, not just inform them",
       "kind": "Contextual explanation",
       "title": "Why should philosophy form rather than only inform?",
@@ -1272,7 +1272,7 @@
     {
       "id": "h115-party",
       "chapter": "ch1-1-5",
-      "passage": "Imagine a professional philosopher at a party. A stranger naturally asks about life's meaning; the philosopher laughs nervously and tries to change the subject. The stranger is justified in expecting philosophy to address such questions. Philosophy need not answer the question of life's meaning, but it should at least tackle it. Much professional philosophy has treated the pursuit of a good and happy life as a joke, relegating it to “folk psychology” and largely conceding the subject to commercial “mind, body, and spirit” literature.",
+      "passage": "The stranger at a party who asks a philosopher about life's meaning is justified. Philosophy need not answer the question, but should at least tackle it. Professional philosophy has largely relegated such questions to folk psychology and conceded them to New Age literature.",
       "text": "tackle",
       "kind": "Contextual explanation",
       "title": "Why is tackling different from answering?",
@@ -1292,7 +1292,7 @@
     {
       "id": "h115-spectator",
       "chapter": "ch1-1-5",
-      "passage": "Modern natural science provides our best and most reliable knowledge of how things are the way they are, because it can verify its hypotheses empirically. Acceptance of a claim about Jesus Christ redeeming humankind without empirical proof is a matter of faith; the two-to-one hydrogen-to-oxygen ratio of water can be experimentally demonstrated. Since the early seventeenth century in England and France, the scientific conception of the world has shaped both our vision and our expectations of knowledge. We approach things somewhat like spectators looking at objects (Greek theoros, theatre spectator), given through sensations or representations: facts whose nature can be scientifically known.",
+      "passage": "Modern natural science provides the best, most reliable knowledge of how things are through empirical verification. Since the early seventeenth century in England and France, we expect evidence for factual claims and approach reality like spectators looking at objects: Greek theoros. Objects are given through sensations or representations.",
       "text": "spectators looking at objects",
       "kind": "Contextual explanation",
       "title": "What is the spectator picture?",
@@ -1312,7 +1312,7 @@
     {
       "id": "h115-underlabourer",
       "chapter": "ch1-1-5",
-      "passage": "The Latin scientia and Greek episteme both signify knowledge. Philosophy becomes predominantly epistemology, a theoretical inquiry into the logical and methodological conditions of valid scientific knowledge. Plato's queen of the sciences, in which theory and practical wisdom were united, gives way to John Locke's philosopher as an “under-labourer” to science: clearing away obstacles to knowledge and scientific progress.",
+      "passage": "Latin scientia and Greek episteme mean knowledge. Philosophy becomes predominantly epistemology (نظرية المعرفة): logical and methodological inquiry into conditions of valid knowledge. Plato's queen of the sciences gives way to Locke's “under-labourer” to science, clearing obstacles to scientific progress.",
       "text": "“under-labourer”",
       "kind": "Contextual explanation",
       "title": "Why is Locke's image significant?",
@@ -1332,7 +1332,7 @@
     {
       "id": "h115-felt-gap",
       "chapter": "ch1-1-5",
-      "passage": "The question of life's meaning is not reducible to empirical investigation: it is not a causal matter. The distance between knowledge and wisdom is not an explanatory gap that a better theory can close, but more of a felt gap. Even if all epistemic worries were resolved, their resolution would still seem irrelevant to what exactly constitutes a good human life.",
+      "passage": "Meaning is not a causal matter. This is not an explanatory gap resolvable by a better theory but more of a felt gap: even if every epistemic worry were resolved, its resolution would still seem irrelevant to knowing what constitutes a good human life.",
       "text": "not an explanatory gap",
       "kind": "Contextual explanation",
       "title": "Why isn't this a gap in explanation?",
@@ -1353,7 +1353,7 @@
     {
       "id": "h115-disenchantment",
       "chapter": "ch1-1-5",
-      "passage": "Modern science splits that unity apart. In 1641 Descartes dismisses the customary search for final causes as useless in physics. The universe obeys physical laws indifferent to human striving. Pascal's anxiety in the late 1650s expresses the experience of an infinite, open universe disclosed by Copernicus and Galileo without final purpose. This Enlightenment experience separates truth from meaning, theory from practice and causal explanation from existential understanding. Max Weber later calls the consequence of scientific revolution the disenchantment of nature (نزع السحر عن العالم): nature is impersonal, law-governed and causally explicable, no longer the expression of a world soul.",
+      "passage": "Descartes in 1641 dismisses final causes in physics. Pascal's dread of the infinite universe disclosed by Copernicus and Galileo expresses the Enlightenment separation of truth and meaning. Weber later calls this the disenchantment of nature (نزع السحر عن العالم): impersonal, causally explicable laws indifferent to human striving.",
       "text": "disenchantment of nature",
       "kind": "Contextual explanation",
       "title": "What changes when nature is disenchanted?",
@@ -1375,7 +1375,7 @@
     {
       "id": "h115-paired-risks",
       "chapter": "ch1-1-5",
-      "passage": "The felt gap motivates attempts to restore meaning that are themselves misguided. Traditional or invented religions, political authoritarianism often allied with religion (such as Serbian nationalism), and the commercial supermarket of esotericism—astrology, yoga, pyramids and crystals, finding one's inner child—exemplify the danger of obscurantism. Scientism arises from excessive fascination with science; obscurantism is the equally mistaken rejection of science. Some contemporary Continental philosophy also risks obscurantism.",
+      "passage": "The felt gap motivates misguided attempts to restore meaning, through traditional or invented religion, political authoritarianism, and commercial esotericism. Scientism and obscurantism are opposite errors. Some contemporary Continental philosophy also risks obscurantism.",
       "text": "Scientism",
       "kind": "Contextual explanation",
       "title": "What distinguishes science from scientism?",
@@ -1396,7 +1396,7 @@
     {
       "id": "h115-wittgenstein",
       "chapter": "ch1-1-5",
-      "passage": "Such concerns are not absent from analytic philosophy (الفلسفة التحليلية). Much Anglo-American philosophy may privilege scientific or naturalistic knowledge at the expense of wisdom, but Ludwig Wittgenstein does not fit that description: his appeal might lie in connecting philosophical truth to existential meaning, indeed to a way of life. The animating desire of his work might be said to be therapeutic. Bridging knowledge and wisdom is therefore not sufficient to distinguish Continental from analytic philosophy. The attempt to bridge this gap should be a necessary condition of all philosophizing.",
+      "passage": "These concerns are not absent from analytic philosophy (الفلسفة التحليلية). Much of it might privilege scientifically conceived knowledge over wisdom, but Wittgenstein's appeal might lie in connecting truth, meaning and a way of life; his animating desire might be therapeutic. The attempt to bridge the gap is not sufficient to distinguish Continental from analytic philosophy; it should be a necessary condition of all philosophizing.",
       "text": "therapeutic",
       "kind": "Contextual explanation",
       "title": "Why might Wittgenstein's philosophy be therapeutic?",
@@ -1417,7 +1417,7 @@
     {
       "id": "h115-necessary",
       "chapter": "ch1-1-5",
-      "passage": "Such concerns are not absent from analytic philosophy (الفلسفة التحليلية). Much Anglo-American philosophy may privilege scientific or naturalistic knowledge at the expense of wisdom, but Ludwig Wittgenstein does not fit that description: his appeal might lie in connecting philosophical truth to existential meaning, indeed to a way of life. The animating desire of his work might be said to be therapeutic. Bridging knowledge and wisdom is therefore not sufficient to distinguish Continental from analytic philosophy. The attempt to bridge this gap should be a necessary condition of all philosophizing.",
+      "passage": "These concerns are not absent from analytic philosophy (الفلسفة التحليلية). Much of it might privilege scientifically conceived knowledge over wisdom, but Wittgenstein's appeal might lie in connecting truth, meaning and a way of life; his animating desire might be therapeutic. The attempt to bridge the gap is not sufficient to distinguish Continental from analytic philosophy; it should be a necessary condition of all philosophizing.",
       "text": "not sufficient to distinguish Continental from analytic philosophy",
       "kind": "Contextual explanation",
       "title": "What does 'not sufficient' mean?",

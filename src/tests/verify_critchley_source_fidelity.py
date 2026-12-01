@@ -33,7 +33,7 @@ class LayerCounter(HTMLParser):
                 self.stack = self.stack[:i]
                 break
     def handle_data(self, text):
-        n = len(re.findall(r"[\w’'-]+", text))
+        n = sum(any(c.isalnum() for c in word) for word in text.split())
         category = ("depth" if any(x[1] for x in self.stack)
                     else "aids" if any(x[2] for x in self.stack) else "prose")
         self.counts[category] += n
@@ -41,16 +41,18 @@ class LayerCounter(HTMLParser):
 counter = LayerCounter()
 counter.feed(body)
 c = counter.counts
-# Indicative planning bands do not override source-proportionate teaching.
-assert all(v > 0 for v in c.values()), c
+# Strict user-approved maximums; full visible text includes meaningful labels and headings.
+assert 0 < c["prose"] <= 850, c
+assert 0 < c["aids"] <= 1150, c
+assert c["prose"] + c["aids"] <= 2000 and c["depth"] > 0, c
 
 assert 'id="ch1-1-5" style="--hue:288;"' in chapter
 assert "Simon Critchley" in chapter
 assert 'The Gap Between Knowledge and Wisdom' in chapter
-assert body.count('class="hikam-source-depth-inline"') == 5
-assert body.count('class="hikam-source-depth-item"') == 5
+assert body.count('class="hikam-source-depth-inline"') == 12
+assert body.count('class="hikam-source-depth-item"') == 12
 blocks = list(re.finditer(r'<details class="hikam-source-depth-inline"[\s\S]*?</details>', body))
-assert len(blocks) == 5
+assert len(blocks) == 12
 for b in blocks:
     assert " open" not in b.group(0).split(">",1)[0]
     assert body[:b.start()].rstrip().endswith("</p>"), "Depth must directly follow a prose paragraph"
@@ -71,7 +73,9 @@ for term in (
     "freud", "heidegger", "sartre", "camus", "levinas",
     "wittgenstein", "not sufficient", "necessary condition",
 ):
-    assert term in visible, f"Missing source-essential topic: {term}"
+    assert term in unescape(re.sub(r"<[^>]+>", " ", body)).lower(), f"Missing assigned-source topic: {term}"
+for term in ("socrates", "aristotle", "stoics", "polis", "tackle", "empirical verification", "theoros", "under-labourer", "evolutionary epistemology", "not an explanatory gap", "felt gap", "nihilism", "affluent", "scientism", "obscurantism", "teleological", "final cause", "descartes", "pascal", "weber", "disenchantment", "middle path", "hegel", "nietzsche", "marx", "freud", "heidegger", "sartre", "camus", "levinas", "wittgenstein", "not sufficient", "necessary condition"):
+    assert term in visible, f"Essential visible topic missing: {term}"
 
 for text in (
     "Philosophers become janitors in the Crystal Palace of the sciences.",
@@ -85,11 +89,7 @@ for aid in ("box concept", "box definition", "box highyield", "box mistake",
             "golden-quote"):
     assert f'class="{aid}"' in body, f"Study aid absent: {aid}"
 
-for phrase in ("nearly all later ancient philosophers", "for much ancient philosophy",
-               "should at least", "would accept only", "might treat", "would still seem irrelevant",
-               "may be most acute", "perhaps philosophical speculation", "some contemporary continental philosophy",
-               "integration, or attempted integration", "the dilemma seems intractable", "middle path remains",
-               "might be said to be", "not sufficient", "should be a"):
+for phrase in ("nearly all later ancient philosophers", "for much ancient philosophy", "should at least tackle", "would still seem irrelevant", "perhaps especially", "may need", "some contemporary continental philosophy", "integration, or attempted integration", "the dilemma seems intractable", "middle path remains", "might be therapeutic", "not sufficient", "should be a necessary condition"):
     assert phrase in " ".join(visible.split()), phrase
 for retired in ("box tip", "checkpoint", "hierarchy"):
     assert f'class="{retired}"' not in body
@@ -114,13 +114,12 @@ for kind,label,payload in re.findall(r'<div class="box (concept|definition|mista
         assert 1<=len(paras)<=2 and all(words(x)<=20 for x in paras)
     if kind=="memory":
         mem.append((plain(label).removeprefix("MMemory — "),plain(paras[0])))
-assert {k:len(v) for k,v in counts.items()}=={"concept":1,"definition":5,"mistake":1,"highyield":2,"memory":5},counts
+assert {k:len(v) for k,v in counts.items()}=={"concept":1,"definition":4,"mistake":1,"highyield":1,"memory":2},counts
 assert 40<=counts["concept"][0]<=75
 assert mem==[(plain(a),plain(b)) for a,b in re.findall(r"<li><b>(.*?)</b><span>(.*?)</span></li>",revision)]
 for term,definition in re.findall(r'<div class="kd-term">(.*?)</div><div class="kd-def">(.*?)</div>',revision):
     assert words(term+" "+definition)<=20,term
-analogy=re.search(r'EL10 — The Car Manual \(Teaching Analogy\)</div><p>(.*?)</p>',body)
-assert analogy and 20<=words(analogy[1])<=30
+assert "Source Example — The Appendix (PDF p. 4)" in body and "EL10" not in body
 assert body.count('class="analogy"')==1 and body.count('class="concept-rel"')==1
 for region,shapes in ((body,[(2,2),(3,3),(3,2),(3,3),(2,8)]),(revision,[(2,3)])):
     tables=re.findall(r'<table class="comparison">([\s\S]*?)</table>',region)
@@ -146,6 +145,6 @@ assert len(items) == 9
 assert all(x['source']['author'] == 'Simon Critchley' for x in items)
 assert all(all(1 <= pg <= 8 for pg in x['source']['printedPages']) for x in items)
 assert all(x.get('simple') and x.get('why_here') and x.get('remember') for x in items)
-print(f"PASS: Critchley 1.1.5 source coverage, nine contextual cues, five closed "
-      f"adjacent Source Depth records, six independent revision sections; "
+print(f"PASS: Critchley 1.1.5 source coverage, nine contextual cues, 12 closed "
+      f"adjacent Source Depth groups (12 records), six independent revision sections; "
       f"prose={c['prose']}, aids={c['aids']}, depth={c['depth']} words")

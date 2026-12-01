@@ -157,7 +157,7 @@ for block in blocks:
     assert body[:block.start()].rstrip().endswith('</p>'), 'Gutting depth is not paragraph-adjacent'
     assert 'hikam-source-depth-citation' in block.group(0)
 # Critchley 1.1.5: all local cues must resolve in visible prose, and the
-# five optional records remain adjacent to the correct explanatory paragraphs.
+# 12 optional records remain adjacent to the correct explanatory paragraphs.
 begin = chapters.index('<section class="chapter" id="ch1-1-5"')
 html = chapters[begin:]
 body = html[html.index('<div class="chapter-body">'):html.index('<nav class="chapter-endnav"')]
@@ -166,8 +166,8 @@ assert len(critchley) == 9
 assert 'style="--hue:288;"' in html
 assert 'Simon Critchley' in html
 blocks = list(re.finditer(r'<details class="hikam-source-depth-inline"[\s\S]*?</details>', body))
-assert len(blocks) == 5
-assert body.count('class="hikam-source-depth-item"') == 5
+assert len(blocks) == 12
+assert body.count('class="hikam-source-depth-item"') == 12
 assert all(' open' not in b.group(0).split('>', 1)[0] for b in blocks)
 for item in critchley:
     assert item['source']['author'] == 'Simon Critchley'
