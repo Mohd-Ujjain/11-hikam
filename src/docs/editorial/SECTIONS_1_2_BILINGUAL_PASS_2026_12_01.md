@@ -1,6 +1,6 @@
 # Sections 1–2 — bilingual terminology and personal-name implementation
 
-Baseline: d53d0c57997ad99f4642d87306119cf4b15379be. Scope: 19 active dossiers in 1.1, 2.1 and 2.2. Source references: all 19 assigned originals were retrieved through project Drive (six Word files: 2.1.7–2.1.8, 2.2.1–2.2.4; thirteen English PDF text extracts: 1.1.1–1.1.5, 2.1.1–2.1.6, 2.2.5–2.2.6). Original-source audits and existing bilingual registers were also consulted. No added intellectual claims. Opposite-language labels are direction-isolated and internally nonbreaking. Term annotations use a nonbreaking separator; name annotations use the established wrap-before-label policy. The annotations are in unquoted authored prose, definitions or author credit; source-depth and companion-anchor paragraphs were held rather than rewritten. This pass is contextual, not an exhaustive verified biographical concordance. All original HTML was exactly recoverable after removing insertions and reversing the recorded lexical replacements. The existing 245 Section 1–2 companion passage matches were compared without rewriting the manifest. Browser/print/build verification is still required before publication.
+Baseline: d53d0c57997ad99f4642d87306119cf4b15379be. Scope: 19 active dossiers in 1.1, 2.1 and 2.2. Source references: all 19 assigned originals were retrieved through project Drive (six Word files: 2.1.7–2.1.8, 2.2.1–2.2.4; thirteen English PDF text extracts: 1.1.1–1.1.5, 2.1.1–2.1.6, 2.2.5–2.2.6). Original-source audits and existing bilingual registers were also consulted. No added intellectual claims. Opposite-language labels are direction-isolated and internally nonbreaking. Term annotations use a nonbreaking separator; name annotations use the established wrap-before-label policy. The annotations are in unquoted authored prose, definitions or author credit; source-depth and companion-anchor paragraphs were held rather than rewritten. This pass is contextual, not an exhaustive verified biographical concordance. All original chapter HTML is exactly recoverable after removing the newly inserted bilingual annotations. The existing 245 Section 1–2 companion passage matches were compared without rewriting the manifest. Browser/print/build verification is still required before publication.
 
 | Dossier | New terms | New names | Existing term pairs encountered | Existing name pairs encountered | Lexical changes | Companion records |
 |---|---:|---:|---:|---:|---:|---:|
@@ -18,12 +18,12 @@ Baseline: d53d0c57997ad99f4642d87306119cf4b15379be. Scope: 19 active dossiers in
 | 2.1.7 | 14 | 3 | 0 | 0 | 0 | 8 |
 | 2.1.8 | 14 | 7 | 0 | 0 | 0 | 9 |
 | 2.2.1 | 14 | 8 | 0 | 0 | 0 | 12 |
-| 2.2.2 | 25 | 3 | 1 | 0 | 1 | 13 |
+| 2.2.2 | 25 | 3 | 1 | 0 | 0 | 13 |
 | 2.2.3 | 16 | 7 | 0 | 0 | 0 | 13 |
 | 2.2.4 | 12 | 4 | 0 | 0 | 0 | 9 |
 | 2.2.5 | 9 | 13 | 0 | 0 | 0 | 10 |
 | 2.2.6 | 16 | 3 | 0 | 0 | 0 | 13 |
-| Total | 286 | 160 | 1 | 0 | 1 | 245 |
+| Total | 286 | 160 | 1 | 0 | 0 | 245 |
 
 ## Terminology placements
 
@@ -238,7 +238,7 @@ Baseline: d53d0c57997ad99f4642d87306119cf4b15379be. Scope: 19 active dossiers in
 | 2-2-1 | category | المقولة | المقولة | p |
 | 2-2-1 | finitude | التناهي | التناهي | p |
 | 2-2-2 | religious experience | التجربة الدينية | التجربة الدينية | p |
-| 2-2-2 | epistemology | نظرية المعرفة | الإبستمولوجيا | def |
+| 2-2-2 | epistemology | الإبستمولوجيا | الإبستمولوجيا | def |
 | 2-2-2 | moral evil | الشر الأخلاقي | الشر الأخلاقي | p |
 | 2-2-2 | dogmatic metaphysics | الميتافيزيقا الدجماطيقية | الميتافيزيقا الدجماطيقية | def |
 | 2-2-2 | rational psychology | السيكولوجيا العقلية | السيكولوجيا العقلية | def |
@@ -707,3 +707,5 @@ These are not automatically missing annotations. Some matches occur only in titl
 ## Release verification correction
 
 The first targeted build and publication/structure/archive checks passed. The Companion validator exposed an exact attribution markup regression. The ten bold author-credit annotations were moved outside the existing `strong` elements, and the Lawson-Tancred annotation was moved after the complete original translator/author credit; original credited text and annotation counts remain unchanged. No test assertions were weakened. Full targeted re-verification is required before release.
+
+The release audit also restored الإبستمولوجيا as the headword of its original definition (نظرية المعرفة), retaining the English annotation and avoiding a tautological definition. The finalized source-only comparison therefore preserves the original chapter wording exactly.
