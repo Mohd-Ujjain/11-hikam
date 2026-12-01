@@ -702,3 +702,8 @@ These are not automatically missing annotations. Some matches occur only in titl
 | 2-2-6 | name | Democritus | no safe unquoted, non-anchor position |
 | 2-2-6 | name | Lucretius | no safe unquoted, non-anchor position |
 | 2-2-6 | name | Felix Grayeff | no safe unquoted, non-anchor position |
+
+
+## Release verification correction
+
+The first targeted build and publication/structure/archive checks passed. The Companion validator exposed an exact attribution markup regression. The ten bold author-credit annotations were moved outside the existing `strong` elements, and the Lawson-Tancred annotation was moved after the complete original translator/author credit; original credited text and annotation counts remain unchanged. No test assertions were weakened. Full targeted re-verification is required before release.
