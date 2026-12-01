@@ -28,7 +28,7 @@
     {
       "id": "h112-parfit-identity",
       "chapter": "ch1-1-2",
-      "passage": "Singer extends moral consideration to all and only sentient beings, accepting controversial implications for animal rights, abortion and euthanasia while acknowledging practical complications. Parfit argues that as yet unborn people count alongside existing beings: future generations matter. His account of personal identity treats future selves as psychologically connected but distinct beings. These considerations reach into environmental and reproductive ethics.",
+      "passage": "Singer extends moral consideration to all and only sentient beings (الكائنات ذات الإحساس), accepting controversial implications for animal rights, abortion and euthanasia while acknowledging practical complications. Parfit argues that as yet unborn people count alongside existing beings: future generations matter. His account of personal identity (الهوية الشخصية) treats future selves as psychologically connected but distinct beings. These considerations reach into environmental and reproductive ethics.",
       "text": "future generations",
       "kind": "Contextual explanation",
       "title": "Why include people not yet born?",
@@ -49,7 +49,7 @@
     {
       "id": "h112-harrod-rule",
       "chapter": "ch1-1-2",
-      "passage": "Hare's intuitive level uses rules and dispositions developed for utility; critical thinking can override them when direct calculation demands it. Harrod instead combines an independently Kantian justification of following rules with a utilitarian way of selecting them: the generalization principle judges rules by what would happen if everyone followed them. Smart argues the best universal rule may itself be act-utilitarian, so rule-utilitarianism collapses into act-utilitarianism. Lyons identifies formulations that avoid collapse, although these may be less plausible.",
+      "passage": "Hare's intuitive level uses rules and dispositions developed for utility; critical thinking can override them when direct calculation demands it. Harrod instead combines an independently Kantian justification of following rules with a utilitarian way of selecting them: the generalization principle (مبدأ التعميم) judges rules by what would happen if everyone followed them. Smart argues the best universal rule may itself be act-utilitarian, so rule-utilitarianism collapses into act-utilitarianism. Lyons identifies formulations that avoid collapse, although these may be less plausible.",
       "text": "generalization principle",
       "kind": "Contextual explanation",
       "title": "How are rules selected?",
@@ -70,7 +70,7 @@
     {
       "id": "h111-naturalism-critique",
       "chapter": "ch1-1-1",
-      "passage": "across epistemology, ethics, philosophy of mind and science",
+      "passage": "across epistemology (نظرية المعرفة), ethics, philosophy of mind and science",
       "text": "Naturalism expanded",
       "kind": "Contextual explanation",
       "title": "Why naturalism and transcendental philosophy conflict",
@@ -179,7 +179,7 @@
     {
       "id": "h112-dewey-construction",
       "chapter": "ch1-1-2",
-      "passage": "Naturalistic ethics can anchor morality in human experience without reducing moral terms to natural predicates. Aristotle links virtue with fulfilling human nature but does not reduce virtue to it. John Dewey rejects both an empty rationalism detached from experience and a sensationalism that cannot direct conduct. Moral principles are hypotheses: testing and revising moral principles in imagination and practice validates them, anticipating reflective equilibrium. The weaker construction of value concerns how interaction defines the moral problem; the stronger says rational experimentation constitutes goodness itself. Only the latter invites Moore's objection, and attributing that strong anti-realism to Dewey is doubtful.",
+      "passage": "Naturalistic ethics (الأخلاق الطبيعيانية) can anchor morality in human experience without reducing moral terms to natural predicates. Aristotle links virtue with fulfilling human nature but does not reduce virtue to it. John Dewey rejects both an empty rationalism detached from experience and a sensationalism that cannot direct conduct. Moral principles are hypotheses: testing and revising moral principles in imagination and practice validates them, anticipating reflective equilibrium. The weaker construction of value concerns how interaction defines the moral problem; the stronger says rational experimentation constitutes goodness itself. Only the latter invites Moore's objection, and attributing that strong anti-realism to Dewey is doubtful.",
       "text": "testing and revising moral principles",
       "kind": "Contextual explanation",
       "title": "How does experimental ethics work?",
@@ -590,7 +590,7 @@
     {
       "id": "h112-agent-causation",
       "chapter": "ch1-1-2",
-      "passage": "Hard determinists regard the scientific picture as threatening responsibility; compatibilists deny the threat; libertarians reject determinism. Richard Taylor's agent causation insists that the agent's role cannot be reduced to mental events causing behavior. Chisholm argues free agency requires some events caused by the agent alone, a metaphysically costly proposal. Dennett warns that the possibility of doing otherwise depends on what is held fixed; moving from determinism to personal inability can equivocate.",
+      "passage": "Hard determinists regard the scientific picture as threatening responsibility; compatibilists deny the threat; libertarians reject determinism (الحتمية). Richard Taylor's agent causation insists that the agent's role cannot be reduced to mental events causing behavior. Chisholm argues free agency requires some events caused by the agent alone, a metaphysically costly proposal. Dennett warns that the possibility of doing otherwise depends on what is held fixed; moving from determinism to personal inability can equivocate.",
       "text": "agent causation",
       "kind": "Contextual explanation",
       "title": "What is the agent's causal role?",
@@ -612,7 +612,7 @@
     {
       "id": "h112-singer-sentience",
       "chapter": "ch1-1-2",
-      "passage": "Singer extends moral consideration to all and only sentient beings, accepting controversial implications for animal rights, abortion and euthanasia while acknowledging practical complications. Parfit argues that as yet unborn people count alongside existing beings: future generations matter. His account of personal identity treats future selves as psychologically connected but distinct beings. These considerations reach into environmental and reproductive ethics.",
+      "passage": "Singer extends moral consideration to all and only sentient beings (الكائنات ذات الإحساس), accepting controversial implications for animal rights, abortion and euthanasia while acknowledging practical complications. Parfit argues that as yet unborn people count alongside existing beings: future generations matter. His account of personal identity (الهوية الشخصية) treats future selves as psychologically connected but distinct beings. These considerations reach into environmental and reproductive ethics.",
       "text": "Singer extends moral consideration",
       "kind": "Contextual explanation",
       "title": "Why is sentience important?",
@@ -633,7 +633,7 @@
     {
       "id": "h112-rule-collapse",
       "chapter": "ch1-1-2",
-      "passage": "Hare's intuitive level uses rules and dispositions developed for utility; critical thinking can override them when direct calculation demands it. Harrod instead combines an independently Kantian justification of following rules with a utilitarian way of selecting them: the generalization principle judges rules by what would happen if everyone followed them. Smart argues the best universal rule may itself be act-utilitarian, so rule-utilitarianism collapses into act-utilitarianism. Lyons identifies formulations that avoid collapse, although these may be less plausible.",
+      "passage": "Hare's intuitive level uses rules and dispositions developed for utility; critical thinking can override them when direct calculation demands it. Harrod instead combines an independently Kantian justification of following rules with a utilitarian way of selecting them: the generalization principle (مبدأ التعميم) judges rules by what would happen if everyone followed them. Smart argues the best universal rule may itself be act-utilitarian, so rule-utilitarianism collapses into act-utilitarianism. Lyons identifies formulations that avoid collapse, although these may be less plausible.",
       "text": "collapses into act-utilitarianism",
       "kind": "Contextual explanation",
       "title": "Why might rule-utilitarianism collapse?",
@@ -932,7 +932,7 @@
     {
       "id": "h113-screening",
       "chapter": "ch1-1-3",
-      "passage": "Quantum mechanics motivates the rejection of universal determinism in this discussion. Salmon's account requires causes to raise the probability of effects, not to guarantee them or make them highly probable. Smoking may increase cancer probability while leaving it relatively low. Probability-raising alone is insufficient: falling atmospheric pressure causes both a falling barometer and rain. A common cause can screen off the association between its effects when its presence and absence are considered separately. Whether such probabilistic relationships fully analyse causation remains disputed.",
+      "passage": "Quantum mechanics (ميكانيكا الكم) motivates the rejection of universal determinism in this discussion. Salmon's account requires causes to raise the probability of effects, not to guarantee them or make them highly probable. Smoking may increase cancer probability while leaving it relatively low. Probability-raising alone is insufficient: falling atmospheric pressure causes both a falling barometer and rain. A common cause can screen off the association between its effects when its presence and absence are considered separately. Whether such probabilistic relationships fully analyse causation remains disputed.",
       "text": "screen off",
       "kind": "Contextual explanation",
       "title": "What gets screened off?",
@@ -1082,7 +1082,7 @@
     {
       "id": "h114-centrifugal",
       "chapter": "ch1-1-4",
-      "passage": "Sartre, Simone de Beauvoir and Maurice Merleau-Ponty dominated French thought from the end of the Second World War until about 1960. Structuralism then sought rigorous, scientific accounts of objective structures outside conscious awareness. Poststructuralism retains this technical style while rejecting the promise of deep or final truth. Both Foucault and Derrida reject the traditional philosophical project. Foucault's approach is centrifugal: historical inquiries replace the search for essential truths with cases revealing their contingency. Derrida's approach is centripetal: close readings return continually to philosophical texts.",
+      "passage": "Sartre, Simone de Beauvoir and Maurice Merleau-Ponty dominated French thought from the end of the Second World War until about 1960. Structuralism (البنيوية) then sought rigorous, scientific accounts of objective structures outside conscious awareness. Poststructuralism retains this technical style while rejecting the promise of deep or final truth. Both Foucault and Derrida reject the traditional philosophical project. Foucault's approach is centrifugal: historical inquiries replace the search for essential truths with cases revealing their contingency. Derrida's approach is centripetal: close readings return continually to philosophical texts.",
       "text": "historical inquiries replace the search for essential truths",
       "kind": "Contextual explanation",
       "title": "What does centrifugal mean here?",
@@ -1124,7 +1124,7 @@
     {
       "id": "h114-power",
       "chapter": "ch1-1-4",
-      "passage": "With Discipline and Punish, Foucault's genealogy connects non-discursive practices, especially control of bodies, with systems of discourse or knowledge. Against the Baconian sequence, knowledge does not first arise independently and only later become an instrument of power. Their deployment is simultaneous from the beginning. Yet the two are not identical: knowledge can be objective (and perhaps universally valid), while regimes of power necessarily generate knowledge of their objects. Such knowledge may outgrow and even threaten the domination from which it arose. Foucault's intended generalization is broad, but his specific commitment and defence concern particular modern disciplines.",
+      "passage": "With Discipline and Punish, Foucault's genealogy connects non-discursive practices (الممارسات الخطابية), especially control of bodies, with systems of discourse or knowledge. Against the Baconian sequence, knowledge does not first arise independently and only later become an instrument of power. Their deployment is simultaneous from the beginning. Yet the two are not identical: knowledge can be objective (and perhaps universally valid), while regimes of power necessarily generate knowledge of their objects. Such knowledge may outgrow and even threaten the domination from which it arose. Foucault's intended generalization is broad, but his specific commitment and defence concern particular modern disciplines.",
       "text": "knowledge can be objective",
       "kind": "Contextual explanation",
       "title": "Can knowledge be true if it develops with power?",
@@ -1353,7 +1353,7 @@
     {
       "id": "h115-disenchantment",
       "chapter": "ch1-1-5",
-      "passage": "Modern science splits that unity apart. In 1641 Descartes dismisses the customary search for final causes as useless in physics. The universe obeys physical laws indifferent to human striving. Pascal's anxiety in the late 1650s expresses the experience of an infinite, open universe disclosed by Copernicus and Galileo without final purpose. This Enlightenment experience separates truth from meaning, theory from practice and causal explanation from existential understanding. Max Weber later calls the consequence of scientific revolution the disenchantment of nature: nature is impersonal, law-governed and causally explicable, no longer the expression of a world soul.",
+      "passage": "Modern science splits that unity apart. In 1641 Descartes dismisses the customary search for final causes as useless in physics. The universe obeys physical laws indifferent to human striving. Pascal's anxiety in the late 1650s expresses the experience of an infinite, open universe disclosed by Copernicus and Galileo without final purpose. This Enlightenment experience separates truth from meaning, theory from practice and causal explanation from existential understanding. Max Weber later calls the consequence of scientific revolution the disenchantment of nature (نزع السحر عن العالم): nature is impersonal, law-governed and causally explicable, no longer the expression of a world soul.",
       "text": "disenchantment of nature",
       "kind": "Contextual explanation",
       "title": "What changes when nature is disenchanted?",
@@ -1396,7 +1396,7 @@
     {
       "id": "h115-wittgenstein",
       "chapter": "ch1-1-5",
-      "passage": "Such concerns are not absent from analytic philosophy. Much Anglo-American philosophy may privilege scientific or naturalistic knowledge at the expense of wisdom, but Ludwig Wittgenstein does not fit that description: his appeal might lie in connecting philosophical truth to existential meaning, indeed to a way of life. The animating desire of his work might be said to be therapeutic. Bridging knowledge and wisdom is therefore not sufficient to distinguish Continental from analytic philosophy. The attempt to bridge this gap should be a necessary condition of all philosophizing.",
+      "passage": "Such concerns are not absent from analytic philosophy (الفلسفة التحليلية). Much Anglo-American philosophy may privilege scientific or naturalistic knowledge at the expense of wisdom, but Ludwig Wittgenstein does not fit that description: his appeal might lie in connecting philosophical truth to existential meaning, indeed to a way of life. The animating desire of his work might be said to be therapeutic. Bridging knowledge and wisdom is therefore not sufficient to distinguish Continental from analytic philosophy. The attempt to bridge this gap should be a necessary condition of all philosophizing.",
       "text": "therapeutic",
       "kind": "Contextual explanation",
       "title": "Why might Wittgenstein's philosophy be therapeutic?",
@@ -1417,7 +1417,7 @@
     {
       "id": "h115-necessary",
       "chapter": "ch1-1-5",
-      "passage": "Such concerns are not absent from analytic philosophy. Much Anglo-American philosophy may privilege scientific or naturalistic knowledge at the expense of wisdom, but Ludwig Wittgenstein does not fit that description: his appeal might lie in connecting philosophical truth to existential meaning, indeed to a way of life. The animating desire of his work might be said to be therapeutic. Bridging knowledge and wisdom is therefore not sufficient to distinguish Continental from analytic philosophy. The attempt to bridge this gap should be a necessary condition of all philosophizing.",
+      "passage": "Such concerns are not absent from analytic philosophy (الفلسفة التحليلية). Much Anglo-American philosophy may privilege scientific or naturalistic knowledge at the expense of wisdom, but Ludwig Wittgenstein does not fit that description: his appeal might lie in connecting philosophical truth to existential meaning, indeed to a way of life. The animating desire of his work might be said to be therapeutic. Bridging knowledge and wisdom is therefore not sufficient to distinguish Continental from analytic philosophy. The attempt to bridge this gap should be a necessary condition of all philosophizing.",
       "text": "not sufficient to distinguish Continental from analytic philosophy",
       "kind": "Contextual explanation",
       "title": "What does 'not sufficient' mean?",
@@ -1438,7 +1438,7 @@
     {
       "id": "h211-two-faces",
       "chapter": "ch2-1-1",
-      "passage": "Politics has two contrasting faces, like the weather. Sometimes public agreement, accepted rules, bureaucratic procedures, honoured passports, upheld wills, enforced contracts and peaceful administration of justice create stable, predictable routines. At other times politics involves coups, revolutions, warfare, coercion, surveillance, confiscation, interrogation and torture. A tempting Jekyll-and-Hyde picture equates the first face with good politics and the second with bad politics.",
+      "passage": "Politics has two contrasting faces, like the weather. Sometimes public agreement, accepted rules, bureaucratic procedures, honoured passports, upheld wills, enforced contracts and peaceful administration of justice create stable, predictable routines. At other times politics involves coups, revolutions, warfare, coercion (الإكراه), surveillance, confiscation, interrogation and torture. A tempting Jekyll-and-Hyde picture equates the first face with good politics and the second with bad politics.",
       "text": "two contrasting faces",
       "kind": "Contextual explanation",
       "title": "What are the two contrasting faces of politics?",
@@ -1459,7 +1459,7 @@
     {
       "id": "h211-jekyll",
       "chapter": "ch2-1-1",
-      "passage": "Politics has two contrasting faces, like the weather. Sometimes public agreement, accepted rules, bureaucratic procedures, honoured passports, upheld wills, enforced contracts and peaceful administration of justice create stable, predictable routines. At other times politics involves coups, revolutions, warfare, coercion, surveillance, confiscation, interrogation and torture. A tempting Jekyll-and-Hyde picture equates the first face with good politics and the second with bad politics.",
+      "passage": "Politics has two contrasting faces, like the weather. Sometimes public agreement, accepted rules, bureaucratic procedures, honoured passports, upheld wills, enforced contracts and peaceful administration of justice create stable, predictable routines. At other times politics involves coups, revolutions, warfare, coercion (الإكراه), surveillance, confiscation, interrogation and torture. A tempting Jekyll-and-Hyde picture equates the first face with good politics and the second with bad politics.",
       "text": "Jekyll-and-Hyde picture",
       "kind": "Contextual explanation",
       "title": "What is wrong with the Jekyll-and-Hyde picture?",
@@ -1563,7 +1563,7 @@
     {
       "id": "h211-ideals",
       "chapter": "ch2-1-1",
-      "passage": "Unlike ants, bees and wildebeest, humans speak and use concepts in political life. Two kinds of concept play distinct roles in justification. Ethical ideals such as justice and the common good are invoked to defend or condemn practices: slavery as unjust, democracy in the name of equality and justice, resistance to dictatorships in the name of freedom. Concepts such as authority, representation, rights, property, coercion and sovereignty identify aspects of political practice that themselves stand in need of justification.",
+      "passage": "Unlike ants, bees and wildebeest, humans speak and use concepts in political life. Two kinds of concept play distinct roles in justification. Ethical ideals such as justice and the common good (الصالح العام) are invoked to defend or condemn practices: slavery as unjust, democracy in the name of equality and justice, resistance to dictatorships in the name of freedom. Concepts such as authority, representation, rights, property, coercion and sovereignty identify aspects of political practice that themselves stand in need of justification.",
       "text": "Ethical ideals",
       "kind": "Contextual explanation",
       "title": "What makes these concepts ethical ideals?",
@@ -1583,7 +1583,7 @@
     {
       "id": "h211-authority",
       "chapter": "ch2-1-1",
-      "passage": "What does justice require? What would a truly free society look like, and what undermines the common good? Answering requires reflection on what appeals to these ideals involve, whether they can justify anything, and how to establish what they justify. Before judging the legitimacy of authority, we must also understand what political authority is. Does it differ from power? Why has a judge authority over us rather than a next-door neighbour? Is political authority like an expert archaeologist's authority? Such questions clarify what is to be justified; they need answers even when they are not themselves direct demands for justification.",
+      "passage": "What does justice require? What would a truly free society look like, and what undermines the common good? Answering requires reflection on what appeals to these ideals involve, whether they can justify anything, and how to establish what they justify. Before judging the legitimacy of authority, we must also understand what political authority is. Does it differ from power? Why has a judge authority over us rather than a next-door neighbour? Is political authority (السلطة السياسية) like an expert archaeologist's authority? Such questions clarify what is to be justified; they need answers even when they are not themselves direct demands for justification.",
       "text": "what political authority is",
       "kind": "Contextual explanation",
       "title": "Why clarify political authority first?",
@@ -1624,7 +1624,7 @@
     {
       "id": "h211-passive",
       "chapter": "ch2-1-1",
-      "passage": "Political involvement does not depend on volunteering. Much political experience comes in the passive voice: we are ordered, required, regulated, manipulated, coerced or recruited. The modern state taxes, authorises, regulates and conscripts people for its reproduction, functions, goals and wars. It transforms us into agents of its projects despite ourselves. We often comply through habits learned through socialization, encouraged to believe that the state serves justice and the common good, deserves obedience, represents us or embodies collective self-government. These beliefs purport to justify the state and its collective activities. Asking whether they make sense is also asking whether the forms of collective action and organisation that partly constitute our lives make sense. This is hardly a purely abstract question.",
+      "passage": "Political involvement does not depend on volunteering. Much political experience comes in the passive voice: we are ordered, required, regulated, manipulated, coerced or recruited. The modern state taxes, authorises, regulates and conscripts people for its reproduction, functions, goals and wars. It transforms us into agents of its projects despite ourselves. We often comply through habits learned through socialization (التنشئة الاجتماعية), encouraged to believe that the state serves justice and the common good, deserves obedience, represents us or embodies collective self-government. These beliefs purport to justify the state and its collective activities. Asking whether they make sense is also asking whether the forms of collective action and organisation that partly constitute our lives make sense. This is hardly a purely abstract question.",
       "text": "passive voice",
       "kind": "Contextual explanation",
       "title": "Why the passive voice in politics?",
@@ -1645,7 +1645,7 @@
     {
       "id": "h211-socialization",
       "chapter": "ch2-1-1",
-      "passage": "Political involvement does not depend on volunteering. Much political experience comes in the passive voice: we are ordered, required, regulated, manipulated, coerced or recruited. The modern state taxes, authorises, regulates and conscripts people for its reproduction, functions, goals and wars. It transforms us into agents of its projects despite ourselves. We often comply through habits learned through socialization, encouraged to believe that the state serves justice and the common good, deserves obedience, represents us or embodies collective self-government. These beliefs purport to justify the state and its collective activities. Asking whether they make sense is also asking whether the forms of collective action and organisation that partly constitute our lives make sense. This is hardly a purely abstract question.",
+      "passage": "Political involvement does not depend on volunteering. Much political experience comes in the passive voice: we are ordered, required, regulated, manipulated, coerced or recruited. The modern state taxes, authorises, regulates and conscripts people for its reproduction, functions, goals and wars. It transforms us into agents of its projects despite ourselves. We often comply through habits learned through socialization (التنشئة الاجتماعية), encouraged to believe that the state serves justice and the common good, deserves obedience, represents us or embodies collective self-government. These beliefs purport to justify the state and its collective activities. Asking whether they make sense is also asking whether the forms of collective action and organisation that partly constitute our lives make sense. This is hardly a purely abstract question.",
       "text": "habits learned through socialization",
       "kind": "Contextual explanation",
       "title": "Why does habitual state compliance invite examination?",
@@ -1667,7 +1667,7 @@
     {
       "id": "h212-marx",
       "chapter": "ch2-1-2",
-      "passage": "Marx's challenge to philosophical introspection is powerful: can people escape the conventional “positive” practices into which they have been socialised in different places and historical epochs merely by reflecting on them? Before endorsing that doubt, the most promising traditional approaches to critical moral reflection deserve examination. Plato and Aristotle pioneered the classical common-good approach; classical utilitarianism offers a modern adaptation. The subsequent chapters consider that adaptation and criticisms of common-good accounts.",
+      "passage": "Marx's challenge to philosophical introspection (الاستبطان الفلسفي) is powerful: can people escape the conventional “positive” practices into which they have been socialised in different places and historical epochs merely by reflecting on them? Before endorsing that doubt, the most promising traditional approaches to critical moral reflection deserve examination. Plato and Aristotle pioneered the classical common-good approach; classical utilitarianism offers a modern adaptation. The subsequent chapters consider that adaptation and criticisms of common-good accounts.",
       "text": "philosophical introspection",
       "kind": "Contextual explanation",
       "title": "Why does introspection face this difficulty?",
@@ -1793,7 +1793,7 @@
     {
       "id": "h212-parity",
       "chapter": "ch2-1-2",
-      "passage": "For Aristotle, slavery—the master–slave relation—is not genuinely civic or political. The slave is a tool for the master's purposes; only the master's interests count. Civic relations instead require at least minimal mutual parity and partnership: participants acknowledge one another as independent sources of potentially conflicting needs and claims requiring reasonable, reciprocal settlement. Absolute subordination destroys that parity.",
+      "passage": "For Aristotle, slavery—the master–slave relation (علاقة السيد والعبد)—is not genuinely civic or political. The slave is a tool for the master's purposes; only the master's interests count. Civic relations instead require at least minimal mutual parity and partnership: participants acknowledge one another as independent sources of potentially conflicting needs and claims requiring reasonable, reciprocal settlement. Absolute subordination destroys that parity.",
       "text": "mutual parity and partnership",
       "kind": "Contextual explanation",
       "title": "What does mutual parity require?",
@@ -1961,7 +1961,7 @@
     {
       "id": "h213-hobbes",
       "chapter": "ch2-1-3",
-      "passage": "For Hobbes's state of nature, mutual fear permits the “blameless liberty” of pre-emptive attack.",
+      "passage": "For Hobbes's state of nature (حالة الطبيعة), mutual fear permits the “blameless liberty” of pre-emptive attack.",
       "text": "disposition to fight",
       "kind": "Contextual explanation",
       "title": "Can war exist without anyone fighting at that moment?",
@@ -2028,7 +2028,7 @@
     {
       "id": "h213-ad-bellum",
       "chapter": "ch2-1-3",
-      "passage": "Just war theory distinguishes when anyone may resort to war (jus ad bellum) from how war is foug",
+      "passage": "Just war theory (نظرية الحرب العادلة) distinguishes when anyone may resort to war (jus ad bellum) from how war is foug",
       "text": "when anyone may resort to war",
       "kind": "Contextual explanation",
       "title": "What is the first of the two just-war questions?",
@@ -2439,7 +2439,7 @@
     {
       "id": "h214-majority",
       "chapter": "ch2-1-4",
-      "passage": "If 51% approve a road that takes someone’s home, majority rule alone offers no protection. Tocqueville’s tyranny of the majority exposes a fallacy identified by Mill: the people are not a homogeneous mass with one interest. The competing Madisonian protection of minorities makes individual rights a requirement of democracy.",
+      "passage": "If 51% approve a road that takes someone’s home, majority rule (حكم الأغلبية) alone offers no protection. Tocqueville’s tyranny of the majority exposes a fallacy identified by Mill: the people are not a homogeneous mass with one interest. The competing Madisonian protection of minorities makes individual rights a requirement of democracy.",
       "text": "Madisonian protection of minorities",
       "kind": "Contextual explanation",
       "title": "Why does a 51% decision not settle the question?",
@@ -2847,7 +2847,7 @@
     {
       "id": "h215-spectrum",
       "chapter": "ch2-1-5",
-      "passage": "Anarchists deny justified state restraint; without law, however, some people would exploit others. Hobbesian absolutism denies that sovereign power must respect individual liberty. Neither extreme is acceptable to Mill. Religion, press censorship and restrictions on sexual conduct test the grounds of interference: legitimate limits require a principle rather than arbitrary custom and popular morality.",
+      "passage": "Anarchists (الفوضويون) deny justified state restraint; without law, however, some people would exploit others. Hobbesian absolutism denies that sovereign power must respect individual liberty (الحرية الفردية). Neither extreme is acceptable to Mill. Religion, press censorship and restrictions on sexual conduct test the grounds of interference: legitimate limits require a principle rather than arbitrary custom and popular morality (الأخلاق السائدة).",
       "text": "Anarchists",
       "kind": "Contextual explanation",
       "title": "Why does Mill reject the absence of state restraint?",
@@ -2868,7 +2868,7 @@
     {
       "id": "h215-custom",
       "chapter": "ch2-1-5",
-      "passage": "Anarchists deny justified state restraint; without law, however, some people would exploit others. Hobbesian absolutism denies that sovereign power must respect individual liberty. Neither extreme is acceptable to Mill. Religion, press censorship and restrictions on sexual conduct test the grounds of interference: legitimate limits require a principle rather than arbitrary custom and popular morality.",
+      "passage": "Anarchists (الفوضويون) deny justified state restraint; without law, however, some people would exploit others. Hobbesian absolutism denies that sovereign power must respect individual liberty (الحرية الفردية). Neither extreme is acceptable to Mill. Religion, press censorship and restrictions on sexual conduct test the grounds of interference: legitimate limits require a principle rather than arbitrary custom and popular morality (الأخلاق السائدة).",
       "text": "arbitrary custom and popular morality",
       "kind": "Contextual explanation",
       "title": "Why is prevailing custom not a sufficient standard?",
@@ -2955,7 +2955,7 @@
     {
       "id": "h215-three-views",
       "chapter": "ch2-1-5",
-      "passage": "Mill defends freedom of thought and discussion even for a lone dissenter: an unpopular view may be true, false or partly true. Silencing it deprives present and future generations of the chance to correct error, strengthen understanding or recover missing elements of truth.",
+      "passage": "Mill defends freedom of thought (حرية الفكر) and discussion even for a lone dissenter: an unpopular view may be true, false or partly true. Silencing it deprives present and future generations of the chance to correct error, strengthen understanding or recover missing elements of truth.",
       "text": "partly true",
       "kind": "Contextual explanation",
       "title": "Why hear an opinion containing only part of the truth?",
@@ -3299,7 +3299,7 @@
     {
       "id": "h216-moral-bond",
       "chapter": "ch2-1-6",
-      "passage": "Communitarianism challenges the individualist slogan “the individual is prior to society” with the opposite: “society is prior to the individual”. Human beings are naturally social, born into customs and traditions that shape them through upbringing and social context. On this view, they are not naturally free and independent; perhaps they are not even equal. Yet both slogans remain ambiguous. The fact that individuals are born into societies is obvious, while the implications of a historical state of nature for political philosophy are unclear. Neither resolves the moral bond between individual and society.",
+      "passage": "Communitarianism challenges the individualist slogan “the individual is prior to society” with the opposite: “society is prior to the individual”. Human beings are naturally social, born into customs and traditions that shape them through upbringing and social context. On this view, they are not naturally free and independent; perhaps they are not even equal. Yet both slogans remain ambiguous. The fact that individuals are born into societies is obvious, while the implications of a historical state of nature for political philosophy are unclear. Neither resolves the moral bond (الرابطة الأخلاقية) between individual and society.",
       "text": "moral bond",
       "kind": "Contextual explanation",
       "title": "What is the moral bond between individuals and society?",
@@ -3627,7 +3627,7 @@
     {
       "id": "h218-attainment",
       "chapter": "ch2-1-8",
-      "passage": "وتهيئ العلوم غير التجريبية لمرحلة «الوصول» و«الحلول» التي يمتلك فيها الطلاب ناصية المعارف الأزلية. ثم يتعمق المتفوقون في الفلسفة والجدل، ويُعزل سائر الطلاب ليكونوا حراسًا لا حكامًا. ويكتمل التكوين عند الخمسين بعد خمس عشرة سنة من العمل الإداري والعسكري.",
+      "passage": "وتهيئ العلوم غير التجريبية لمرحلة «الوصول» و«الحلول» التي يمتلك فيها الطلاب ناصية المعارف الأزلية. ثم يتعمق المتفوقون في الفلسفة والجدل (dialectic)، ويُعزل سائر الطلاب ليكونوا حراسًا لا حكامًا. ويكتمل التكوين عند الخمسين بعد خمس عشرة سنة من العمل الإداري والعسكري.",
       "text": "«الوصول» و«الحلول»",
       "kind": "توضيح سياقي",
       "title": "بماذا تتصل مرحلة الوصول والحلول؟",
@@ -3751,7 +3751,7 @@
     {
       "id": "h221-first-philosophy",
       "chapter": "ch2-2-1",
-      "passage": "وأما «الفلسفة الأولى» عند أرسطو فهي أشمل العلوم وأكثرها يقينًا وتجريدًا، وأشرفها لأن موضوعها النهائي العلة الأولى أو المبدأ الأول، وهو الله. وعند الإسكندر الأفروديسي، الذي ربما كان أول من استعمل اللفظ للدلالة على العلم، تختص الميتافيزيقا بالوجود الشامل لا بموجود معين أو بجزء من الوجود. وبذلك غدت اسمًا لعلم بمعناه الواسع: مجموعة أفكار منظمة حول موضوع معين، كما في قول كولنجوود عن ضرورة التفكير النسقي في موضوعات أرسطو.",
+      "passage": "وأما «الفلسفة الأولى» عند أرسطو فهي أشمل العلوم وأكثرها يقينًا وتجريدًا، وأشرفها لأن موضوعها النهائي العلة الأولى (first cause) أو المبدأ الأول، وهو الله. وعند الإسكندر الأفروديسي، الذي ربما كان أول من استعمل اللفظ للدلالة على العلم، تختص الميتافيزيقا بالوجود الشامل لا بموجود معين أو بجزء من الوجود. وبذلك غدت اسمًا لعلم بمعناه الواسع: مجموعة أفكار منظمة حول موضوع معين، كما في قول كولنجوود عن ضرورة التفكير النسقي في موضوعات أرسطو.",
       "text": "«الفلسفة الأولى»",
       "kind": "توضيح سياقي",
       "title": "ما معنى الأولية في الفلسفة الأولى؟",
@@ -3772,7 +3772,7 @@
     {
       "id": "h221-critique",
       "chapter": "ch2-2-1",
-      "passage": "لصعوبة التعريف سببان رئيسيان، ربما كانا أصلها: تضارب مواقف الفلاسفة وبساطة المسائل وعموميتها. فقد اشتد الازدراء في عصر التنوير، واستمر نقد الميتافيزيقا القديمة عند الماركسيين. غير أن الخلاف يتعلق أيضًا بتصور الميتافيزيقا نفسها؛ فالنقد الهيجلي لمذهب كريستيان فولف القطعي الجامد اقترن بإقامة ميتافيزيقا جديدة تتخذ الجدل منهجًا. ويظهر اختلاف التقدير في مقابل دعاوى بلوغ أعمق الحقائق ما يُظن من اقتصارها على لغو غامض.",
+      "passage": "لصعوبة التعريف سببان رئيسيان، ربما كانا أصلها: تضارب مواقف الفلاسفة وبساطة المسائل وعموميتها. فقد اشتد الازدراء في عصر التنوير (Enlightenment)، واستمر نقد الميتافيزيقا القديمة عند الماركسيين. غير أن الخلاف يتعلق أيضًا بتصور الميتافيزيقا نفسها؛ فالنقد الهيجلي لمذهب كريستيان فولف القطعي الجامد اقترن بإقامة ميتافيزيقا جديدة تتخذ الجدل منهجًا. ويظهر اختلاف التقدير في مقابل دعاوى بلوغ أعمق الحقائق ما يُظن من اقتصارها على لغو غامض.",
       "text": "مذهب كريستيان فولف القطعي الجامد",
       "kind": "توضيح سياقي",
       "title": "كيف يجتمع نقد هيجل ودفاعه؟",
@@ -3877,7 +3877,7 @@
     {
       "id": "h221-presuppositions",
       "chapter": "ch2-2-1",
-      "passage": "وفي الفلسفة المعاصرة أمكن عند كولنجوود قيام ميتافيزيقا بلا أنطولوجيا، يكون موضوعها «الافتراضات السابقة»؛ إذ تضمر الجملة من الأفكار أكثر مما تعبّر عنه، وتتقدم بعضها على بعض من جهة المنطق لا في الزمن. وفي الفلسفة الوجودية تحول مدلول الوجود من Being العام إلى Existence العيني الفريد للإنسان؛ ولا يُنظر إلى العالم إلا من منظور «الوجود في العالم»، أي وجود الإنسان بين غيره من الموجودات وموجودات البيئة.",
+      "passage": "وفي الفلسفة المعاصرة أمكن عند كولنجوود قيام ميتافيزيقا بلا أنطولوجيا، يكون موضوعها «الافتراضات السابقة»؛ إذ تضمر الجملة من الأفكار أكثر مما تعبّر عنه، وتتقدم بعضها على بعض من جهة المنطق لا في الزمن. وفي الفلسفة الوجودية (existential philosophy) تحول مدلول الوجود من Being العام إلى Existence العيني الفريد للإنسان؛ ولا يُنظر إلى العالم إلا من منظور «الوجود في العالم»، أي وجود الإنسان بين غيره من الموجودات وموجودات البيئة.",
       "text": "«الافتراضات السابقة»",
       "kind": "توضيح سياقي",
       "title": "بأي معنى تكون الافتراضات سابقة؟",
@@ -3960,7 +3960,7 @@
     {
       "id": "h221-fear",
       "chapter": "ch2-2-1",
-      "passage": "واتسع النظر الوجودي كذلك إلى الحب والقلق والاختيار والمسؤولية والالتزام والاغتراب والذنب والضمير وتحقيق الذات، والوجود مع الآخرين، والوجود الأصيل والزائف، والجسد والنزوع الجنسي ودلالته. وصارت الحرية عند الوجوديين مرادفة لوجود الإنسان. وأما القلق فيختلف عن الخوف من شيء محدد، كالظلام أو الحيوان المفترس، لتعلقه بـ«اللا شيء» أو «العدم».",
+      "passage": "واتسع النظر الوجودي كذلك إلى الحب والقلق والاختيار والمسؤولية والالتزام والاغتراب (alienation) والذنب والضمير وتحقيق الذات، والوجود مع الآخرين (being-with-others)، والوجود الأصيل والزائف، والجسد والنزوع الجنسي ودلالته. وصارت الحرية عند الوجوديين مرادفة لوجود الإنسان. وأما القلق فيختلف عن الخوف من شيء محدد، كالظلام أو الحيوان المفترس، لتعلقه بـ«اللا شيء» أو «العدم».",
       "text": "الخوف",
       "kind": "توضيح سياقي",
       "title": "ما الفرق بين الخوف والقلق؟",
@@ -4062,7 +4062,7 @@
     {
       "id": "h222-mindbody",
       "chapter": "ch2-2-2",
-      "passage": "يبدأ البحث في النفس بأسئلة بساطتها أو تركيبها، ووحدتها أو تعدد الأنفس، وعلاقة هذه الأنفس إن وجدت، والفرق بين النفس والروح. وتثور مشكلة التفاعل بين النفس والبدن إذا كانا، كما ذهب ديكارت وغيره، جوهرين منفصلين لا يمتزجان. فكيف تتحول الأحوال النفسية كالحب والخوف والكراهية إلى آثار بدنية كسرعة دقات القلب؟ وهل تفنى النفس بفناء البدن أم تبقى بعده، وما أدلة خلودها، وكيف تثاب وتعاقب إن بقيت؟",
+      "passage": "يبدأ البحث في النفس بأسئلة بساطتها أو تركيبها، ووحدتها أو تعدد الأنفس، وعلاقة هذه الأنفس إن وجدت، والفرق بين النفس والروح. وتثور مشكلة التفاعل بين النفس والبدن (mind-body problem) إذا كانا، كما ذهب ديكارت وغيره، جوهرين منفصلين لا يمتزجان. فكيف تتحول الأحوال النفسية كالحب والخوف والكراهية إلى آثار بدنية كسرعة دقات القلب؟ وهل تفنى النفس بفناء البدن أم تبقى بعده، وما أدلة خلودها، وكيف تثاب وتعاقب إن بقيت؟",
       "text": "مشكلة التفاعل بين النفس والبدن",
       "kind": "توضيح سياقي",
       "title": "لماذا ينشأ سؤال التفاعل من الثنائية الديكارتية؟",
@@ -4082,7 +4082,7 @@
     {
       "id": "h222-freewill",
       "chapter": "ch2-2-2",
-      "passage": "وارتبط بموضوع النفس بحث حرية الإرادة، واتخذ ثلاث صور في مراحل التطور الفلسفي. أولها مشكلة الجبر والاختيار في الفلسفات الدينية الإسلامية والمسيحية؛ إذ كيف يكون الإنسان مسؤولًا أخلاقيًا عن عمل قدره الله سلفًا؟ وقد اجتهد الفلاسفة في وضع حلول ونظريات لهذه المسألة. ثم اتسع البحث إلى السببية والقانون، وبعد التسليم العلمي بنظرية التطور ازداد دقة وعمقًا حتى تعلق بالحياة نفسها.",
+      "passage": "وارتبط بموضوع النفس بحث حرية الإرادة (free will)، واتخذ ثلاث صور في مراحل التطور الفلسفي. أولها مشكلة الجبر والاختيار (determinism and choice) في الفلسفات الدينية الإسلامية والمسيحية؛ إذ كيف يكون الإنسان مسؤولًا أخلاقيًا عن عمل قدره الله سلفًا؟ وقد اجتهد الفلاسفة في وضع حلول ونظريات لهذه المسألة. ثم اتسع البحث إلى السببية والقانون، وبعد التسليم العلمي بنظرية التطور ازداد دقة وعمقًا حتى تعلق بالحياة نفسها.",
       "text": "مشكلة الجبر والاختيار",
       "kind": "توضيح سياقي",
       "title": "ما طرفا إشكال الحرية اللاهوتي؟",
@@ -4225,7 +4225,7 @@
     {
       "id": "h222-hegel",
       "chapter": "ch2-2-2",
-      "passage": "وأيد هيجل أهمية النقد الكانطي؛ إذ إن التغاضي عنه رجوع إلى الوراء، والتقدم لا يكون إلا بهداية نور ذلك النقد. ووضع ميتافيزيقا جديدة تضم مقولات المنطق وفلسفة الطبيعة وفلسفة الروح في سلسلة متصلة الحلقات، تسلم كل حلقة منها إلى الأخرى بضرورة عقلية واضحة. وبهذا لم يهمل تصورات الميتافيزيقا القديمة، بل أدخلها جميعًا في مذهبه بطريقة جدلية خاصة.",
+      "passage": "وأيد هيجل أهمية النقد الكانطي (Kantian critique)؛ إذ إن التغاضي عنه رجوع إلى الوراء، والتقدم لا يكون إلا بهداية نور ذلك النقد. ووضع ميتافيزيقا جديدة تضم مقولات المنطق وفلسفة الطبيعة وفلسفة الروح في سلسلة متصلة الحلقات، تسلم كل حلقة منها إلى الأخرى بضرورة عقلية واضحة. وبهذا لم يهمل تصورات الميتافيزيقا القديمة، بل أدخلها جميعًا في مذهبه بطريقة جدلية خاصة.",
       "text": "سلسلة متصلة الحلقات",
       "kind": "توضيح سياقي",
       "title": "كيف يرتبط نسق هيجل بالنقد الكانطي؟",
@@ -4350,7 +4350,7 @@
     {
       "id": "h223-avicennaobject",
       "chapter": "ch2-2-3",
-      "passage": "الفلسفة الأولى عند ابن سينا هي العلم الأول أو العلم الإلهي، تبحث الوجود المطلق وأحواله ولواحقه ومبادئه؛ موضوعها «الموجود بما هو موجود»، ومطلوبها الأعراض الذاتية لذلك الموضوع مثل الوحدة والكثرة والعلية. وأعلى الموجودات واجب الوجود بذاته، والعلم به أشرف العلوم.",
+      "passage": "الفلسفة الأولى عند ابن سينا هي العلم الأول أو العلم الإلهي، تبحث الوجود المطلق (absolute existence) وأحواله ولواحقه ومبادئه؛ موضوعها «الموجود بما هو موجود»، ومطلوبها الأعراض الذاتية لذلك الموضوع مثل الوحدة والكثرة والعلية. وأعلى الموجودات واجب الوجود بذاته، والعلم به أشرف العلوم.",
       "text": "موضوعها «الموجود بما هو موجود»",
       "kind": "توضيح سياقي",
       "title": "ما الموضوع وما المطلوب؟",
@@ -4604,7 +4604,7 @@
     {
       "id": "h224-principles",
       "chapter": "ch2-2-4",
-      "passage": "محور الجيم هو الوجود بما هو كذلك، ومبادئه الأساسية هي في الوقت نفسه مبادئ الفكر الصحيح: مبدأ واحدية الوجود أو الشيء في ذاته، وعدم التناقض، والثالث المرفوع. وتظهر بهذا وحدة الشيء وجوهريته؛ وقد استقر عند الشراح والمناطقة بعد أرسطو اسم قوانين الفكر لهذه المبادئ.",
+      "passage": "محور الجيم هو الوجود بما هو كذلك، ومبادئه الأساسية هي في الوقت نفسه مبادئ الفكر الصحيح: مبدأ واحدية الوجود أو الشيء في ذاته، وعدم التناقض (principle of non-contradiction)، والثالث المرفوع (excluded middle). وتظهر بهذا وحدة الشيء وجوهريته؛ وقد استقر عند الشراح والمناطقة بعد أرسطو اسم قوانين الفكر لهذه المبادئ.",
       "text": "مبادئه الأساسية هي في الوقت نفسه مبادئ الفكر الصحيح",
       "kind": "توضيح سياقي",
       "title": "لماذا تندرج قوانين الفكر في الجيم؟",
@@ -4626,7 +4626,7 @@
     {
       "id": "h224-substance",
       "chapter": "ch2-2-4",
-      "passage": "الزاي أكبر الكتب الميتافيزيقية، إذ تبحث الوجود الماهوي أو الجوهري وأقسامه وعلله، والمادة والصورة باعتبارهما جزأي الجوهر المحسوس، والكل وعلاقته بالجزئي لإبطال نظرية المثل. وتواصل الحاء بحث قسمة المحسوس إلى مادة وصورة، ولكن من جهة إضافتهما إلى الوجود لا إلى ظاهرة التغير كما في العلم الطبيعي؛ ويُدرك معنى وحدة الكائن من خلال تمييز جنسه وإدراك ماهيته.",
+      "passage": "الزاي أكبر الكتب الميتافيزيقية، إذ تبحث الوجود الماهوي أو الجوهري وأقسامه وعلله، والمادة والصورة باعتبارهما جزأي الجوهر المحسوس (sensible substance)، والكل وعلاقته بالجزئي (particular) لإبطال نظرية المثل (theory of Forms). وتواصل الحاء بحث قسمة المحسوس إلى مادة وصورة، ولكن من جهة إضافتهما إلى الوجود لا إلى ظاهرة التغير كما في العلم الطبيعي؛ ويُدرك معنى وحدة الكائن من خلال تمييز جنسه وإدراك ماهيته.",
       "text": "من جهة إضافتهما إلى الوجود لا إلى ظاهرة التغير",
       "kind": "توضيح سياقي",
       "title": "ما وجه الفرق بين بحث المادة والصورة في الميتافيزيقا والطبيعيات؟",
@@ -4815,7 +4815,7 @@
     {
       "id": "h225-versions",
       "chapter": "ch2-2-5",
-      "passage": "M–N preserve earlier and later discussions of Academic theories. The earlier version follows A’s critical engagement with Platonism; the later version is linked to B and addresses non-sensible substance. A and M repeat a critique of Ideas almost verbatim; Aristotle’s reuse of his own formulation is the most reasonable explanation. A’s “we Platonists” contrasts with M’s third person and sharper criticism.",
+      "passage": "M–N preserve earlier and later discussions of Academic theories. The earlier version follows A’s critical engagement with Platonism (الأفلاطونية); the later version is linked to B and addresses non-sensible substance. A and M repeat a critique of Ideas almost verbatim; Aristotle’s reuse of his own formulation is the most reasonable explanation. A’s “we Platonists” contrasts with M’s third person and sharper criticism.",
       "text": "earlier and later discussions",
       "kind": "Contextual explanation",
       "title": "Revisions of a course",
@@ -5361,7 +5361,7 @@
     {
       "id": "h311-realism",
       "chapter": "ch3-1-1",
-      "passage": "Religious Realism requires God’s religious meaning to refer to a transcendent being independent of human religious practice and belief. Religious nonrealism proposes a meaning of God without reference to an independently existing transcendent being, seeking to retain spirituality rather than discard religious language.",
+      "passage": "Religious Realism requires God’s religious meaning to refer to a transcendent being independent of human religious practice and belief. Religious nonrealism proposes a meaning of God without reference to an independently existing transcendent being, seeking to retain spirituality rather than discard religious language (اللغة الدينية).",
       "text": "without reference to an independently existing transcendent being",
       "kind": "Contextual explanation",
       "title": "Meaning rather than mere disbelief",
@@ -5442,7 +5442,7 @@
     {
       "id": "h312-particular",
       "chapter": "ch3-1-2",
-      "passage": "Systematic philosophy (الفلسفة النسقية) seeks an integrated account of reality, knowledge and ethics. Particularist philosophy begins with specific problems, but its answers commit it to wider claims that must be consistent. Even this approach is implicitly general.",
+      "passage": "Systematic philosophy (الفلسفة النسقية) seeks an integrated account of reality, knowledge and ethics (الأخلاق). Particularist philosophy begins with specific problems, but its answers commit it to wider claims that must be consistent. Even this approach is implicitly general.",
       "text": "wider claims that must be consistent",
       "kind": "Contextual explanation",
       "title": "Why local problems have wider implications",
@@ -5850,7 +5850,7 @@
     {
       "id": "h313-plantinga",
       "chapter": "ch3-1-3",
-      "passage": "Alvin Plantinga’s (ألفن بلانتينغا) modal argument distinguishes excellence within a world from greatness across worlds. Maximal excellence is omniscience, omnipotence and moral perfection. The coherence of possible worlds and a solution to transworld identity are required; the latter problem is less pressing for God.",
+      "passage": "Alvin Plantinga’s (ألفن بلانتينغا) modal argument distinguishes excellence within a world from greatness across worlds. Maximal excellence is omniscience (العلم المحيط), omnipotence (القدرة المطلقة) and moral perfection (الكمال الأخلاقي). The coherence of possible worlds and a solution to transworld identity are required; the latter problem is less pressing for God.",
       "text": "Maximal excellence is",
       "kind": "Contextual explanation",
       "title": "Why distinguish excellence and greatness?",
@@ -5990,7 +5990,7 @@
     {
       "id": "h315-evidence",
       "chapter": "ch3-1-5",
-      "passage": "ذهب الناقدون إلى أن الإنسان عاش أولًا بلا دين، ثم صنعه نتيجة النقص والجهل؛ فمنهم فولتير (Voltaire) القائل بسبق الحياة المادية، وفرويد (Sigmund Freud) القائل بعهد الإحيائية (animism) قبل معرفة الخالق. واستندوا إلى بقايا المجتمعات القديمة، مع أن العثور على أثر لممارسة يختلف عن معرفة المعنى الذي قصده أصحابها.",
+      "passage": "ذهب الناقدون إلى أن الإنسان عاش أولًا بلا دين، ثم صنعه نتيجة النقص والجهل؛ فمنهم فولتير (Voltaire) القائل بسبق الحياة المادية (materialism)، وفرويد (Sigmund Freud) القائل بعهد الإحيائية (animism) قبل معرفة الخالق. واستندوا إلى بقايا المجتمعات القديمة، مع أن العثور على أثر لممارسة يختلف عن معرفة المعنى الذي قصده أصحابها.",
       "text": "العثور على أثر لممارسة",
       "kind": "إيضاح سياقي",
       "title": "ماذا يدل الأثر، وماذا لا يدل؟",
@@ -6201,7 +6201,7 @@
     {
       "id": "h321-evidence",
       "chapter": "ch3-2-1",
-      "passage": "تعترف الأبحاث النفسية بأصالة النزوع الديني (religious disposition) في البنية العصبية والذهنية، وتحملها هيمنة التصور الإلحادي على تفسيره ماديًا وإنكار صدقه الموضوعي. ومن الشواهد تفسير الأطفال للموجودات من جهة الغاية، واستمرار هذا الميل عند البالغين في تجارب عُرضت فيها صور بسرعات متفاوتة، ووصف وقائع الحياة بلغة المقصد. وثورة الملحد على الإله عند المصائب صرخة عجز عن الجمع بين إحساسه بوجود إله وما يراه من شرور، لا يقين بعدم وجوده.",
+      "passage": "تعترف الأبحاث النفسية بأصالة النزوع الديني (religious disposition) في البنية العصبية والذهنية، وتحملها هيمنة التصور (conception) الإلحادي على تفسيره ماديًا وإنكار صدقه الموضوعي. ومن الشواهد تفسير الأطفال للموجودات من جهة الغاية، واستمرار هذا الميل عند البالغين في تجارب عُرضت فيها صور بسرعات متفاوتة، ووصف وقائع الحياة بلغة المقصد. وثورة الملحد على الإله عند المصائب صرخة عجز عن الجمع بين إحساسه بوجود إله وما يراه من شرور، لا يقين بعدم وجوده.",
       "text": "استمرار هذا الميل",
       "kind": "إيضاح سياقي",
       "title": "ما الذي تكشفه الصور عند تفاوت سرعة عرضها؟",
@@ -6399,7 +6399,7 @@
     {
       "id": "h323-constants",
       "chapter": "ch3-2-3",
-      "passage": "الثوابت (physical constants) هي المقادير التي تعيّن صورة عمل القوانين. فمنها ما ضاق مداه على وجه بالغ، ومنها ما اتسع عنه لكنه يحتاج إلى التناسب مع غيره. فالثابت الكوني مثال لأثر مقدار واحد في التوسّع، ونسبة القوّة الكهرومغناطيسية إلى الجاذبية مثال لأثر تغيّر العلاقة بين مقدارين.",
+      "passage": "الثوابت (physical constants) هي المقادير التي تعيّن صورة عمل القوانين. فمنها ما ضاق مداه على وجه بالغ، ومنها ما اتسع عنه لكنه يحتاج إلى التناسب مع غيره. فالثابت الكوني مثال لأثر مقدار واحد في التوسّع، ونسبة القوّة الكهرومغناطيسية (electromagnetic force) إلى الجاذبية مثال لأثر تغيّر العلاقة بين مقدارين.",
       "text": "التناسب مع غيره",
       "kind": "إيضاح سياقي",
       "title": "لماذا لا يحفظ القارئ قائمة القيم منفصلة؟",
@@ -6710,7 +6710,7 @@
     {
       "id": "h325-science",
       "chapter": "ch3-2-5",
-      "passage": "ترجع ثلاثة أسباب معرفية إلى ما حدده الطيب بوعزة (Tayeb Bouazza): قلة الردود العربية مع وفرة المادة الإلحادية، وصياغات كلامية يعسر فهمها، وامتناع علماء عن كتابة الأجوبة فيُظن أنها غير موجودة. وأهم أسباب هذا القسم المتاجرة بالعلم: تقديم التطور ونظريات نشأة الكون حقائق قطعية تهدم الدين؛ ولا بد من تمحيصها شرعيًا وعقليًا.",
+      "passage": "ترجع ثلاثة أسباب معرفية إلى ما حدده الطيب بوعزة (Tayeb Bouazza): قلة الردود العربية مع وفرة المادة الإلحادية، وصياغات كلامية يعسر فهمها، وامتناع علماء عن كتابة الأجوبة فيُظن أنها غير موجودة. وأهم أسباب هذا القسم المتاجرة بالعلم: تقديم التطور (evolution) ونظريات نشأة الكون حقائق قطعية تهدم الدين؛ ولا بد من تمحيصها شرعيًا وعقليًا.",
       "text": "المتاجرة بالعلم",
       "kind": "إيضاح سياقي",
       "title": "ما المقصود بالمتاجرة بالعلم؟",
@@ -7181,7 +7181,7 @@
     {
       "id": "h332-possible",
       "chapter": "ch3-3-2",
-      "passage": "تتعلّق القدرة بكل ما يصح أن يسمّى شيئًا؛ أما المستحيل لذاته فطلبٌ يتناقض وصفه، فلا يعيّن شيئًا حتى يُسأل عن إيجاده. فالقول بخلق إله غير مخلوق يجمع بين الحدوث (coming into existence) ونفي الحدوث، كما يجمع سؤال الصخرة بين قدرة غير محدودة وحدّ تعجز عنده. وليس امتناع هذا التناقض عجزًا في القدرة؛ لأن المطلوب لم يثبت له معنى متّسق أصلًا.",
+      "passage": "تتعلّق القدرة بكل ما يصح أن يسمّى شيئًا؛ أما المستحيل لذاته فطلبٌ يتناقض وصفه، فلا يعيّن شيئًا حتى يُسأل عن إيجاده. فالقول بخلق إله غير مخلوق يجمع بين الحدوث (coming into existence) ونفي الحدوث، كما يجمع سؤال الصخرة بين قدرة غير محدودة وحدّ تعجز عنده. وليس امتناع هذا التناقض (contradiction) عجزًا في القدرة؛ لأن المطلوب لم يثبت له معنى متّسق أصلًا.",
       "text": "أما المستحيل لذاته فطلبٌ يتناقض وصفه",
       "kind": "إيضاح سياقي",
       "title": "ما الخلل في سؤال الصخرة؟",
@@ -7368,7 +7368,7 @@
     {
       "id": "h333-place",
       "chapter": "ch3-3-3",
-      "passage": "في مقابل حمل السلفية نصوص السماء والعرش على ظاهرها، يمتنع التحيز؛ إذ يفتقر المتحيز إلى الحيز، والافتقار علامة الممكن. وكان الله تعالى ولا مكان، ثم أوجد المكان وهو على ما كان. ولو فرض تحيزه في آن أول، فإما أن يبقى في المكان في الآن الثاني فيكون ساكنًا، أو ينتقل فيكون متحركًا. والحركة والسكون وصفان حادثان، فيلزم كونه محلًا للحوادث ومسبوقًا بالعدم أو الغير، وذلك ينافي وجوب الوجود (necessary existence). وأما المعية في كل مكان فمعية العلم لا حلول الذات.",
+      "passage": "في مقابل حمل السلفية نصوص السماء والعرش على ظاهرها، يمتنع التحيز؛ إذ يفتقر المتحيز إلى الحيز، والافتقار علامة الممكن (contingent existent). وكان الله تعالى ولا مكان، ثم أوجد المكان وهو على ما كان. ولو فرض تحيزه في آن أول، فإما أن يبقى في المكان في الآن الثاني فيكون ساكنًا، أو ينتقل فيكون متحركًا. والحركة والسكون وصفان حادثان، فيلزم كونه محلًا للحوادث ومسبوقًا بالعدم أو الغير، وذلك ينافي وجوب الوجود (necessary existence). وأما المعية في كل مكان فمعية العلم لا حلول الذات.",
       "text": "الحركة والسكون وصفان حادثان",
       "kind": "Context first",
       "title": "كيف يستدل بالحركة والسكون على نفي التحيز؟",
@@ -7591,7 +7591,7 @@
     {
       "id": "h335-competence",
       "chapter": "ch3-3-5",
-      "passage": "تجري السيرة العقلائية على رجوع من لا يعلم إلى العالم المختص، فلا يحكم المهندس في الطب بمجرد اختصاصه في الهندسة. ولدوكينز مكانته في الأحياء التطورية وسلوك الحيوان والأبحاث الجينية، ولكن ذلك لا يكسبه الاختصاص في الفلسفة الإلهية. فإن بين العلوم الطبيعية (natural sciences) وعلوم ما وراء الطبيعة اختلافًا في الموضوع والمنهج والغاية، ويحتاج الحكم في الثانية إلى تحصيل أصولها المستقلة. فمن ههنا يلزم رعاية هذه السيرة في المنطق والفلسفة والدين كما تراعى في سائر العلوم.",
+      "passage": "تجري السيرة العقلائية على رجوع من لا يعلم إلى العالم المختص، فلا يحكم المهندس في الطب بمجرد اختصاصه في الهندسة. ولدوكينز مكانته في الأحياء التطورية وسلوك الحيوان والأبحاث الجينية، ولكن ذلك لا يكسبه الاختصاص في الفلسفة الإلهية (divine philosophy). فإن بين العلوم الطبيعية (natural sciences) وعلوم ما وراء الطبيعة اختلافًا في الموضوع والمنهج والغاية، ويحتاج الحكم في الثانية إلى تحصيل أصولها المستقلة. فمن ههنا يلزم رعاية هذه السيرة في المنطق والفلسفة والدين كما تراعى في سائر العلوم.",
       "text": "اختلافًا في الموضوع والمنهج والغاية",
       "kind": "Context first",
       "title": "ما وجه استقلال الاختصاص؟",
@@ -7980,7 +7980,7 @@
     {
       "id": "h337-wellbeing",
       "chapter": "ch3-3-7",
-      "passage": "Growing observational evidence indicates that religious belief and commitment may have a generally positive influence on well-being and longevity. More research remains necessary; such benefits cannot prove religion true. Spirituality nevertheless deserves consideration in goal-centered healthcare when it matters to patients. Dawkins’s anecdotal treatment of mental health and religious guilt ignores the substantial research on both helpful and harmful religion, including Kenneth Pargament’s (كينيث بارغامنت) work. The fasting comparison separates the visible behavior from its purpose, meaning and effects.",
+      "passage": "Growing observational evidence indicates that religious belief and commitment may have a generally positive influence on well-being (الرفاه) and longevity. More research remains necessary; such benefits cannot prove religion true. Spirituality nevertheless deserves consideration in goal-centered healthcare when it matters to patients. Dawkins’s anecdotal treatment of mental health and religious guilt ignores the substantial research on both helpful and harmful religion, including Kenneth Pargament’s (كينيث بارغامنت) work. The fasting comparison separates the visible behavior from its purpose, meaning and effects.",
       "text": "may have a generally positive influence",
       "kind": "Context first",
       "title": "What is the force of “may”?",
@@ -8166,7 +8166,7 @@
     {
       "id": "h342-trees",
       "chapter": "ch3-4-2",
-      "passage": "يلزم من التدرج الدارويني وفرة الحلقات الانتقالية في الأحافير، وقد اعترف داروين (Charles Darwin) بصعوبة غيابها. لكن الانفجار الكمبري قبل نحو ٥٣٠ مليون سنة وغيره يشهد بظهور البنى المعقدة فجأة ثم استقرارها وتنوع المراتب الأدنى؛ فمن ٢٧ شعبة أحفورية ظهرت ٢٣ في الكمبري، منها ٢٠ شعبة جديدة دون سلف. ولا يحل فرض تشارلز مارشل (Charles Marshall) البرمجة الجينية الكامنة قبل الكمبري الإشكال؛ فجواب ستيفن ماير (Stephen C. Meyer) أن السؤال ينتقل إلى أصل المعلومات وإمكان حفظها بلا منفعة. فالشجرة المستخرجة من القرائن ليست الشاهد المباشر على الانتقال.",
+      "passage": "يلزم من التدرج الدارويني وفرة الحلقات الانتقالية في الأحافير، وقد اعترف داروين (Charles Darwin) بصعوبة غيابها. لكن الانفجار الكمبري (Cambrian explosion) قبل نحو ٥٣٠ مليون سنة وغيره يشهد بظهور البنى المعقدة فجأة ثم استقرارها وتنوع المراتب الأدنى؛ فمن ٢٧ شعبة أحفورية ظهرت ٢٣ في الكمبري، منها ٢٠ شعبة جديدة دون سلف. ولا يحل فرض تشارلز مارشل (Charles Marshall) البرمجة الجينية الكامنة قبل الكمبري الإشكال؛ فجواب ستيفن ماير (Stephen C. Meyer) أن السؤال ينتقل إلى أصل المعلومات وإمكان حفظها بلا منفعة. فالشجرة المستخرجة من القرائن ليست الشاهد المباشر على الانتقال.",
       "text": "الشجرة المستخرجة من القرائن",
       "kind": "توضيح سياقي",
       "title": "مقابلة النبوءة بالشاهد",
@@ -8644,7 +8644,7 @@
     {
       "id": "h345-reset",
       "chapter": "ch3-4-5",
-      "passage": "In darkness the ion channel admits sodium and calcium while pumps export them, maintaining their concentrations. A photon initiates a molecular relay. Vision requires both limiting the signal and restoring the components: otherwise retinal, cGMP and sodium would be depleted. A satisfactory account of a function must reach every relevant molecular step. Neither anatomical comparisons nor fossil gaps or continuity, biogeography (الجغرافيا الحيوية), population biology, rudimentary organs or species abundance can determine whether those molecular interactions arose step by step. This does not deny mutation, microevolution (التطور الصغروي) or the value of those fields.",
+      "passage": "In darkness the ion channel admits sodium and calcium while pumps export them, maintaining their concentrations. A photon initiates a molecular relay. Vision requires both limiting the signal and restoring the components: otherwise retinal (الريتينال), cGMP and sodium would be depleted. A satisfactory account of a function must reach every relevant molecular step. Neither anatomical comparisons nor fossil gaps or continuity, biogeography (الجغرافيا الحيوية), population biology, rudimentary organs or species abundance can determine whether those molecular interactions arose step by step. This does not deny mutation, microevolution (التطور الصغروي) or the value of those fields.",
       "text": "limiting the signal and restoring the components",
       "kind": "Contextual clarification",
       "title": "Why are termination and restoration distinct?",
@@ -8666,7 +8666,7 @@
     {
       "id": "h345-synthesis",
       "chapter": "ch3-4-5",
-      "passage": "Unknown mechanisms can be mistaken for simple ones. Haeckel (إرنست هيكل) imagined a cell as a small mass of albuminous carbon compounds, so spontaneous generation seemed plausible. Darwin's account likewise begins from a seemingly simple light-sensitive spot. The new biochemical knowledge removes that assumption of simplicity. The evolutionary synthesis united genetics, systematics, paleontology, comparative anatomy and embryology on Darwinian principles before modern biochemistry was available. These disciplines remain valuable, but their explanations do not establish how molecular machinery originated. The synthesis must therefore be reconsidered: Darwin’s theory does not account for life’s molecular structure.",
+      "passage": "Unknown mechanisms can be mistaken for simple ones. Haeckel (إرنست هيكل) imagined a cell as a small mass of albuminous carbon compounds, so spontaneous generation seemed plausible. Darwin's account likewise begins from a seemingly simple light-sensitive spot. The new biochemical knowledge removes that assumption of simplicity. The evolutionary synthesis united genetics, systematics, paleontology (علم الأحافير), comparative anatomy and embryology on Darwinian principles before modern biochemistry was available. These disciplines remain valuable, but their explanations do not establish how molecular machinery originated. The synthesis must therefore be reconsidered: Darwin’s theory does not account for life’s molecular structure.",
       "text": "before modern biochemistry was available",
       "kind": "Contextual clarification",
       "title": "Why does the timing of the synthesis matter?",
@@ -8916,7 +8916,7 @@
     {
       "id": "h347-otheruses",
       "chapter": "ch3-4-7",
-      "passage": "Kenneth Miller (كينيث ميلر) treats independent component functions as a refutation of irreducibility; Sharon Begley (شارون بيغلي) repeats that interpretation. Yet the criterion applies to the functioning system, not the usefulness of each isolated piece. Behe had already described separate roles for tubulin and dynein: structural support and intracellular cargo transport. Their reuse is consistent with an indirect route, but identifying those roles does not explain the assembly of a functioning cilium.",
+      "passage": "Kenneth Miller (كينيث ميلر) treats independent component functions as a refutation of irreducibility; Sharon Begley (شارون بيغلي) repeats that interpretation. Yet the criterion applies to the functioning system, not the usefulness of each isolated piece. Behe had already described separate roles for tubulin and dynein (الداينين): structural support and intracellular cargo transport. Their reuse is consistent with an indirect route, but identifying those roles does not explain the assembly of a functioning cilium.",
       "text": "separate roles for tubulin and dynein",
       "kind": "Context first",
       "title": "What does the reuse evidence establish?",
@@ -9180,7 +9180,7 @@
     {
       "id": "h349-cycle",
       "chapter": "ch3-4-9",
-      "passage": "Shapiro’s metabolism-first scenario treats local order produced by energy-driven cycles as a kind of life without initial heredity. Leslie Orgel (ليزلي أورغل) argues that catalysts for the wanted reactions are necessary but not sufficient: disrupting side reactions must also be avoided. He doubts that a complete, sufficiently specific ensemble of catalysts would occur together. Ghadiri’s (محمد رضا غاديري) networks used carefully designed input peptides; their prebiotic synthesis remains to be explained. Complex product mixtures also contrast with the reasonably pure monomers required by proposed polymer replication schemes.",
+      "passage": "Shapiro’s metabolism-first scenario treats local order produced by energy-driven cycles as a kind of life without initial heredity. Leslie Orgel (ليزلي أورغل) argues that catalysts for the wanted reactions are necessary but not sufficient: disrupting side reactions must also be avoided. He doubts that a complete, sufficiently specific ensemble of catalysts would occur together. Ghadiri’s (محمد رضا غاديري) networks used carefully designed input peptides; their prebiotic synthesis remains to be explained. Complex product mixtures also contrast with the reasonably pure monomers required by proposed polymer replication (التضاعف) schemes.",
       "text": "catalysts for the wanted reactions are necessary but not sufficient",
       "kind": "Context first",
       "title": "Why does catalysing each step not establish the cycle?",
@@ -9737,7 +9737,7 @@
     {
       "id": "h361-p1",
       "chapter": "ch3-6-1",
-      "passage": "سبل العلم بغاية الخلق نوعان: هداية تُعطى، وكسب يطلبه المرء بنفسه. وتدّعي الغنوصية انكشاف الحقائق بالرياضة النفسية بلا برهان على أن هجر الملذات سبيل للعلم، وتتعارض عقائد سالكيها وتخالف كثير من مقولاتها بداهات العقول. ولا يجاوز النظر الفلسفي في علمه بما وراء العالم دلالة الآثار عليه؛ فلا يستقل بمعرفة الماهيات والغاية وتفاصيل التشريع. واختلاف مبادئ الفلاسفة ونتائجهم شاهد على قصوره. فالعقل يهدي إلى حق، ولا يهدي إلى العلم بكل الحق.",
+      "passage": "سبل العلم بغاية الخلق نوعان: هداية تُعطى، وكسب يطلبه المرء بنفسه. وتدّعي الغنوصية (Gnosticism) انكشاف الحقائق بالرياضة النفسية بلا برهان على أن هجر الملذات سبيل للعلم، وتتعارض عقائد سالكيها وتخالف كثير من مقولاتها بداهات العقول. ولا يجاوز النظر الفلسفي في علمه بما وراء العالم دلالة الآثار عليه؛ فلا يستقل بمعرفة الماهيات والغاية وتفاصيل التشريع. واختلاف مبادئ الفلاسفة ونتائجهم شاهد على قصوره. فالعقل يهدي إلى حق، ولا يهدي إلى العلم بكل الحق.",
       "text": "هداية تُعطى، وكسب يطلبه المرء بنفسه",
       "kind": "توضيح سياقي",
       "title": "مصدر العلم بالغاية",
@@ -9940,7 +9940,7 @@
     {
       "id": "h362-p3",
       "chapter": "ch3-6-2",
-      "passage": "النبوة سفارة عن الله، ومهمتها المصيرية تقتضي كمالًا روحيًا وخلقيًا وعصمة تحفظ الوحي. ولما كان الله أعلم بعباده وأهليتهم، كان الاصطفاء بيده، بخلاف اختيار القائد السياسي الذي يمكن أن يعهد به إلى الناس ضمن ضوابط. وليس الرسول كساعي البريد يحمل الرسالة ثم ينصرف؛ بل يعلم ويزكي ويجسد تعاليمها. فمن ههنا يحتاج الناس إلى قدوة من جنسهم تقوم بها الحجة عليهم. ولا ينافي ذلك إرسال الملائكة لنقل الوحي أو لأعمال مخصوصة.",
+      "passage": "النبوة سفارة عن الله، ومهمتها المصيرية تقتضي كمالًا روحيًا وخلقيًا وعصمة تحفظ الوحي. ولما كان الله أعلم بعباده وأهليتهم، كان الاصطفاء بيده، بخلاف اختيار القائد السياسي الذي يمكن أن يعهد به إلى الناس ضمن ضوابط. وليس الرسول كساعي البريد يحمل الرسالة (messengership) ثم ينصرف؛ بل يعلم ويزكي ويجسد تعاليمها. فمن ههنا يحتاج الناس إلى قدوة من جنسهم تقوم بها الحجة عليهم. ولا ينافي ذلك إرسال الملائكة لنقل الوحي أو لأعمال مخصوصة.",
       "text": "قدوة من جنسهم",
       "kind": "توضيح سياقي",
       "title": "بشرية الرسول والقدوة",
