@@ -74,6 +74,9 @@ def print_a4(browser,url):
     revision=page.locator("#ch1-1-2 > .end-block")
     revision_entries=revision.locator(".rev-item span").all_text_contents()
     definition_entries=revision.locator(".kd-def").all_text_contents()
+    examination_entries=revision.locator(".examq li").all_text_contents()
+    assert len(examination_entries)==21
+    assert revision.locator(".examq").count()==5
     assert len(revision_entries)==14
     assert len(definition_entries)==19
     groups=revision.locator(".keydefs")
@@ -114,7 +117,9 @@ def print_a4(browser,url):
     printed_revision=normalized("\n".join(revision_pages))
     missing_definitions=[s for s in definition_entries if normalized(s) not in printed_revision]
     assert not missing_definitions, ("clipped definitions",missing_definitions)
-    print("PASS 1.1.2 actual A4 PDF contains all 14 single-page revision cues and all 19 complete definitions",flush=True)
+    missing_examination=[s for s in examination_entries if normalized(s) not in printed_revision]
+    assert not missing_examination, ("clipped examination questions",missing_examination)
+    print("PASS 1.1.2 actual A4 PDF contains all 14 single-page revision cues, all 19 definitions and all 21 examination questions",flush=True)
     page.evaluate("window.dispatchEvent(new Event('afterprint'))")
     assert page.locator(".js-print-page").count()==0
     assert page.evaluate("Array.from(document.querySelectorAll('section.chapter')).map(e=>e.id)")==ids
