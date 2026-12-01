@@ -22,11 +22,26 @@ jobs:
           python src/build.py --check
       - name: Scoped source, anchors and publication
         run: |
-          python src/tests/verify_hikam_3_2_1_through_3_2_6.py
+          python src/tests/verify_hikam_3_2_1_through_3_2_6.py --dossier 6
           python src/tests/verify_reading_companions.py
           python src/tests/verify_dossier_archive.py
           python src/tests/verify_publication.py
           python src/tests/validate_structure.py
+          python - <<'PY'
+          import json, re, subprocess
+          from pathlib import Path
+          path = "src/chapters/subtopic-3-2.html"
+          before = subprocess.check_output(["git","show","f4060849d994c047f6dff994183dee0c5232fb94:"+path]).decode()
+          after = Path(path).read_text()
+          rx = re.compile(r'^<section class="chapter rtl" id="ch3-2-6"[\s\S]*?^</section>',re.M)
+          assert rx.sub("",before) == rx.sub("",after)
+          archive = Path("src/archive/pre-redevelopment-2026-11-21/dossier-3.2.6-before-2026-12-01-study-aid-refinement.html")
+          assert archive.read_text() == rx.search(before)[0]+"\n"
+          prev = json.loads(subprocess.check_output(["git","show","f4060849d994c047f6dff994183dee0c5232fb94:src/reading_companions.json"]))
+          curr = json.loads(Path("src/reading_companions.json").read_text())
+          assert [c for c in prev["companions"] if c["chapter"] != "ch3-2-6"] == [c for c in curr["companions"] if c["chapter"] != "ch3-2-6"]
+          print("PASS isolated chapter, exact predecessor and unrelated companions")
+          PY
       - name: Arabic browser dependencies
         run: |
           sudo apt-get update -qq

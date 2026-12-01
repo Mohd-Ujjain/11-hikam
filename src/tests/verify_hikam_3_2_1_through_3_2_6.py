@@ -4,6 +4,7 @@ from html.parser import HTMLParser
 from hashlib import sha1
 import json
 import re
+import argparse
 from pathlib import Path
 
 SRC = Path(__file__).resolve().parents[1]
@@ -40,7 +41,13 @@ class Words(HTMLParser):
     def handle_data(self, data):
         self.count[any(flag for _, flag in self.stack)] += len(data.split())
 
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--dossier", type=int, choices=tuple(SPEC), help="Run the unchanged per-dossier gates only for this reading")
+args = parser.parse_args()
+
 for n, (hue, author, pages, pinned, anchors) in SPEC.items():
+    if args.dossier is not None and n != args.dossier:
+        continue
     key = f"ch3-2-{n}"
     opening = f'<section class="chapter rtl" id="{key}" lang="ar" style="--hue:{hue};">'
     assert MODULE.count(opening) == 1
