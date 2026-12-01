@@ -1161,3 +1161,127 @@ Ranks: 0 byline; 1 prose; 2 visible aid; 3 frontmatter; 4 table; 5 source depth;
   }
 ]
 ```
+
+
+## Sections 1–2 supplement (1 December 2026)
+
+The earlier inventory and IDs remain unchanged. Entries below record the additional contextually matched names, including reusable Section 3 identities. New IDs continue the original numbering. Arabic renderings are conventional transliterations. Illustrative characters are identified as such. No claim of completeness for names confined to protected or unreviewed passages is made.
+
+| ID | English / Roman name | Arabic name | Dossiers with new inline forms |
+|---|---|---|---|
+| PN-427 | Dermot Moran | ديرموت موران | 1.1.1 |
+| PN-428 | Benedetto Croce | بينيديتو كروتشه | 1.1.1 |
+| PN-150 | Georg Wilhelm Friedrich Hegel | غيورغ فيلهلم فريدريش هيغل | 1.1.1, 2.2.1, 2.2.2 |
+| PN-252 | Karl Marx | كارل ماركس | 1.1.1, 2.1.8 |
+| PN-429 | Vladimir Lenin | فلاديمير لينين | 1.1.1 |
+| PN-430 | Mao Zedong | ماو تسي تونغ | 1.1.1 |
+| PN-431 | John Dewey | جون ديوي | 1.1.1, 1.1.2 |
+| PN-331 | Peter Singer | بيتر سينغر | 1.1.1 |
+| PN-270 | Ludwig Wittgenstein | لودفيغ فيتغنشتاين | 1.1.1 |
+| PN-432 | Saul Kripke | سول كريبكي | 1.1.1 |
+| PN-433 | Emmanuel Levinas | إيمانويل ليفيناس | 1.1.1 |
+| PN-434 | John Rawls | جون رولز | 1.1.1, 2.1.6 |
+| PN-222 | Jean-Paul Sartre | جان بول سارتر | 1.1.1, 1.1.4 |
+| PN-435 | Simone de Beauvoir | سيمون دو بوفوار | 1.1.1 |
+| PN-436 | Ruth Barcan Marcus | روث باركان ماركوس | 1.1.1 |
+| PN-437 | Judith Jarvis Thomson | جوديث جارفيس طومسون | 1.1.1 |
+| PN-438 | Edith Stein | إديث شتاين | 1.1.1 |
+| PN-163 | Gottlob Frege | غوتلوب فريغه | 1.1.1 |
+| PN-341 | Plato | أفلاطون | 1.1.1, 1.1.4, 1.1.5, 2.1.2, 2.1.4, 2.1.7, 2.1.8 |
+| PN-058 | Aristotle | أرسطو | 1.1.1, 1.1.2, 1.1.5, 2.2.1, 2.2.3, 2.2.4, 2.2.5, 2.2.6 |
+| PN-439 | Arne Naess | آرنه نيس | 1.1.1 |
+| PN-440 | Theodor W. Adorno | تيودور أدورنو | 1.1.1 |
+| PN-075 | Bertrand Russell | برتراند راسل | 1.1.1 |
+| PN-441 | Edmund Husserl | إدموند هوسرل | 1.1.1 |
+| PN-442 | Martin Heidegger | مارتن هايدغر | 1.1.1 |
+| PN-443 | Rudolf Carnap | رودولف كارناب | 1.1.1 |
+| PN-444 | Maurice Merleau-Ponty | موريس ميرلو بونتي | 1.1.1 |
+| PN-445 | Hans Reichenbach | هانس رايشنباخ | 1.1.1, 1.1.3 |
+| PN-446 | Jacques Derrida | جاك دريدا | 1.1.1, 1.1.4 |
+| PN-447 | Jürgen Habermas | يورغن هابرماس | 1.1.1 |
+| PN-003 | A. J. Ayer | ألفرد جول آير | 1.1.1 |
+| PN-448 | Donald Davidson | دونالد ديفيدسن | 1.1.1, 1.1.2 |
+| PN-449 | F. H. Bradley | فرنسيس هربرت برادلي | 1.1.1, 2.1.6 |
+| PN-450 | G. E. Moore | جورج إدوارد مور | 1.1.1, 1.1.2 |
+| PN-451 | Richard Rorty | ريتشارد رورتي | 1.1.1 |
+| PN-144 | Friedrich Nietzsche | فريدريش نيتشه | 1.1.1, 1.1.2 |
+| PN-375 | Sigmund Freud | سيغموند فرويد | 1.1.1 |
+| PN-452 | W. V. O. Quine | ويلارد كواين | 1.1.1, 1.1.2, 1.1.3 |
+| PN-453 | Jan Patočka | يان باتوتشكا | 1.1.1 |
+| PN-454 | Michel Foucault | ميشيل فوكو | 1.1.1, 1.1.4 |
+| PN-456 | G. E. M. Anscombe | إليزابيث أنسكوم | 1.1.1, 1.1.2 |
+| PN-457 | Henri Bergson | هنري برغسون | 1.1.1 |
+| PN-199 | Immanuel Kant | إيمانويل كانط | 1.1.1, 1.1.2, 2.2.1, 2.2.2 |
+| PN-458 | Jason Stanley | جيسون ستانلي | 1.1.1 |
+| PN-459 | Hans-Georg Gadamer | هانس غيورغ غادامير | 1.1.1 |
+| PN-461 | Paul Ricoeur | بول ريكور | 1.1.1 |
+| PN-462 | Herbert Feigl | هربرت فايغل | 1.1.1 |
+| PN-464 | J. L. Austin | جون لانغشو أوستن | 1.1.1 |
+| PN-465 | Gilbert Ryle | غيلبرت رايل | 1.1.1 |
+| PN-466 | Hannah Arendt | حنة آرنت | 1.1.1 |
+| PN-470 | Rowland Stout | رولاند ستاوت | 1.1.2 |
+| PN-102 | David Hume | ديفيد هيوم | 1.1.2, 1.1.3 |
+| PN-472 | W. D. Ross | ويليام ديفيد روس | 1.1.2, 2.2.5 |
+| PN-476 | Bernard Williams | برنارد وليامز | 1.1.2 |
+| PN-477 | Philippa Foot | فيليبا فوت | 1.1.2 |
+| PN-484 | Peter Geach | بيتر غيتش | 1.1.2 |
+| PN-205 | J. L. Mackie | جون ليزلي ماكي | 1.1.2 |
+| PN-487 | Jonathan Dancy | جوناثان دانسي | 1.1.2 |
+| PN-488 | Iris Murdoch | آيريس مردوخ | 1.1.2 |
+| PN-493 | Harry Frankfurt | هاري فرانكفورت | 1.1.2 |
+| PN-495 | R. M. Hare | ريتشارد ميرفين هير | 1.1.2 |
+| PN-499 | David Papineau | ديفيد بابينو | 1.1.3 |
+| PN-460 | Karl Popper | كارل بوبر | 1.1.3 |
+| PN-500 | Thomas Bayes | توماس بايز | 1.1.3 |
+| PN-501 | Pierre Duhem | بيير دوهيم | 1.1.3 |
+| PN-502 | Carl G. Hempel | كارل همبل | 1.1.3 |
+| PN-503 | Frank P. Ramsey | فرانك رامزي | 1.1.3 |
+| PN-504 | David Lewis | ديفيد لويس | 1.1.3 |
+| PN-125 | Erwin Schrödinger | إرفين شرودنغر | 1.1.3 |
+| PN-508 | Gary Gutting | غاري غاتينغ | 1.1.4 |
+| PN-510 | Pierre (illustrative character) | بيير | 1.1.4 |
+| PN-511 | Simon Critchley | سايمون كريتشلي | 1.1.5 |
+| PN-236 | John Locke | جون لوك | 1.1.5, 2.1.6 |
+| PN-513 | Bertolt Brecht | برتولت بريخت | 1.1.5 |
+| PN-238 | John Stuart Mill | جون ستيوارت مل | 1.1.5, 2.1.5 |
+| PN-515 | Colin Bird | كولن بيرد | 2.1.1, 2.1.2, 2.1.3 |
+| PN-516 | Dr. Jekyll | الدكتور جيكل | 2.1.1 |
+| PN-517 | Mr. Hyde | السيد هايد | 2.1.1 |
+| PN-521 | Darrel Moellendorf | داريل مولندورف | 2.1.3 |
+| PN-525 | C. E. M. Joad | سيريل جواد | 2.1.3 |
+| PN-526 | Martin Luther King Jr. | مارتن لوثر كينغ | 2.1.3 |
+| PN-529 | Mahatma Gandhi | المهاتما غاندي | 2.1.3 |
+| PN-531 | Jonathan Wolff | جوناثان وولف | 2.1.4, 2.1.5, 2.1.6 |
+| PN-534 | Marquis de Condorcet | كوندورسيه | 2.1.4 |
+| PN-536 | Edmund Burke | إدموند بيرك | 2.1.6 |
+| PN-027 | Al-Mawardi | الماوردي | 2.1.7 |
+| PN-543 | Montesquieu | مونتسكيو | 2.1.7 |
+| PN-378 | Socrates | سقراط | 2.1.8, 2.2.6 |
+| PN-544 | Yusuf Karam | يوسف كرم | 2.1.8 |
+| PN-545 | Trevor J. Saunders | تريفور سوندرز | 2.1.8 |
+| PN-546 | Taha Hussein | طه حسين | 2.1.8 |
+| PN-026 | Al-Farabi | الفارابي | 2.1.8 |
+| PN-547 | Andronicus of Rhodes | أندرونيقوس الرودسي | 2.2.1, 2.2.4, 2.2.5 |
+| PN-548 | Alexander of Aphrodisias | الإسكندر الأفروديسي | 2.2.1, 2.2.5 |
+| PN-251 | Karl Jaspers | كارل ياسبرز | 2.2.1 |
+| PN-020 | Adam | آدم | 2.2.1 |
+| PN-325 | Paul the Apostle | بولس الرسول | 2.2.1 |
+| PN-551 | Christian Wolff | كريستيان فولف | 2.2.2 |
+| PN-553 | Al-Kindi | الكندي | 2.2.3 |
+| PN-554 | Al-Mu'tasim | المعتصم بالله | 2.2.3 |
+| PN-195 | Ibn Sina (Avicenna) | ابن سينا | 2.2.3 |
+| PN-193 | Ibn Rushd | ابن رشد | 2.2.3 |
+| PN-017 | Abu Hamid al-Ghazali | أبو حامد الغزالي | 2.2.3 |
+| PN-066 | Augustine of Hippo | أوغسطينوس | 2.2.3 |
+| PN-559 | Ibn al-Qifti | ابن القفطي | 2.2.4 |
+| PN-560 | Ptolemy al-Gharib | بطليموس الغريب | 2.2.4 |
+| PN-563 | Werner Jaeger | فيرنر ييغر | 2.2.5 |
+| PN-564 | Eudemus of Rhodes | يوديموس الرودسي | 2.2.5 |
+| PN-565 | Asclepius of Tralles | أسقليبيوس الترالي | 2.2.5 |
+| PN-566 | Pasicles of Rhodes | باسيكليس الرودسي | 2.2.5 |
+| PN-568 | Hermippus of Smyrna | هيرميبوس | 2.2.5 |
+| PN-569 | Nicolaus of Damascus | نيقولاوس الدمشقي | 2.2.5 |
+| PN-570 | Diogenes Laertius | ديوجين اللايرتي | 2.2.5 |
+| PN-571 | Eduard Zeller | إدوارد تسيلر | 2.2.5 |
+| PN-572 | Ptolemy Chennus | بطليموس خينوس | 2.2.5 |
+| PN-574 | Hugh Lawson-Tancred | هيو لوسون تانكريد | 2.2.6 |
