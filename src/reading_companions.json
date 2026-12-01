@@ -3299,11 +3299,11 @@
     {
       "id": "h216-moral-bond",
       "chapter": "ch2-1-6",
-      "passage": "Neither fact settles the moral bond between individuals and society.",
+      "passage": "Communitarianism challenges the individualist slogan “the individual is prior to society” with the opposite: “society is prior to the individual”. Human beings are naturally social, born into customs and traditions that shape them through upbringing and social context. On this view, they are not naturally free and independent; perhaps they are not even equal. Yet both slogans remain ambiguous. The fact that individuals are born into societies is obvious, while the implications of a historical state of nature for political philosophy are unclear. Neither resolves the moral bond between individual and society.",
       "text": "moral bond",
       "kind": "Contextual explanation",
-      "title": "What is Wolff asking about the moral bond?",
-      "explanation": "The question is not which came first in time. It is which obligations individuals owe society, which obligations society owes individuals, and how those claims can be justified. Wolff shifts away from historical or chronological priority because those questions cannot answer the moral question he needs to examine.",
+      "title": "What is the moral bond between individuals and society?",
+      "explanation": "The question is about the grounds of the rights and duties relating a person to society, not about who existed first. The historical priority of a society leaves its members’ moral and political obligations unsettled.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised Oxford University Press edition (2006), Individualism, Justice, Feminism",
@@ -3311,19 +3311,19 @@
           178
         ]
       },
-      "added_value": "Explains the immediate idea and its role in Wolff's argument without adding any independent philosophical claim.",
-      "simple": "The question is not which came first in time. It is which obligations individuals owe society, which obligations society owes individuals, and how those claims can be justified.",
-      "why_here": "Wolff shifts away from historical or chronological priority because those questions cannot answer the moral question he needs to examine.",
-      "remember": "Priority here concerns justification, not dates."
+      "added_value": "Clarifies the local concept and its argumentative role.",
+      "simple": "The question is about the grounds of the rights and duties relating a person to society, not about who existed first.",
+      "why_here": "The historical priority of a society leaves its members’ moral and political obligations unsettled.",
+      "remember": "Priority in time is not moral justification."
     },
     {
       "id": "h216-analytical-model",
       "chapter": "ch2-1-6",
-      "passage": "Wolff deliberately defines extreme liberal individualism.",
+      "passage": "A precise account of extreme liberal individualism makes distinct disagreements possible. This is a deliberately constructed model, irrespective of whether anyone has held all four theses in their extreme form. Each thesis addresses a different question, and accepting one need not entail accepting the others.",
       "text": "extreme liberal individualism",
       "kind": "Contextual explanation",
-      "title": "Why construct an extreme position?",
-      "explanation": "Wolff gathers four clear claims into one deliberately sharp model. He is not saying that Locke, Rawls or any other named thinker must accept all four together. This makes separate claims testable and allows critics to reject a specific part instead of attacking a vague slogan.",
+      "title": "Why distinguish four theses in an extreme model?",
+      "explanation": "The extreme model combines four precise commitments. It is not necessary that any actual thinker holds them all. The separation allows a criticism to target the legislative task, the value of rights, the priority of justice or the origin of duties.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised Oxford University Press edition (2006), Individualism, Justice, Feminism",
@@ -3332,19 +3332,19 @@
           179
         ]
       },
-      "added_value": "Explains the immediate idea and its role in Wolff's argument without adding any independent philosophical claim.",
-      "simple": "Wolff gathers four clear claims into one deliberately sharp model. He is not saying that Locke, Rawls or any other named thinker must accept all four together.",
-      "why_here": "This makes separate claims testable and allows critics to reject a specific part instead of attacking a vague slogan.",
-      "remember": "A model for analysis, not an attributed creed."
+      "added_value": "Clarifies the local concept and its argumentative role.",
+      "simple": "The extreme model combines four precise commitments. It is not necessary that any actual thinker holds them all.",
+      "why_here": "The separation allows a criticism to target the legislative task, the value of rights, the priority of justice or the origin of duties.",
+      "remember": "An analytical model, not an indivisible creed."
     },
     {
       "id": "h216-unchosen-duties",
       "chapter": "ch2-1-6",
-      "passage": "some duties can bind a person without any promise.",
+      "passage": "Rejecting extreme individualism does not require accepting extreme holism. Between the claim that all rights and duties originate in individual actions and the claim that none do lies a range of possibilities. Actual individualists and holists recognise this middle ground. Locke accepts moral duties, such as the duty not to harm others, which bind without any promise or other action creating them. Bradley accepts obligations created by voluntary promises or contracts.",
       "text": "without any promise",
       "kind": "Contextual explanation",
-      "title": "How can there be a duty without consent?",
-      "explanation": "A promise can create a new obligation, but it is not the only possible source of duty. Wolff notes Locke’s example of a duty not to harm others, which does not wait for an agreement. This example explains why even a liberal individualist need not accept the extreme thesis that all duties arise through personal actions.",
+      "title": "How can duties arise without a promise?",
+      "explanation": "Locke’s duty not to harm others does not depend on a person undertaking it through an agreement. Even an individualist may accept duties that individual actions have not created. Bradley, conversely, accepts the obligations created by promises.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised Oxford University Press edition (2006), Individualism, Justice, Feminism",
@@ -3352,19 +3352,19 @@
           181
         ]
       },
-      "added_value": "Explains the immediate idea and its role in Wolff's argument without adding any independent philosophical claim.",
-      "simple": "A promise can create a new obligation, but it is not the only possible source of duty. Wolff notes Locke’s example of a duty not to harm others, which does not wait for an agreement.",
-      "why_here": "This example explains why even a liberal individualist need not accept the extreme thesis that all duties arise through personal actions.",
-      "remember": "Not all obligations are chosen."
+      "added_value": "Clarifies the local concept and its argumentative role.",
+      "simple": "Locke’s duty not to harm others does not depend on a person undertaking it through an agreement.",
+      "why_here": "Even an individualist may accept duties that individual actions have not created. Bradley, conversely, accepts the obligations created by promises.",
+      "remember": "Some duties are unchosen."
     },
     {
       "id": "h216-feminist-next",
       "chapter": "ch2-1-6",
-      "passage": "The supplied extract ends with this programme; it does not yet give the promised feminist arguments.",
-      "text": "ends with this programme",
+      "passage": "Perhaps the earliest feminist demand was equal rights for women, a distinctly liberal individualist programme. The supplied pages reach the opening of “Rights for women”; the promised feminist arguments are not yet developed in detail. The question of the framework’s adequacy remains open at this boundary.",
+      "text": "equal rights for women",
       "kind": "Contextual explanation",
-      "title": "What does this chapter actually establish about feminism?",
-      "explanation": "These pages explain why Wolff chooses feminist political philosophy as the next test of individualism. They announce two lines of inquiry but do not yet examine their detailed arguments. The closing transition establishes the purpose of the next discussion, not its results.",
+      "title": "How does an equal-rights demand relate to liberal individualism?",
+      "explanation": "A demand for equal rights treats women’s equality as a central political concern, fitting the liberal individualist framework. This begins one line of the feminist inquiry. The other asks whether that framework is adequate or needs fundamental change.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised Oxford University Press edition (2006), Individualism, Justice, Feminism",
@@ -3372,10 +3372,10 @@
           182
         ]
       },
-      "added_value": "Explains the immediate idea and its role in Wolff's argument without adding any independent philosophical claim.",
-      "simple": "These pages explain why Wolff chooses feminist political philosophy as the next test of individualism. They announce two lines of inquiry but do not yet examine their detailed arguments.",
-      "why_here": "The closing transition establishes the purpose of the next discussion, not its results.",
-      "remember": "A research programme, not a verdict."
+      "added_value": "Clarifies the local concept and its argumentative role.",
+      "simple": "A demand for equal rights treats women’s equality as a central political concern, fitting the liberal individualist framework.",
+      "why_here": "This begins one line of the feminist inquiry. The other asks whether that framework is adequate or needs fundamental change.",
+      "remember": "Equal rights within the framework; adequacy still to be tested."
     },
     {
       "id": "h217-tadbir",
