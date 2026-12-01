@@ -46,3 +46,5 @@ The other files in this folder preserve dated chapter-level editorial, reconstru
 Archived chapter snapshots remain immutable historical material outside the live reader. Their inclusion of retired components does not authorize editing the archive or reinstating those components in the current policy.
 
 - [3.2.5 study-aid refinement audit](READING_3_2_5_STUDY_AID_REFINEMENT_AUDIT.md): application of the corpus roles and limits, current source verification, measured changes and scoped release evidence.
+
+- [3.3.1 reference index — Index of Famous Atheists' Books](READING_3_3_1_REFERENCE_INDEX.md): source-limited catalogue of five works and their printed locators; separate from the 62-dossier spine.
