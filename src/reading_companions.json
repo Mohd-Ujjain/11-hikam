@@ -2331,11 +2331,11 @@
     {
       "id": "h214-power",
       "chapter": "ch2-1-4",
-      "passage": "“Who gets what?” concerns goods, rights and liberty; “Says who?” concerns authority. John Locke",
+      "passage": "“Who gets what?” concerns the distribution of property, rights and liberties; “Says who?” concerns the distribution of political power. John Locke defines political power through lawmaking backed even by death; the narrower point is the right to command and to punish disobedience. Why should wealth and political authority be linked?",
       "text": "right to command and to punish disobedience",
       "kind": "Contextual explanation",
-      "title": "How can law-making differ from mere force?",
-      "explanation": "Political authority claims that commands may rightly be enforced, with penalties if people disobey. Wolff introduces the legitimacy puzzle: the ability to coerce alone cannot tell us who is entitled to do it.",
+      "title": "What distinguishes political power from mere force?",
+      "explanation": "Political authority claims a right to command another person and enforce obedience through punishment. The narrower core of Locke’s lawmaking definition makes the distribution of political power a normative problem.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised edition (Oxford University Press, 2006), Introduction and Who Should Rule? (printed pages)",
@@ -2343,20 +2343,20 @@
           1
         ]
       },
-      "added_value": "Clarifies the immediate question and its position in Wolff's supplied argument without importing material beyond the assigned extract.",
-      "simple": "Political authority claims that commands may rightly be enforced, with penalties if people disobey.",
-      "why_here": "Wolff introduces the legitimacy puzzle: the ability to coerce alone cannot tell us who is entitled to do it.",
-      "remember": "Power is a claim to rightful command.",
+      "added_value": "Clarifies the immediate concept and its argumentative role.",
+      "simple": "Political authority claims a right to command another person and enforce obedience through punishment.",
+      "why_here": "The narrower core of Locke’s lawmaking definition makes the distribution of political power a normative problem.",
+      "remember": "Power claims a right, not merely an ability.",
       "sourceDepthId": "source-depth-h214-locke"
     },
     {
       "id": "h214-autonomy",
       "chapter": "ch2-1-4",
-      "passage": "Authority conflicts with autonomy. The anarchist's plea asks why anyone may compel obedience; th",
+      "passage": "Authority creates a puzzle: another person claims the right to force obedience. The anarchist's plea protects individual autonomy, while the authoritarian fears how others would behave without the restraint of law. The proper distribution of political power requires a balance between autonomy and authority.",
       "text": "anarchist's plea",
       "kind": "Contextual explanation",
-      "title": "Why put the anarchist and authoritarian together?",
-      "explanation": "The anarchist questions a person's right to order another about; the authoritarian stresses the dangers of having no enforcing authority. The contrast makes Wolff's subject the justification and limits of power, not mere preference for a political label.",
+      "title": "Why does political authority create a dilemma?",
+      "explanation": "The anarchist’s appeal protects individual independence; yet people left without law may use their freedom to harm others. The two concerns make it necessary to find a justified balance between autonomy and authority.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised edition (Oxford University Press, 2006), Introduction and Who Should Rule? (printed pages)",
@@ -2365,20 +2365,20 @@
           2
         ]
       },
-      "added_value": "Clarifies the immediate question and its position in Wolff's supplied argument without importing material beyond the assigned extract.",
-      "simple": "The anarchist questions a person's right to order another about; the authoritarian stresses the dangers of having no enforcing authority.",
-      "why_here": "The contrast makes Wolff's subject the justification and limits of power, not mere preference for a political label.",
-      "remember": "The question is how authority can be justified.",
+      "added_value": "Clarifies the immediate concept and its argumentative role.",
+      "simple": "The anarchist’s appeal protects individual independence; yet people left without law may use their freedom to harm others.",
+      "why_here": "The two concerns make it necessary to find a justified balance between autonomy and authority.",
+      "remember": "Autonomy versus lawful restraint.",
       "sourceDepthId": "source-depth-h214-wealth"
     },
     {
       "id": "h214-normative",
       "chapter": "ch2-1-4",
-      "passage": "Political philosophy is normative: it asks what ought to be just, unlike descriptions of who now",
+      "passage": "Political philosophy is normative, asking what is right, just or morally correct; descriptive inquiry asks how things are. Unequal wealth matters to justice while unequal string usually does not. Facts about motivation constrain ideals: a theory resting on unrealistic assumptions about altruism may fail as a proposal for society.",
       "text": "normative",
       "kind": "Contextual explanation",
-      "title": "What is a normative political question?",
-      "explanation": "It asks which arrangements would be fair or just rather than merely reporting which arrangements exist. Wolff needs a way to evaluate actual power structures instead of simply describing them.",
+      "title": "What makes political philosophy normative?",
+      "explanation": "It seeks standards of justice and right rather than merely identifying actual distributions of property or power. Descriptive facts reveal relevant conditions and feasible arrangements; they do not directly settle what ought to be.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised edition (Oxford University Press, 2006), Introduction and Who Should Rule? (printed pages)",
@@ -2386,20 +2386,20 @@
           2
         ]
       },
-      "added_value": "Clarifies the immediate question and its position in Wolff's supplied argument without importing material beyond the assigned extract.",
-      "simple": "It asks which arrangements would be fair or just rather than merely reporting which arrangements exist.",
-      "why_here": "Wolff needs a way to evaluate actual power structures instead of simply describing them.",
-      "remember": "Normative means what ought to be.",
+      "added_value": "Clarifies the immediate concept and its argumentative role.",
+      "simple": "It seeks standards of justice and right rather than merely identifying actual distributions of property or power.",
+      "why_here": "Descriptive facts reveal relevant conditions and feasible arrangements; they do not directly settle what ought to be.",
+      "remember": "Is → can → ought.",
       "sourceDepthId": "source-depth-h214-is-ought"
     },
     {
       "id": "h214-no-hiding",
       "chapter": "ch2-1-4",
-      "passage": "An “ought” cannot be observed directly; it requires argument about distinctions and consequences",
-      "text": "political agnosticism",
+      "passage": "Normative questions cannot be answered simply by observation. Philosophical arguments draw distinctions, test logical consistency and deduce theses from accepted premises. Political agnosticism is self-defeating: power and property are distributed regardless of abstention. Individual influence may be minute, but participation through voting or debate matters; silence in practice endorses existing arrangements. The aim is to form informed judgements rather than impose an opinion; even informed uncertainty can be progress.",
+      "text": "Political agnosticism",
       "kind": "Contextual explanation",
-      "title": "Why can't withdrawing remove the political question?",
-      "explanation": "Refusing to participate does not stop property being held or government power being exercised over people. Wolff explains why politics remains a practical concern even for someone unsure of the right answer.",
+      "title": "Why is abstention politically consequential?",
+      "explanation": "Even if individuals suspend judgement, someone or no one holds power, and property is still distributed. A person who refuses participation leaves decisions to others, practically endorsing the existing arrangement. Influence can be minute without being irrelevant.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised edition (Oxford University Press, 2006), Introduction and Who Should Rule? (printed pages)",
@@ -2408,20 +2408,20 @@
           4
         ]
       },
-      "added_value": "Clarifies the immediate question and its position in Wolff's supplied argument without importing material beyond the assigned extract.",
-      "simple": "Refusing to participate does not stop property being held or government power being exercised over people.",
-      "why_here": "Wolff explains why politics remains a practical concern even for someone unsure of the right answer.",
-      "remember": "Silence does not suspend the rules.",
+      "added_value": "Clarifies the immediate concept and its argumentative role.",
+      "simple": "Even if individuals suspend judgement, someone or no one holds power, and property is still distributed.",
+      "why_here": "A person who refuses participation leaves decisions to others, practically endorsing the existing arrangement. Influence can be minute without being irrelevant.",
+      "remember": "Political arrangements continue despite silence.",
       "sourceDepthId": "source-depth-h214-no-hiding"
     },
     {
       "id": "h214-praise",
       "chapter": "ch2-1-4",
-      "passage": "Democracy, long contested but widely praised today, may be a term of praise; Wolff finds that cr",
+      "passage": "Democracy has become a test of legitimacy despite its long history of rejection. The objection that it is merely a term of praise, rather than a coherent system, may well be an exaggeration, but real tensions exist. Bentham’s government for the people could also be achieved through Voltaire’s benevolent dictatorship; democracy additionally requires self-rule and rejects a separate subject class or territory.",
       "text": "term of praise",
       "kind": "Contextual explanation",
-      "title": "What does it mean to call democracy a praise-word?",
-      "explanation": "Different governments can claim the word while disagreeing about which institutions deserve it. This is why Wolff first distinguishes democracy's meanings before deciding whether it is desirable.",
+      "title": "Why might democracy be called a term of praise?",
+      "explanation": "Regimes with quite different systems may claim the democratic name, and supporters disagree about its meaning. The criticism may be exaggerated, but real disputes about minority protection and self-rule require examination before assessing democracy’s value.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised edition (Oxford University Press, 2006), Introduction and Who Should Rule? (printed pages)",
@@ -2430,20 +2430,20 @@
           63
         ]
       },
-      "added_value": "Clarifies the immediate question and its position in Wolff's supplied argument without importing material beyond the assigned extract.",
-      "simple": "Different governments can claim the word while disagreeing about which institutions deserve it.",
-      "why_here": "This is why Wolff first distinguishes democracy's meanings before deciding whether it is desirable.",
-      "remember": "A popular name need not settle a definition.",
+      "added_value": "Clarifies the immediate concept and its argumentative role.",
+      "simple": "Regimes with quite different systems may claim the democratic name, and supporters disagree about its meaning.",
+      "why_here": "The criticism may be exaggerated, but real disputes about minority protection and self-rule require examination before assessing democracy’s value.",
+      "remember": "A contested ideal, not an agreed single model.",
       "sourceDepthId": "source-depth-h214-triad"
     },
     {
       "id": "h214-majority",
       "chapter": "ch2-1-4",
-      "passage": "A 51% majority may approve a road that takes someone's home. Tocqueville warns of majority tyran",
+      "passage": "If 51% approve a road that takes someone’s home, majority rule alone offers no protection. Tocqueville’s tyranny of the majority exposes a fallacy identified by Mill: the people are not a homogeneous mass with one interest. The competing Madisonian protection of minorities makes individual rights a requirement of democracy.",
       "text": "Madisonian protection of minorities",
       "kind": "Contextual explanation",
-      "title": "Why might democracy need something beyond 51%?",
-      "explanation": "If the majority can severely harm a smaller group, democratic legitimacy may also require safeguards for individual and minority rights. Wolff is distinguishing two rival accounts of what democracy itself demands.",
+      "title": "Why does a 51% decision not settle the question?",
+      "explanation": "A majority may favour a policy that gravely injures a minority. Bare majority rule and protection of individuals use different democratic criteria. Tocqueville’s tyranny-of-the-majority problem and Mill’s rejection of a homogeneous people expose the tension.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised edition (Oxford University Press, 2006), Introduction and Who Should Rule? (printed pages)",
@@ -2452,20 +2452,20 @@
           65
         ]
       },
-      "added_value": "Clarifies the immediate question and its position in Wolff's supplied argument without importing material beyond the assigned extract.",
-      "simple": "If the majority can severely harm a smaller group, democratic legitimacy may also require safeguards for individual and minority rights.",
-      "why_here": "Wolff is distinguishing two rival accounts of what democracy itself demands.",
-      "remember": "Numbers and protections can pull apart.",
+      "added_value": "Clarifies the immediate concept and its argumentative role.",
+      "simple": "A majority may favour a policy that gravely injures a minority. Bare majority rule and protection of individuals use different democratic criteria.",
+      "why_here": "Tocqueville’s tyranny-of-the-majority problem and Mill’s rejection of a homogeneous people expose the tension.",
+      "remember": "Winning a vote does not settle minority protection.",
       "sourceDepthId": "source-depth-h214-rights"
     },
     {
       "id": "h214-direct",
       "chapter": "ch2-1-4",
-      "passage": "In a direct democracy, people decide policies; representative democracy uses elected officials.",
+      "passage": "In a direct democracy, citizens decide laws or policies; representative democracy elects lawmakers. Rousseau challenges English freedom confined to elections. Direct rule seems closer to democracy’s pure spirit, but is virtually unknown on a large modern scale. Other disputes concern election versus lottery, strength of preference, who is enfranchised, and proportional representation versus first-past-the-post.",
       "text": "direct democracy",
       "kind": "Contextual explanation",
-      "title": "What is direct democracy actually direct about?",
-      "explanation": "Citizens vote on laws and policies themselves instead of only choosing people who will decide them. Wolff contrasts direct participation with the representative arrangements common in large states.",
+      "title": "Who actually makes laws in the two models?",
+      "explanation": "In direct democracy the electorate decides policies. In representative democracy voters elect the people who decide policies. Rousseau’s objection to English representation questions whether occasional choice of rulers is enough for self-rule.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised edition (Oxford University Press, 2006), Introduction and Who Should Rule? (printed pages)",
@@ -2473,20 +2473,20 @@
           65
         ]
       },
-      "added_value": "Clarifies the immediate question and its position in Wolff's supplied argument without importing material beyond the assigned extract.",
-      "simple": "Citizens vote on laws and policies themselves instead of only choosing people who will decide them.",
-      "why_here": "Wolff contrasts direct participation with the representative arrangements common in large states.",
-      "remember": "The vote decides the issue.",
+      "added_value": "Clarifies the immediate concept and its argumentative role.",
+      "simple": "In direct democracy the electorate decides policies. In representative democracy voters elect the people who decide policies.",
+      "why_here": "Rousseau’s objection to English representation questions whether occasional choice of rulers is enough for self-rule.",
+      "remember": "Policy vote versus choice of lawmaker.",
       "sourceDepthId": "source-depth-h214-voting-design"
     },
     {
       "id": "h214-lottery",
       "chapter": "ch2-1-4",
-      "passage": "In a direct democracy, people decide policies; representative democracy uses elected officials.",
+      "passage": "In a direct democracy, citizens decide laws or policies; representative democracy elects lawmakers. Rousseau challenges English freedom confined to elections. Direct rule seems closer to democracy’s pure spirit, but is virtually unknown on a large modern scale. Other disputes concern election versus lottery, strength of preference, who is enfranchised, and proportional representation versus first-past-the-post.",
       "text": "election versus lottery",
       "kind": "Contextual explanation",
-      "title": "Why might an election be considered less democratic than a lottery?",
-      "explanation": "Popular candidates have an advantage in elections; selecting by lot can give less popular eligible citizens a more equal chance. Wolff uses the historical proposal to complicate what equal popular rule might require.",
+      "title": "Why might a lottery be thought democratic?",
+      "explanation": "Election can give unpopular people less opportunity to hold office, whereas selection by lottery offers a different principle of equal chance. This is a separate dispute about how rulers are selected, not a solution to whether democratic rule is valuable.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised edition (Oxford University Press, 2006), Introduction and Who Should Rule? (printed pages)",
@@ -2494,20 +2494,20 @@
           65
         ]
       },
-      "added_value": "Clarifies the immediate question and its position in Wolff's supplied argument without importing material beyond the assigned extract.",
-      "simple": "Popular candidates have an advantage in elections; selecting by lot can give less popular eligible citizens a more equal chance.",
-      "why_here": "Wolff uses the historical proposal to complicate what equal popular rule might require.",
-      "remember": "Selection can be disputed too.",
+      "added_value": "Clarifies the immediate concept and its argumentative role.",
+      "simple": "Election can give unpopular people less opportunity to hold office, whereas selection by lottery offers a different principle of equal chance.",
+      "why_here": "This is a separate dispute about how rulers are selected, not a solution to whether democratic rule is valuable.",
+      "remember": "Selection is distinct from the decision-making model.",
       "sourceDepthId": "source-depth-h214-voting-design"
     },
     {
       "id": "h214-craft",
       "chapter": "ch2-1-4",
-      "passage": "Plato plays on demos (people or mob), but his craft analogy compares rule to medicine or navigat",
+      "passage": "In classical Greek demos can mean the people or the mob. Plato’s serious objection is the craft analogy: a sick person seeks a trained doctor, not a crowd’s vote. On the ship, ambitious sailors manipulate the powerful but impaired captain, while the true navigator is ignored. Similarly, Sophists and ambitious politicians can persuade people without the knowledge needed to govern.",
       "text": "craft analogy",
       "kind": "Contextual explanation",
-      "title": "Why does Plato compare ruling with medicine?",
-      "explanation": "A sick person looks for someone trained to diagnose and treat illness, not an opinion poll of passers-by. Plato wants governing to be assigned according to competence in the same way.",
+      "title": "Why compare rule to medicine?",
+      "explanation": "A doctor needs training to choose a remedy; a crowd’s vote does not supply that training. Plato applies the same reasoning to politics. If governing is a craft mastered only by the few, the defender of democracy needs a reason to entrust decisions to the people.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised edition (Oxford University Press, 2006), Introduction and Who Should Rule? (printed pages)",
@@ -2516,20 +2516,20 @@
           67
         ]
       },
-      "added_value": "Clarifies the immediate question and its position in Wolff's supplied argument without importing material beyond the assigned extract.",
-      "simple": "A sick person looks for someone trained to diagnose and treat illness, not an opinion poll of passers-by.",
-      "why_here": "Plato wants governing to be assigned according to competence in the same way.",
-      "remember": "A craft requires skill.",
+      "added_value": "Clarifies the immediate concept and its argumentative role.",
+      "simple": "A doctor needs training to choose a remedy; a crowd’s vote does not supply that training. Plato applies the same reasoning to politics.",
+      "why_here": "If governing is a craft mastered only by the few, the defender of democracy needs a reason to entrust decisions to the people.",
+      "remember": "Skill, not popularity, is Plato’s criterion.",
       "sourceDepthId": "source-depth-h214-ship"
     },
     {
       "id": "h214-navigator",
       "chapter": "ch2-1-4",
-      "passage": "Plato plays on demos (people or mob), but his craft analogy compares rule to medicine or navigat",
+      "passage": "In classical Greek demos can mean the people or the mob. Plato’s serious objection is the craft analogy: a sick person seeks a trained doctor, not a crowd’s vote. On the ship, ambitious sailors manipulate the powerful but impaired captain, while the true navigator is ignored. Similarly, Sophists and ambitious politicians can persuade people without the knowledge needed to govern.",
       "text": "true navigator",
       "kind": "Contextual explanation",
-      "title": "Who is the true navigator politically?",
-      "explanation": "The person who has acquired the knowledge needed to guide the vessel rather than merely the popularity needed to command its crew. In Plato's criticism, political expertise can be ignored when crowds reward manipulative speakers.",
+      "title": "What does the overlooked navigator represent?",
+      "explanation": "The person who has genuinely studied navigation is ignored while sailors praise the manipulator who can seize the helm. The ship distinguishes acquiring political command from possessing knowledge required to exercise it well.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised edition (Oxford University Press, 2006), Introduction and Who Should Rule? (printed pages)",
@@ -2538,20 +2538,20 @@
           67
         ]
       },
-      "added_value": "Clarifies the immediate question and its position in Wolff's supplied argument without importing material beyond the assigned extract.",
-      "simple": "The person who has acquired the knowledge needed to guide the vessel rather than merely the popularity needed to command its crew.",
-      "why_here": "In Plato's criticism, political expertise can be ignored when crowds reward manipulative speakers.",
-      "remember": "Good navigators may be unpopular.",
+      "added_value": "Clarifies the immediate concept and its argumentative role.",
+      "simple": "The person who has genuinely studied navigation is ignored while sailors praise the manipulator who can seize the helm.",
+      "why_here": "The ship distinguishes acquiring political command from possessing knowledge required to exercise it well.",
+      "remember": "Winning the helm is not knowing how to steer.",
       "sourceDepthId": "source-depth-h214-ship"
     },
     {
       "id": "h214-guardian",
       "chapter": "ch2-1-4",
-      "passage": "Plato proposes rule by philosopher-guardians selected through long education: philosophy from th",
+      "passage": "Plato proposes rule by philosopher-guardians, selected for ability through lifelong education. Philosophy begins at thirty; five years are followed by fifteen years of military service, before philosophical life interrupted by turns governing. If ruling is a skill attainable only by a few, Plato’s argument makes majority decision-making seem irrational.",
       "text": "rule by philosopher-guardians",
       "kind": "Contextual explanation",
-      "title": "What distinguishes a guardian from an ordinary ruler?",
-      "explanation": "For Plato the ruler must be selected and formed by years of demanding intellectual and practical training. Wolff presents the guardian ideal as the consequence of ruling being a craft.",
+      "title": "What qualifies a guardian to rule?",
+      "explanation": "Selected people undertake long training, including philosophy from thirty to thirty-five, fifteen years of military service and later turns governing. The preparation expresses Plato’s claim that ruling requires a specialised craft, not merely a few years of reading.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised edition (Oxford University Press, 2006), Introduction and Who Should Rule? (printed pages)",
@@ -2560,20 +2560,20 @@
           68
         ]
       },
-      "added_value": "Clarifies the immediate question and its position in Wolff's supplied argument without importing material beyond the assigned extract.",
-      "simple": "For Plato the ruler must be selected and formed by years of demanding intellectual and practical training.",
-      "why_here": "Wolff presents the guardian ideal as the consequence of ruling being a craft.",
-      "remember": "Guardianship grounds rule in expertise.",
+      "added_value": "Clarifies the immediate concept and its argumentative role.",
+      "simple": "Selected people undertake long training, including philosophy from thirty to thirty-five, fifteen years of military service and later turns governing.",
+      "why_here": "The preparation expresses Plato’s claim that ruling requires a specialised craft, not merely a few years of reading.",
+      "remember": "Selection, training and political duty.",
       "sourceDepthId": "source-depth-h214-training"
     },
     {
       "id": "h214-guards",
       "chapter": "ch2-1-4",
-      "passage": "Wolff separates expert advice from unchecked rule. Plato bars guardians from private property an",
+      "passage": "Deference to experts need not entail their unchecked coercive authority. Plato prohibits private property to limit corruption, and guardians rule reluctantly rather than be ruled by others. Yet who guards the guardians? They may violate or alter their own laws. Public scrutiny by an empowered electorate may be more reliable; appointment of experts may not secure popular acceptance.",
       "text": "who guards the guardians?",
       "kind": "Contextual explanation",
-      "title": "Why isn't excellent training enough to guarantee trustworthy rule?",
-      "explanation": "Even capable rulers might use unchecked authority to reward themselves or revise restrictions that inconvenience them. Wolff is testing the right to give experts power, not whether experts have useful knowledge.",
+      "title": "Why is a prohibition on property insufficient?",
+      "explanation": "A ban on private property may reduce corruption if enforced, but unchecked rulers might break or change the law that restrains them. Public scrutiny by an empowered electorate may be a more reliable check than confidence in training alone.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised edition (Oxford University Press, 2006), Introduction and Who Should Rule? (printed pages)",
@@ -2582,20 +2582,20 @@
           69
         ]
       },
-      "added_value": "Clarifies the immediate question and its position in Wolff's supplied argument without importing material beyond the assigned extract.",
-      "simple": "Even capable rulers might use unchecked authority to reward themselves or revise restrictions that inconvenience them.",
-      "why_here": "Wolff is testing the right to give experts power, not whether experts have useful knowledge.",
-      "remember": "Expertise does not supply external scrutiny.",
+      "added_value": "Clarifies the immediate concept and its argumentative role.",
+      "simple": "A ban on private property may reduce corruption if enforced, but unchecked rulers might break or change the law that restrains them.",
+      "why_here": "Public scrutiny by an empowered electorate may be a more reliable check than confidence in training alone.",
+      "remember": "A safeguard needs enforcement.",
       "sourceDepthId": "source-depth-h214-corruption"
     },
     {
       "id": "h214-fallibility",
       "chapter": "ch2-1-4",
-      "passage": "Such objections are not yet a triumphant defence of democracy: some other regime might work bett",
+      "passage": "These objections are not yet a triumphant defence of democracy: another non-democratic system might answer them. The claim that experts are fallible also fails to refute the craft analogy: a qualified doctor can err yet outperform an amateur. Government really requires knowledge of economics and psychology, understanding motivation, a keen memory and practical judgement.",
       "text": "not yet a triumphant defence of democracy",
       "kind": "Contextual explanation",
-      "title": "Why is criticising dictatorship not a proof of democracy?",
-      "explanation": "Plato's arrangement might fail without demonstrating that popular rule is the best remaining alternative. Wolff deliberately leaves the anti-democratic craft objection standing until he finds a stronger democratic response.",
+      "title": "Why do objections to guardianship leave democracy undefended?",
+      "explanation": "Plato’s system may be unacceptable or vulnerable to corruption, yet another non-democratic system might avoid those problems. A positive defence must answer the craft analogy, not merely demonstrate shortcomings in one dictatorship.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised edition (Oxford University Press, 2006), Introduction and Who Should Rule? (printed pages)",
@@ -2603,20 +2603,20 @@
           70
         ]
       },
-      "added_value": "Clarifies the immediate question and its position in Wolff's supplied argument without importing material beyond the assigned extract.",
-      "simple": "Plato's arrangement might fail without demonstrating that popular rule is the best remaining alternative.",
-      "why_here": "Wolff deliberately leaves the anti-democratic craft objection standing until he finds a stronger democratic response.",
-      "remember": "Refutation of one rival is not proof of another.",
+      "added_value": "Clarifies the immediate concept and its argumentative role.",
+      "simple": "Plato’s system may be unacceptable or vulnerable to corruption, yet another non-democratic system might avoid those problems.",
+      "why_here": "A positive defence must answer the craft analogy, not merely demonstrate shortcomings in one dictatorship.",
+      "remember": "Rejecting one rival does not prove democracy.",
       "sourceDepthId": "source-depth-h214-corruption"
     },
     {
       "id": "h214-relative-skill",
       "chapter": "ch2-1-4",
-      "passage": "Such objections are not yet a triumphant defence of democracy: some other regime might work bett",
+      "passage": "These objections are not yet a triumphant defence of democracy: another non-democratic system might answer them. The claim that experts are fallible also fails to refute the craft analogy: a qualified doctor can err yet outperform an amateur. Government really requires knowledge of economics and psychology, understanding motivation, a keen memory and practical judgement.",
       "text": "experts are fallible",
       "kind": "Contextual explanation",
-      "title": "Why doesn't fallibility level all professional judgment?",
-      "explanation": "A doctor who sometimes makes mistakes may still be far more reliable than an untrained person pretending to be one. Wolff rejects the easy argument that limited knowledge eliminates political expertise.",
+      "title": "Why does uncertainty not eliminate expertise?",
+      "explanation": "A qualified physician may err but can still be expected to judge a broken leg better than an untrained impostor. The relative competence of rulers remains relevant even if infallible knowledge is unavailable.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised edition (Oxford University Press, 2006), Introduction and Who Should Rule? (printed pages)",
@@ -2625,20 +2625,20 @@
           71
         ]
       },
-      "added_value": "Clarifies the immediate question and its position in Wolff's supplied argument without importing material beyond the assigned extract.",
-      "simple": "A doctor who sometimes makes mistakes may still be far more reliable than an untrained person pretending to be one.",
-      "why_here": "Wolff rejects the easy argument that limited knowledge eliminates political expertise.",
-      "remember": "Fallible does not mean equally competent.",
+      "added_value": "Clarifies the immediate concept and its argumentative role.",
+      "simple": "A qualified physician may err but can still be expected to judge a broken leg better than an untrained impostor.",
+      "why_here": "The relative competence of rulers remains relevant even if infallible knowledge is unavailable.",
+      "remember": "Fallibility is not equality of skill.",
       "sourceDepthId": "source-depth-h214-fallibility"
     },
     {
       "id": "h214-interests",
       "chapter": "ch2-1-4",
-      "passage": "Expertise cannot reveal citizens' competing interests. A road may benefit some while injuring ot",
+      "passage": "Rule for the people might seem to require rule by them because experts need information about citizens' competing interests. Philosophy cannot disclose factual preferences. A new road helps some and harms others; several routes may leave no majority, and majority preference can be unfair. Hume notes that short-term and long-term interests may divide. Opinion polling may reveal wants more sensitively than voting; consultation alone does not establish democracy.",
       "text": "citizens' competing interests",
       "kind": "Contextual explanation",
-      "title": "How are interests different from professional knowledge?",
-      "explanation": "Knowing how to plan a road does not reveal who benefits from one possible route and who would lose. Wolff is shifting attention from how well rulers make plans to what people actually need and value.",
+      "title": "Why can philosophy not determine every interest?",
+      "explanation": "A new road may benefit some people, harm businesses on the old route and create rival preferences among residents. Knowledge of governing and factual information about citizens’ interests are different. The decision still requires just adjudication.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised edition (Oxford University Press, 2006), Introduction and Who Should Rule? (printed pages)",
@@ -2647,20 +2647,20 @@
           72
         ]
       },
-      "added_value": "Clarifies the immediate question and its position in Wolff's supplied argument without importing material beyond the assigned extract.",
-      "simple": "Knowing how to plan a road does not reveal who benefits from one possible route and who would lose.",
-      "why_here": "Wolff is shifting attention from how well rulers make plans to what people actually need and value.",
-      "remember": "Skill doesn't reveal every preference.",
+      "added_value": "Clarifies the immediate concept and its argumentative role.",
+      "simple": "A new road may benefit some people, harm businesses on the old route and create rival preferences among residents.",
+      "why_here": "Knowledge of governing and factual information about citizens’ interests are different. The decision still requires just adjudication.",
+      "remember": "Expertise does not reveal all competing interests.",
       "sourceDepthId": "source-depth-h214-road"
     },
     {
       "id": "h214-polling",
       "chapter": "ch2-1-4",
-      "passage": "Expertise cannot reveal citizens' competing interests. A road may benefit some while injuring ot",
+      "passage": "Rule for the people might seem to require rule by them because experts need information about citizens' competing interests. Philosophy cannot disclose factual preferences. A new road helps some and harms others; several routes may leave no majority, and majority preference can be unfair. Hume notes that short-term and long-term interests may divide. Opinion polling may reveal wants more sensitively than voting; consultation alone does not establish democracy.",
       "text": "Opinion polling",
       "kind": "Contextual explanation",
-      "title": "Why does polling weaken a defence of elections?",
-      "explanation": "A survey can ask people more detailed questions about what they want than a yes/no election often can. If voting is defended only as a way to gather preferences, Wolff asks why a vote is uniquely necessary.",
+      "title": "Why might polling weaken the argument for elections?",
+      "explanation": "A detailed poll can register what citizens want more sensitively than a choice between electoral options. The need for consultation establishes a case for gathering information, not yet for letting the people rule.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised edition (Oxford University Press, 2006), Introduction and Who Should Rule? (printed pages)",
@@ -2668,20 +2668,20 @@
           73
         ]
       },
-      "added_value": "Clarifies the immediate question and its position in Wolff's supplied argument without importing material beyond the assigned extract.",
-      "simple": "A survey can ask people more detailed questions about what they want than a yes/no election often can.",
-      "why_here": "If voting is defended only as a way to gather preferences, Wolff asks why a vote is uniquely necessary.",
-      "remember": "A ballot is not always the best survey.",
+      "added_value": "Clarifies the immediate concept and its argumentative role.",
+      "simple": "A detailed poll can register what citizens want more sensitively than a choice between electoral options.",
+      "why_here": "The need for consultation establishes a case for gathering information, not yet for letting the people rule.",
+      "remember": "Information gathering is not political authority.",
       "sourceDepthId": "source-depth-h214-road"
     },
     {
       "id": "h214-mixed",
       "chapter": "ch2-1-4",
-      "passage": "In the student-house smoking example, smokers or nonsmokers may vote for private preference or m",
+      "passage": "In the student-house smoking example, a smoker or non-smoker can vote according to preference or moral judgement, even against personal interest. This mixed-motivation mess reveals only which option wins, not that most people desire it or judge it good. Voters themselves may be unsure of their motivations.",
       "text": "mixed-motivation mess",
       "kind": "Contextual explanation",
-      "title": "Why is a majority vote difficult to interpret here?",
-      "explanation": "Some people vote for what they prefer, while others vote according to a moral principle even against their preference. That mix means the winning option cannot be read as either a majority's desires or a shared belief about the good.",
+      "title": "Why is a majority vote ambiguous?",
+      "explanation": "A smoker may vote for a ban from principle and a non-smoker may vote to permit smoking from respect for individual choice. The same ballot can express either what someone wants or what they think ought to happen; the tally does not establish either majority attitude.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised edition (Oxford University Press, 2006), Introduction and Who Should Rule? (printed pages)",
@@ -2690,20 +2690,20 @@
           74
         ]
       },
-      "added_value": "Clarifies the immediate question and its position in Wolff's supplied argument without importing material beyond the assigned extract.",
-      "simple": "Some people vote for what they prefer, while others vote according to a moral principle even against their preference.",
-      "why_here": "That mix means the winning option cannot be read as either a majority's desires or a shared belief about the good.",
-      "remember": "The vote says what won, not why.",
+      "added_value": "Clarifies the immediate concept and its argumentative role.",
+      "simple": "A smoker may vote for a ban from principle and a non-smoker may vote to permit smoking from respect for individual choice.",
+      "why_here": "The same ballot can express either what someone wants or what they think ought to happen; the tally does not establish either majority attitude.",
+      "remember": "One winning option, different reasons.",
       "sourceDepthId": "source-depth-h214-smoking"
     },
     {
       "id": "h214-jury",
       "chapter": "ch2-1-4",
-      "passage": "Voting about the common good reopens Plato's expertise challenge. Condorcet's jury theorem promi",
+      "passage": "If voters should express common-good judgements instead of preferences, a new justification is necessary: why trust popular judgement over experts? Condorcet's jury theorem supplies a conditional answer. Its two conditions are better than chance average judgement and voting according to the common good. With competent voters, larger electorates approach certainty of a correct answer; below even competence, error becomes nearly certain. Condorcet himself doubts competence in large-scale voting.",
       "text": "Condorcet's jury theorem",
       "kind": "Contextual explanation",
-      "title": "How could many imperfect judgments outperform a single judgment?",
-      "explanation": "Wolff reports Condorcet's result: when individual voters are more often right than wrong, majority judgment becomes more reliable in a large group. This is a new defence of voting as a way to discover the common good rather than poll private interests.",
+      "title": "How might a majority reach the correct answer?",
+      "explanation": "If individuals on average are more likely to judge correctly than incorrectly, a large majority decision can approach certainty of the right result. This offers a response to Plato only if common-good motivation is also present; average error instead magnifies the wrong judgement.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised edition (Oxford University Press, 2006), Introduction and Who Should Rule? (printed pages)",
@@ -2711,20 +2711,20 @@
           75
         ]
       },
-      "added_value": "Clarifies the immediate question and its position in Wolff's supplied argument without importing material beyond the assigned extract.",
-      "simple": "Wolff reports Condorcet's result: when individual voters are more often right than wrong, majority judgment becomes more reliable in a large group.",
-      "why_here": "This is a new defence of voting as a way to discover the common good rather than poll private interests.",
-      "remember": "The result needs its assumptions.",
+      "added_value": "Clarifies the immediate concept and its argumentative role.",
+      "simple": "If individuals on average are more likely to judge correctly than incorrectly, a large majority decision can approach certainty of the right result.",
+      "why_here": "This offers a response to Plato only if common-good motivation is also present; average error instead magnifies the wrong judgement.",
+      "remember": "Numbers magnify the direction of judgement.",
       "sourceDepthId": "source-depth-h214-condorcet"
     },
     {
       "id": "h214-conditions",
       "chapter": "ch2-1-4",
-      "passage": "Voting about the common good reopens Plato's expertise challenge. Condorcet's jury theorem promi",
+      "passage": "If voters should express common-good judgements instead of preferences, a new justification is necessary: why trust popular judgement over experts? Condorcet's jury theorem supplies a conditional answer. Its two conditions are better than chance average judgement and voting according to the common good. With competent voters, larger electorates approach certainty of a correct answer; below even competence, error becomes nearly certain. Condorcet himself doubts competence in large-scale voting.",
       "text": "two conditions",
       "kind": "Contextual explanation",
-      "title": "Which two conditions control Condorcet's conclusion?",
-      "explanation": "Voters must have better-than-even judgment and must actually vote about what they regard as the common good. Wolff immediately warns that losing either requirement prevents the claimed democratic advantage.",
+      "title": "What must both be true for the argument?",
+      "explanation": "Average competence must be above even, and each voter must vote according to their judgement of the common good, not particular interests. Without competence the majority can be almost certainly wrong; without common-good motivation the ballot is again ambiguous.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised edition (Oxford University Press, 2006), Introduction and Who Should Rule? (printed pages)",
@@ -2732,20 +2732,20 @@
           75
         ]
       },
-      "added_value": "Clarifies the immediate question and its position in Wolff's supplied argument without importing material beyond the assigned extract.",
-      "simple": "Voters must have better-than-even judgment and must actually vote about what they regard as the common good.",
-      "why_here": "Wolff immediately warns that losing either requirement prevents the claimed democratic advantage.",
+      "added_value": "Clarifies the immediate concept and its argumentative role.",
+      "simple": "Average competence must be above even, and each voter must vote according to their judgement of the common good, not particular interests.",
+      "why_here": "Without competence the majority can be almost certainly wrong; without common-good motivation the ballot is again ambiguous.",
       "remember": "Competence plus common-good motivation.",
       "sourceDepthId": "source-depth-h214-condorcet"
     },
     {
       "id": "h214-intrinsic",
       "chapter": "ch2-1-4",
-      "passage": "An instrumental defence values democracy's outcomes. Wolff introduces an intrinsic defence: part",
+      "passage": "An instrumental defence values democracy as a means of achieving the common good. An intrinsic defence asks whether political activity is good in itself even when outcomes are less desirable. Making one's own table may exercise abilities and develop self-worth despite cheaper alternatives; on a training voyage, taking turns steering matters alongside efficient arrival.",
       "text": "intrinsic",
       "kind": "Contextual explanation",
-      "title": "What makes democracy valuable in itself?",
-      "explanation": "Taking part in shaping decisions can matter even when an expert might produce a more efficient outcome. Wolff therefore moves from judging the result of ruling to judging the value of political participation.",
+      "title": "What does intrinsic justification add?",
+      "explanation": "An activity can have value in its own exercise, even if another means produces a better or cheaper result. Democratic participation may be valuable beyond its ability to produce good decisions, although outcomes still matter.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised edition (Oxford University Press, 2006), Introduction and Who Should Rule? (printed pages)",
@@ -2753,20 +2753,20 @@
           76
         ]
       },
-      "added_value": "Clarifies the immediate question and its position in Wolff's supplied argument without importing material beyond the assigned extract.",
-      "simple": "Taking part in shaping decisions can matter even when an expert might produce a more efficient outcome.",
-      "why_here": "Wolff therefore moves from judging the result of ruling to judging the value of political participation.",
-      "remember": "Process can have value as well as results.",
+      "added_value": "Clarifies the immediate concept and its argumentative role.",
+      "simple": "An activity can have value in its own exercise, even if another means produces a better or cheaper result.",
+      "why_here": "Democratic participation may be valuable beyond its ability to produce good decisions, although outcomes still matter.",
+      "remember": "Value of the process, not only its product.",
       "sourceDepthId": "source-depth-h214-intrinsic"
     },
     {
       "id": "h214-voyage",
       "chapter": "ch2-1-4",
-      "passage": "An instrumental defence values democracy's outcomes. Wolff introduces an intrinsic defence: part",
+      "passage": "An instrumental defence values democracy as a means of achieving the common good. An intrinsic defence asks whether political activity is good in itself even when outcomes are less desirable. Making one's own table may exercise abilities and develop self-worth despite cheaper alternatives; on a training voyage, taking turns steering matters alongside efficient arrival.",
       "text": "training voyage",
       "kind": "Contextual explanation",
-      "title": "Why would the voyage let everyone steer?",
-      "explanation": "A voyage for learning is not measured solely by the speed or efficiency of arrival; practising navigation is also an aim. Wolff uses it to loosen the grip of Plato's purely outcome-based ship comparison.",
+      "title": "Why might everyone take a turn steering?",
+      "explanation": "On a training voyage efficient arrival is not the only aim; the experience of steering matters to the participants. The example reconsiders Plato’s navigation analogy by allowing a different purpose for the exercise of political skill.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised edition (Oxford University Press, 2006), Introduction and Who Should Rule? (printed pages)",
@@ -2775,20 +2775,20 @@
           77
         ]
       },
-      "added_value": "Clarifies the immediate question and its position in Wolff's supplied argument without importing material beyond the assigned extract.",
-      "simple": "A voyage for learning is not measured solely by the speed or efficiency of arrival; practising navigation is also an aim.",
-      "why_here": "Wolff uses it to loosen the grip of Plato's purely outcome-based ship comparison.",
-      "remember": "Sometimes the voyage is for learning.",
+      "added_value": "Clarifies the immediate concept and its argumentative role.",
+      "simple": "On a training voyage efficient arrival is not the only aim; the experience of steering matters to the participants.",
+      "why_here": "The example reconsiders Plato’s navigation analogy by allowing a different purpose for the exercise of political skill.",
+      "remember": "A different aim changes the test of success.",
       "sourceDepthId": "source-depth-h214-intrinsic"
     },
     {
       "id": "h214-freedom",
       "chapter": "ch2-1-4",
-      "passage": "Democracy may express freedom and equality: each person receives a say in decisions affecting th",
+      "passage": "Political participation may express freedom and equality: freedom is having a say in decisions affecting oneself; equality extends that freedom to everyone. Rousseau’s puzzle is how collective association can protect each person and their goods while each may still obey himself alone and remain free. The supplied extract stops within the opening epigraph of “Rousseau and the general will” (p. 77), before the answer.",
       "text": "freedom and equality",
       "kind": "Contextual explanation",
-      "title": "How do freedom and equality enter the defence?",
-      "explanation": "Freedom gives each person some say in decisions affecting them; equality extends that opportunity to everyone. Wolff identifies these as reasons participation might be worthwhile independently of perfect policy results.",
+      "title": "What values can democratic participation express?",
+      "explanation": "Freedom means having a say in political decisions, particularly those affecting oneself. Equality means extending that freedom to all. These are possible intrinsic grounds for democracy independent of a guarantee of superior decisions.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised edition (Oxford University Press, 2006), Introduction and Who Should Rule? (printed pages)",
@@ -2796,20 +2796,20 @@
           77
         ]
       },
-      "added_value": "Clarifies the immediate question and its position in Wolff's supplied argument without importing material beyond the assigned extract.",
-      "simple": "Freedom gives each person some say in decisions affecting them; equality extends that opportunity to everyone.",
-      "why_here": "Wolff identifies these as reasons participation might be worthwhile independently of perfect policy results.",
-      "remember": "A voice, shared equally.",
+      "added_value": "Clarifies the immediate concept and its argumentative role.",
+      "simple": "Freedom means having a say in political decisions, particularly those affecting oneself. Equality means extending that freedom to all.",
+      "why_here": "These are possible intrinsic grounds for democracy independent of a guarantee of superior decisions.",
+      "remember": "A say for each, the same freedom for all.",
       "sourceDepthId": "source-depth-h214-rousseau"
     },
     {
       "id": "h214-rousseau",
       "chapter": "ch2-1-4",
-      "passage": "Democracy may express freedom and equality: each person receives a say in decisions affecting th",
+      "passage": "Political participation may express freedom and equality: freedom is having a say in decisions affecting oneself; equality extends that freedom to everyone. Rousseau’s puzzle is how collective association can protect each person and their goods while each may still obey himself alone and remain free. The supplied extract stops within the opening epigraph of “Rousseau and the general will” (p. 77), before the answer.",
       "text": "obey himself alone",
       "kind": "Contextual explanation",
-      "title": "What does Rousseau's question demand?",
-      "explanation": "He asks how individuals could submit to a shared political arrangement while remaining free rather than simply obeying someone else. Wolff states this problem at the extract's endpoint; the proposed explanation follows in pages not supplied here.",
+      "title": "What problem does Rousseau pose?",
+      "explanation": "A political association must protect each person and their goods through collective force while each remains free and obeys himself alone. The question introduces the next account, but the assigned reading ends within its opening epigraph before the general-will explanation.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised edition (Oxford University Press, 2006), Introduction and Who Should Rule? (printed pages)",
@@ -2817,10 +2817,10 @@
           77
         ]
       },
-      "added_value": "Clarifies the immediate question and its position in Wolff's supplied argument without importing material beyond the assigned extract.",
-      "simple": "He asks how individuals could submit to a shared political arrangement while remaining free rather than simply obeying someone else.",
-      "why_here": "Wolff states this problem at the extract's endpoint; the proposed explanation follows in pages not supplied here.",
-      "remember": "This is the next question, not yet the answer.",
+      "added_value": "Clarifies the immediate concept and its argumentative role.",
+      "simple": "A political association must protect each person and their goods through collective force while each remains free and obeys himself alone.",
+      "why_here": "The question introduces the next account, but the assigned reading ends within its opening epigraph before the general-will explanation.",
+      "remember": "Collective protection and preserved freedom: the question, not its answer.",
       "sourceDepthId": "source-depth-h214-rousseau"
     },
     {
