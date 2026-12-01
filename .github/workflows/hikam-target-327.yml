@@ -1,0 +1,69 @@
+name: Targeted 3.2.7 editorial verification
+on:
+  push:
+    branches: ['refine-3-2-7-2026-12-01']
+    paths: ['.github/workflows/hikam-target-327.yml']
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build and reproducibility
+        run: |
+          python src/build.py
+          python src/build.py --check
+      - name: Scoped source, roles, anchors, archive and structure
+        run: |
+          python src/tests/verify_hikam_3_2_7_and_3_2_8.py
+          python src/tests/verify_reading_companions.py
+          python src/tests/verify_dossier_archive.py
+          python src/tests/verify_publication.py
+          python src/tests/validate_structure.py
+          python - <<'PY'
+          import json, re, subprocess
+          from pathlib import Path
+          path = "src/chapters/subtopic-3-2.html"
+          old = subprocess.check_output(["git", "show", "a6eef0a2389f010cb9fd42ec8bfc762e0fa5317b:"+path]).decode()
+          new = Path(path).read_text()
+          rx = re.compile(r'^<section class="chapter rtl" id="ch3-2-7"[\s\S]*?^</section>', re.M)
+          assert rx.sub("", old) == rx.sub("", new)
+          assert Path("src/archive/pre-redevelopment-2026-11-21/dossier-3.2.7-before-2026-12-01-study-aid-refinement.html").read_text() == rx.search(old)[0]+"\n"
+          prev = json.loads(subprocess.check_output(["git","show","a6eef0a2389f010cb9fd42ec8bfc762e0fa5317b:src/reading_companions.json"]))
+          curr = json.loads(Path("src/reading_companions.json").read_text())
+          assert [c for c in prev["companions"] if c["chapter"] != "ch3-2-7"] == [c for c in curr["companions"] if c["chapter"] != "ch3-2-7"]
+          print("PASS exact predecessor archive, unrelated chapters and companions unchanged")
+          PY
+      - name: Arabic browser and PDF dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install --no-install-recommends -y fonts-hosny-amiri fonts-noto-core
+          fc-match Amiri
+          fc-match "Noto Sans Arabic"
+          python -m pip install playwright==1.57.0 pypdf==5.9.0
+          python -m playwright install chromium
+      - name: Arabic mobile, desktop, keyboard, native depth, actual A4 PDF
+        run: python src/tests/browser_markaz_3_2_7_aids.py
+      - name: Commit verified generated reader assets
+        if: success()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html src/philosophy_study_notes.html service-worker.js
+          git diff --cached --quiet || git commit -m 'build: regenerate verified 3.2.7 reader outputs [skip ci]'
+          python src/build.py --check
+          git push origin HEAD:refine-3-2-7-2026-12-01
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: markaz-327-targeted-evidence
+          path: test-artifacts/
+          if-no-files-found: warn
+          retention-days: 3
