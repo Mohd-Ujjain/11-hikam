@@ -2,6 +2,8 @@
 """Targeted real-Chromium checks for 1.1.1 study-aid refinement: English tables, Source Depth and A4."""
 from __future__ import annotations
 from io import BytesIO
+import re
+import unicodedata
 from pypdf import PdfReader
 from playwright.sync_api import sync_playwright
 from browser_quality import ARTIFACTS, context, launch, load, no_errors, site
@@ -67,6 +69,14 @@ def print_a4(browser,url):
     ctx=context(browser,1024)
     page=load(ctx,url)
     ids=page.evaluate("Array.from(document.querySelectorAll('section.chapter')).map(e=>e.id)")
+    revision=page.locator("#ch1-1-1 > .end-block")
+    revision_entries=revision.locator(".rev-item span").all_text_contents()
+    definition_entries=revision.locator(".kd-def").all_text_contents()
+    assert len(revision_entries)==14
+    assert len(definition_entries)==25
+    groups=revision.locator(".keydefs")
+    assert groups.count()==7
+    assert all(groups.nth(i).locator(".keydef-item").count()<=4 for i in range(groups.count()))
     page.evaluate("""() => {
         window.__printControl.setFilter(['ch1-1-1']);
         window.__printControl.includeRevision(true);
@@ -89,6 +99,20 @@ def print_a4(browser,url):
     assert len(pages)==n+1,(len(pages),n)
     assert all(abs(float(p.mediabox.width)-595.28)<2 and abs(float(p.mediabox.height)-841.89)<2 for p in pages)
     (ARTIFACTS/"moran-111-fine-tuning-a4.pdf").write_bytes(data)
+    # Horizontal overflow and cloned node counts cannot catch vertically clipped
+    # atomic blocks. Verify complete revision content in the real PDF itself.
+    def normalized(s):
+        return re.sub(r"[\s\u00ad]+", "", unicodedata.normalize("NFKC", s)).casefold()
+    revision_pages=[p.extract_text() for p in pages if "REVISION · DOSSIER 1.1.1" in p.extract_text()]
+    sheet_pages=[p for p in revision_pages if "One-Page Revision Sheet" in p]
+    assert len(sheet_pages)==1, len(sheet_pages)
+    sheet_text=normalized(sheet_pages[0])
+    missing_sheet=[s for s in revision_entries if normalized(s) not in sheet_text]
+    assert not missing_sheet, ("clipped revision sheet",missing_sheet)
+    printed_revision=normalized("\n".join(revision_pages))
+    missing_definitions=[s for s in definition_entries if normalized(s) not in printed_revision]
+    assert not missing_definitions, ("clipped definitions",missing_definitions)
+    print("PASS 1.1.1 actual A4 PDF contains all 14 single-page revision cues and all 25 complete definitions",flush=True)
     page.evaluate("window.dispatchEvent(new Event('afterprint'))")
     assert page.locator(".js-print-page").count()==0
     assert page.evaluate("Array.from(document.querySelectorAll('section.chapter')).map(e=>e.id)")==ids
