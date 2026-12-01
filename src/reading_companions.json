@@ -1251,11 +1251,11 @@
     {
       "id": "h115-ancient-form",
       "chapter": "ch1-1-5",
-      "passage": "Philosophy was supposed to form human beings, not just inform them",
+      "passage": "Philosophy is the love of wisdom. For Socrates and nearly all later ancient philosophers, wisdom concerns what it means to lead a good human life. For much ancient philosophy, such a life is necessarily happy. Aristotle gives the definitive expression of an ideal also assumed by the Stoics: the highest happiness consists in disinterested contemplation. The philosophical life is reflective and examined. Philosophy should form human beings, not just inform them.",
       "text": "form human beings, not just inform them",
       "kind": "Contextual explanation",
-      "title": "Why does philosophy form rather than only inform?",
-      "explanation": "Critchley means that philosophy once aimed to shape how someone lived, not only increase what they knew. This clarifies why his history begins with the good life before discussing scientific knowledge.",
+      "title": "Why should philosophy form rather than only inform?",
+      "explanation": "Philosophy shapes how a person lives, not only how much that person knows. The ancient aim of a good and happy life joins reflection to practice.",
       "source": {
         "author": "Simon Critchley",
         "work": "Continental Philosophy, chapter 1: The Gap between Knowledge and Wisdom",
@@ -1263,20 +1263,20 @@
           1
         ]
       },
-      "added_value": "Clarifies the immediate phrase and its place in Critchley's argument, without adding an independent thesis.",
-      "simple": "Critchley means that philosophy once aimed to shape how someone lived, not only increase what they knew.",
-      "why_here": "This clarifies why his history begins with the good life before discussing scientific knowledge.",
-      "remember": "Remember: lived wisdom, not just facts.",
+      "added_value": "Clarifies the immediate phrase and its argumentative role.",
+      "simple": "Philosophy shapes how a person lives, not only how much that person knows.",
+      "why_here": "The ancient aim of a good and happy life joins reflection to practice.",
+      "remember": "Lived wisdom, not just facts.",
       "sourceDepthId": "source-depth-h115-ancient"
     },
     {
       "id": "h115-party",
       "chapter": "ch1-1-5",
-      "passage": "Philosophy need not answer the question of life's meaning, but it should at least tackle it",
+      "passage": "Imagine a professional philosopher at a party. A stranger naturally asks about life's meaning; the philosopher laughs nervously and tries to change the subject. The stranger is justified in expecting philosophy to address such questions. Philosophy need not answer the question of life's meaning, but it should at least tackle it. Much professional philosophy has treated the pursuit of a good and happy life as a joke, relegating it to “folk psychology” and largely conceding the subject to commercial “mind, body, and spirit” literature.",
       "text": "tackle",
       "kind": "Contextual explanation",
       "title": "Why is tackling different from answering?",
-      "explanation": "Critchley does not demand that philosophers produce one final solution to life's meaning. He asks them to take the question seriously. This explains why he sides with the stranger at the party without claiming to possess an answer.",
+      "explanation": "The question of meaning deserves philosophical attention even without a final answer. The stranger's expectation is justified because wisdom concerns how to live.",
       "source": {
         "author": "Simon Critchley",
         "work": "Continental Philosophy, chapter 1: The Gap between Knowledge and Wisdom",
@@ -1284,19 +1284,19 @@
           2
         ]
       },
-      "added_value": "Clarifies the immediate phrase and its place in Critchley's argument, without adding an independent thesis.",
-      "simple": "Critchley does not demand that philosophers produce one final solution to life's meaning. He asks them to take the question seriously.",
-      "why_here": "This explains why he sides with the stranger at the party without claiming to possess an answer.",
-      "remember": "Remember: a philosophical question can be legitimate without a settled answer."
+      "added_value": "Clarifies the immediate phrase and its argumentative role.",
+      "simple": "The question of meaning deserves philosophical attention even without a final answer.",
+      "why_here": "The stranger's expectation is justified because wisdom concerns how to live.",
+      "remember": "A legitimate question need not have a settled answer."
     },
     {
       "id": "h115-spectator",
       "chapter": "ch1-1-5",
-      "passage": "people become spectators looking at objects presented in sensations or representations",
+      "passage": "Modern natural science provides our best and most reliable knowledge of how things are the way they are, because it can verify its hypotheses empirically. Acceptance of a claim about Jesus Christ redeeming humankind without empirical proof is a matter of faith; the two-to-one hydrogen-to-oxygen ratio of water can be experimentally demonstrated. Since the early seventeenth century in England and France, the scientific conception of the world has shaped both our vision and our expectations of knowledge. We approach things somewhat like spectators looking at objects (Greek theoros, theatre spectator), given through sensations or representations: facts whose nature can be scientifically known.",
       "text": "spectators looking at objects",
       "kind": "Contextual explanation",
-      "title": "What does the spectator picture mean?",
-      "explanation": "The spectator stands back and observes things as facts to be understood. This image describes the theoretical stance Critchley associates with modern knowledge. It helps show how the role of knowing changes before he turns to philosophy as epistemology.",
+      "title": "What is the spectator picture?",
+      "explanation": "Like a theatre spectator, the knower stands back to inspect what is presented as an object. The modern scientific stance treats sensations or representations as facts to be understood theoretically.",
       "source": {
         "author": "Simon Critchley",
         "work": "Continental Philosophy, chapter 1: The Gap between Knowledge and Wisdom",
@@ -1304,19 +1304,19 @@
           3
         ]
       },
-      "added_value": "Clarifies the immediate phrase and its place in Critchley's argument, without adding an independent thesis.",
-      "simple": "The spectator stands back and observes things as facts to be understood. This image describes the theoretical stance Critchley associates with modern knowledge.",
-      "why_here": "It helps show how the role of knowing changes before he turns to philosophy as epistemology.",
-      "remember": "Remember: observer of facts, rather than wisdom about living."
+      "added_value": "Clarifies the immediate phrase and its argumentative role.",
+      "simple": "Like a theatre spectator, the knower stands back to inspect what is presented as an object.",
+      "why_here": "The modern scientific stance treats sensations or representations as facts to be understood theoretically.",
+      "remember": "Observer of facts."
     },
     {
       "id": "h115-underlabourer",
       "chapter": "ch1-1-5",
-      "passage": "John Locke's image of the philosopher as an “under-labourer”",
+      "passage": "The Latin scientia and Greek episteme both signify knowledge. Philosophy becomes predominantly epistemology, a theoretical inquiry into the logical and methodological conditions of valid scientific knowledge. Plato's queen of the sciences, in which theory and practical wisdom were united, gives way to John Locke's philosopher as an “under-labourer” to science: clearing away obstacles to knowledge and scientific progress.",
       "text": "“under-labourer”",
       "kind": "Contextual explanation",
-      "title": "Why does Locke's image matter?",
-      "explanation": "An under-labourer clears the way for another worker. Critchley uses the image for philosophy's narrower job of checking and clarifying how scientific knowledge is possible. The metaphor contrasts philosophy's modern supporting role with its ancient aim of wisdom.",
+      "title": "Why is Locke's image significant?",
+      "explanation": "An under-labourer clears obstacles from another worker's path. Philosophy clears away obstacles to knowledge and scientific progress. This supporting role differs from the earlier unity of theoretical knowledge and practical wisdom.",
       "source": {
         "author": "Simon Critchley",
         "work": "Continental Philosophy, chapter 1: The Gap between Knowledge and Wisdom",
@@ -1324,19 +1324,19 @@
           3
         ]
       },
-      "added_value": "Clarifies the immediate phrase and its place in Critchley's argument, without adding an independent thesis.",
-      "simple": "An under-labourer clears the way for another worker. Critchley uses the image for philosophy's narrower job of checking and clarifying how scientific knowledge is possible.",
-      "why_here": "The metaphor contrasts philosophy's modern supporting role with its ancient aim of wisdom.",
-      "remember": "Remember: philosophy clears conceptual obstacles for science."
+      "added_value": "Clarifies the immediate phrase and its argumentative role.",
+      "simple": "An under-labourer clears obstacles from another worker's path. Philosophy clears away obstacles to knowledge and scientific progress.",
+      "why_here": "This supporting role differs from the earlier unity of theoretical knowledge and practical wisdom.",
+      "remember": "Philosophy clears the way for science."
     },
     {
       "id": "h115-felt-gap",
       "chapter": "ch1-1-5",
-      "passage": "not an explanatory gap",
+      "passage": "The question of life's meaning is not reducible to empirical investigation: it is not a causal matter. The distance between knowledge and wisdom is not an explanatory gap that a better theory can close, but more of a felt gap. Even if all epistemic worries were resolved, their resolution would still seem irrelevant to what exactly constitutes a good human life.",
       "text": "not an explanatory gap",
       "kind": "Contextual explanation",
       "title": "Why isn't this a gap in explanation?",
-      "explanation": "Critchley is not saying that science lacks a particular missing cause. He says that even complete factual knowledge would leave a different question: how should one live? This distinction makes his criticism of reductive approaches understandable without denying their scientific explanations.",
+      "explanation": "Even a more complete causal account does not answer what makes a human life good. The limit concerns existential meaning, not a missing scientific explanation.",
       "source": {
         "author": "Simon Critchley",
         "work": "Continental Philosophy, chapter 1: The Gap between Knowledge and Wisdom",
@@ -1344,20 +1344,20 @@
           4
         ]
       },
-      "added_value": "Clarifies the immediate phrase and its place in Critchley's argument, without adding an independent thesis.",
-      "simple": "Critchley is not saying that science lacks a particular missing cause. He says that even complete factual knowledge would leave a different question: how should one live?",
-      "why_here": "This distinction makes his criticism of reductive approaches understandable without denying their scientific explanations.",
-      "remember": "Remember: better facts do not by themselves supply a good life.",
+      "added_value": "Clarifies the immediate phrase and its argumentative role.",
+      "simple": "Even a more complete causal account does not answer what makes a human life good.",
+      "why_here": "The limit concerns existential meaning, not a missing scientific explanation.",
+      "remember": "Complete knowledge need not settle wisdom.",
       "sourceDepthId": "source-depth-h115-appendix"
     },
     {
       "id": "h115-disenchantment",
       "chapter": "ch1-1-5",
-      "passage": "disenchantment of nature",
+      "passage": "Modern science splits that unity apart. In 1641 Descartes dismisses the customary search for final causes as useless in physics. The universe obeys physical laws indifferent to human striving. Pascal's anxiety in the late 1650s expresses the experience of an infinite, open universe disclosed by Copernicus and Galileo without final purpose. This Enlightenment experience separates truth from meaning, theory from practice and causal explanation from existential understanding. Max Weber later calls the consequence of scientific revolution the disenchantment of nature: nature is impersonal, law-governed and causally explicable, no longer the expression of a world soul.",
       "text": "disenchantment of nature",
       "kind": "Contextual explanation",
       "title": "What changes when nature is disenchanted?",
-      "explanation": "Nature remains knowable through physical laws, but those laws do not express a human purpose. That is the sense of disenchantment in this passage. It explains why Critchley sees a historical break between explanations of nature and questions of meaning.",
+      "explanation": "Physical laws make nature explicable but do not express a human purpose. The loss of final causes helps explain the experiential distance between causal knowledge and existential meaning.",
       "source": {
         "author": "Simon Critchley",
         "work": "Continental Philosophy, chapter 1: The Gap between Knowledge and Wisdom",
@@ -1366,20 +1366,20 @@
           7
         ]
       },
-      "added_value": "Clarifies the immediate phrase and its place in Critchley's argument, without adding an independent thesis.",
-      "simple": "Nature remains knowable through physical laws, but those laws do not express a human purpose. That is the sense of disenchantment in this passage.",
-      "why_here": "It explains why Critchley sees a historical break between explanations of nature and questions of meaning.",
-      "remember": "Remember: causally intelligible, no longer humanly purposeful.",
+      "added_value": "Clarifies the immediate phrase and its argumentative role.",
+      "simple": "Physical laws make nature explicable but do not express a human purpose.",
+      "why_here": "The loss of final causes helps explain the experiential distance between causal knowledge and existential meaning.",
+      "remember": "Causally intelligible, indifferent to human striving.",
       "sourceDepthId": "source-depth-h115-disenchantment"
     },
     {
       "id": "h115-paired-risks",
       "chapter": "ch1-1-5",
-      "passage": "Scientism takes the authority of science too far",
+      "passage": "The felt gap motivates attempts to restore meaning that are themselves misguided. Traditional or invented religions, political authoritarianism often allied with religion (such as Serbian nationalism), and the commercial supermarket of esotericism—astrology, yoga, pyramids and crystals, finding one's inner child—exemplify the danger of obscurantism. Scientism arises from excessive fascination with science; obscurantism is the equally mistaken rejection of science. Some contemporary Continental philosophy also risks obscurantism.",
       "text": "Scientism",
       "kind": "Contextual explanation",
-      "title": "What is wrong with scientism here?",
-      "explanation": "Critchley praises the success of science. Scientism is the further claim that scientific explanation can replace any inquiry into wisdom. He needs this distinction before setting scientism beside the opposite risk of rejecting science.",
+      "title": "What distinguishes science from scientism?",
+      "explanation": "Reliable scientific knowledge is valuable; scientism overextends it to questions of wisdom. Rejecting science in response risks the opposite error of obscurantism.",
       "source": {
         "author": "Simon Critchley",
         "work": "Continental Philosophy, chapter 1: The Gap between Knowledge and Wisdom",
@@ -1388,19 +1388,19 @@
           7
         ]
       },
-      "added_value": "Clarifies the immediate phrase and its place in Critchley's argument, without adding an independent thesis.",
-      "simple": "Critchley praises the success of science. Scientism is the further claim that scientific explanation can replace any inquiry into wisdom.",
-      "why_here": "He needs this distinction before setting scientism beside the opposite risk of rejecting science.",
-      "remember": "Remember: science is not the same as scientism."
+      "added_value": "Clarifies the immediate phrase and its argumentative role.",
+      "simple": "Reliable scientific knowledge is valuable; scientism overextends it to questions of wisdom.",
+      "why_here": "Rejecting science in response risks the opposite error of obscurantism.",
+      "remember": "Science is not scientism."
     },
     {
       "id": "h115-wittgenstein",
       "chapter": "ch1-1-5",
-      "passage": "Ludwig Wittgenstein is his counterexample",
-      "text": "Wittgenstein is his counterexample",
+      "passage": "Such concerns are not absent from analytic philosophy. Much Anglo-American philosophy may privilege scientific or naturalistic knowledge at the expense of wisdom, but Ludwig Wittgenstein does not fit that description: his appeal might lie in connecting philosophical truth to existential meaning, indeed to a way of life. The animating desire of his work might be said to be therapeutic. Bridging knowledge and wisdom is therefore not sufficient to distinguish Continental from analytic philosophy. The attempt to bridge this gap should be a necessary condition of all philosophizing.",
+      "text": "therapeutic",
       "kind": "Contextual explanation",
-      "title": "Why does Wittgenstein change the conclusion?",
-      "explanation": "Wittgenstein shows that a philosopher associated with analytic philosophy can also connect intellectual truth with a way of life. Critchley uses him to prevent the knowledge–wisdom bridge from becoming an exclusive label for Continental philosophy.",
+      "title": "Why might Wittgenstein's philosophy be therapeutic?",
+      "explanation": "Its animating desire might be to connect philosophical truth with existential meaning and a way of life. This possible connection in analytic philosophy prevents the bridge from being an exclusive Continental characteristic.",
       "source": {
         "author": "Simon Critchley",
         "work": "Continental Philosophy, chapter 1: The Gap between Knowledge and Wisdom",
@@ -1408,20 +1408,20 @@
           8
         ]
       },
-      "added_value": "Clarifies the immediate phrase and its place in Critchley's argument, without adding an independent thesis.",
-      "simple": "Wittgenstein shows that a philosopher associated with analytic philosophy can also connect intellectual truth with a way of life.",
-      "why_here": "Critchley uses him to prevent the knowledge–wisdom bridge from becoming an exclusive label for Continental philosophy.",
-      "remember": "Remember: the task belongs to all philosophy.",
+      "added_value": "Clarifies the immediate phrase and its argumentative role.",
+      "simple": "Its animating desire might be to connect philosophical truth with existential meaning and a way of life.",
+      "why_here": "This possible connection in analytic philosophy prevents the bridge from being an exclusive Continental characteristic.",
+      "remember": "A task beyond one tradition.",
       "sourceDepthId": "source-depth-h115-wittgenstein"
     },
     {
       "id": "h115-necessary",
       "chapter": "ch1-1-5",
-      "passage": "not sufficient to distinguish Continental from analytic philosophy",
-      "text": "not sufficient",
+      "passage": "Such concerns are not absent from analytic philosophy. Much Anglo-American philosophy may privilege scientific or naturalistic knowledge at the expense of wisdom, but Ludwig Wittgenstein does not fit that description: his appeal might lie in connecting philosophical truth to existential meaning, indeed to a way of life. The animating desire of his work might be said to be therapeutic. Bridging knowledge and wisdom is therefore not sufficient to distinguish Continental from analytic philosophy. The attempt to bridge this gap should be a necessary condition of all philosophizing.",
+      "text": "not sufficient to distinguish Continental from analytic philosophy",
       "kind": "Contextual explanation",
-      "title": "What does not sufficient mean?",
-      "explanation": "Even when a thinker bridges knowledge and wisdom, that fact alone does not establish whether their school is analytic or Continental. Critchley's final point is a claim about philosophy's responsibility, not a rule for sorting traditions.",
+      "title": "What does 'not sufficient' mean?",
+      "explanation": "Bridging knowledge and wisdom does not by itself identify a philosopher as Continental rather than analytic. The same attempt should instead be a necessary condition of all philosophizing.",
       "source": {
         "author": "Simon Critchley",
         "work": "Continental Philosophy, chapter 1: The Gap between Knowledge and Wisdom",
@@ -1429,10 +1429,10 @@
           8
         ]
       },
-      "added_value": "Clarifies the immediate phrase and its place in Critchley's argument, without adding an independent thesis.",
-      "simple": "Even when a thinker bridges knowledge and wisdom, that fact alone does not establish whether their school is analytic or Continental.",
-      "why_here": "Critchley's final point is a claim about philosophy's responsibility, not a rule for sorting traditions.",
-      "remember": "Remember: not a school test; a philosophical task.",
+      "added_value": "Clarifies the immediate phrase and its argumentative role.",
+      "simple": "Bridging knowledge and wisdom does not by itself identify a philosopher as Continental rather than analytic.",
+      "why_here": "The same attempt should instead be a necessary condition of all philosophizing.",
+      "remember": "Not a school test; a philosophical task.",
       "sourceDepthId": "source-depth-h115-wittgenstein"
     },
     {
