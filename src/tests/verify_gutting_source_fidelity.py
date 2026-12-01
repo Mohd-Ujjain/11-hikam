@@ -75,7 +75,7 @@ for label in ("Gary Gutting describing Sartre", "Foucault's formulation, quoted 
 visible = re.sub(r'<details class="hikam-source-depth-inline"[\s\S]*?</details>', "", body)
 plain = unescape(re.sub(r"<[^>]+>", " ", visible)).lower()
 for term in [
-    "intentional", "being-for-itself", "being-in-itself", "psychological self",
+    "intentionality", "being-for-itself", "being-in-itself", "psychological self",
     "nihilation", "pierre", "freedom", "meaning of events", "bad faith",
     "authenticity", "atheism", "summum bonum", "structuralism", "poststructuralism",
     "centrifugal", "madness", "unreason", "moral imprisonment",

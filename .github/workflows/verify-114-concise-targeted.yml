@@ -1,7 +1,7 @@
 name: Verify concise 1.1.4
 on:
   push:
-    branches: [editorial/1-1-4-gutting-concise-2026-12-01]
+    branches: [editorial/1-1-4-gutting-final-2026-12-01]
   workflow_dispatch:
 permissions:
   contents: read
