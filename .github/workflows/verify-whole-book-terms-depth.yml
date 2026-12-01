@@ -1,0 +1,78 @@
+name: Verify whole-book technical terminology
+on:
+  push:
+    branches: [editorial/verify-whole-book-technical-terms-2026-12-01]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python src/build.py
+      - run: python src/build.py --check
+      - run: python src/tests/verify_publication.py
+      - run: python src/tests/validate_structure.py
+      - run: python src/tests/verify_dossier_archive.py
+      - run: python src/tests/verify_reading_companions.py
+      - run: python src/tests/verify_source_attribution.py
+      - run: python -m pip install playwright==1.57.0
+      - run: python -m playwright install chromium
+      - name: Targeted bilingual reader verification
+        run: |
+          cat > /tmp/hikam_whole_book_terms.py <<'PY'
+          import json, threading
+          from pathlib import Path
+          from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+          from functools import partial
+          from playwright.sync_api import sync_playwright
+          root = Path.cwd()
+          server = ThreadingHTTPServer(('127.0.0.1', 0), partial(SimpleHTTPRequestHandler, directory=str(root)))
+          threading.Thread(target=server.serve_forever, daemon=True).start()
+          url = f'http://127.0.0.1:{server.server_port}/'
+          expected = len(json.loads((root/'src/reading_companions.json').read_text())['companions'])
+          with sync_playwright() as p:
+              browser = p.chromium.launch(headless=True, args=['--no-sandbox'])
+              for width in (390,1366):
+                  ctx = browser.new_context(viewport={'width':width,'height':820}, service_workers='block', reduced_motion='reduce')
+                  ctx.route('https://fonts.googleapis.com/**',lambda r:r.abort())
+                  ctx.route('https://fonts.gstatic.com/**',lambda r:r.abort())
+                  page=ctx.new_page()
+                  errors=[]
+                  page.on('pageerror',lambda e:errors.append(str(e)))
+                  page.goto(url,wait_until='domcontentloaded',timeout=60000)
+                  page.wait_for_function('() => window.__hikamReadingCompanions',timeout=60000)
+                  assert page.evaluate('window.__hikamReadingCompanions.failed()')==[],page.evaluate('window.__hikamReadingCompanions.failed()')
+                  assert page.evaluate('window.__hikamReadingCompanions.attached()')==expected==526
+                  assert page.locator('section.chapter').count()==62
+                  data=page.evaluate("""()=>{let terms=0,names=0,bad=[];for(const el of document.querySelectorAll('section.chapter')){for(const b of el.querySelectorAll('bdi[style*="white-space:nowrap"]')){if(b.hasAttribute('data-person-name'))names++;else terms++;if(!['ar','en'].includes(b.lang)||!['rtl','ltr'].includes(b.dir)||!(b.textContent.startsWith('(')&&b.textContent.endsWith(')'))||b.textContent.includes(' '))bad.push([el.id,b.textContent]);}}return {terms,names,bad}}""")
+                  assert data['terms']==1130 and data['names']==796 and not data['bad'],data
+                  overflow=page.evaluate("""()=>{const bad=[];for(const b of document.querySelectorAll('section.chapter bdi[style*="white-space:nowrap"]')){const r=b.getBoundingClientRect();if(r.width>0&&r.height>0&&r.width>innerWidth-24)bad.push([b.closest('section.chapter').id,b.textContent,r.width]);}return bad}""")
+                  assert not overflow,overflow
+                  assert not errors,errors
+                  print(json.dumps({'viewport':width,'dossiers':62,'companions':expected,'annotations':data},ensure_ascii=False),flush=True)
+                  if width==1366:
+                      sample=['ch1-1-2','ch2-2-3','ch3-4-5','ch3-5-4','ch3-6-4','ch3-8-3']
+                      page.evaluate('ids=>window.__runPagination(ids)',sample)
+                      for cid in sample:
+                          assert page.locator('#'+cid+' .js-print-page').count()>0,cid
+                      print('Sampled six dossiers for print pagination',flush=True)
+                  ctx.close()
+              browser.close()
+          server.shutdown()
+          PY
+          python /tmp/hikam_whole_book_terms.py
+      - name: Record verified publication files
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html src/philosophy_study_notes.html service-worker.js
+          if ! git diff --cached --quiet; then
+            git commit -m 'Generate verified whole-book technical terminology reader [skip ci]'
+            git push
+          fi
