@@ -28,11 +28,11 @@
     {
       "id": "h112-parfit-identity",
       "chapter": "ch1-1-2",
-      "passage": "Singer extends moral consideration to sentient animals, while Parfit asks us to consider",
+      "passage": "Singer extends moral consideration to all and only sentient beings, accepting controversial implications for animal rights, abortion and euthanasia while acknowledging practical complications. Parfit argues that as yet unborn people count alongside existing beings: future generations matter. His account of personal identity treats future selves as psychologically connected but distinct beings. These considerations reach into environmental and reproductive ethics.",
       "text": "future generations",
       "kind": "Contextual explanation",
-      "title": "Why do future generations matter here?",
-      "explanation": "Stout connects Parfit's concern for people not yet born with his view of personal identity. Our future selves, on this account, may be psychologically connected to us without being strictly the same person. That makes concern for future interests a wider question than simply protecting one's present self.",
+      "title": "Why include people not yet born?",
+      "explanation": "Future people have interests that present actions can affect. Parfit's view of identity also makes concern for one's future self analogous to concern for a psychologically connected person.",
       "source": {
         "author": "Rowland Stout",
         "work": "Twentieth-Century Moral Philosophy",
@@ -40,20 +40,20 @@
           874
         ]
       },
-      "added_value": "Clarifies the current concept and its role in Stout's argument; the original additional source discussion is preserved in a nearby optional Source Depth callout.",
-      "simple": "Stout is asking whether our moral choices should count people who have not yet been born.",
-      "why_here": "This extends the discussion of consequences beyond people alive today.",
-      "remember": "The future can matter morally.",
+      "added_value": "Clarifies the immediate distinction and its role in the visible reasoning.",
+      "simple": "Future people have interests that present actions can affect.",
+      "why_here": "Parfit's view of identity also makes concern for one's future self analogous to concern for a psychologically connected person.",
+      "remember": "Future interests count.",
       "sourceDepthId": "source-depth-h112-parfit-identity"
     },
     {
       "id": "h112-harrod-rule",
       "chapter": "ch1-1-2",
-      "passage": "Hare distinguishes ordinary rule-following from critical calculation; rule-utilitarianism combines a generalization principle with a utilitarian way of selecting rules, though critics question whether it collapses into act-utilitarianism.",
+      "passage": "Hare's intuitive level uses rules and dispositions developed for utility; critical thinking can override them when direct calculation demands it. Harrod instead combines an independently Kantian justification of following rules with a utilitarian way of selecting them: the generalization principle judges rules by what would happen if everyone followed them. Smart argues the best universal rule may itself be act-utilitarian, so rule-utilitarianism collapses into act-utilitarianism. Lyons identifies formulations that avoid collapse, although these may be less plausible.",
       "text": "generalization principle",
       "kind": "Contextual explanation",
-      "title": "Why are rules mentioned in utilitarianism?",
-      "explanation": "Stout explains that Harrod combines two ideas: a Kantian-style reason to follow general rules, and a utilitarian method for deciding which rules would have the best consequences. Utility helps select the rules, but does not by itself explain why we must always act by rules.",
+      "title": "How are rules selected?",
+      "explanation": "The principle asks which rules would have good consequences if everyone followed them. Harrod combines this with a Kantian reason to act on universal principles.",
       "source": {
         "author": "Rowland Stout",
         "work": "Twentieth-Century Moral Philosophy",
@@ -61,10 +61,10 @@
           876
         ]
       },
-      "added_value": "Clarifies the current concept and its role in Stout's argument; the original additional source discussion is preserved in a nearby optional Source Depth callout.",
-      "simple": "A rule-utilitarian asks which rules generally produce the best results, not only which single act does.",
-      "why_here": "Stout is examining whether good outcomes alone can explain why we should keep rules.",
-      "remember": "Rules and single acts are different questions.",
+      "added_value": "Clarifies the immediate distinction and its role in the visible reasoning.",
+      "simple": "The principle asks which rules would have good consequences if everyone followed them.",
+      "why_here": "Harrod combines this with a Kantian reason to act on universal principles.",
+      "remember": "Utility selects rules; another principle binds.",
       "sourceDepthId": "source-depth-h112-harrod-rule"
     },
     {
@@ -179,11 +179,11 @@
     {
       "id": "h112-dewey-construction",
       "chapter": "ch1-1-2",
-      "passage": "He proposed testing and revising moral principles through reflection and practice.",
+      "passage": "Naturalistic ethics can anchor morality in human experience without reducing moral terms to natural predicates. Aristotle links virtue with fulfilling human nature but does not reduce virtue to it. John Dewey rejects both an empty rationalism detached from experience and a sensationalism that cannot direct conduct. Moral principles are hypotheses: testing and revising moral principles in imagination and practice validates them, anticipating reflective equilibrium. The weaker construction of value concerns how interaction defines the moral problem; the stronger says rational experimentation constitutes goodness itself. Only the latter invites Moore's objection, and attributing that strong anti-realism to Dewey is doubtful.",
       "text": "testing and revising moral principles",
       "kind": "Contextual explanation",
-      "title": "What does revising a moral principle mean?",
-      "explanation": "Stout distinguishes a weaker view, where describing and working through a situation shapes which moral questions arise, from a stronger view, where rational experimentation actually makes the outcome good. He is cautious about attributing this stronger anti-realist claim to Dewey himself.",
+      "title": "How does experimental ethics work?",
+      "explanation": "Treat principles as hypotheses; try them out and refine them in response to their ability to guide conduct. This anchors moral thought in experience without automatically defining goodness by experience.",
       "source": {
         "author": "Rowland Stout",
         "work": "Twentieth-Century Moral Philosophy",
@@ -192,20 +192,20 @@
           856
         ]
       },
-      "added_value": "Clarifies the current concept and its role in Stout's argument; the original additional source discussion is preserved in a nearby optional Source Depth callout.",
-      "simple": "Dewey treats moral decisions as things we can think through, test in experience and improve.",
-      "why_here": "Stout is showing an approach that begins with human experience rather than a fixed dictionary definition of good.",
-      "remember": "Reflection can revise moral judgment.",
+      "added_value": "Clarifies the immediate distinction and its role in the visible reasoning.",
+      "simple": "Treat principles as hypotheses; try them out and refine them in response to their ability to guide conduct.",
+      "why_here": "This anchors moral thought in experience without automatically defining goodness by experience.",
+      "remember": "Test, revise, validate.",
       "sourceDepthId": "source-depth-h112-dewey-construction"
     },
     {
       "id": "h112-ideal-observer",
       "chapter": "ch1-1-2",
-      "passage": "Stout examines more reductive accounts, including Perry's treatment of value as an object of interest, as well as ideal-observer theories, relativism, and later Cornell realism.",
-      "text": "ideal-observer theories",
+      "passage": "Firth's ideal-observer theory identifies ethical judgments with the reactions of a fully informed, dispassionate, disinterested and consistent observer. Why should an ideal observer's reaction settle my own? Brandt initially anchors ethical terms in attitudes worthy of endorsement, retaining an evaluative element; his stronger definition invokes policies endorsed by intelligent, informed reflection. Harman's relativism makes moral truth relative to a framework of conventions and attitudes. It remains an open question whether one's framework is right, or whether informed approval is itself worthy of approval.",
+      "text": "ideal-observer theory",
       "kind": "Contextual explanation",
-      "title": "Why imagine an ideal observer?",
-      "explanation": "Roderick Firth proposed interpreting an ethical judgment through how a fully informed, disinterested, consistent observer would respond. Stout uses Moore's challenge to ask why that observer's reaction should settle what I ought to do. Brandt developed a related but differently qualified account.",
+      "title": "Why is the ideal observer not decisive?",
+      "explanation": "Knowing what a fully informed and disinterested observer would approve need not settle what you should approve. The agent's question concerns the observer's normative authority, not information alone.",
       "source": {
         "author": "Rowland Stout",
         "work": "Twentieth-Century Moral Philosophy",
@@ -214,20 +214,20 @@
           858
         ]
       },
-      "added_value": "Clarifies the current concept and its role in Stout's argument; the original additional source discussion is preserved in a nearby optional Source Depth callout.",
-      "simple": "The theory asks how someone fully informed and fair-minded would judge an action.",
-      "why_here": "Stout is reviewing attempts to explain moral judgment through human responses to situations.",
-      "remember": "The observer is a proposed test, not an actual judge.",
+      "added_value": "Clarifies the immediate distinction and its role in the visible reasoning.",
+      "simple": "Knowing what a fully informed and disinterested observer would approve need not settle what you should approve.",
+      "why_here": "The agent's question concerns the observer's normative authority, not information alone.",
+      "remember": "Approval is not automatically rightness.",
       "sourceDepthId": "source-depth-h112-ideal-observer"
     },
     {
       "id": "h112-geach",
       "chapter": "ch1-1-2",
-      "passage": "Peter Geach also asks how a moral statement can keep its meaning inside an “if … then” argument.",
+      "passage": "Peter Geach's embedding objection asks how the same moral expression can operate inside an “if … then” argument. A conditional with stealing wrong as its antecedent does not itself express disapproval of stealing. Blackburn's quasi-realism interprets such conditionals as commitments to transitions between attitudes; Gibbard develops a related expressivism about rationality. An expressive account of truth, such as Brandom's, could even allow moral judgments to be true or false.",
       "text": "“if … then” argument",
       "kind": "Contextual explanation",
-      "title": "Why does an if–then sentence matter?",
-      "explanation": "Calling stealing wrong may seem like expressing disapproval. But in the statement 'If stealing is wrong, then …,' the speaker is not straightforwardly disapproving of stealing. Geach asks how the expression can still play the same logical role in an argument; Blackburn tried to answer through commitments between attitudes.",
+      "title": "Why does a conditional matter?",
+      "explanation": "Saying if stealing is wrong does not itself express disapproval of stealing. The same moral expression needs a logical role when it is not asserted.",
       "source": {
         "author": "Rowland Stout",
         "work": "Twentieth-Century Moral Philosophy",
@@ -235,20 +235,20 @@
           862
         ]
       },
-      "added_value": "Clarifies the current concept and its role in Stout's argument; the original additional source discussion is preserved in a nearby optional Source Depth callout.",
-      "simple": "We can use the words 'stealing is wrong' inside an argument without ourselves directly condemning stealing.",
-      "why_here": "Stout uses this difficulty to test theories that treat moral language mainly as expressing feelings.",
-      "remember": "Moral sentences also work inside reasoning.",
+      "added_value": "Clarifies the immediate distinction and its role in the visible reasoning.",
+      "simple": "Saying if stealing is wrong does not itself express disapproval of stealing.",
+      "why_here": "The same moral expression needs a logical role when it is not asserted.",
+      "remember": "Embedding tests expressive meaning.",
       "sourceDepthId": "source-depth-h112-geach"
     },
     {
       "id": "h112-mackie-queerness",
       "chapter": "ch1-1-2",
-      "passage": "John Mackie's error theory argues that ordinary moral judgments claim an objective authority that the world does not provide.",
+      "passage": "John Mackie's error theory instead takes ordinary moral language to claim objective values. Such values would be metaphysically queer because they would be external yet intrinsically action-guiding, and epistemologically queer because they would require an unusual faculty of recognition. Since Mackie denies such values exist, nearly every straightforward first-order moral judgment is strictly false on his view. Cornell realism directly contests the premise by allowing natural, causally explanatory moral properties.",
       "text": "error theory",
       "kind": "Contextual explanation",
-      "title": "What is an error theory?",
-      "explanation": "Stout describes two parts of Mackie's challenge. Objective values would be unusual things in the world, and knowing them would require an equally unusual way of detecting them. Mackie therefore held that ordinary moral judgments claim more objectivity than exists and are, strictly speaking, false.",
+      "title": "Why call it an error?",
+      "explanation": "Ordinary judgments presuppose objective, action-guiding values that Mackie denies exist. Unlike emotivism, the theory treats ordinary moral claims as truth-apt but largely false.",
       "source": {
         "author": "Rowland Stout",
         "work": "Twentieth-Century Moral Philosophy",
@@ -256,20 +256,20 @@
           863
         ]
       },
-      "added_value": "Clarifies the current concept and its role in Stout's argument; the original additional source discussion is preserved in a nearby optional Source Depth callout.",
-      "simple": "Mackie thinks ordinary moral judgments claim an objective rightness or wrongness that he says does not exist.",
-      "why_here": "Stout moves from what moral words do to whether the values they describe are real.",
-      "remember": "An error theory says the claim to objective value fails.",
+      "added_value": "Clarifies the immediate distinction and its role in the visible reasoning.",
+      "simple": "Ordinary judgments presuppose objective, action-guiding values that Mackie denies exist.",
+      "why_here": "Unlike emotivism, the theory treats ordinary moral claims as truth-apt but largely false.",
+      "remember": "A failed claim to objective value.",
       "sourceDepthId": "source-depth-h112-mackie-queerness"
     },
     {
       "id": "h112-sidgwick-phases",
       "chapter": "ch1-1-2",
-      "passage": "Sidgwick and Moore appealed to fundamental intuitive principles.",
+      "passage": "Sidgwick and Moore reject Mill's attempt to ground utility in definitions and proofs, but retain an intuitively known principle of maximizing good. Sidgwick distinguishes three phases: perceptional intuitionism judges cases directly; dogmatic intuitionism grounds them in accepted rules; philosophical intuitionism grounds rules in fundamental intuitive principles. Why should the last level escape further justification? The claim that the right act maximizes good is itself open to challenge. Moore rejects happiness as the only intrinsic good but accepts the maximizing principle.",
       "text": "fundamental intuitive principles",
       "kind": "Contextual explanation",
-      "title": "Why begin with intuitive principles?",
-      "explanation": "Stout reports Sidgwick's movement from judgments about particular cases, to intuitive rules, to deeper philosophical principles that cannot themselves be derived from still deeper rules. Stout then asks why these final principles should escape further justification and finds Sidgwick's preference for maximizing good open to challenge.",
+      "title": "Why does justification stop?",
+      "explanation": "Rules can be justified by deeper principles, but Sidgwick takes the ultimate principles as intuitive. The challenge is why that particular stopping point is justified.",
       "source": {
         "author": "Rowland Stout",
         "work": "Twentieth-Century Moral Philosophy",
@@ -278,20 +278,20 @@
           865
         ]
       },
-      "added_value": "Clarifies the current concept and its role in Stout's argument; the original additional source discussion is preserved in a nearby optional Source Depth callout.",
-      "simple": "Some moral arguments stop at basic principles that are not proved through still more basic rules.",
-      "why_here": "Stout is asking where justification finally comes from when we judge right and wrong.",
-      "remember": "Basic principles still need to be understood.",
+      "added_value": "Clarifies the immediate distinction and its role in the visible reasoning.",
+      "simple": "Rules can be justified by deeper principles, but Sidgwick takes the ultimate principles as intuitive.",
+      "why_here": "The challenge is why that particular stopping point is justified.",
+      "remember": "Case, rule, philosophical principle.",
       "sourceDepthId": "source-depth-h112-sidgwick-phases"
     },
     {
       "id": "h112-ross-duties",
       "chapter": "ch1-1-2",
-      "passage": "These duties can conflict, leaving particular decisions less than certain.",
+      "passage": "Ross, following Prichard and alongside Broad, denies that one overarching principle determines what is right. Past commitments and relationships matter as well as future consequences. Prima facie duties include fidelity, reparation, gratitude, justice, beneficence, self-improvement and non-maleficence. These duties can conflict, and we may overlook relevant considerations or misjudge consequences. Hence intuitive knowledge of the duties yields only fallible judgments about particular actions. The pluralist structure later informs Beauchamp and Childress's four principles of medical ethics.",
       "text": "duties can conflict",
       "kind": "Contextual explanation",
-      "title": "How can duties conflict?",
-      "explanation": "Ross named duties such as fidelity, reparation, gratitude, justice, beneficence, self-improvement, and avoiding harm. Their weight can differ by case, and consequences may be uncertain. Stout emphasizes that recognizing each duty intuitively does not mean that its final priority in a difficult situation is equally obvious.",
+      "title": "Why are final judgments fallible?",
+      "explanation": "Each duty can provide a genuine reason without determining the whole decision. We may not know all relevant duties, their weight or the consequences.",
       "source": {
         "author": "Rowland Stout",
         "work": "Twentieth-Century Moral Philosophy",
@@ -300,20 +300,20 @@
           866
         ]
       },
-      "added_value": "Clarifies the current concept and its role in Stout's argument; the original additional source discussion is preserved in a nearby optional Source Depth callout.",
-      "simple": "You might have a reason to keep a promise and another reason to prevent harm; a real choice may involve both.",
-      "why_here": "Stout uses Ross to explain why moral judgment cannot always follow one absolute rule.",
-      "remember": "Several duties may matter at once.",
+      "added_value": "Clarifies the immediate distinction and its role in the visible reasoning.",
+      "simple": "Each duty can provide a genuine reason without determining the whole decision.",
+      "why_here": "We may not know all relevant duties, their weight or the consequences.",
+      "remember": "Duty is a consideration, not a verdict.",
       "sourceDepthId": "source-depth-h112-ross-duties"
     },
     {
       "id": "h112-prisoners",
       "chapter": "ch1-1-2",
-      "passage": "The Prisoners' Dilemma shows why self-interest alone can undermine cooperative rules.",
+      "passage": "A parallel Hobbesian project grounds adherence to rules in self-interest, commitment, or rights. Baier treats moral reasons as overriding self-interest while seeking a self-interested basis for their priority; Toulmin appeals to harmony of interests instead. The Prisoners' Dilemma exposes the weakness of unqualified self-interest: cooperative rules benefit everyone, but each can benefit by cheating when others comply. Universal cheating leaves all worse off. Gauthier argues that rationality includes commitment sufficient to sustain cooperation; Gewirth argues it is irrational to insist on one's own generic rights while denying others' comparable rights.",
       "text": "Prisoners' Dilemma",
       "kind": "Contextual explanation",
       "title": "Why can cooperation fail?",
-      "explanation": "Stout's problem is that everyone may be better off under shared rules, yet an individual can gain by breaking a rule while others obey it. If each person reasons that way, the system collapses. Gauthier responds by trying to build commitment into rational agency rather than treating every case as a fresh calculation.",
+      "explanation": "Each person can gain by cheating when others follow shared rules, but everyone loses when all cheat. This exposes the insufficiency of unqualified self-interest as a foundation for cooperation.",
       "source": {
         "author": "Rowland Stout",
         "work": "Twentieth-Century Moral Philosophy",
@@ -321,20 +321,20 @@
           877
         ]
       },
-      "added_value": "Clarifies the current concept and its role in Stout's argument; the original additional source discussion is preserved in a nearby optional Source Depth callout.",
-      "simple": "If everyone breaks a useful rule to gain a personal advantage, everyone may end up worse off.",
-      "why_here": "Stout uses the dilemma to ask why rational people should stay committed to shared rules.",
-      "remember": "Immediate gain may harm shared interests.",
+      "added_value": "Clarifies the immediate distinction and its role in the visible reasoning.",
+      "simple": "Each person can gain by cheating when others follow shared rules, but everyone loses when all cheat.",
+      "why_here": "This exposes the insufficiency of unqualified self-interest as a foundation for cooperation.",
+      "remember": "Individually tempting, collectively worse.",
       "sourceDepthId": "source-depth-h112-prisoners"
     },
     {
       "id": "h112-rawls-agreement",
       "chapter": "ch1-1-2",
-      "passage": "Scanlon, Rawls, and Habermas developed approaches grounded in agreements that reasonable people could accept.",
+      "passage": "Contractualism grounds moral or institutional commitment in actual or hypothetical agreement. Scanlon assesses acts by rules that no one could reasonably reject as a basis for informed, unforced general agreement. Scanlon, Rawls, and Habermas share an agreement-based approach, not a single test: Rawls asks what institutional system would be chosen behind a veil of ignorance about one's own position; Habermas requires inclusive discussion respecting every participant's perspective. The issue thus enters political philosophy.",
       "text": "Scanlon, Rawls, and Habermas",
       "kind": "Contextual explanation",
-      "title": "Why do agreements enter moral philosophy?",
-      "explanation": "Stout distinguishes Scanlon's question about rules no one could reasonably reject, Rawls's imagined agreement behind a veil of ignorance about one's place in society, and Habermas's inclusive discussion in which participants respect each other's viewpoints. All use agreement, but not in the same way.",
+      "title": "How do their agreement tests differ?",
+      "explanation": "Scanlon tests reasonable rejection; Rawls uses ignorance of social position; Habermas uses inclusive dialogue. Each connects normativity to conditions for rational agreement rather than actual preference alone.",
       "source": {
         "author": "Rowland Stout",
         "work": "Twentieth-Century Moral Philosophy",
@@ -342,10 +342,10 @@
           878
         ]
       },
-      "added_value": "Clarifies the current concept and its role in Stout's argument; the original additional source discussion is preserved in a nearby optional Source Depth callout.",
-      "simple": "These philosophers ask which rules people could accept when they consider one another fairly.",
-      "why_here": "Stout is comparing another way to justify principles, beyond calculating benefits alone.",
-      "remember": "Agreement is a way to test justifiable rules.",
+      "added_value": "Clarifies the immediate distinction and its role in the visible reasoning.",
+      "simple": "Scanlon tests reasonable rejection; Rawls uses ignorance of social position; Habermas uses inclusive dialogue.",
+      "why_here": "Each connects normativity to conditions for rational agreement rather than actual preference alone.",
+      "remember": "Agreement under different conditions.",
       "sourceDepthId": "source-depth-h112-rawls-agreement"
     },
     {
@@ -438,11 +438,11 @@
     {
       "id": "h112-westermarck-perry",
       "chapter": "ch1-1-2",
-      "passage": "Stout examines more reductive accounts, including Perry's treatment of value as an object of interest, as well as ideal-observer theories, relativism, and later Cornell realism.",
+      "passage": "More reductive naturalists remain vulnerable to Moore's test. Westermarck links wrongness to individual or social disapproval; Perry's treatment of value makes an object valuable through someone's interest in it. Being valued differs from being valuable. Perry's later appeal to harmony of interests may clarify overall value, but if reflective agreement itself constitutes ultimate goodness, the open question returns.",
       "text": "Perry's treatment of value",
       "kind": "Contextual explanation",
-      "title": "What does it mean to value something?",
-      "explanation": "Westermarck linked wrongness to a person's or community's inclination to disapprove. Perry linked an object's value to someone's taking an interest in it. Stout applies Moore's question to both: does disapproval establish wrongness, or does interest establish goodness? He also notes that Perry later appealed to harmony among interests when discussing overall value.",
+      "title": "What is the difference between valued and valuable?",
+      "explanation": "Someone may take an interest in a thing without its being worth that interest. An object of actual interest need not be good; Moore's question remains open.",
       "source": {
         "author": "Rowland Stout",
         "work": "Twentieth-Century Moral Philosophy",
@@ -450,20 +450,20 @@
           857
         ]
       },
-      "added_value": "Clarifies the current concept and its role in Stout's argument; the original additional source discussion is preserved in a nearby optional Source Depth callout.",
-      "simple": "Having an interest in something is different from showing that it really is good.",
-      "why_here": "This returns to Moore's point that identifying things we value is not yet defining goodness.",
-      "remember": "Being valued and being good are not identical claims.",
+      "added_value": "Clarifies the immediate distinction and its role in the visible reasoning.",
+      "simple": "Someone may take an interest in a thing without its being worth that interest.",
+      "why_here": "An object of actual interest need not be good; Moore's question remains open.",
+      "remember": "Valued is not yet valuable.",
       "sourceDepthId": "source-depth-h112-westermarck-perry"
     },
     {
       "id": "h112-brandt-harman",
       "chapter": "ch1-1-2",
-      "passage": "Stout examines more reductive accounts, including Perry's treatment of value as an object of interest, as well as ideal-observer theories, relativism, and later Cornell realism.",
+      "passage": "Firth's ideal-observer theory identifies ethical judgments with the reactions of a fully informed, dispassionate, disinterested and consistent observer. Why should an ideal observer's reaction settle my own? Brandt initially anchors ethical terms in attitudes worthy of endorsement, retaining an evaluative element; his stronger definition invokes policies endorsed by intelligent, informed reflection. Harman's relativism makes moral truth relative to a framework of conventions and attitudes. It remains an open question whether one's framework is right, or whether informed approval is itself worthy of approval.",
       "text": "relativism",
       "kind": "Contextual explanation",
-      "title": "Why is relativism included here?",
-      "explanation": "Brandt connects ethical language to attitudes endorsed after informed, intelligent reflection. Harman interprets moral claims in relation to a community's framework of conventions and attitudes. Stout asks why an informed judge's endorsement, or acceptance within one's own framework, should settle whether an act is really right or wrong. That question remains open for the agent.",
+      "title": "Why does a moral framework not settle everything?",
+      "explanation": "A framework can prescribe an action, yet its own correctness can be questioned. The open question challenges an analysis that would close off assessment of the framework.",
       "source": {
         "author": "Rowland Stout",
         "work": "Twentieth-Century Moral Philosophy",
@@ -472,20 +472,20 @@
           859
         ]
       },
-      "added_value": "Clarifies the current concept and its role in Stout's argument; the original additional source discussion is preserved in a nearby optional Source Depth callout.",
-      "simple": "Relativism connects moral judgments with a person's or community's standards.",
-      "why_here": "Stout asks whether someone's approval or shared conventions can settle what is right.",
-      "remember": "A standard and its justification are distinct.",
+      "added_value": "Clarifies the immediate distinction and its role in the visible reasoning.",
+      "simple": "A framework can prescribe an action, yet its own correctness can be questioned.",
+      "why_here": "The open question challenges an analysis that would close off assessment of the framework.",
+      "remember": "A framework can itself be judged.",
       "sourceDepthId": "source-depth-h112-brandt-harman"
     },
     {
       "id": "h112-cornell-cluster",
       "chapter": "ch1-1-2",
-      "passage": "The Cornell realists answer that moral properties may be natural, causally important features of reality.",
+      "passage": "The Cornell realists treat moral properties as natural kinds, analogous to health, without offering a simple intensional definition. Boyd's homeostatic clusters comprise mutually supporting natural properties; Sturgeon argues moral properties can causally explain judgments and actions. Jackson likewise seeks the property filling the rightness role in mature folk psychology. The challenge is to establish why membership in a natural cluster matters morally. If critical reflection helps fix that cluster, the natural causal grouping must coincide with the results of rational ethical reflection.",
       "text": "Cornell realists",
       "kind": "Contextual explanation",
-      "title": "What are the Cornell realists claiming?",
-      "explanation": "Boyd described moral properties as clusters of mutually supporting natural properties, rather than definitions based on one feature. Sturgeon argued that someone's badness or goodness might help explain judgments and actions. Stout asks how the natural cluster connected with a moral term can be shown to coincide with what a person would reach through rational moral reflection.",
+      "title": "How might a moral property be natural?",
+      "explanation": "Goodness might be a natural kind identified through clusters of mutually supporting properties, not a short definition. Causal explanation supports realism, but the cluster must align with rational moral reflection.",
       "source": {
         "author": "Rowland Stout",
         "work": "Twentieth-Century Moral Philosophy",
@@ -494,20 +494,20 @@
           860
         ]
       },
-      "added_value": "Clarifies the current concept and its role in Stout's argument; the original additional source discussion is preserved in a nearby optional Source Depth callout.",
-      "simple": "They suggest that moral properties can be real features of the natural world.",
-      "why_here": "Stout sets this against theories that deny objective moral facts and asks how such properties could be recognized.",
-      "remember": "Realists treat moral truth as about reality.",
+      "added_value": "Clarifies the immediate distinction and its role in the visible reasoning.",
+      "simple": "Goodness might be a natural kind identified through clusters of mutually supporting properties, not a short definition.",
+      "why_here": "Causal explanation supports realism, but the cluster must align with rational moral reflection.",
+      "remember": "Natural kind, not dictionary synonym.",
       "sourceDepthId": "source-depth-h112-cornell-cluster"
     },
     {
       "id": "h112-ross-medicine",
       "chapter": "ch1-1-2",
-      "passage": "W. D. Ross instead identified several prima facie duties, such as fidelity, gratitude, justice, and avoiding harm.",
-      "text": "prima facie duties",
+      "passage": "Ross, following Prichard and alongside Broad, denies that one overarching principle determines what is right. Past commitments and relationships matter as well as future consequences. Prima facie duties include fidelity, reparation, gratitude, justice, beneficence, self-improvement and non-maleficence. These duties can conflict, and we may overlook relevant considerations or misjudge consequences. Hence intuitive knowledge of the duties yields only fallible judgments about particular actions. The pluralist structure later informs Beauchamp and Childress's four principles of medical ethics.",
+      "text": "Prima facie duties",
       "kind": "Contextual explanation",
       "title": "What is a prima facie duty?",
-      "explanation": "Stout connects Ross's approach to Beauchamp and Childress's four principles of medical ethics: autonomy, non-maleficence, beneficence and justice. They are distinct considerations that can guide decisions even when no single universal rule determines the answer. This is Stout's example of intuitionism's continuing practical influence.",
+      "explanation": "It is a morally relevant reason that may be outweighed by another reason. Plural duties help explain why medical decisions can involve several independent principles.",
       "source": {
         "author": "Rowland Stout",
         "work": "Twentieth-Century Moral Philosophy",
@@ -515,20 +515,20 @@
           866
         ]
       },
-      "added_value": "Clarifies the current concept and its role in Stout's argument; the original additional source discussion is preserved in a nearby optional Source Depth callout.",
-      "simple": "It is a genuine reason to act that matters unless other duties in the situation outweigh it.",
-      "why_here": "Ross helps Stout explain the need to weigh more than one moral consideration.",
-      "remember": "A duty may count without deciding the whole case.",
+      "added_value": "Clarifies the immediate distinction and its role in the visible reasoning.",
+      "simple": "It is a morally relevant reason that may be outweighed by another reason.",
+      "why_here": "Plural duties help explain why medical decisions can involve several independent principles.",
+      "remember": "Several reasons, one decision.",
       "sourceDepthId": "source-depth-h112-ross-medicine"
     },
     {
       "id": "h112-continental-sensibility",
       "chapter": "ch1-1-2",
-      "passage": "Stout connects this approach with feminist care ethics, virtue theory, and Continental discussions of our responsibility to others.",
+      "passage": "Continental discussions of our responsibility to others parallel this particularist approach. Buber's I–Thou relationship treats the other as an end rather than an object, yet answers the infinitely particular situation instead of applying Kant's moral law; it also constitutes one's relationship with God. Levinas develops ethics through encounter with the unknowable Other. Scheler's axiology makes emotions disclose objective values; our nature as feeling creatures and our perception of value partly constitute one another.",
       "text": "Continental discussions of our responsibility to others",
       "kind": "Contextual explanation",
-      "title": "What is responsibility to others here?",
-      "explanation": "Stout connects Murdoch's attentive moral perception with Buber's 'I–Thou' relation, where another person is not treated merely as an object. For Buber, responding to a particular person also bears on one's relation to God. Levinas develops an ethics of encountering the Other, while Scheler argues that emotional experience can disclose values. These are related approaches, not one identical theory.",
+      "title": "What connects these approaches?",
+      "explanation": "A particular encounter can call for a response that no general description exhausts. Buber, Levinas and Scheler connect moral understanding with encounter or feeling, in distinct ways.",
       "source": {
         "author": "Rowland Stout",
         "work": "Twentieth-Century Moral Philosophy",
@@ -537,20 +537,20 @@
           869
         ]
       },
-      "added_value": "Clarifies the current concept and its role in Stout's argument; the original additional source discussion is preserved in a nearby optional Source Depth callout.",
-      "simple": "The idea is that another person's situation may call for an attentive moral response.",
-      "why_here": "Stout connects ethical judgment with how we notice and relate to other people.",
-      "remember": "Moral attention includes the person before us.",
+      "added_value": "Clarifies the immediate distinction and its role in the visible reasoning.",
+      "simple": "A particular encounter can call for a response that no general description exhausts.",
+      "why_here": "Buber, Levinas and Scheler connect moral understanding with encounter or feeling, in distinct ways.",
+      "remember": "Attend to the concrete person.",
       "sourceDepthId": "source-depth-h112-continental-sensibility"
     },
     {
       "id": "h112-existential-ambiguity",
       "chapter": "ch1-1-2",
-      "passage": "Stout also traces an alternative: Charles Taylor sees self-definition as open to reasoned revision, while existentialists understand radical choice as a deeper source of freedom.",
+      "passage": "Charles Taylor understands free self-definition as a rationally revisable reconceptualization of conflicting evaluations. By contrast existentialists understand radical choice as unconstrained even by rationality as a whole: value is created through choice and cannot guide it externally. Beauvoir treats freedom as an end, criticizing dishonesty, inauthenticity and tyranny. Yet free self-definition fixes meaning and thereby constrains freedom, the tension she calls ambiguity.",
       "text": "existentialists understand radical choice",
       "kind": "Contextual explanation",
-      "title": "What is radical choice?",
-      "explanation": "Stout contrasts Taylor's rationally revisable self-definition with existentialist radical choice, where value arises from a free decision rather than guiding it from outside. Simone de Beauvoir valued freedom but observed a tension: choosing freely gives a situation meaning, while that settled meaning also limits future freedom. She called this tension ambiguity.",
+      "title": "Why does freedom produce ambiguity?",
+      "explanation": "A radical choice creates meaning rather than following an already fixed value. Giving a situation settled meaning is also a constraint on freedom.",
       "source": {
         "author": "Rowland Stout",
         "work": "Twentieth-Century Moral Philosophy",
@@ -559,20 +559,20 @@
           873
         ]
       },
-      "added_value": "Clarifies the current concept and its role in Stout's argument; the original additional source discussion is preserved in a nearby optional Source Depth callout.",
-      "simple": "The existentialist approach stresses a person's freedom in choosing and giving meaning to actions.",
-      "why_here": "Stout contrasts this with views in which prior reasons guide our choices.",
-      "remember": "The source of value is part of the disagreement.",
+      "added_value": "Clarifies the immediate distinction and its role in the visible reasoning.",
+      "simple": "A radical choice creates meaning rather than following an already fixed value.",
+      "why_here": "Giving a situation settled meaning is also a constraint on freedom.",
+      "remember": "Choice creates and constrains.",
       "sourceDepthId": "source-depth-h112-existential-ambiguity"
     },
     {
       "id": "h112-preference-ramsey",
       "chapter": "ch1-1-2",
-      "passage": "Stout traces a shift from pleasure toward preference satisfaction, which influenced decision theory and public policy.",
-      "text": "preference satisfaction",
+      "passage": "Ramsey's measures of utility through choices and belief through bets support rational choice theory, game theory and Harsanyi's preference utilitarianism. The preference satisfaction approach can measure utility for welfare economics and cost–benefit analysis. But moving from the truism that we do what we prefer to the claim that we ought to maximize preference satisfaction is unjustified. Preferences may themselves require rational and moral evaluation rather than being fixed outside practical reason.",
+      "text": "preference satisfaction approach",
       "kind": "Contextual explanation",
-      "title": "Why do preferences matter to utilitarianism?",
-      "explanation": "Ramsey showed how choices between outcomes could measure preferences and bets could estimate degrees of belief. This helped rational choice and later welfare calculations. Stout nevertheless questions treating preference-satisfaction as the whole of rationality: the fact that people choose what they want does not establish that whatever they want is what they ought to choose.",
+      "title": "Does measuring preference settle what is rational?",
+      "explanation": "Choices can measure utility, but preferences can also be assessed and revised. The move from what is preferred to what ought to be preferred needs justification.",
       "source": {
         "author": "Rowland Stout",
         "work": "Twentieth-Century Moral Philosophy",
@@ -581,20 +581,20 @@
           874
         ]
       },
-      "added_value": "Clarifies the current concept and its role in Stout's argument; the original additional source discussion is preserved in a nearby optional Source Depth callout.",
-      "simple": "An approach based on preferences asks whether people's wishes are fulfilled, rather than measuring pleasure alone.",
-      "why_here": "Stout follows the change in what counts as a good consequence.",
-      "remember": "Welfare can be described in more than one way.",
+      "added_value": "Clarifies the immediate distinction and its role in the visible reasoning.",
+      "simple": "Choices can measure utility, but preferences can also be assessed and revised.",
+      "why_here": "The move from what is preferred to what ought to be preferred needs justification.",
+      "remember": "Desired is not desirable.",
       "sourceDepthId": "source-depth-h112-preference-ramsey"
     },
     {
       "id": "h112-agent-causation",
       "chapter": "ch1-1-2",
-      "passage": "Further disagreement concerned whether responsibility requires originating our own causes or having been able to do otherwise.",
-      "text": "originating our own causes",
+      "passage": "Hard determinists regard the scientific picture as threatening responsibility; compatibilists deny the threat; libertarians reject determinism. Richard Taylor's agent causation insists that the agent's role cannot be reduced to mental events causing behavior. Chisholm argues free agency requires some events caused by the agent alone, a metaphysically costly proposal. Dennett warns that the possibility of doing otherwise depends on what is held fixed; moving from determinism to personal inability can equivocate.",
+      "text": "agent causation",
       "kind": "Contextual explanation",
-      "title": "What does originating a cause mean?",
-      "explanation": "Stout reports Taylor's worry that describing mental events as causes leaves out the agent's own role in acting. Chisholm claimed free will requires some events to be caused by an agent rather than by prior events. Other philosophers judged this metaphysically costly, while compatibilists argued that determinism need not remove freedom or responsibility.",
+      "title": "What is the agent's causal role?",
+      "explanation": "The agent herself, rather than just her psychological states, is taken to bring about an event. For Chisholm that irreducible role makes free will possible, but it has a metaphysical cost.",
       "source": {
         "author": "Rowland Stout",
         "work": "Twentieth-Century Moral Philosophy",
@@ -603,20 +603,20 @@
           871
         ]
       },
-      "added_value": "Clarifies the current concept and its role in Stout's argument; the original additional source discussion is preserved in a nearby optional Source Depth callout.",
-      "simple": "It asks whether the person is truly the origin of an action, not just one event among earlier causes.",
-      "why_here": "Stout is comparing different ideas of freedom and responsibility.",
-      "remember": "Explaining a cause is not yet settling responsibility.",
+      "added_value": "Clarifies the immediate distinction and its role in the visible reasoning.",
+      "simple": "The agent herself, rather than just her psychological states, is taken to bring about an event.",
+      "why_here": "For Chisholm that irreducible role makes free will possible, but it has a metaphysical cost.",
+      "remember": "Agent as cause, not just event.",
       "sourceDepthId": "source-depth-h112-agent-causation"
     },
     {
       "id": "h112-singer-sentience",
       "chapter": "ch1-1-2",
-      "passage": "Singer extends moral consideration to sentient animals, while Parfit asks us to consider future generations.",
+      "passage": "Singer extends moral consideration to all and only sentient beings, accepting controversial implications for animal rights, abortion and euthanasia while acknowledging practical complications. Parfit argues that as yet unborn people count alongside existing beings: future generations matter. His account of personal identity treats future selves as psychologically connected but distinct beings. These considerations reach into environmental and reproductive ethics.",
       "text": "Singer extends moral consideration",
       "kind": "Contextual explanation",
-      "title": "What does sentient mean in this argument?",
-      "explanation": "Stout reports Singer's claim that all and only sentient beings count in overall-happiness calculations. On that principle, if a newborn has less capacity to feel pain than a cow, Singer gives more weight to the cow's well-being in that comparison. Stout also records Singer's qualification that other factors complicate the judgment in practice.",
+      "title": "Why is sentience important?",
+      "explanation": "The capacity for experience determines who counts in Singer's utility calculation. The principle includes nonhuman animals and generates disputed comparisons of interests.",
       "source": {
         "author": "Rowland Stout",
         "work": "Twentieth-Century Moral Philosophy",
@@ -624,20 +624,20 @@
           874
         ]
       },
-      "added_value": "Clarifies the current concept and its role in Stout's argument; the original additional source discussion is preserved in a nearby optional Source Depth callout.",
-      "simple": "A sentient being can have experiences such as pain or pleasure.",
-      "why_here": "Stout explains how Singer decides whose interests count when judging overall welfare.",
-      "remember": "The criterion is sentience, not species.",
+      "added_value": "Clarifies the immediate distinction and its role in the visible reasoning.",
+      "simple": "The capacity for experience determines who counts in Singer's utility calculation.",
+      "why_here": "The principle includes nonhuman animals and generates disputed comparisons of interests.",
+      "remember": "Sentience determines inclusion.",
       "sourceDepthId": "source-depth-h112-singer-sentience"
     },
     {
       "id": "h112-rule-collapse",
       "chapter": "ch1-1-2",
-      "passage": "rule-utilitarianism combines a generalization principle with a utilitarian way of selecting rules, though critics question whether it collapses into act-utilitarianism.",
+      "passage": "Hare's intuitive level uses rules and dispositions developed for utility; critical thinking can override them when direct calculation demands it. Harrod instead combines an independently Kantian justification of following rules with a utilitarian way of selecting them: the generalization principle judges rules by what would happen if everyone followed them. Smart argues the best universal rule may itself be act-utilitarian, so rule-utilitarianism collapses into act-utilitarianism. Lyons identifies formulations that avoid collapse, although these may be less plausible.",
       "text": "collapses into act-utilitarianism",
       "kind": "Contextual explanation",
       "title": "Why might rule-utilitarianism collapse?",
-      "explanation": "Smart argued that the universally best rule might itself be 'always maximize utility in each case', making rule-utilitarianism collapse into act-utilitarianism. Lyons answered that some formulations escape this collapse, though they may be less plausible on other grounds. Stout presents this as a problem for justifying rules when immediate consequences point the other way.",
+      "explanation": "The best general rule might be to maximize utility in each case. Smart's challenge asks whether the proposed rule-based theory differs from direct calculation.",
       "source": {
         "author": "Rowland Stout",
         "work": "Twentieth-Century Moral Philosophy",
@@ -646,20 +646,20 @@
           877
         ]
       },
-      "added_value": "Clarifies the current concept and its role in Stout's argument; the original additional source discussion is preserved in a nearby optional Source Depth callout.",
-      "simple": "If the best rule is simply 'choose the best result every time', the theory no longer differs much from judging each act separately.",
-      "why_here": "Stout is testing whether rule-utilitarianism can truly justify following general rules.",
-      "remember": "A rule theory needs a real role for rules.",
+      "added_value": "Clarifies the immediate distinction and its role in the visible reasoning.",
+      "simple": "The best general rule might be to maximize utility in each case.",
+      "why_here": "Smart's challenge asks whether the proposed rule-based theory differs from direct calculation.",
+      "remember": "If the best rule is maximize, the contrast collapses.",
       "sourceDepthId": "source-depth-h112-rule-collapse"
     },
     {
       "id": "h112-moore-meaning",
       "chapter": "ch1-1-2",
-      "passage": "His open question argument asks: even if something gives pleasure, can we still meaningfully ask whether it is good?",
+      "passage": "G. E. Moore distinguishes determining which things are good from defining the meaning of good. The first is an extensional inquiry; the second is intensional. The naturalistic fallacy consists in mistaking an extensional analysis for an intensional definition. The open question argument tests the distinction: even knowing that something gives pleasure, we can genuinely ask whether it is good. If goodness simply meant pleasure, this would be as closed as asking whether a vixen is a fox. The test needs care because competence with a word does not guarantee transparent knowledge of its meaning.",
       "text": "open question argument",
       "kind": "Contextual explanation",
-      "title": "Why is Moore's question still open?",
-      "explanation": "Stout warns that knowing how to use a word does not always mean that its meaning is perfectly clear to us. A question may look open even when it concerns meaning itself. Moore's test must therefore be applied carefully rather than treating every question that sounds discussable as proof that a definition fails.",
+      "title": "Why is the question open?",
+      "explanation": "Knowing that something gives pleasure does not settle whether it is good. The distinction between a shared feature and meaning is what Moore's test probes.",
       "source": {
         "author": "Rowland Stout",
         "work": "Twentieth-Century Moral Philosophy",
@@ -667,20 +667,20 @@
           854
         ]
       },
-      "added_value": "Clarifies the current concept and its role in Stout's argument; the original additional source discussion is preserved in a nearby optional Source Depth callout.",
-      "simple": "Even if something brings pleasure, someone can still ask whether that makes it good.",
-      "why_here": "Stout begins by separating the meaning of 'good' from descriptions of things called good.",
-      "remember": "Examples of good things are not definitions of good.",
+      "added_value": "Clarifies the immediate distinction and its role in the visible reasoning.",
+      "simple": "Knowing that something gives pleasure does not settle whether it is good.",
+      "why_here": "The distinction between a shared feature and meaning is what Moore's test probes.",
+      "remember": "Extension is not intension.",
       "sourceDepthId": "source-depth-h112-moore-meaning"
     },
     {
       "id": "h112-nozick-experience",
       "chapter": "ch1-1-2",
-      "passage": "Nozick's experience-machine example questions whether pleasant experience is all we value.",
+      "passage": "Consequentialism evaluates outcomes independently of the agent's particular obligations, interests and entitlements. Utilitarianism understands the good as happiness; ideal utilitarianism includes other goods. Sidgwick takes happiness hedonistically, as pleasure and enjoyment; Moore includes beauty; Griffin includes accomplishment, understanding, flourishing and relationships. Nozick's experience-machine example challenges any account of value exhausted by internal mental states: refusing simulated achievement suggests we value actual achievement.",
       "text": "experience-machine example",
       "kind": "Contextual explanation",
-      "title": "What is Nozick's machine meant to test?",
-      "explanation": "Imagine a machine that could give you every feeling of having achieved what matters to you. You could feel that you had written a great book without actually writing it. If you would refuse the machine, Nozick takes that to suggest that real achievements matter to you, not only the pleasant experience of having them.",
+      "title": "Why might someone refuse the machine?",
+      "explanation": "A simulation supplies the feeling of achievement, not the actual achievement. Refusal suggests that happiness cannot be understood only as an inner experience.",
       "source": {
         "author": "Rowland Stout",
         "work": "Twentieth-Century Moral Philosophy",
@@ -688,20 +688,20 @@
           873
         ]
       },
-      "added_value": "Clarifies the current concept and its role in Stout's argument; the original additional source discussion is preserved in a nearby optional Source Depth callout.",
-      "simple": "It asks whether feeling happy about achievements is enough when the achievements never really happen.",
-      "why_here": "Stout is examining whether pleasure alone captures everything we value.",
-      "remember": "Pleasant experience and actual achievement differ.",
+      "added_value": "Clarifies the immediate distinction and its role in the visible reasoning.",
+      "simple": "A simulation supplies the feeling of achievement, not the actual achievement.",
+      "why_here": "Refusal suggests that happiness cannot be understood only as an inner experience.",
+      "remember": "Achievement, not its sensation.",
       "sourceDepthId": "source-depth-h112-nozick-experience"
     },
     {
       "id": "h112-baier-gewirth",
       "chapter": "ch1-1-2",
-      "passage": "Others tried to justify moral rules through self-interest, commitment, or rights.",
+      "passage": "A parallel Hobbesian project grounds adherence to rules in self-interest, commitment, or rights. Baier treats moral reasons as overriding self-interest while seeking a self-interested basis for their priority; Toulmin appeals to harmony of interests instead. The Prisoners' Dilemma exposes the weakness of unqualified self-interest: cooperative rules benefit everyone, but each can benefit by cheating when others comply. Universal cheating leaves all worse off. Gauthier argues that rationality includes commitment sufficient to sustain cooperation; Gewirth argues it is irrational to insist on one's own generic rights while denying others' comparable rights.",
       "text": "self-interest, commitment, or rights",
       "kind": "Contextual explanation",
-      "title": "Why move from self-interest to moral rules?",
-      "explanation": "Baier argued that moral reasons take account of others and override immediate self-interest, while still grounding their priority partly in self-interest; Toulmin appealed instead to harmony among interests. Gauthier argued that rational agency includes commitment, which can sustain cooperation despite a temptation to cheat. Gewirth argued that claiming rights for oneself while refusing others' comparable rights is irrational.",
+      "title": "Why introduce commitment or rights?",
+      "explanation": "A rational agent may need to keep a commitment even when immediate advantage points elsewhere. These approaches seek constraints beyond calculating individual gain on every occasion.",
       "source": {
         "author": "Rowland Stout",
         "work": "Twentieth-Century Moral Philosophy",
@@ -709,20 +709,20 @@
           877
         ]
       },
-      "added_value": "Clarifies the current concept and its role in Stout's argument; the original additional source discussion is preserved in a nearby optional Source Depth callout.",
-      "simple": "Following a common rule can benefit everyone even when breaking it seems useful to one person.",
-      "why_here": "Stout is asking how rational action can include a commitment to other people's interests.",
-      "remember": "Shared rules need reasons to keep them.",
+      "added_value": "Clarifies the immediate distinction and its role in the visible reasoning.",
+      "simple": "A rational agent may need to keep a commitment even when immediate advantage points elsewhere.",
+      "why_here": "These approaches seek constraints beyond calculating individual gain on every occasion.",
+      "remember": "A principle must survive temptation.",
       "sourceDepthId": "source-depth-h112-baier-gewirth"
     },
     {
       "id": "h112-foot-thick",
       "chapter": "ch1-1-2",
-      "passage": "Moral perception joins reason and appropriately developed emotion.",
-      "text": "Moral perception",
+      "passage": "Moral perception unites reason, perception and cultivated emotion. Emotions can themselves be justified. McDowell's account makes virtue the capacity to recognize what is right, not a procedure of imitating a virtuous person from outside moral practice. For this reason Moore's open question has no force against thoroughgoing Aristotelian sensibility theory. Williams distinguishes thick ethical concepts, rich in both description and evaluation, from thin terms such as good and right; Foot's example of rudeness illustrates their inseparability.",
+      "text": "thick ethical concepts",
       "kind": "Contextual explanation",
-      "title": "What is a thick moral concept?",
-      "explanation": "Stout reports Philippa Foot's example of the word 'rude'. A person's behavior may meet familiar criteria for being rude, while the word also expresses disapproval. Someone unwilling to make that evaluation may have to decline to use the term itself. This is why a morally thick word cannot be treated as a purely neutral description.",
+      "title": "What makes an ethical concept thick?",
+      "explanation": "Brutality and bravery describe kinds of behavior while evaluating them. Their application requires moral sensitivity, not only a neutral description.",
       "source": {
         "author": "Rowland Stout",
         "work": "Twentieth-Century Moral Philosophy",
@@ -730,10 +730,10 @@
           868
         ]
       },
-      "added_value": "Clarifies the current concept and its role in Stout's argument; the original additional source discussion is preserved in a nearby optional Source Depth callout.",
-      "simple": "A word like 'rude' both describes someone's conduct and evaluates it.",
-      "why_here": "Stout uses this to show that moral understanding may combine attention to facts with an assessment of them.",
-      "remember": "Description and evaluation can come together.",
+      "added_value": "Clarifies the immediate distinction and its role in the visible reasoning.",
+      "simple": "Brutality and bravery describe kinds of behavior while evaluating them.",
+      "why_here": "Their application requires moral sensitivity, not only a neutral description.",
+      "remember": "Description and evaluation together.",
       "sourceDepthId": "source-depth-h112-foot-thick"
     },
     {
