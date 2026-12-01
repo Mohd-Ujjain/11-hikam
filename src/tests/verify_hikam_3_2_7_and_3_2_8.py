@@ -13,7 +13,7 @@ CUES = json.loads((SRC / "reading_companions.json").read_text())["companions"]
 ARCHIVE = SRC / "archive/pre-redevelopment-2026-11-21"
 SPEC = {
     7: (88, "مركز المعارف للمناهج والمتون التعليمية", {27, *range(29,35)}, "73f14ee2f736f39c708853245bf3d86a42d00680", ("عدم وجدان الدليل وعدم وجود المدلول", "شاهدًا يؤيد الاستدلال لا دليلًا مستقلًا", "افتقار الشيء إلى الغير في أصل وجوده", "الكافي")),
-    8: (108, "Karen Armstrong", set(range(1,11)), "6b28ab108990f8c49026c96eca85dacda96f847e", ("complementary ways of knowing", "trained self-forgetfulness", "more representative traditions", "does not treat it as internally uniform")),
+    8: (108, "Karen Armstrong", set(range(1,11)), "6b28ab108990f8c49026c96eca85dacda96f847e", ("complementary ways of knowing", "trained self-forgetfulness", "more representative traditions", "not a universal attitude")),
 }
 AIDS = set("box checkpoint comparison tbl-wrap section-objective golden-quote hierarchy analogy concept-rel".split())
 DEPTH = re.compile(r'<details class="hikam-source-depth-inline"[^>]*>[\s\S]*?</details>')
@@ -53,8 +53,19 @@ for n, (hue, author, pages, pinned, anchors) in SPEC.items():
     body = chap.split('<div class="chapter-body">', 1)[1].split('<nav class="chapter-endnav"', 1)[0]
     visible = DEPTH.sub("", body)
     assert all(anchor in visible for anchor in anchors)
-    for c in re.findall(r'class="((?:box |hierarchy|analogy|golden-quote|concept-rel|checkpoint)[^"]*)"', old.decode().split('<nav class="chapter-endnav"')[0]):
-        assert f'class="{c}"' in visible, (key, c)
+    if n == 7:
+        for c in re.findall(r'class="((?:box |hierarchy|analogy|golden-quote|concept-rel|checkpoint)[^"]*)"', old.decode().split('<nav class="chapter-endnav"')[0]):
+            assert f'class="{c}"' in visible, (key, c)
+    else:
+        assert visible.lstrip().startswith('<div class="box concept">')
+        assert visible.count('class="box concept"') == 1
+        assert all(f'class="{c}"' not in visible for c in ('box tip', 'checkpoint', 'hierarchy'))
+        tables = re.findall(r'<table class="comparison">[\s\S]*?</table>', visible)
+        assert len(tables) == 8
+        for table in tables:
+            assert 'scope="col"' in table and 'scope="row"' in table
+            for cell in re.findall(r'<t[hd](?:\s[^>]*)?>([\s\S]*?)</t[hd]>', table):
+                assert len(re.sub(r'<[^>]+>', '', cell).split()) <= 20
     w = Words()
     w.feed(visible)
     p, a = w.count

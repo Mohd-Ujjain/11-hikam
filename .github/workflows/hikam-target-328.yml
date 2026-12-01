@@ -1,0 +1,51 @@
+name: Targeted 3.2.8 editorial verification
+on:
+  push:
+    branches: ['refine-3-2-8-2026-12-01']
+    paths: ['.github/workflows/hikam-target-328.yml']
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build and reproducibility
+        run: |
+          python src/build.py
+          python src/build.py --check
+      - name: Scoped source, anchors, archive and structure
+        run: |
+          python src/tests/verify_hikam_3_2_7_and_3_2_8.py
+          python src/tests/verify_reading_companions.py
+          python src/tests/verify_dossier_archive.py
+          python src/tests/verify_publication.py
+          python src/tests/validate_structure.py
+      - name: Browser and PDF dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install --no-install-recommends -y fonts-hosny-amiri fonts-noto-core
+          python -m pip install playwright==1.57.0 pypdf==5.9.0
+          python -m playwright install chromium
+      - name: English mobile, desktop, keyboard, no-script and actual A4 PDF
+        run: python src/tests/browser_armstrong_3_2_8_aids.py
+      - name: Commit verified generated reader assets
+        if: success()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html src/philosophy_study_notes.html service-worker.js
+          git diff --cached --quiet || git commit -m 'build: regenerate verified 3.2.8 reader outputs [skip ci]'
+          python src/build.py --check
+          git push origin HEAD:refine-3-2-8-2026-12-01
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: armstrong-328-evidence
+          path: test-artifacts/
+          if-no-files-found: warn
+          retention-days: 3
