@@ -82,6 +82,7 @@ def print_a4(browser,url):
     assert len(overflow)==n and max(overflow)<=3,overflow
     assert page.locator("#ch3-2-8 .js-print-page .end-block").count()>=1
     assert page.locator("#ch3-2-8 .js-print-page .hikam-source-depth-inline").count()==0
+    assert page.locator("#ch3-2-8 .js-print-page .endh").count()==6
     data=page.pdf(print_background=True,prefer_css_page_size=True)
     assert data.startswith(b"%PDF") and len(data)>10000
     pages=PdfReader(BytesIO(data)).pages
@@ -90,7 +91,6 @@ def print_a4(browser,url):
     text=" ".join(" ".join((p.extract_text() or "").split()) for p in pages)
     for heading in ("Chapter Summary","One-Page Revision Sheet","Key Definitions","Key Table","Memory Aids Collected","Possible Examination Questions"):
         assert heading in text, heading
-    assert page.locator("#ch3-2-8 .js-print-page .endh").count()==6
     (ARTIFACTS/"armstrong-328-fine-tuning-a4.pdf").write_bytes(data)
     page.evaluate("window.dispatchEvent(new Event('afterprint'))")
     assert page.locator(".js-print-page").count()==0

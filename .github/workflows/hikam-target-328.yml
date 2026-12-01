@@ -31,7 +31,7 @@ jobs:
           sudo apt-get install --no-install-recommends -y fonts-hosny-amiri fonts-noto-core
           python -m pip install playwright==1.57.0 pypdf==5.9.0
           python -m playwright install chromium
-      - name: English mobile, desktop, keyboard, no-script and actual A4 PDF
+      - name: English mobile, desktop, keyboard, no-script and actual A4 PDF (check composed DOM before export)
         run: python src/tests/browser_armstrong_3_2_8_aids.py
       - name: Commit verified generated reader assets
         if: success()
