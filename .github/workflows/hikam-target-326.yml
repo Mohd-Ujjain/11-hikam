@@ -1,0 +1,52 @@
+name: Targeted 3.2.6 editorial verification
+on:
+  push:
+    branches: ['refine-3-2-6-2026-12-01']
+    paths: ['.github/workflows/hikam-target-326.yml']
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Canonical build
+        run: |
+          python src/build.py
+          python src/build.py --check
+      - name: Scoped source, anchors and publication
+        run: |
+          python src/tests/verify_hikam_3_2_1_through_3_2_6.py
+          python src/tests/verify_reading_companions.py
+          python src/tests/verify_dossier_archive.py
+          python src/tests/verify_publication.py
+          python src/tests/validate_structure.py
+      - name: Arabic browser dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install --no-install-recommends -y fonts-hosny-amiri fonts-noto-core
+          python -m pip install playwright==1.57.0 pypdf==5.9.0
+          python -m playwright install chromium
+      - name: Arabic mobile desktop keyboard and real A4
+        run: python src/tests/browser_sistani_3_2_6_aids.py
+      - name: Commit verified reader outputs
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html src/philosophy_study_notes.html service-worker.js
+          git diff --cached --quiet || git commit -m 'build: regenerate verified 3.2.6 reader outputs [skip ci]'
+          python src/build.py --check
+          git push origin HEAD:refine-3-2-6-2026-12-01
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sistani-326-evidence
+          path: test-artifacts/
+          if-no-files-found: warn
+          retention-days: 3

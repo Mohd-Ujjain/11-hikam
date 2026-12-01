@@ -54,7 +54,7 @@ for n, (hue, author, pages, pinned, anchors) in SPEC.items():
     body = chap.split('<div class="chapter-body">', 1)[1].split('<nav class="chapter-endnav"', 1)[0]
     visible = DEPTH.sub("", body)
     assert all(anchor in visible for anchor in anchors)
-    if n in (1, 2, 3, 4, 5):
+    if n in (1, 2, 3, 4, 5, 6):
         # Corpus roles migrated in 3.2.2–3.2.5: purposeful components
         # replace legacy tips and checkpoints without dropping source units.
         assert visible.count('class="box concept"') == 1, 'One opening thesis'
@@ -62,6 +62,14 @@ for n, (hue, author, pages, pinned, anchors) in SPEC.items():
     else:
         for c in re.findall(r'class="((?:box |hierarchy|analogy|golden-quote|concept-rel|checkpoint)[^"]*)"', old.decode().split('<nav class="chapter-endnav"')[0]):
             assert f'class="{c}"' in visible, (key, c)
+    if n == 6:
+        assert visible.lstrip().startswith('<div class="box concept">')
+        assert 'class="hierarchy"' not in visible
+        assert len(re.findall(r'<table class="comparison">', visible)) == 14
+        for table in re.findall(r'<table class="comparison">[\s\S]*?</table>', chap):
+            assert 'scope="col"' in table and 'scope="row"' in table
+            for cell in re.findall(r'<t[hd](?:\s[^>]*)?>([\s\S]*?)</t[hd]>', table):
+                assert len(re.sub(r'<[^>]+>', '', cell).split()) <= 20
     w = Words()
     w.feed(visible)
     p, a = w.count
