@@ -4506,71 +4506,75 @@
     {
       "id": "h225-two-orders",
       "chapter": "ch2-2-5",
-      "passage": "There are also two different orders to reconstruct: the order in which Aristotle composed the material, and the order in whic",
+      "passage": "There are two different orders to reconstruct: composition and delivery as lectures. The precise form of references helps determine lecture sequence; dating the writing needs statistical evidence of grammar and style, little of which has been collected. Delivery presumably corresponds broadly to composition. References to other works suggest a late Metaphysics, whereas diction connects it with both the Physics and Politics.",
       "text": "two different orders to reconstruct",
       "kind": "Contextual explanation",
-      "title": "What are the two different orders?",
-      "explanation": "The writing order asks when Aristotle composed each passage. The lecture order asks what he discussed before or after another part in teaching. The author warns that a backward reference does not automatically date the writing of the whole book.",
+      "title": "Composition and lecture order",
+      "explanation": "A reference to an earlier discussion identifies a place in the course, not necessarily the date of writing.",
       "source": {
         "author": "W. D. Ross",
         "work": "Introduction I, The Structure of the Metaphysics, in Aristotle's Metaphysics, vol. I (Clarendon Press, 1924); locators are PDF pages",
         "printedPages": [
-          2
+          2,
+          3
         ]
       },
-      "added_value": "Locally resolves the source’s textual-critical reasoning without replacing the visible argument.",
-      "simple": "The writing order asks when Aristotle composed each passage. The lecture order asks what he discussed before or after another part in teaching.",
-      "why_here": "The author warns that a backward reference does not automatically date the writing of the whole book.",
-      "remember": "A lecture reference is not a composition date."
+      "added_value": "The distinction prevents an inference from lecture sequence to exact composition chronology.",
+      "simple": "A reference to an earlier discussion identifies a place in the course, not necessarily the date of writing.",
+      "why_here": "The distinction prevents an inference from lecture sequence to exact composition chronology.",
+      "remember": "Sequence is not date."
     },
     {
       "id": "h225-evidence",
       "chapter": "ch2-2-5",
-      "passage": "The introduction begins with discontinuity. Most books open without a connective particle, an uncommon feature in Aristotle’s",
-      "text": "too organically embedded to dismiss",
+      "passage": "Discontinuities between the books rule out a finished single work in its received form. Except H, Θ, M and N, the books begin without connecting particles, an unusual feature in Aristotle’s writings. Many cross-references are organically embedded in the argument; removing them would require removing surrounding material, and plausible motives for later interpolation are generally lacking.",
+      "text": "organically embedded in the argument",
       "kind": "Contextual explanation",
-      "title": "Why trust internal cross-references?",
-      "explanation": "A reference is strong evidence when removing it would also disrupt the surrounding reasoning; it seems part of the actual argument. The author is deciding which clues are reliable enough to reconstruct connections among books.",
+      "title": "Genuine cross-references",
+      "explanation": "A reference integral to surrounding reasoning is harder to explain as a later editorial insertion.",
       "source": {
         "author": "W. D. Ross",
         "work": "Introduction I, The Structure of the Metaphysics, in Aristotle's Metaphysics, vol. I (Clarendon Press, 1924); locators are PDF pages",
         "printedPages": [
-          1
+          1,
+          2
         ]
       },
-      "added_value": "Locally resolves the source’s textual-critical reasoning without replacing the visible argument.",
-      "simple": "A reference is strong evidence when removing it would also disrupt the surrounding reasoning; it seems part of the actual argument.",
-      "why_here": "The author is deciding which clues are reliable enough to reconstruct connections among books.",
-      "remember": "Read a reference in its context."
+      "added_value": "Such references, combined with continuity of thought, help establish connections without assuming every book was originally a separate treatise.",
+      "simple": "A reference integral to surrounding reasoning is harder to explain as a later editorial insertion.",
+      "why_here": "Such references, combined with continuity of thought, help establish connections without assuming every book was originally a separate treatise.",
+      "remember": "Test the wording and its place in the argument."
     },
     {
       "id": "h225-aporiai",
       "chapter": "ch2-2-5",
-      "passage": "A opens with a historical survey and anticipates B. B identifies fourteen problems, plus a subsidiary question, as an opening",
-      "text": "Its four preliminary problems concern",
+      "passage": "A’s historical survey is the natural opening of the course: A anticipates B, and B treats A as preliminary. B’s four preliminary problems concern the possibility and scope of metaphysics; fourteen problems and an appended 14* constitute an initial agenda, not a commitment to solve every problem in its first formulation.",
+      "text": "four preliminary problems",
       "kind": "Contextual explanation",
-      "title": "Why distinguish the first four puzzles?",
-      "explanation": "They ask what kind of science metaphysics could be and which principles fall within its scope; later puzzles are more specific questions for that science to answer. The distinction explains why Γ settles the initial scope before later books pursue substance and other topics.",
+      "title": "The preliminary agenda",
+      "explanation": "The first four questions establish what metaphysics can investigate; the remaining questions concern what it must investigate.",
       "source": {
         "author": "W. D. Ross",
         "work": "Introduction I, The Structure of the Metaphysics, in Aristotle's Metaphysics, vol. I (Clarendon Press, 1924); locators are PDF pages",
         "printedPages": [
-          4
+          3,
+          4,
+          5
         ]
       },
-      "added_value": "Locally resolves the source’s textual-critical reasoning without replacing the visible argument.",
-      "simple": "They ask what kind of science metaphysics could be and which principles fall within its scope; later puzzles are more specific questions for that science to answer.",
-      "why_here": "The distinction explains why Γ settles the initial scope before later books pursue substance and other topics.",
-      "remember": "First determine the science; then pursue its problems."
+      "added_value": "The answers to the preliminary questions explain why later discussions can develop beyond the original formulations.",
+      "simple": "The first four questions establish what metaphysics can investigate; the remaining questions concern what it must investigate.",
+      "why_here": "The answers to the preliminary questions explain why later discussions can develop beyond the original formulations.",
+      "remember": "Four preliminary questions; ten further problems and 14*."
     },
     {
       "id": "h225-epsilon",
       "chapter": "ch2-2-5",
-      "passage": "A opens with a historical survey and anticipates B. B identifies fourteen problems, plus a subsidiary question, as an opening",
-      "text": "while excluding incidental being and being as truth",
+      "passage": "Γ answers the scope questions and proceeds from claiming the axioms to investigating them. E joins being as being with the inquiry into a separate unchangeable substance: if such substance exists, it is prior, and its science is primary and therefore universal. Incidental being and being as truth fall outside metaphysics; the former cannot be studied, the latter presumably belongs to logic.",
+      "text": "primary and therefore universal",
       "kind": "Contextual explanation",
-      "title": "What does E set aside?",
-      "explanation": "Not every sense of the word “being” becomes an object of the same inquiry. Incidental connections and the truth of assertions are treated separately from the central metaphysical subjects. The author uses E to connect the scope established in Γ to the kinds of being discussed later.",
+      "title": "Priority and universality",
+      "explanation": "The science of separate unchangeable substance is universal because its object is prior, if that substance exists.",
       "source": {
         "author": "W. D. Ross",
         "work": "Introduction I, The Structure of the Metaphysics, in Aristotle's Metaphysics, vol. I (Clarendon Press, 1924); locators are PDF pages",
@@ -4578,119 +4582,127 @@
           5
         ]
       },
-      "added_value": "Locally resolves the source’s textual-critical reasoning without replacing the visible argument.",
-      "simple": "Not every sense of the word “being” becomes an object of the same inquiry. Incidental connections and the truth of assertions are treated separately from the central metaphysical subjects.",
-      "why_here": "The author uses E to connect the scope established in Γ to the kinds of being discussed later.",
-      "remember": "E sorts the relevant senses of being."
+      "added_value": "E joins two descriptions of metaphysics instead of making them competing sciences.",
+      "simple": "The science of separate unchangeable substance is universal because its object is prior, if that substance exists.",
+      "why_here": "E joins two descriptions of metaphysics instead of making them competing sciences.",
+      "remember": "Priority reconciles the two descriptions."
     },
     {
       "id": "h225-formal",
       "chapter": "ch2-2-5",
-      "passage": "Z–H–Θ form a recognizably connected group: H resumes Z, Θ looks back to Z, and their treatments follow the categories of bein",
-      "text": "the formal element of sensible substances",
+      "passage": "Z–H–Θ are relatively independent but connected: H summarizes Z, and Θ refers to Z. The formal element of sensible substances is investigated first because sensible substances are admitted, preparing the study of form in its purity. Jaeger’s earlier objections do not sever this group from the course: a question about scope can lead to an investigation of substance itself.",
+      "text": "formal element of sensible substances",
       "kind": "Contextual explanation",
-      "title": "Why study sensible substances here?",
-      "explanation": "The analysis is concerned with the form or principle in visible things, not merely with physical matter. That formal aspect prepares investigation of substance beyond the sensible. This is the key reply to Jaeger’s claim that Z–H–Θ belong to physics rather than metaphysics.",
+      "title": "Why sensible substances belong here",
+      "explanation": "Sensible substance provides the starting point for studying formal principles common to sensible and non-sensible being.",
       "source": {
         "author": "W. D. Ross",
         "work": "Introduction I, The Structure of the Metaphysics, in Aristotle's Metaphysics, vol. I (Clarendon Press, 1924); locators are PDF pages",
         "printedPages": [
-          7
+          6,
+          7,
+          8
         ]
       },
-      "added_value": "Locally resolves the source’s textual-critical reasoning without replacing the visible argument.",
-      "simple": "The analysis is concerned with the form or principle in visible things, not merely with physical matter. That formal aspect prepares investigation of substance beyond the sensible.",
-      "why_here": "This is the key reply to Jaeger’s claim that Z–H–Θ belong to physics rather than metaphysics.",
-      "remember": "Sensible form prepares the further inquiry."
+      "added_value": "This explains why an inquiry ultimately concerned with non-sensible substance first investigates sensible form.",
+      "simple": "Sensible substance provides the starting point for studying formal principles common to sensible and non-sensible being.",
+      "why_here": "This explains why an inquiry ultimately concerned with non-sensible substance first investigates sensible form.",
+      "remember": "Start with admitted substance; proceed toward form in purity."
     },
     {
       "id": "h225-versions",
       "chapter": "ch2-2-5",
-      "passage": "M–N examine the Academic doctrines of Forms and numbers, including two stages of criticism that the author distinguishes by c",
-      "text": "including two stages of criticism",
+      "passage": "M–N preserve earlier and later discussions of Academic theories. The earlier version follows A’s critical engagement with Platonism; the later version is linked to B and addresses non-sensible substance. A and M repeat a critique of Ideas almost verbatim; Aristotle’s reuse of his own formulation is the most reasonable explanation. A’s “we Platonists” contrasts with M’s third person and sharper criticism.",
+      "text": "earlier and later discussions",
       "kind": "Contextual explanation",
-      "title": "What are the two versions in M–N?",
-      "explanation": "The source identifies an earlier and a later way of discussing Academic theories, supported by differences in cross-references and reused arguments. The distinction lets the author explain repetition as a result of revision rather than treating the collection as shapeless.",
+      "title": "Revisions of a course",
+      "explanation": "A repeated argument can survive in two authorial contexts, with changes in wording and emphasis revealing relative date.",
       "source": {
         "author": "W. D. Ross",
         "work": "Introduction I, The Structure of the Metaphysics, in Aristotle's Metaphysics, vol. I (Clarendon Press, 1924); locators are PDF pages",
         "printedPages": [
-          9
+          9,
+          10
         ]
       },
-      "added_value": "Locally resolves the source’s textual-critical reasoning without replacing the visible argument.",
-      "simple": "The source identifies an earlier and a later way of discussing Academic theories, supported by differences in cross-references and reused arguments.",
-      "why_here": "The distinction lets the author explain repetition as a result of revision rather than treating the collection as shapeless.",
-      "remember": "One topic can survive in more than one version."
+      "added_value": "M–N can belong to the reconstructed course without making A and M contemporaneous or eliminating genuine repetition.",
+      "simple": "A repeated argument can survive in two authorial contexts, with changes in wording and emphasis revealing relative date.",
+      "why_here": "M–N can belong to the reconstructed course without making A and M contemporaneous or eliminating genuine repetition.",
+      "remember": "Reused argument; different stage of Academic criticism."
     },
     {
       "id": "h225-kappa",
       "chapter": "ch2-2-5",
-      "passage": "The author then distinguishes the four outlying books. α interrupts A and B; the early testimony assigning it to Pasicles is ",
+      "passage": "K consists of two different halves: a shorter independent treatment of B–Γ–E topics, perhaps a pupil’s notes of another course, and almost verbatim Physics excerpts. The first half implies A’s criticism of Ideas still preceded it, whereas B leaves refutation for M; K’s first part may therefore be earlier. Accident and chance offered an editorial transition to fill a roll.",
       "text": "K consists of two different halves",
       "kind": "Contextual explanation",
-      "title": "Why is K an unusual case?",
-      "explanation": "Its first part independently revisits metaphysical problems. Its second closely extracts text from Aristotle’s Physics; they do not have the same origin or purpose. This is why the author does not assign one simple verdict about the entire book.",
+      "title": "Two separate questions of origin",
+      "explanation": "Independent treatment of the same topics is not mechanical copying; the later excerpts reproduce another text.",
       "source": {
         "author": "W. D. Ross",
         "work": "Introduction I, The Structure of the Metaphysics, in Aristotle's Metaphysics, vol. I (Clarendon Press, 1924); locators are PDF pages",
         "printedPages": [
-          13
+          13,
+          14,
+          15
         ]
       },
-      "added_value": "Locally resolves the source’s textual-critical reasoning without replacing the visible argument.",
-      "simple": "Its first part independently revisits metaphysical problems. Its second closely extracts text from Aristotle’s Physics; they do not have the same origin or purpose.",
-      "why_here": "This is why the author does not assign one simple verdict about the entire book.",
-      "remember": "K must be assessed in two parts."
+      "added_value": "The two halves require different judgments about authorship, chronology and suitability for metaphysics.",
+      "simple": "Independent treatment of the same topics is not mechanical copying; the later excerpts reproduce another text.",
+      "why_here": "The two halves require different judgments about authorship, chronology and suitability for metaphysics.",
+      "remember": "K₁: parallel course; K₂: Physics excerpts."
     },
     {
       "id": "h225-lambda",
       "chapter": "ch2-2-5",
-      "passage": "Λ is also treated as a separate work whose chief aim is establishing an eternal unmoved mover. Its first chapters approach se",
-      "text": "author rejects Jaeger’s confident dating argument",
+      "passage": "Λ is an independent treatise aiming to establish an eternal unmoved mover. Its terse first five chapters approach sensible substance causally, emphasizing the motive cause, unlike ZH’s primarily logical analysis. Jaeger’s conditional-language and absent-terminology arguments do not establish an early date; E uses comparable conditional language, and Λ’s reference to Callippus complicates chronology.",
+      "text": "emphasizing the motive cause",
       "kind": "Contextual explanation",
-      "title": "Why can’t Λ be dated so easily?",
-      "explanation": "Conditional language and the absence of a technical label are too weak on their own to show when Λ was written. Its astronomical details raise further chronological complications. The author distinguishes the separate character of Λ from certainty about its date.",
+      "title": "Causal and logical treatment",
+      "explanation": "Λ investigates what produces sensible things; ZH mainly analyzes their form and matter.",
       "source": {
         "author": "W. D. Ross",
         "work": "Introduction I, The Structure of the Metaphysics, in Aristotle's Metaphysics, vol. I (Clarendon Press, 1924); locators are PDF pages",
         "printedPages": [
-          16
+          15,
+          16,
+          17
         ]
       },
-      "added_value": "Locally resolves the source’s textual-critical reasoning without replacing the visible argument.",
-      "simple": "Conditional language and the absence of a technical label are too weak on their own to show when Λ was written. Its astronomical details raise further chronological complications.",
-      "why_here": "The author distinguishes the separate character of Λ from certainty about its date.",
-      "remember": "Separate treatise does not mean certain early date."
+      "added_value": "The causal emphasis prepares the unmoved-mover argument and helps explain Λ’s independence.",
+      "simple": "Λ investigates what produces sensible things; ZH mainly analyzes their form and matter.",
+      "why_here": "The causal emphasis prepares the unmoved-mover argument and helps explain Λ’s independence.",
+      "remember": "Overlap of topic is not continuity of argument."
     },
     {
       "id": "h225-insertions",
       "chapter": "ch2-2-5",
-      "passage": "Smaller passages, too, may have been inserted where a manuscript roll had room: the source examines A.10, the close of K, Θ.1",
+      "passage": "Four suspected additions support Jaeger’s account of fragments filling spare roll space. None supplies conclusive proof by itself; together they strongly suggest a real cause of the corpus’s peculiar arrangement. Z.12 is a particularly instructive doublet: it interrupts the plan to defer the unity of definition and repeats H.6 without reciprocal reference.",
       "text": "None supplies conclusive proof by itself",
       "kind": "Contextual explanation",
-      "title": "Why use several small clues?",
-      "explanation": "A repeated chapter or awkward join might have multiple explanations. Several comparable cases together make an editorial insertion more plausible. This is the argument’s transition from individual anomalies to a cumulative account of compilation.",
+      "title": "Cumulative evidence",
+      "explanation": "Individually inconclusive textual anomalies can strongly support the same explanation when considered together.",
       "source": {
         "author": "W. D. Ross",
         "work": "Introduction I, The Structure of the Metaphysics, in Aristotle's Metaphysics, vol. I (Clarendon Press, 1924); locators are PDF pages",
         "printedPages": [
-          18
+          18,
+          19
         ]
       },
-      "added_value": "Locally resolves the source’s textual-critical reasoning without replacing the visible argument.",
-      "simple": "A repeated chapter or awkward join might have multiple explanations. Several comparable cases together make an editorial insertion more plausible.",
-      "why_here": "This is the argument’s transition from individual anomalies to a cumulative account of compilation.",
-      "remember": "The evidence is cumulative, not individually decisive."
+      "added_value": "The four cases support a physical and editorial explanation without proving every proposed insertion independently.",
+      "simple": "Individually inconclusive textual anomalies can strongly support the same explanation when considered together.",
+      "why_here": "The four cases support a physical and editorial explanation without proving every proposed insertion independently.",
+      "remember": "Cumulative probability is not individual certainty."
     },
     {
       "id": "h225-catchwords",
       "chapter": "ch2-2-5",
-      "passage": "The oldest surviving lists offer different totals: a ten-book Metaphysics in the Anonymus Menagii tradition, a thirteen-book ",
+      "passage": "Books probably originally occupied separate rolls of unequal length. Catchwords at the ends of α, Γ, E, H and I point to following books; Λ’s catchword may have been lost. Jaeger infers a commercial arrangement of seven rolls containing two books each, with paired lengths more nearly equal than single books.",
       "text": "seven rolls containing two books each",
       "kind": "Contextual explanation",
-      "title": "How could fourteen books occupy seven rolls?",
-      "explanation": "The source suggests that two shorter books may have been copied on each commercial papyrus roll. Catchwords help connect one portion of the copied text to the next. The author is using physical manuscript clues, not just argument, to reconstruct an edition.",
+      "title": "Physical distribution",
+      "explanation": "Catchwords signal the next text and support the hypothesis of paired rolls of comparable lengths.",
       "source": {
         "author": "W. D. Ross",
         "work": "Introduction I, The Structure of the Metaphysics, in Aristotle's Metaphysics, vol. I (Clarendon Press, 1924); locators are PDF pages",
@@ -4698,10 +4710,10 @@
           21
         ]
       },
-      "added_value": "Locally resolves the source’s textual-critical reasoning without replacing the visible argument.",
-      "simple": "The source suggests that two shorter books may have been copied on each commercial papyrus roll. Catchwords help connect one portion of the copied text to the next.",
-      "why_here": "The author is using physical manuscript clues, not just argument, to reconstruct an edition.",
-      "remember": "Fourteen books need not mean fourteen physical rolls."
+      "added_value": "The roll arrangement concerns manuscript distribution, not the composition or logical sequence of the lectures.",
+      "simple": "Catchwords signal the next text and support the hypothesis of paired rolls of comparable lengths.",
+      "why_here": "The roll arrangement concerns manuscript distribution, not the composition or logical sequence of the lectures.",
+      "remember": "Seven pairs are a physical hypothesis."
     },
     {
       "id": "h226-project",
