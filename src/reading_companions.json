@@ -739,7 +739,7 @@
     {
       "id": "h113-induction",
       "chapter": "ch1-1-3",
-      "passage": "Scientific knowledge claims typically extend beyond finite observations to general principles about how nature will behave. Induction supports such claims, but unlike deduction its premises do not guarantee its conclusion. Even if every observed A has been B, future As may not be Bs. The problem of induction is how past evidence can justify generalizations or predictions despite that logical gap.",
+      "passage": "Scientific laws extend beyond finite observations. Induction lacks deductive guarantee: every observed A may be B without every future A being B. What justifies this inference?",
       "text": "finite observations",
       "kind": "Contextual explanation",
       "title": "Why is the number of observations a problem?",
@@ -755,12 +755,13 @@
       "added_value": "Explains the immediate concept and its argumentative role.",
       "simple": "The observed cases are limited, but a universal law also describes unobserved and future cases.",
       "why_here": "This gap explains why induction differs from a deductively valid inference.",
-      "remember": "Finite evidence, general conclusion."
+      "remember": "Finite evidence, general conclusion.",
+      "sourceDepthId": "source-depth-h113-induction"
     },
     {
       "id": "h113-popper-test",
       "chapter": "ch1-1-3",
-      "passage": "Karl Popper rejects induction as the foundation of science. The scientist formulates a conjecture, derives a definite prediction and tests it; a failed prediction deductively refutes the universal claim, while a theory can survive a test without being proved. His demarcation criterion distinguishes science from superstition by falsifiability rather than provability. Astrology, Marxism and psychoanalysis are his examples of purportedly unfalsifiable systems: their defenders can reinterpret adverse outcomes instead of conceding failure.",
+      "passage": "Karl Popper (كارل بوبر) replaces induction with conjectures and deductive refutations. A counterexample refutes a universal claim; a theory can survive a test as an undefeated conjecture. Demarcation rests on falsifiability; Popper treats astrology, Marxism and psychoanalysis as unfalsifiable.",
       "text": "a theory can survive a test",
       "kind": "Contextual explanation",
       "title": "What does surviving a test mean?",
@@ -777,12 +778,12 @@
       "simple": "The prediction succeeds, so the test has not refuted the theory.",
       "why_here": "For Popper, survival leaves an undefeated conjecture rather than proof of truth.",
       "remember": "Survival is not deductive proof.",
-      "sourceDepthId": "source-depth-h113-popper"
+      "sourceDepthId": "source-depth-h113-demarcation"
     },
     {
       "id": "h113-bayesian-update",
       "chapter": "ch1-1-3",
-      "passage": "Bayesians treat degrees of belief as subjective probabilities. Different people may assign different credences to one proposition, provided each conforms to the probability axioms. Bayesian updating revises belief in H on learning E by setting the new probability of H equal to its previous conditional probability given E. Evidence strongly supports H when it is probable given H but otherwise surprising. Light bending near the sun supports relativity much more than ordinary tides, which Newtonian theory also predicts. Repeated instances become less surprising and add progressively less support.",
+      "passage": "Subjective degrees of belief must obey probability axioms, though individuals may differ. Bayesian updating sets new credence in H to the previous conditional probability given E. Surprising predicted evidence supports H most; repetition becomes less informative.",
       "text": "Bayesian updating",
       "kind": "Contextual explanation",
       "title": "How does evidence change belief?",
@@ -804,7 +805,7 @@
     {
       "id": "h113-convergence",
       "chapter": "ch1-1-3",
-      "passage": "The convergence argument promises that sufficient evidence and Bayesian updating can erase differences in initial beliefs within a suitable range. It does not work for every coherent prior, however. Someone who always expects nature to change tomorrow need never converge on Galileo's law. Bayesianism rightly regards this expectation as irrational but does not explain why; the problem of induction remains. Bayes's mathematical theorem constrains beliefs at one time, whereas the recommendation to update across times requires separate justification.",
+      "passage": "The convergence argument works only for priors within a suitable range. Coherent priors expecting nature to change tomorrow need never converge. Their irrationality remains unexplained; induction is unresolved.",
       "text": "convergence argument",
       "kind": "Contextual explanation",
       "title": "Why do starting beliefs matter?",
@@ -820,12 +821,12 @@
       "simple": "Different reasonable priors can converge as evidence accumulates, but not all coherent priors have this property.",
       "why_here": "A thinker who always expects nature to change tomorrow illustrates the unresolved justification of induction.",
       "remember": "Convergence has conditions.",
-      "sourceDepthId": "source-depth-h113-bayes"
+      "sourceDepthId": "source-depth-h113-convergence"
     },
     {
       "id": "h113-observability",
       "chapter": "ch1-1-3",
-      "passage": "The observability problem concerns lack of sensory access, not the generality of a claim: even a particular electron attached to an oil drop poses it. Realists hold that observable facts can provide good indirect evidence for unobservables. Instrumentalists accept the usefulness of theories as calculating instruments but doubt our entitlement to believe them. Earlier semantic instrumentalism denied the literal meaningfulness of such claims; contemporary instrumentalism accepts their meaning while remaining sceptical about their truth.",
+      "passage": "The observability problem concerns sensory access, even for one electron. Realists accept indirect evidence; instrumentalists use theories without entitlement to belief. Unification, explanation and novel prediction motivate realism. Instrumentalists can reinterpret these as useful practices or deny their centrality; the arguments remain inconclusive.",
       "text": "observability problem",
       "kind": "Contextual explanation",
       "title": "How is this different from induction?",
@@ -846,7 +847,7 @@
     {
       "id": "h113-hanson",
       "chapter": "ch1-1-3",
-      "passage": "Norwood Hanson argues that pre- and post-Copernican astronomers interpret sunrise differently; an experienced physicist sees an electron–positron pair where a lay observer sees marks. The Müller–Lyer illusion likewise reveals background assumptions even in simple perception. Theory-dependence initially threatens instrumentalism's sharp distinction between observation and theory, but can also threaten realism by undermining confidence in observations themselves. Kuhn and Feyerabend call competing theories incommensurable when no theory-independent observational standard decides between them.",
+      "passage": "Hanson's pre- and post-Copernican astronomers interpret sunrise differently. Theory-dependence undermines instrumentalism's observation/theory boundary, but also threatens realist confidence in observations. Kuhn and Feyerabend infer incommensurability; pointer readings presuppose minimal assumptions shared by the competing theories, allowing objective tests. Unobservables remain in dispute.",
       "text": "interpret sunrise differently",
       "kind": "Contextual explanation",
       "title": "How can the same sunrise be seen differently?",
@@ -862,12 +863,13 @@
       "added_value": "Explains the immediate concept and its argumentative role.",
       "simple": "A geocentric astronomer treats the Sun as moving around the Earth; a Copernican treats the Earth as rotating.",
       "why_here": "Theoretical assumptions can shape immediate observation judgments, without showing that every judgment lacks independent authority.",
-      "remember": "Background theory shapes perception."
+      "remember": "Background theory shapes perception.",
+      "sourceDepthId": "source-depth-h113-observation"
     },
     {
       "id": "h113-utd-support",
       "chapter": "ch1-1-3",
-      "passage": "Being consistent with the evidence does not make theories equally well supported. Newtonian gravitation can be adjusted to fit contrary observations; this gives no reason to prefer it over general relativity. Underdetermination is particularly troublesome for Popperians because they reject positive inductive support. Duhem–Quine also challenges demarcation: even Newtonian physics can evade straightforward falsification by revising auxiliaries. The wider inductive inference to the most plausible compatible theory is legitimate, although why induction is legitimate remains unexplained.",
+      "passage": "Predictions generally follow from a theory together with auxiliaries; contrary evidence refutes their conjunction, not necessarily the theory. Rival theories may remain consistent with the evidence without being equally well supported. Wider induction warrants belief in the most plausible compatible theory; underdetermination does not establish instrumentalism.",
       "text": "consistent with the evidence",
       "kind": "Contextual explanation",
       "title": "Why is fitting evidence not enough?",
@@ -889,7 +891,7 @@
     {
       "id": "h113-naturalism",
       "chapter": "ch1-1-3",
-      "passage": "Naturalized epistemology investigates science empirically through history, sociology and psychology rather than seeking a priori criteria. Hume's is–ought gap prevents description alone from yielding unconditional prescriptions. Given an agreed aim Y and evidence that method X achieves it, a hypothetical prescription recommends X to achieve Y. The aim may be theoretical truth as well as predictive accuracy or technological fertility. Historical evidence might vindicate some inductive strategies as reliable, though this inference itself uses induction. Whether the circularity is vicious remains open: empirical reliability may suffice without a deductive guarantee.",
+      "passage": "Naturalized epistemology uses history, sociology and psychology rather than a priori criteria. Given aim Y and evidence that X achieves it, a hypothetical prescription recommends X; description alone cannot bridge Hume's is–ought gap. Truth itself can be an aim. Empirical reliability may vindicate induction, itself inductively; whether the circularity is vicious remains open.",
       "text": "hypothetical prescription",
       "kind": "Contextual explanation",
       "title": "How does studying science tell us what to do?",
@@ -911,7 +913,7 @@
     {
       "id": "h113-causal-direction",
       "chapter": "ch1-1-3",
-      "passage": "Defining causal direction by earlier and later faces two objections: simultaneous causes and effects seem possible, and explaining time's direction through causation would then be circular. Lewis appeals to the asymmetry of overdetermination: an ordinary effect has no multiple independent sufficient earlier causes, while a present action leaves many future traces. Remove the cause and the effect would normally disappear; remove one effect and the other traces still fix the cause. Reichenbach's probabilistic alternative contrasts normally independent causes of a given effect with correlated effects of a common cause.",
+      "passage": "Defining causal direction through time risks circularity if time is explained causally; simultaneous causes and effects also seem possible. Lewis uses many future traces versus rare multiple sufficient past causes. Reichenbach contrasts normally independent causes with correlated joint effects.",
       "text": "causal direction",
       "kind": "Contextual explanation",
       "title": "Why not define causes as earlier events?",
@@ -927,12 +929,13 @@
       "added_value": "Explains the immediate concept and its argumentative role.",
       "simple": "If the direction of time itself is defined through causes and effects, the proposed definition is circular.",
       "why_here": "Lewis and Reichenbach instead examine asymmetries in counterfactual traces and probabilistic relations.",
-      "remember": "Do not define each arrow by the other."
+      "remember": "Do not define each arrow by the other.",
+      "sourceDepthId": "source-depth-h113-direction"
     },
     {
       "id": "h113-screening",
       "chapter": "ch1-1-3",
-      "passage": "Quantum mechanics (ميكانيكا الكم) motivates the rejection of universal determinism in this discussion. Salmon's account requires causes to raise the probability of effects, not to guarantee them or make them highly probable. Smoking may increase cancer probability while leaving it relatively low. Probability-raising alone is insufficient: falling atmospheric pressure causes both a falling barometer and rain. A common cause can screen off the association between its effects when its presence and absence are considered separately. Whether such probabilistic relationships fully analyse causation remains disputed.",
+      "passage": "Quantum chance challenges determinism. Salmon requires probability-raising, not high probability. Excluding common causes by definition would be circular. Common causes can screen off joint effects when presence and absence are considered separately. Whether such relations fully analyse causation remains disputed.",
       "text": "screen off",
       "kind": "Contextual explanation",
       "title": "What gets screened off?",
@@ -954,7 +957,7 @@
     {
       "id": "h113-single-case",
       "chapter": "ch1-1-3",
-      "passage": "Subjective probability measures belief; objective probability concerns chance in nature. Von Mises's frequency theory defines chance by relative frequencies. But single-case probabilities depend on choosing a relevant reference class, and finite sequences may deviate by luck. Infinite hypothetical sequences avoid finite sampling fluctuations but introduce abstract entities. Popper's early propensity theory restricts frequencies to a given experimental set-up; later propensity accounts treat single-case chances as primitive physical dispositions. The law of large numbers connects propensities with frequencies without defining one through the other. Both accounts still face the problem of statistical inference from finite samples.",
+      "passage": "Frequency theory faces single-case probabilities: one coin toss belongs to differently distributed reference classes. Finite frequencies fluctuate; hypothetical infinite sequences are abstract. Popper restricts frequency to experimental set-ups; later propensity theories take chance as primitive. Assuming probability axioms, the law of large numbers connects propensities with frequencies. Both accounts face statistical inference from finite samples.",
       "text": "single-case probabilities",
       "kind": "Contextual explanation",
       "title": "Why is one coin toss difficult for frequency theory?",
@@ -970,12 +973,13 @@
       "added_value": "Explains the immediate concept and its argumentative role.",
       "simple": "One toss belongs to multiple reference classes with potentially different relative frequencies.",
       "why_here": "The frequency account needs a principled choice of relevant class; later propensity theories take single-case chance as primitive.",
-      "remember": "Which reference class?"
+      "remember": "Which reference class?",
+      "sourceDepthId": "source-depth-h113-probability"
     },
     {
       "id": "h113-reduction",
       "chapter": "ch1-1-3",
-      "passage": "Historical reduction asks whether newer theories routinely explain earlier theories as true. It fails as a universal claim because some sciences replace false theories, though reduction may be normal where earlier theories are retained. Metaphysical reduction asks whether the sciences describe one physical reality. Higher-level events have physical effects, suggesting physical composition, but this does not establish full reduction. Token identity equates each particular higher-level event with a particular physical event. Aggression in different species can have different physical realizations, so no uniform physical definition or law need cover them. Special-science laws can remain sui generis.",
+      "passage": "Historical reduction is not universal: new theories replace false predecessors, but reduction may be normal in evidentially stable fields. Metaphysical reduction remains possible: higher-level physical effects suggest physical constitution. But token identity allows different physical realizations of one higher-level type; special-science laws can remain sui generis.",
       "text": "Metaphysical reduction",
       "kind": "Contextual explanation",
       "title": "What does this kind of reduction ask?",

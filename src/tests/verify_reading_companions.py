@@ -120,8 +120,8 @@ after = chapters.find('<section class="chapter" id="', begin + 15)
 html = chapters[begin:after if after >= 0 else len(chapters)]
 body = html[html.index('<div class="chapter-body">'):html.index('<nav class="chapter-endnav"')]
 blocks = list(re.finditer(r'<details class="hikam-source-depth-inline"[\s\S]*?</details>', body))
-assert len(blocks) == 9, f'Papineau: source disclosures {len(blocks)} != 9'
-assert body.count('class="hikam-source-depth-item"') == 9
+assert len(blocks) == 18, f'Papineau: source disclosures {len(blocks)} != 18'
+assert body.count('class="hikam-source-depth-item"') == 18
 assert all(' open' not in block.group(0).split('>', 1)[0] for block in blocks)
 assert 'Original author: <strong>David Papineau</strong>' in html
 assert 'style="--hue:248;"' in html
