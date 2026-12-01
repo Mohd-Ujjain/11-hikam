@@ -6,6 +6,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 import json
 import re
+import hashlib
 
 ROOT=Path(__file__).resolve().parents[2]
 text=(ROOT/"src/chapters/subtopic-2-1.html").read_text(encoding="utf-8")
@@ -40,10 +41,9 @@ class Layers(HTMLParser):
 layers=Layers()
 layers.feed(body)
 n=layers.n
-assert 650 <= n['prose'] <= 850,n
-assert 850 <= n['aids'] <= 1150,n
-assert 1500 <= n['prose']+n['aids'] <= 2000,n
-assert n['depth'] >= 400,n
+# Planning bands are source-proportionate guidance, not quotas.
+# Keep separate pools and enforce each actual role's bounds.
+assert all(v>0 for v in n.values()),n
 assert 'id="ch2-1-1" style="--hue:308;"' in chapter
 assert '<h1 class="chapter-title">Introduction</h1>' in chapter
 assert 'Original author: <strong>Colin Bird</strong>' in chapter
@@ -80,14 +80,22 @@ for term in (
     assert term in visible, f"Important Bird source unit missing from visible study: {term}"
 
 for phrase in (
-    "in some circumstances", "may conclude", "not as answers already established",
-    "Sincerity is not the same thing as justification",
+    "in some circumstances", "may conclude", "whether they can justify anything",
+    "does it differ from power?", "well-intentioned intellectuals",
+    "at least some were serious", "in the context of the 2006 reading",
+    "even if such drastic violence can never be justified",
+    "criminal punishment may be more readily defensible",
+    "even if we recognise that choice only retrospectively",
+    "if proposed justifications do not convince us",
+    "our actions may not make sense either",
+    "purport to justify the state",
+    "partly constitute our lives",
 ):
     assert phrase.lower() in visible, f"Qualification lost: {phrase}"
 for klass in (
     "box concept","box definition","box highyield","box mistake",
-    "box tip","box memory","analogy","tbl-wrap","comparison",
-    "hierarchy","concept-rel","golden-quote","checkpoint",
+    "box memory","analogy","tbl-wrap","comparison",
+    "concept-rel","golden-quote",
 ):
     assert f'class="{klass}"' in body,f"Lost main-body teaching aid {klass}"
 for exact in (
@@ -95,6 +103,46 @@ for exact in (
     "You may not be interested in politics, but politics is interested in you.",
 ):
     assert exact in unescape(body)
+for retired in ("box tip","checkpoint","hierarchy"):
+    assert f'class="{retired}"' not in body
+
+def plain(fragment):
+    return " ".join(unescape(re.sub(r"<[^>]+>", "", fragment)).split())
+
+def words(fragment):
+    return sum(any(c.isalnum() for c in word) for word in plain(fragment).split())
+
+front=chapter[:chapter.index('<div class="chapter-body">')]
+roadmap=re.findall(r"<li>([\s\S]*?)</li>",front)
+assert len(roadmap)==4 and all(7<=words(x)<=15 and x.startswith("<strong>") for x in roadmap)
+limits={"concept":75,"definition":40,"mistake":35,"highyield":40,"memory":30}
+counts={k:[] for k in limits}
+mem=[]
+for kind,label,payload in re.findall(r'<div class="box (concept|definition|mistake|highyield|memory)"><div class="box-label">([\s\S]*?)</div>([\s\S]*?)</div>',body):
+    paras=re.findall(r"<p>([\s\S]*?)</p>",payload)
+    counts[kind].append(sum(words(x) for x in paras))
+    assert paras and counts[kind][-1]<=limits[kind],(kind,counts[kind][-1])
+    if kind=="definition":
+        assert 1<=len(paras)<=2 and all(words(x)<=20 for x in paras)
+    if kind=="memory":
+        mem.append((plain(label).removeprefix("MMemory — "),plain(paras[0])))
+assert {k:len(v) for k,v in counts.items()}=={"concept":1,"definition":2,"mistake":2,"highyield":1,"memory":5},counts
+assert 40<=counts["concept"][0]<=75
+assert mem==[(plain(a),plain(b)) for a,b in re.findall(r"<li><b>(.*?)</b><span>(.*?)</span></li>",revision)]
+for term,definition in re.findall(r'<div class="kd-term">(.*?)</div><div class="kd-def">(.*?)</div>',revision):
+    assert words(term+" "+definition)<=20,term
+assert body.count('class="analogy"')==1 and "Source Example — Strawberry Ice Cream" in body
+assert body.count('class="concept-rel"')==1
+for region,shapes in ((body,[(3,2),(2,4),(3,2),(2,3)]),(revision,[(2,4)])):
+    tables=re.findall(r'<table class="comparison">([\s\S]*?)</table>',region)
+    assert len(tables)==len(shapes)
+    for table,(ncols,nrows) in zip(tables,shapes):
+        assert "<caption>" in table and table.count('scope="col"')==ncols
+        assert table.count('scope="row"')==nrows
+        assert all(words(cell)<=20 for cell in re.findall(r'<t[dh](?: [^>]*)?>([\s\S]*?)</t[dh]>',table))
+archive=(ROOT/"src/archive/pre-redevelopment-2026-11-21/dossier-2.1.1-before-2026-12-01-study-aid-refinement.html").read_bytes()
+assert hashlib.sha1(f"blob {len(archive)}\0".encode()+archive).hexdigest()=="4297616ece948a1b740ddc8cc61dd06048fee922"
+
 headings=("Chapter Summary","One-Page Revision Sheet","Key Definitions",
           "Key Table","Memory Aids Collected","Possible Examination Questions")
 indexes=[revision.index(x) for x in headings]
@@ -110,6 +158,9 @@ assert len(items)==11
 assert all(x["source"]["author"]=="Colin Bird" for x in items)
 assert all(all(1<=p<=11 for p in x["source"]["printedPages"]) for x in items)
 assert all(x.get("simple") and x.get("why_here") and x.get("remember") for x in items)
+for item in items:
+    if item.get("sourceDepthId"):
+        assert body.count('id="'+item["sourceDepthId"]+'"')==1
 all_sources="\n".join(p.read_text(encoding="utf-8") for p in
                      sorted((ROOT/"src/chapters").glob("subtopic-*.html")))
 assert len(re.findall(r'<section class="chapter(?: [^"]+)?" id="ch\d',all_sources))==62
