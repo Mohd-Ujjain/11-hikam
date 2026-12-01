@@ -1667,11 +1667,11 @@
     {
       "id": "h212-marx",
       "chapter": "ch2-1-2",
-      "passage": "Marx's challenge to philosophical introspection",
+      "passage": "Marx's challenge to philosophical introspection is powerful: can people escape the conventional “positive” practices into which they have been socialised in different places and historical epochs merely by reflecting on them? Before endorsing that doubt, the most promising traditional approaches to critical moral reflection deserve examination. Plato and Aristotle pioneered the classical common-good approach; classical utilitarianism offers a modern adaptation. The subsequent chapters consider that adaptation and criticisms of common-good accounts.",
       "text": "philosophical introspection",
       "kind": "Contextual explanation",
-      "title": "Why begin with Marx before discussing Aristotle?",
-      "explanation": "Introspection here means trying to judge inherited practices by reflecting on one's own thinking. Marx doubts that this alone can free someone from the assumptions of their society. Bird introduces the doubt to explain why an older common-good approach deserves examination before it is rejected.",
+      "title": "Why does introspection face this difficulty?",
+      "explanation": "Reflection starts from assumptions acquired through socialisation; thinking alone may not free a person from them. The powerful doubt motivates examination of traditional critical approaches before endorsing it.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, chapter 2: The Common Good (supplied extract PDF page indices)",
@@ -1679,20 +1679,20 @@
           1
         ]
       },
-      "added_value": "Clarifies a specific nearby source claim and its argumentative role; additional source detail stays in the adjacent collapsed disclosure.",
-      "simple": "Introspection here means trying to judge inherited practices by reflecting on one's own thinking. Marx doubts that this alone can free someone from the assumptions of their society.",
-      "why_here": "Bird introduces the doubt to explain why an older common-good approach deserves examination before it is rejected.",
-      "remember": "Marx's doubt sets the question; it does not settle it.",
+      "added_value": "Clarifies the immediate concept and its argumentative role; separately cited source detail is optional.",
+      "simple": "Reflection starts from assumptions acquired through socialisation; thinking alone may not free a person from them.",
+      "why_here": "The powerful doubt motivates examination of traditional critical approaches before endorsing it.",
+      "remember": "The doubt opens inquiry; it does not settle it.",
       "sourceDepthId": "source-depth-h212-roadmap"
     },
     {
       "id": "h212-corporate",
       "chapter": "ch2-1-2",
-      "passage": "a self-conscious corporate “we”",
+      "passage": "Louis XIV is reputed to have said “l’état, c’est moi”—“I am the state.” Probably apocryphal, the story depicts political association as a ruler's private instrument, its territory, people and resources at his disposal. Aristotle rejects this conception. Rule is properly exercised on behalf of the whole community. In the later tradition, the state is a res publica, a “public thing”: a self-conscious corporate “we” with interests of its own. Those interests form the common good, not the private advantage of any particular individual or group.",
       "text": "corporate “we”",
       "kind": "Contextual explanation",
-      "title": "What does a corporate 'we' mean?",
-      "explanation": "It means a group that can think of itself as pursuing interests belonging to the community, rather than to a single ruler or member. This explains why Bird moves from Louis XIV's private-property image to the idea of a common good.",
+      "title": "What is a corporate “we”?",
+      "explanation": "A community can act together for interests attributable to the group rather than to a private ruler. This public conception supplies the subject whose interests constitute the common good.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, chapter 2: The Common Good (supplied extract PDF page indices)",
@@ -1700,19 +1700,19 @@
           2
         ]
       },
-      "added_value": "Clarifies a specific nearby source claim and its argumentative role; additional source detail stays in the adjacent collapsed disclosure.",
-      "simple": "It means a group that can think of itself as pursuing interests belonging to the community, rather than to a single ruler or member.",
-      "why_here": "This explains why Bird moves from Louis XIV's private-property image to the idea of a common good.",
-      "remember": "The public interest is not one person's interest."
+      "added_value": "Clarifies the immediate concept and its argumentative role; separately cited source detail is optional.",
+      "simple": "A community can act together for interests attributable to the group rather than to a private ruler.",
+      "why_here": "This public conception supplies the subject whose interests constitute the common good.",
+      "remember": "Public rule serves a corporate good."
     },
     {
       "id": "h212-identity",
       "chapter": "ch2-1-2",
-      "passage": "countries are social and historical constructs",
+      "passage": "Political agency resembles individual agency insofar as “We, the people” act together in our collective interest. But unlike natural persons, countries are social and historical constructs. A person has a body, assets and a finite lifespan; Belgium is not a biological type, and Poland's reconstitution in 1918 after its earlier dismemberment was no biological resurrection. How does an institutional public “we” intervene in private affairs for its common good? Here, positive morality is likely an important part of any plausible answer, rather than an exhaustive explanation of political identity.",
       "text": "social and historical constructs",
       "kind": "Contextual explanation",
-      "title": "How is a country different from a biological person?",
-      "explanation": "A person has a biological body and a finite life, whereas a country's continuing identity depends on social institutions and history. Bird uses Belgium and Poland to show why biology cannot identify the collective political agent.",
+      "title": "Why is political identity not biological?",
+      "explanation": "States persist or are reconstituted through social and historical arrangements; unlike persons, they have no natural lifespan. The contrast makes an account of collective political agency necessary.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, chapter 2: The Common Good (supplied extract PDF page indices)",
@@ -1720,20 +1720,20 @@
           3
         ]
       },
-      "added_value": "Clarifies a specific nearby source claim and its argumentative role; additional source detail stays in the adjacent collapsed disclosure.",
-      "simple": "A person has a biological body and a finite life, whereas a country's continuing identity depends on social institutions and history.",
-      "why_here": "Bird uses Belgium and Poland to show why biology cannot identify the collective political agent.",
-      "remember": "A state is not a living organism.",
+      "added_value": "Clarifies the immediate concept and its argumentative role; separately cited source detail is optional.",
+      "simple": "States persist or are reconstituted through social and historical arrangements; unlike persons, they have no natural lifespan.",
+      "why_here": "The contrast makes an account of collective political agency necessary.",
+      "remember": "A state is not a biological organism.",
       "sourceDepthId": "source-depth-h212-identity"
     },
     {
       "id": "h212-morality",
       "chapter": "ch2-1-2",
-      "passage": "positive morality is likely an important part of any plausible answer",
+      "passage": "Political agency resembles individual agency insofar as “We, the people” act together in our collective interest. But unlike natural persons, countries are social and historical constructs. A person has a body, assets and a finite lifespan; Belgium is not a biological type, and Poland's reconstitution in 1918 after its earlier dismemberment was no biological resurrection. How does an institutional public “we” intervene in private affairs for its common good? Here, positive morality is likely an important part of any plausible answer, rather than an exhaustive explanation of political identity.",
       "text": "positive morality",
       "kind": "Contextual explanation",
-      "title": "What does positive morality do here?",
-      "explanation": "It names the shared standards people actually recognise as guides to conduct, rather than private commands backed only by someone's force. Bird offers it as a likely clue to how a public group exists, not as a complete solution to political identity.",
+      "title": "How can shared morality help constitute the public “we”?",
+      "explanation": "Commonly recognised norms guide people beyond the private power of any particular individual. Such mutual recognition is a likely part of an explanation of collective agency, not an exhaustive theory.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, chapter 2: The Common Good (supplied extract PDF page indices)",
@@ -1742,19 +1742,19 @@
           4
         ]
       },
-      "added_value": "Clarifies a specific nearby source claim and its argumentative role; additional source detail stays in the adjacent collapsed disclosure.",
-      "simple": "It names the shared standards people actually recognise as guides to conduct, rather than private commands backed only by someone's force.",
-      "why_here": "Bird offers it as a likely clue to how a public group exists, not as a complete solution to political identity.",
-      "remember": "Shared norms help make the 'we' intelligible."
+      "added_value": "Clarifies the immediate concept and its argumentative role; separately cited source detail is optional.",
+      "simple": "Commonly recognised norms guide people beyond the private power of any particular individual.",
+      "why_here": "Such mutual recognition is a likely part of an explanation of collective agency, not an exhaustive theory.",
+      "remember": "Shared norms help constitute collective agency."
     },
     {
       "id": "h212-warrant",
       "chapter": "ch2-1-2",
-      "passage": "de jure warrant comes from prior, independent recognition of rules",
+      "passage": "A positive morality consists of shared norms that guide members impersonally, not simply through pressure from an identifiable individual or group. Such norms may empower officials, judges and police to compel compliance under specified circumstances. Their de jure warrant comes from prior, independent recognition of rules, not their de facto power to enforce them. Positive morality is therefore not reducible to bilateral exercises of power; a public “we” can form around common recognition of valid norms.",
       "text": "de jure",
       "kind": "Contextual explanation",
-      "title": "What makes a warrant de jure rather than de facto?",
-      "explanation": "De jure concerns an official's rule-based permission to act. De facto concerns whether that official can actually compel anyone. Bird needs this distinction to explain how a referee or public official can retain a recognised right without physical control.",
+      "title": "What distinguishes de jure warrant from de facto power?",
+      "explanation": "De jure warrant comes from recognised rules; de facto power is the practical ability to compel. Rule-based authority can persist even when an official loses practical control.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, chapter 2: The Common Good (supplied extract PDF page indices)",
@@ -1762,20 +1762,20 @@
           4
         ]
       },
-      "added_value": "Clarifies a specific nearby source claim and its argumentative role; additional source detail stays in the adjacent collapsed disclosure.",
-      "simple": "De jure concerns an official's rule-based permission to act. De facto concerns whether that official can actually compel anyone.",
-      "why_here": "Bird needs this distinction to explain how a referee or public official can retain a recognised right without physical control.",
-      "remember": "Right to act is not identical to power to enforce.",
+      "added_value": "Clarifies the immediate concept and its argumentative role; separately cited source detail is optional.",
+      "simple": "De jure warrant comes from recognised rules; de facto power is the practical ability to compel.",
+      "why_here": "Rule-based authority can persist even when an official loses practical control.",
+      "remember": "Right to act differs from power to enforce.",
       "sourceDepthId": "source-depth-h212-referee"
     },
     {
       "id": "h212-referee",
       "chapter": "ch2-1-2",
-      "passage": "a soccer referee who sends a player off",
+      "passage": "Consider a soccer referee who sends a player off. If players riot, practical control may collapse, but the referee's rule-based right to dismiss the player need not disappear. Players and spectators can judge penalties, team performance, proposals to relax the offside rule or the disgrace of rioting because they recognise the same standards and know that others recognise them too. In accepting shared responsibility for the game's flourishing, the soccer community makes the game a common good.",
       "text": "sends a player off",
       "kind": "Contextual explanation",
-      "title": "Why can the referee's call stand during a riot?",
-      "explanation": "The decision is authorised by rules players and spectators recognise; riotous behaviour can break enforcement without erasing that earlier authorization. Bird uses the game to show how impersonal norms create a shared standpoint for evaluating acts.",
+      "title": "Why can the referee retain authority during disorder?",
+      "explanation": "The right to dismiss derives from the rules players recognise, not the referee's physical power. The shared rule framework also enables players and fans to judge conduct and improve the game.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, chapter 2: The Common Good (supplied extract PDF page indices)",
@@ -1784,20 +1784,20 @@
           5
         ]
       },
-      "added_value": "Clarifies a specific nearby source claim and its argumentative role; additional source detail stays in the adjacent collapsed disclosure.",
-      "simple": "The decision is authorised by rules players and spectators recognise; riotous behaviour can break enforcement without erasing that earlier authorization.",
-      "why_here": "Bird uses the game to show how impersonal norms create a shared standpoint for evaluating acts.",
-      "remember": "Control can fail while a rule-based warrant remains.",
+      "added_value": "Clarifies the immediate concept and its argumentative role; separately cited source detail is optional.",
+      "simple": "The right to dismiss derives from the rules players recognise, not the referee's physical power.",
+      "why_here": "The shared rule framework also enables players and fans to judge conduct and improve the game.",
+      "remember": "Lost control need not mean lost authority.",
       "sourceDepthId": "source-depth-h212-referee"
     },
     {
       "id": "h212-parity",
       "chapter": "ch2-1-2",
-      "passage": "at least minimal mutual parity and partnership",
+      "passage": "For Aristotle, slavery—the master–slave relation—is not genuinely civic or political. The slave is a tool for the master's purposes; only the master's interests count. Civic relations instead require at least minimal mutual parity and partnership: participants acknowledge one another as independent sources of potentially conflicting needs and claims requiring reasonable, reciprocal settlement. Absolute subordination destroys that parity.",
       "text": "mutual parity and partnership",
       "kind": "Contextual explanation",
-      "title": "Why is parity necessary for civic relations?",
-      "explanation": "Each party must count as someone with independent claims and needs, not merely as a tool employed by another person. Bird uses this requirement to explain why absolute subordination falls outside the civic relationship in Aristotle's account.",
+      "title": "What does mutual parity require?",
+      "explanation": "Each participant counts as an independent bearer of needs and potentially conflicting claims. The reciprocal settlement of those claims distinguishes civic partnership from the unilateral domination of slavery.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, chapter 2: The Common Good (supplied extract PDF page indices)",
@@ -1805,20 +1805,20 @@
           6
         ]
       },
-      "added_value": "Clarifies a specific nearby source claim and its argumentative role; additional source detail stays in the adjacent collapsed disclosure.",
-      "simple": "Each party must count as someone with independent claims and needs, not merely as a tool employed by another person.",
-      "why_here": "Bird uses this requirement to explain why absolute subordination falls outside the civic relationship in Aristotle's account.",
-      "remember": "Civic partners recognise each other's claims.",
+      "added_value": "Clarifies the immediate concept and its argumentative role; separately cited source detail is optional.",
+      "simple": "Each participant counts as an independent bearer of needs and potentially conflicting claims.",
+      "why_here": "The reciprocal settlement of those claims distinguishes civic partnership from the unilateral domination of slavery.",
+      "remember": "Partners count as independent agents.",
       "sourceDepthId": "source-depth-h212-parity"
     },
     {
       "id": "h212-engine",
       "chapter": "ch2-1-2",
-      "passage": "the thrust of a jet engine",
+      "passage": "The master's appropriation of the slave's powers resembles the thrust of a jet engine at its owner's disposal. The engine does not willingly participate in propulsion; its power is directed by the pilot. Civic partnership instead begins when citizens pool resources and assume responsibility for each other's independent needs on reasonable terms. It also ends when groups become so alienated and factionalised that shared deliberation is displaced by blind contests for power, perhaps violent. The public “we” cannot survive either absolute subordination or such disintegration.",
       "text": "thrust of a jet engine",
       "kind": "Contextual explanation",
-      "title": "What exactly does the engine illustrate?",
-      "explanation": "An engine contributes power only when the pilot directs it; it does not independently decide to cooperate. Bird uses the comparison to describe a master's unilateral appropriation of the slave's capacities, not to deny the slave's humanity.",
+      "title": "What does the jet-engine comparison establish?",
+      "explanation": "The engine's power is available to its owner without the engine independently choosing to cooperate. Similarly, the master's treatment of the slave as a tool destroys reciprocal civic agency.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, chapter 2: The Common Good (supplied extract PDF page indices)",
@@ -1826,20 +1826,20 @@
           6
         ]
       },
-      "added_value": "Clarifies a specific nearby source claim and its argumentative role; additional source detail stays in the adjacent collapsed disclosure.",
-      "simple": "An engine contributes power only when the pilot directs it; it does not independently decide to cooperate.",
-      "why_here": "Bird uses the comparison to describe a master's unilateral appropriation of the slave's capacities, not to deny the slave's humanity.",
-      "remember": "One-sided control is not shared agency.",
+      "added_value": "Clarifies the immediate concept and its argumentative role; separately cited source detail is optional.",
+      "simple": "The engine's power is available to its owner without the engine independently choosing to cooperate.",
+      "why_here": "Similarly, the master's treatment of the slave as a tool destroys reciprocal civic agency.",
+      "remember": "One-sided control is not partnership.",
       "sourceDepthId": "source-depth-h212-parity"
     },
     {
       "id": "h212-compulsory",
       "chapter": "ch2-1-2",
-      "passage": "People can decline a game; political association is virtually inescapable, and its rules are typically compulsory.",
+      "passage": "People can decline a game; political association is virtually inescapable, and its rules are typically compulsory. Moreover, justice is open-ended and contested in a way the identity-defining rules of chess are not. Radically changing chess makes it another game, whereas Pacifica and Atlantis pursue the same professed common good through radically different conceptions of justice. It is difficult to believe both conflicting conceptions are genuinely to the credit rather than the detriment of their respective ways of life.",
       "text": "virtually inescapable",
       "kind": "Contextual explanation",
-      "title": "Why does compulsory membership change the game analogy?",
-      "explanation": "Someone can decline to play chess or soccer, but people cannot ordinarily opt out of the state's rules. This difference makes it urgent to ask not only how shared rules work but whether they are good for those subjected to them.",
+      "title": "Why does compulsory association matter?",
+      "explanation": "A person may refuse a game but cannot ordinarily opt out of the rules of political life. Since political rules typically bind people regardless of choice, their actual worth matters.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, chapter 2: The Common Good (supplied extract PDF page indices)",
@@ -1847,19 +1847,19 @@
           8
         ]
       },
-      "added_value": "Clarifies a specific nearby source claim and its argumentative role; additional source detail stays in the adjacent collapsed disclosure.",
-      "simple": "Someone can decline to play chess or soccer, but people cannot ordinarily opt out of the state's rules.",
-      "why_here": "This difference makes it urgent to ask not only how shared rules work but whether they are good for those subjected to them.",
-      "remember": "Politics is not simply an optional game."
+      "added_value": "Clarifies the immediate concept and its argumentative role; separately cited source detail is optional.",
+      "simple": "A person may refuse a game but cannot ordinarily opt out of the rules of political life.",
+      "why_here": "Since political rules typically bind people regardless of choice, their actual worth matters.",
+      "remember": "Politics is not an optional game."
     },
     {
       "id": "h212-pacifica",
       "chapter": "ch2-1-2",
-      "passage": "Pacifica and Atlantis",
+      "passage": "People can decline a game; political association is virtually inescapable, and its rules are typically compulsory. Moreover, justice is open-ended and contested in a way the identity-defining rules of chess are not. Radically changing chess makes it another game, whereas Pacifica and Atlantis pursue the same professed common good through radically different conceptions of justice. It is difficult to believe both conflicting conceptions are genuinely to the credit rather than the detriment of their respective ways of life.",
       "text": "Pacifica and Atlantis",
       "kind": "Contextual explanation",
-      "title": "What are Pacifica and Atlantis doing in this argument?",
-      "explanation": "They are Bird's contrasting examples of political communities that pursue different ideas of justice while claiming a common good. Their disagreement shows why a shared label of justice is not yet a test of whether the rules benefit citizens.",
+      "title": "Why do Pacifica and Atlantis pose a problem?",
+      "explanation": "Both polities claim to pursue justice, yet their conceptions of it conflict radically. It is difficult to believe both conflicting conceptions benefit their respective forms of life. The claim to justice requires evaluation.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, chapter 2: The Common Good (supplied extract PDF page indices)",
@@ -1867,20 +1867,20 @@
           8
         ]
       },
-      "added_value": "Clarifies a specific nearby source claim and its argumentative role; additional source detail stays in the adjacent collapsed disclosure.",
-      "simple": "They are Bird's contrasting examples of political communities that pursue different ideas of justice while claiming a common good.",
-      "why_here": "Their disagreement shows why a shared label of justice is not yet a test of whether the rules benefit citizens.",
-      "remember": "Competing claims need evaluation.",
+      "added_value": "Clarifies the immediate concept and its argumentative role; separately cited source detail is optional.",
+      "simple": "Both polities claim to pursue justice, yet their conceptions of it conflict radically.",
+      "why_here": "It is difficult to believe both conflicting conceptions benefit their respective forms of life. The claim to justice requires evaluation.",
+      "remember": "A shared aim does not establish equal value.",
       "sourceDepthId": "source-depth-h212-polities"
     },
     {
       "id": "h212-possessor",
       "chapter": "ch2-1-2",
-      "passage": "justice benefits its possessor",
+      "passage": "Plato's Republic centres on the claim that “justice benefits its possessor.” If justice is value-conferring, alternative positive moralities can be evaluated by whether they improve the common life of those who internalise their precepts. Better how, and for whom? Plato's medical analogy distinguishes sincerely believing a regimen beneficial from actually benefiting from it. This distinction opens a critical perspective on regnant positive moralities.",
       "text": "benefits its possessor",
       "kind": "Contextual explanation",
-      "title": "Who is the possessor of justice?",
-      "explanation": "A person or community possesses a conception of justice by internalising its rules and living by them. Bird draws on Plato to ask whether that lived morality actually makes its possessors better off.",
+      "title": "What does it mean for justice to benefit its possessor?",
+      "explanation": "Possessing justice means internalising its precepts and acting on them; benefit means actually living better through them. This distinguishes a socially accepted conception of justice from a genuinely beneficial one.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, chapter 2: The Common Good (supplied extract PDF page indices)",
@@ -1888,20 +1888,20 @@
           9
         ]
       },
-      "added_value": "Clarifies a specific nearby source claim and its argumentative role; additional source detail stays in the adjacent collapsed disclosure.",
-      "simple": "A person or community possesses a conception of justice by internalising its rules and living by them.",
-      "why_here": "Bird draws on Plato to ask whether that lived morality actually makes its possessors better off.",
-      "remember": "Practising a rule is not proof that it helps.",
+      "added_value": "Clarifies the immediate concept and its argumentative role; separately cited source detail is optional.",
+      "simple": "Possessing justice means internalising its precepts and acting on them; benefit means actually living better through them.",
+      "why_here": "This distinguishes a socially accepted conception of justice from a genuinely beneficial one.",
+      "remember": "Acceptance does not prove benefit.",
       "sourceDepthId": "source-depth-h212-medicine"
     },
     {
       "id": "h212-democracy",
       "chapter": "ch2-1-2",
-      "passage": "If Plato is right",
+      "passage": "At a minimum, a positive morality must establish that it does not harm those who follow it. If it fails that test, it is a common bad. Evaluating its effects requires a working account of human well-being, just as medical judgment requires an understanding of health. A challenging implication of Plato's argument is that liberal democratic understandings of justice must be fundamentally defective, inevitably harming some of those living under them. If Plato is right, deeply held convictions about the value of liberal democratic institutions are confused: supposed common goods are common bads. The challenge remains powerful; its more detailed consideration follows beyond this assigned extract.",
       "text": "If Plato is right",
       "kind": "Contextual explanation",
-      "title": "Why is Bird's final claim conditional?",
-      "explanation": "Bird presents Plato's argument as implying that accepted liberal democratic ideas of justice could harm some people who live under them. The phrase matters because Bird is setting up a philosophical challenge to examine, not reporting a demonstrated empirical verdict here.",
+      "title": "What is the force of Plato's conditional challenge?",
+      "explanation": "Plato's argument implies that liberal democratic justice must be defective and inevitably harm some people if his argument is correct. The conditional matters because assessing the actual value of the prevailing morality requires the inquiry into human well-being.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, chapter 2: The Common Good (supplied extract PDF page indices)",
@@ -1909,10 +1909,10 @@
           10
         ]
       },
-      "added_value": "Clarifies a specific nearby source claim and its argumentative role; additional source detail stays in the adjacent collapsed disclosure.",
-      "simple": "Bird presents Plato's argument as implying that accepted liberal democratic ideas of justice could harm some people who live under them.",
-      "why_here": "The phrase matters because Bird is setting up a philosophical challenge to examine, not reporting a demonstrated empirical verdict here.",
-      "remember": "The challenge depends on Plato's case.",
+      "added_value": "Clarifies the immediate concept and its argumentative role; separately cited source detail is optional.",
+      "simple": "Plato's argument implies that liberal democratic justice must be defective and inevitably harm some people if his argument is correct.",
+      "why_here": "The conditional matters because assessing the actual value of the prevailing morality requires the inquiry into human well-being.",
+      "remember": "If Plato is right, presumed common goods become common bads.",
       "sourceDepthId": "source-depth-h212-medicine"
     },
     {
