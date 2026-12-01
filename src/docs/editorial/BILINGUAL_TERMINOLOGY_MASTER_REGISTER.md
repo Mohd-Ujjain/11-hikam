@@ -1,0 +1,405 @@
+# Takhassus Dossiers — Bilingual Terminology Master Register
+
+**توحيد المصطلحات الفلسفية والعلمية بين العربية والإنجليزية**  
+Version 0.2 · 1 December 2026 · Editorial working register  
+Suggested repository location: `src/docs/editorial/BILINGUAL_TERMINOLOGY_MASTER_REGISTER.md`
+
+## 1. Binding rules for this pass
+
+The register is an editorial resource, not a new reader-facing glossary. The student encounters a single standardized term in the dossier's own language, immediately followed by its equivalent in the second language in parentheses. No cross-dossier links, new glossary interface, popovers, study aids, or new pedagogical architecture are introduced in this pass.
+
+- **Normalize genuine synonyms in authored dossier prose.** When different expressions denote the same concept in context, replace them with the preferred term, rather than displaying or explaining the discarded variants. Normalize Arabic and English independently. Preserve meaningful distinctions, not the author's incidental lexical preferences.
+- **Do not mechanically replace strings.** Identify the concept first; the same word can have different senses in distinct philosophical traditions or sentences. Preserve grammar, inflection, number, and natural phrasing.
+- **Use inline parentheses.** English: `irreducible complexity (التعقيد غير القابل للاختزال)`. Arabic: `الانتخاب الطبيعي (natural selection)`. Add the equivalent at first substantive occurrence in each dossier; repeat at the start of an independent discussion or where a long intervening passage would otherwise impede comprehension. Do not add a bilingual label at every repetition or to ordinary words.
+- **Direction and wrapping (binding, 1 December 2026).** Insert `&nbsp;<bdi lang="ar" dir="rtl" style="white-space:nowrap">(الانتخاب&nbsp;الطبيعي)</bdi>` in English prose and `&nbsp;<bdi lang="en" dir="ltr" style="white-space:nowrap">(natural&nbsp;selection)</bdi>` in Arabic prose. Keep the parentheses inside the directional isolate, use non-breaking spaces within the equivalent and before it, and do not change existing a4/h22 boundaries. Keep the annotation outside exact source quotations and preserve existing Reading Companion anchors. Standardize all authored logical-fallacy expressions to مغالطة (including plurals مغالطات) rather than أغلوطة/أغاليط, preserving original quotations and bibliographic titles.
+- **Meaningful phrases count.** Select the whole technical expression, e.g. `infinite regress of causes (تسلسل العلل إلى غير نهاية)`, not a series of isolated translated words.
+- **Exact quotations and source titles are protected.** The permission to normalize wording applies to the compiled notes and their instructional text, not to verbatim quotations, bibliographic titles, page references, or the original source files. A term may be explained outside a quotation if needed.
+- **Source fidelity remains absolute at the conceptual level.** Do not modify the thesis, argument, progression, evidence, qualifications, examples, or conclusions. No newly invented criticism, comparison, or explanation of an author's position. Do not change the a4/h22 boundaries, study-aid roles, reader architecture, or unrelated content. Keep additions compact and track them separately from substantive prose expansion; do not use this pass to evade existing length rules.
+- **Maintain one register.** Source occurrences are for editorial verification only. Variants are retained here for migration, not displayed to the student as a list. Each new dossier pass should update the register before applying previously unapproved equivalents.
+
+### Evidence and use status
+
+| Code | Meaning | Permission |
+|---|---|---|
+| S | Explicit bilingual equivalent in a supplied original reading, or original text explicitly pairs the variants | Use within verified sense |
+| I | Both language forms attested in the active dossiers; context supports correspondence | Use within verified sense; check original where a distinction matters |
+| E | Externally attested in a relevant published reference; internal source equivalent not found | Use within cited sense; distinguish external evidence from source wording |
+| P | Proposed standard, based on an attested single-language term or a useful research target | Verify against source passage / scholarly translation before deployment |
+| H | Hold: ambiguity, scope mismatch, or source-specific pairing | No automatic replacement |
+
+Codes are not claims that every occurrence in every dossier has been checked. Dossier numbers are evidence locators or review targets; a P entry is not proof that both forms occur there. Unless specified, aliases are candidate contextual replacements, not blanket search-and-replace instructions. A dash in the variants column means no variant has yet been recorded.
+
+## 2. Register
+
+### A. Philosophy of religion, belief and religious origins (3.1–3.3; 3.6; 3.8)
+
+| ID | Preferred English | Preferred Arabic | Variants / boundary | Evidence | Status |
+|---|---|---|---|---|---|
+| REL-001 | philosophy of religion | فلسفة الدين | — | 3.1 divider; 3.1.1–3.1.5 | I |
+| REL-002 | atheism | الإلحاد | Distinguish nonbelief and nonreligion | 3.1.1; 3.2.5 | I |
+| REL-003 | atheist | الملحد | Not every nonbeliever | 3.1.1; 3.2.5 | I |
+| REL-004 | agnosticism | اللاأدرية | Not temporary indecision; preserve source's knowledge claim | 3.1.1; 3.2.5 | I |
+| REL-005 | agnostic | اللاأدري | — | 3.2.5 original explicitly gives Agnostic | S |
+| REL-006 | New Atheism | الإلحاد الجديد | — | 3.2.5 original explicitly pairs both forms | S |
+| REL-007 | deism | الربوبية | Distinguish theism and belief in divine lordship generally | 3.6.2 original explicitly gives Deism | S |
+| REL-008 | deist | الربوبي | Do not equate with every believer in a creator | 3.2.5; 3.6.2 | P |
+| REL-009 | theism | الألوهية | In a position-of-belief sense, may require الإيمان بوجود الإله; do not confuse with divinity | 3.1; 3.2; 3.6.1 | H |
+| REL-010 | monotheism | التوحيد | Distinguish doctrine of divine unity from generic belief in God | 3.1.2; 3.3.3 | I |
+| REL-011 | nonbelief | عدم الاعتقاد | Context: lack or withholding of belief; not necessarily atheism | 3.1.1 | P |
+| REL-012 | nonreligion | اللادينية | Distinguish disbelief in God from rejection of religions | 3.2.5 original | P |
+| REL-013 | religious experience | التجربة الدينية | — | 3.1.2; 3.1.3; 2.2.2 | I |
+| REL-014 | alienation | الاغتراب | Feuerbach; do not conflate with projection | 3.1.3; 3.1.4 original explicitly uses الاغتراب | I |
+| REL-015 | projection | الإسقاط | In Feuerbach's theory; dossier attestation, not exact wording found in 3.1.4 original search | 3.1.3; 3.1.4 | I |
+| REL-016 | psychoanalysis | التحليل النفسي | — | 1.1.1; 3.1.5; 3.8.2 | I |
+| REL-017 | religious realism | الواقعية الدينية | Not scientific or moral realism | 3.1.1 | P |
+| REL-018 | religious nonrealism | اللاواقعية الدينية | Distinguish from atheism and antirealism outside this context | 3.1.1 | P |
+| REL-019 | religious plurality | التعدد الديني | Distinguish plurality as a fact from pluralism as a doctrine | 3.1.1 | P |
+| REL-020 | religious pluralism | التعددية الدينية | Doctrine; not merely presence of diverse religions | 3.1.1 review target | P |
+| REL-021 | worldview | الرؤية الكونية | Contextual variants: التصور الكوني، الرؤية للعالم; not every worldview is cosmology | 3.3.6–3.3.7; 3.8.3 | I |
+| REL-022 | transcendence | التعالي | Specify transcendence over time, matter, or world if the source does | 3.2.8; 3.3.4 | I |
+| REL-023 | natural theology | اللاهوت الطبيعي | Distinguish rational theology, علم الكلام, and theology generally | 3.1.3; 2.2.2 review target | P |
+| REL-024 | rational theology | اللاهوت العقلي | — | 2.2.2 | P |
+| REL-025 | verificationism | مذهب التحقق | مبدأ التحقق where referring to the principle, not the doctrine | 3.1.3 | P |
+| REL-026 | teleological suspension of the ethical | التعليق الغائي للأخلاق | Kierkegaard's specific expression; not teleology alone | 3.1.3 | P |
+| REL-027 | maximal greatness | العظمة القصوى | Plantinga's technical modal notion | 3.1.3 | P |
+| REL-028 | fundamentalism | الأصولية | Religious or secular according to context; not foundationalism | 3.3.6–3.3.7 | P |
+| REL-029 | secular fundamentalism | الأصولية العلمانية | — | 3.3.7 | P |
+| REL-030 | naturalism | الطبيعيانية | الطبيعية as a philosophical position; distinguish natural, materialism and physicalism | 1.1.1; 3.4.2; 3.8.2 | P |
+| REL-031 | materialism | المادية | — | 3.3.3–3.3.5; 3.7.1 | P |
+| REL-032 | physicalism | الفيزيائية | Not automatically materialism; use only in the technical sense | 1.1.3 review target | P |
+| REL-033 | evolutionary naturalism | الطبيعيانية التطورية | Original 3.8.2 pairs الطبيعية التكاملية with English; investigate intended usage before replacement | 3.8.2 original | H |
+| REL-034 | fideism | الإيمانية | Original 3.8.3 explicitly gives Fideism in a discussion of faith-based motives; do not silently change into a technical epistemological doctrine | 3.8.3 original | H |
+| REL-035 | animism | الإحيائية | Distinguish from biological vitalism | 3.1.5 | P |
+| REL-036 | totemism | الطوطمية | — | 3.1.5 | P |
+| REL-037 | mythos | الميثوس | Preserve Armstrong's contrast with logos; do not equate with falsehood | 3.2.8 | P |
+| REL-038 | logos | اللوغوس | Armstrong's usage differs from Lennox's Logos; keep senses separate | 3.2.8; 3.4.8 | H |
+
+### B. Epistemology, logic and philosophical method (1.1; 2.2; 3.1–3.3; 3.6; 3.8)
+
+| ID | Preferred English | Preferred Arabic | Variants / boundary | Evidence | Status |
+|---|---|---|---|---|---|
+| EPI-001 | knowledge by presence | العلم الحضوري | Distinguish direct presence of known thing from acquired representation | 3.2.1 original | P |
+| EPI-002 | acquired knowledge | العلم الحصولي | Technical contrast with العلم الحضوري; do not equate every acquired belief | 3.2.1 original | P |
+| EPI-003 | conception | التصور | Classical logic: apprehension without assent | 3.2.1 original | P |
+| EPI-004 | assent | التصديق | Classical logic: distinguish from conception; Newman's assent may have separate religious sense | 3.2.1 original; 3.1.3 | P |
+| EPI-005 | self-evident principles | المبادئ البديهية | المسلمات الأولية، الضروريات only when concept matches | 3.2.1; 3.2.4 | P |
+| EPI-006 | a priori knowledge | المعرفة القبلية | معارف قبلية؛ not every necessary truth or innate disposition | 2.2.1 dossier; 3.2.4 original | P |
+| EPI-007 | epistemic presuppositions | الافتراضات المعرفية المسبقة | القبليات المعرفية، الافتراضات المسبقة when same methodological sense | 3.8.3 original associates both Arabic forms | P |
+| EPI-008 | objectivity | الموضوعية | Distinguish from absolutism and certainty | 3.2.2 original explicitly gives objectivity | S |
+| EPI-009 | subjectivity | الذاتية | Not subjectivism as a doctrine in every case | 3.2.2 original | P |
+| EPI-010 | subjectivism | المذهب الذاتي | Distinguish mere subjectivity | 3.2.2; 1.1.2 review target | P |
+| EPI-011 | proof | البرهان | إثبات when the noun denotes demonstration, not merely establishment | 3.1.1; 3.2; 3.6 | P |
+| EPI-012 | argument | الحجة | دليل when it is an argument, not a piece of evidence | 3.1.1; 3.2 | P |
+| EPI-013 | evidence | الدليل | شاهد، قرينة، بينة only in appropriate evidential contexts; not all evidence is proof | 3.1.3; 3.3; 3.6.1 | P |
+| EPI-014 | inference | الاستدلال | استنتاج when referring to inferred result rather than process | 3.2.1–3.2.7; 1.1.3 | P |
+| EPI-015 | conclusion | النتيجة | — | Argument structures throughout | P |
+| EPI-016 | premise | المقدمة | Not a book introduction | 3.2.1–3.2.4 | P |
+| EPI-017 | reasoning | الاستدلال العقلي | النظر when equivalent; not reasoning of every kind | 3.2; 3.6 | P |
+| EPI-018 | deduction | الاستنباط | Deductive inference: الاستدلال الاستنباطي; distinguish from induction | 1.1.3; 3.4.8 | P |
+| EPI-019 | induction | الاستقراء | — | 1.1.3; 3.6.1 original | I |
+| EPI-020 | testimony | الشهادة | Evidence from a report or witness; not martyrdom | 3.1.3; 3.6.1 original | I |
+| EPI-021 | mass transmission | التواتر | Technical hadith/epistemic usage; not repeated observation | 3.6.1 original | P |
+| EPI-022 | certainty | اليقين | Distinguish from probability and subjective conviction | 3.6.1; 3.7.3 | P |
+| EPI-023 | probability | الاحتمال | Use الاحتمالية for adjectival forms, not likelihood in every statistical sense | 1.1.3; 3.2.3 | I |
+| EPI-024 | falsifiability | القابلية للتفنيد | Popperian testability; not actual falsification | 1.1.1 | P |
+| EPI-025 | falsification | التفنيد | In philosophy of science; not fabrication | 1.1.3 | P |
+| EPI-026 | inference to the best explanation | الاستدلال إلى أفضل تفسير | الاستدلال بأفضل تفسير; distinguish explanation from demonstration | 1.1.3; 3.2.3 review targets | P |
+| EPI-027 | category fallacy | مغالطة الفئة | category mistake in same logical sense; original uses category fallacy | 3.3.4 original explicit pairing | S |
+| EPI-028 | fallacy of composition | مغالطة التركيب | أغلوطة التركيب as a same-sense variant | 3.3.4 original explicit pairing | S |
+| EPI-029 | begging the question | المصادرة على المطلوب | Not merely raising a question | 3.6.1 | P |
+| EPI-030 | circular reasoning | الاستدلال الدائري | الدور in an explicitly logical context, not causal circularity in all senses | 3.2.4; 3.3.4 review targets | P |
+| EPI-031 | principle of non-contradiction | مبدأ عدم التناقض | امتناع اجتماع النقيضين when same proposition | 2.2.6; 3.6.4 | P |
+| EPI-032 | scientific realism | الواقعية العلمية | Not religious realism or moral realism | 1.1.3 | P |
+| EPI-033 | epistemology | نظرية المعرفة | — | 1.1; 3.2.1; 3.6 review targets | P |
+| EPI-034 | empirical evidence | الدليل التجريبي | Distinguish scientific experiment from experience generally | 3.1.3; 3.7.3 original | P |
+| EPI-035 | rational demonstration | البرهان العقلي | الدليل العقلي البرهاني where demonstrative sense is intended | 3.7.3 original | P |
+
+### C. Metaphysics, causation and arguments for God (2.2; 3.1–3.3; 3.5)
+
+| ID | Preferred English | Preferred Arabic | Variants / boundary | Evidence | Status |
+|---|---|---|---|---|---|
+| MET-001 | metaphysics | الميتافيزيقا | ما بعد الطبيعة when naming the discipline | 2.2.1–2.2.6 | I |
+| MET-002 | first philosophy | الفلسفة الأولى | Aristotelian usage | 2.2.1–2.2.4; 2.2.6 | P |
+| MET-003 | ontology | الأنطولوجيا | علم الوجود when naming the discipline | 2.2.2; 2.2.6 | I |
+| MET-004 | substance | الجوهر | Aristotelian sense; not chemical substance in 3.4 | 2.2.4–2.2.6 | I |
+| MET-005 | matter | المادة | Metaphysical or physical sense as applicable | 2.2.4–2.2.6 | I |
+| MET-006 | form | الصورة | Aristotelian form, not image or shape generally | 2.2.4–2.2.6 | I |
+| MET-007 | potentiality | القوة | Classical contrast with actuality; not physical power | 2.2.4–2.2.5 | I |
+| MET-008 | actuality | الفعل | Classical contrast with potentiality; not every action | 2.2.4–2.2.5 | I |
+| MET-009 | essence | الماهية | Distinguish essence, existence and substance; ذات only where equivalent | 2.2.6; 3.5.1 | P |
+| MET-010 | existence | الوجود | Distinguish from an existent (موجود) | 2.2.3; 3.1.2 | I |
+| MET-011 | hylomorphism | مذهب المادة والصورة | English hylemorphism spelling in 2.2.6; do not treat matter and form individually as the doctrine | 2.2.6 | P |
+| MET-012 | necessary existent | واجب الوجود | Necessary being as same-sense variant; distinguish Yandell's necessary independence | 2.2.3; 3.3.3–3.3.4 original/dossiers | P |
+| MET-013 | contingent existent | ممكن الوجود | Possible being only when referring to an existing dependent entity, not mere logical possibility | 2.2.3; 3.1.2 | P |
+| MET-014 | necessary existence | وجوب الوجود | Distinguish from necessary independence and necessary truth | 3.1.2; 2.2.3 | P |
+| MET-015 | necessary independence | الاستقلال الضروري | Yandell-specific; not identical to necessary existence | 3.1.2 | P |
+| MET-016 | necessity | الضرورة | Specify logical, causal, physical or metaphysical type | 3.1.2; 3.2.3; 3.3.8 | I |
+| MET-017 | possibility | الإمكان | Modal sense; not probability | 3.1.2; 3.3.3–3.3.4 | I |
+| MET-018 | contingency | الإمكان الوجودي | الإمكان in relevant modal contexts; cannot merge with every possibility | 3.1.2; 2.2.3 | P |
+| MET-019 | impossibility | الاستحالة | امتناع where equivalent | 3.1.2; 3.3.3; 3.6.1 | P |
+| MET-020 | modality | الجهة المنطقية | Modal language may call for الجهات or منطق الجهات; verify Yandell-specific syntax | 3.1.2 | P |
+| MET-021 | modal logic | منطق الجهات | المنطق الموجهي as candidate variant | 3.1.3 | P |
+| MET-022 | causality | السببية | العلية، العلّية when denoting causal relation/principle; retain technical علة where needed | 3.2.4; 3.6.1 original; 3.6.4 | P |
+| MET-023 | cause | العلة | السبب when same metaphysical causal sense; use سبب for ordinary reasons or empirical causes as appropriate | 3.2.4 original pairs السبب أو العلة | S |
+| MET-024 | effect | المعلول | المسبب when causal relation is equivalent; الأثر in ordinary effect contexts | 3.5.4 | P |
+| MET-025 | first cause | العلة الأولى | السبب الأول when same explanatory role; not all first principles | 2.2.1–2.2.4; 3.3.4 original | P |
+| MET-026 | complete cause | العلة التامة | — | 3.5.4 | P |
+| MET-027 | infinite regress of causes | تسلسل العلل إلى غير نهاية | تسلسل الأسباب where same concept; distinguish epistemic regress | 2.2.3; 3.2.4 | P |
+| MET-028 | temporal origination | الحدوث الزماني | الحدوث when temporal origination is intended; distinguish essential origination | 3.2.4 original; 3.3.4 | P |
+| MET-029 | eternity of the world | قدم العالم | Distinguish eternity of God and everlasting existence | 2.2.3; 3.1.2 | P |
+| MET-030 | creation | الخلق | الإيجاد when bringing into existence is meant; not all creation theories imply temporal beginning | 3.1.2; 3.2.4 | I |
+| MET-031 | coming into existence | الحدوث | Distinguish creation as a divine act | 3.2.4 original | P |
+| MET-032 | voluntary agent | الفاعل المختار | Distinguish from an involuntarily necessitating cause | 3.2.4 original | P |
+| MET-033 | necessitating cause by its essence | الموجب بالذات | Verify exact original spelling / philosophical translation; not merely a necessary existent | 3.2.4 dossier | P |
+| MET-034 | final cause | العلة الغائية | — | 2.2.3–2.2.4; 2.2.6 review target | P |
+| MET-035 | teleology | الغائية | الغرضية only where equivalent | 2.2.2 dossier explicitly gives Teleology near Arabic discussion; 3.2.1 | I |
+| MET-036 | cosmological argument | الدليل الكوني | الدليل الكوزمولوجي explicitly glossed as الكوني in 3.2.4; not all forms are temporal origination arguments | 3.2.4 original | P |
+| MET-037 | argument from temporal origination | دليل الحدوث | دليل الخلق والإيجاد when same particular argument; don't flatten variants of cosmological reasoning | 3.2.4; 3.3.4; 3.2.7 | P |
+| MET-038 | argument from design | برهان النظم | دليل النظم when same concept; fine-tuning is more specific | 3.2.3; 3.4.2; 3.4.6 | P |
+| MET-039 | fine-tuning argument | برهان الضبط الدقيق | — | 3.2.3 original | P |
+| MET-040 | fine-tuning | الضبط الدقيق | — | 3.2.3 original; 3.4.2 | P |
+| MET-041 | argument from providence | دليل العناية | Ibn Rushd-specific; distinguish divine providence from design arguments generally | 3.2.3 original | P |
+| MET-042 | ontological argument | البرهان الأنطولوجي | الدليل الوجودي only in this argument family; verify Arabic scholarly usage | 3.1.3 | P |
+| MET-043 | moral argument | البرهان الأخلاقي | الدليل الأخلاقي when same argument for God | 3.2.2 original | P |
+| MET-044 | fitrah | الفطرة | Innate human disposition when glossing; not mere instinct or already explicit acquired belief | 3.2.1 original | P |
+| MET-045 | innate disposition | النزوع الفطري | الفطرة only where context identifies the same sense; not all innate dispositions are the religious disposition | 3.2.1 original | P |
+| MET-046 | sensus divinitatis | الإحساس الإلهي | English explanation: sense of the divine; retain the established Latin technical phrase when appropriate | 3.2.1 original explicitly pairs Latin and Arabic | S |
+| MET-047 | divine providence | العناية الإلهية | Preserve Avicennian definition, not interchangeable with every notion of divine intervention | 3.1.2; 3.5.4 original | I |
+| MET-048 | divine emanation | الفيض الإلهي | Not simply creation or grace | 3.5.4 | P |
+| MET-049 | divine omnipotence | القدرة الإلهية المطلقة | القدرة المطلقة in same context | 3.5.1–3.5.2 | P |
+| MET-050 | divine omniscience | العلم الإلهي المحيط | العلم المطلق in same context | 3.5.1–3.5.2 | P |
+| MET-051 | divine goodness | الخير الإلهي | Divine moral perfection may require الكمال الخلقي; verify context | 3.1.1; 3.5.1 | P |
+
+### D. Evolution, biology, design and probability (3.2.3; 3.3.8; 3.4)
+
+| ID | Preferred English | Preferred Arabic | Variants / boundary | Evidence | Status |
+|---|---|---|---|---|---|
+| BIO-001 | evolution | التطور | الارتقاء only where biological evolution is meant; not development in general | 3.4.2–3.4.3 originals; 3.4.4–3.4.9 | I |
+| BIO-002 | Darwinism | الداروينية | — | 3.4.2–3.4.3; 3.4.8 | I |
+| BIO-003 | neo-Darwinism | الداروينية الحديثة | Distinguish modern synthesis if author differentiates it | 3.4.2–3.4.3 originals | P |
+| BIO-004 | natural selection | الانتخاب الطبيعي | **Replace الانتقاء الطبيعي** in compiled prose; both occur in original 3.4.3; preserve original quotations | 3.4.2–3.4.3 originals; Behe/Lennox 3.4.4–3.4.8 | S |
+| BIO-005 | random mutation | الطفرة العشوائية | Plural: random mutations / الطفرات العشوائية | 3.4.2–3.4.3 originals; 3.4.5–3.4.8 | I |
+| BIO-006 | common descent | الانحدار من أصل مشترك | الأصل المشترك when descent is intended; distinguish common ancestor | 3.4.2–3.4.3 originals; 3.4.4–3.4.6 | P |
+| BIO-007 | common ancestor | السلف المشترك | السلف الواحد when appropriate; distinct from common descent | 3.4.2 original | P |
+| BIO-008 | universal common ancestry | الأصل المشترك لجميع الكائنات الحية | Distinguish universal claim from limited shared ancestry | 3.4.2 | P |
+| BIO-009 | descent with modification | الانحدار مع التغير | Verify original Arabic usage; not merely change over time | 3.4.4 | P |
+| BIO-010 | intelligent design | التصميم الذكي | — | 3.3.5 original explicitly pairs both; 3.4.3 original | S |
+| BIO-011 | irreducible complexity | التعقيد غير القابل للاختزال | Do not equate with mere complexity; use Behe's technical meaning | 3.3.8; 3.4.4, .6, .7, .9; published Arabic treatments [X1–X2] | E |
+| BIO-012 | design inference | الاستدلال على التصميم | تصميم الاستدلال is a title rendering in 3.4.3, not a general synonym | 3.4.3; 3.4.6–3.4.9 | P |
+| BIO-013 | fossil record | السجل الأحفوري | السجل الحفري as same-sense variant | 3.4.2; 3.4.8–3.4.9 | I |
+| BIO-014 | transitional forms | الأشكال الانتقالية | الحلقات الانتقالية where referring to the same forms | 3.4.2; 3.4.8 | P |
+| BIO-015 | biogeography | الجغرافيا الحيوية | — | 3.4.2; 3.4.5 | P |
+| BIO-016 | adaptation | التكيف | — | 3.4.2; 3.4.8 | P |
+| BIO-017 | genetic information | المعلومات الجينية | — | 3.4.2 original; 3.4.4 | I |
+| BIO-018 | gene pool | الحوض الجيني | المخزون الجيني when same population-level concept | 3.4.2 original | P |
+| BIO-019 | genetic drift | الانحراف الوراثي | الانجراف الجيني is an alternative candidate; check established original terminology before selection | 3.4.4 | P |
+| BIO-020 | gene flow | التدفق الجيني | — | 3.4.4 | P |
+| BIO-021 | founder effect | تأثير المؤسس | — | 3.4.4 | P |
+| BIO-022 | cumulative selection | الانتخاب التراكمي | الانتقاء التراكمي; normalize selection root consistently | 3.3.8 | P |
+| BIO-023 | stored target | الهدف المخزن | Lennox's weasel program; not biological goal-directedness by itself | 3.3.8 | P |
+| BIO-024 | chance | الصدفة | المصادفة in same probabilistic sense; not necessarily random mutation | 3.2.3 original; 3.3.8 | I |
+| BIO-025 | physical necessity | الضرورة المادية | Distinguish physical necessity from logical necessity | 3.2.3 original; 3.3.8 | P |
+| BIO-026 | origin of life | أصل الحياة | Distinguish origin of life from subsequent biological evolution | 3.4.2–3.4.3; 3.4.9 | I |
+| BIO-027 | self-organization | التنظيم الذاتي | Not synonymous with biological information or natural selection | 3.4.9 | P |
+| BIO-028 | replicator | الناسخ الذاتي | المكرّر الذاتي as candidate; check whether self-replication is explicit | 3.4.8–3.4.9 | P |
+| BIO-029 | molecular machine | الآلة الجزيئية | — | 3.4.4–3.4.9 | P |
+| BIO-030 | bacterial flagellum | السوط البكتيري | Distinguish cilium (هدب) | 3.4.7; published Arabic terminology [X1–X2] | E |
+| BIO-031 | cilium | الهدب | Plural: cilia / الأهداب | 3.4.4; 3.4.7 | P |
+| BIO-032 | blood clotting | تخثر الدم | تجلط الدم as same-sense variant | 3.4.4; 3.4.7; published Arabic [X1] | E |
+| BIO-033 | pseudogene | الجين الكاذب | الجين الزائف as variant; not all noncoding sequence | 3.4.6 | P |
+| BIO-034 | vestigial structure | البنية الأثرية | عضو أثري when organ specifically | 3.4.6 | P |
+| BIO-035 | biochemical cascade | سلسلة التفاعلات الكيميائية الحيوية | Contextual: تخثر الدم; not every chemical sequence a cascade | 3.4.4 | P |
+| BIO-036 | cosmological constants | الثوابت الكونية | Distinguish from initial conditions and laws | 3.2.3 original | P |
+| BIO-037 | initial conditions | الشروط الابتدائية | الحالة الأولى where equivalent | 3.2.3; 3.4.9 | P |
+| BIO-038 | sequence specificity | نوعية التسلسل | Verify biochemical meaning; do not substitute simple order | 3.4.9 | P |
+
+### E. Evil, providence, free will (3.1; 3.5; 2.2)
+
+| ID | Preferred English | Preferred Arabic | Variants / boundary | Evidence | Status |
+|---|---|---|---|---|---|
+| EVL-001 | problem of evil | مشكلة الشر | شبهة الشر when referring to the same problem rather than a particular objection | 3.1.1–3.1.2; 3.5.1 original | I |
+| EVL-002 | moral evil | الشر الأخلاقي | **Replace الشر الخلقي / الشرور الخلقية** in authored prose when human choices are meant; retain grammatical number | 3.1.1; 3.5.1 and 3.5.4 originals (human choice definition) | I |
+| EVL-003 | natural evil | الشر الطبيعي | Do not automatically replace الشر المادي, which may designate evil associated with matter | 3.1.1; 3.5.1 original | I |
+| EVL-004 | material evil | الشر المادي | Verify intended classification; distinguish natural evil from metaphysical materiality | 3.5.1 original | H |
+| EVL-005 | theodicy | الثيوديسيا | Distinguish positive explanation from defence | 3.5.1 original | P |
+| EVL-006 | defence | الدفاع | Specific response to logical problem; not necessarily theodicy | 3.5.1 original | P |
+| EVL-007 | logical problem of evil | المشكلة المنطقية للشر | — | 3.5.1 original | P |
+| EVL-008 | evidential problem of evil | المشكلة البرهانية للشر | Author explicitly associates المشكلة البرهانية أو الاحتمالية; use preferred form for general evidential problem, preserve probabilistic formulation if specifically needed | 3.5.1 original | P |
+| EVL-009 | probabilistic problem of evil | المشكلة الاحتمالية للشر | Distinguish specific probability formulation from broader evidential category | 3.5.1 original | P |
+| EVL-010 | gratuitous evil | الشر المجاني | — | 3.5.1 original | P |
+| EVL-011 | problem of good | مشكلة الخير | — | 3.5.1 | P |
+| EVL-012 | privative evil | الشر العدمي | Distinguish privation from absolute nonexistence | 3.5.1; 3.5.3–3.5.4 | P |
+| EVL-013 | privation | عدم الكمال | العدم when technical absence of a due perfection is meant; not all nonexistence | 2.2.5; 3.5.4 original | P |
+| EVL-014 | relative evil | الشر الإضافي | Not synonymous with moral relativism | 3.5.1 | P |
+| EVL-015 | pure evil | الشر المحض | Distinguish absolute evil, الشر المطلق, if classification differs | 3.5.1; 3.5.4 original | P |
+| EVL-016 | optimal order | النظام الأحسن | Avicennian sense; not automatically the best possible world argument | 3.5.4 | P |
+| EVL-017 | intended in itself | مقصود بالذات | Contrast مقصود بالعرض; preserve intended subject | 3.5.4 | P |
+| EVL-018 | intended incidentally | مقصود بالعرض | Not purposefully intended as an end | 3.5.4 | P |
+| EVL-019 | free will | حرية الإرادة | الإرادة الحرة؛ حرية الاختيار only if same thesis, not every act of choice | 1.1.2; 3.5.1; 3.7.1 original | I |
+| EVL-020 | free choice | حرية الاختيار | Distinguish from ability to will freely when source makes distinction | 3.1.1; 3.5.1–3.5.2 | I |
+| EVL-021 | determinism | الحتمية | الجبر where same thesis; do not merge with theological compulsion automatically | 1.1.2; 3.7.1 | P |
+| EVL-022 | divine legislative will | الإرادة الشرعية | Distinguish from creative will and decree | 3.5.2 | P |
+| EVL-023 | divine creative will | الإرادة الكونية | Verify theological translation; not identical to legislative will | 3.5.2 | P |
+| EVL-024 | divine decree and determination | القضاء والقدر | Preserve distinction drawn in 3.5.4; do not flatten into fatalism | 3.5.4 | P |
+| EVL-025 | receptivity | قابلية المحل | القابل denotes recipient, not receptivity itself | 3.5.3–3.5.4 | P |
+
+### F. Revelation, prophethood and religion (3.6; 3.1; 3.8)
+
+| ID | Preferred English | Preferred Arabic | Variants / boundary | Evidence | Status |
+|---|---|---|---|---|---|
+| REV-001 | revelation | الوحي | Distinguish revelation from inspiration (الإلهام) where source does | 3.6.1–3.6.6; 3.1.3 | P |
+| REV-002 | prophethood | النبوة | Distinguish الرسالة (messengership) when source distinguishes ranks | 3.6.1–3.6.6 | P |
+| REV-003 | messengership | الرسالة | Not message as a text or content | 3.6.6 | P |
+| REV-004 | miracle | المعجزة | Do not merge all extraordinary events into prophetic miracle | 3.1.1; 3.6.1 original; 3.6.4 | I |
+| REV-005 | laws of nature | قوانين الطبيعة | natural laws; singular القانون الطبيعي only in physical regularity sense, not moral natural law | 3.1.2–3.1.3; 3.6.1 original | I |
+| REV-006 | extraordinary event | خارق للعادة | Plural خوارق العادة; broader than miracle | 3.6.4 | P |
+| REV-007 | saintly miracle | الكرامة | Non-prophetic extraordinary event in relevant Islamic theological usage; verify wording | 3.6.4 | P |
+| REV-008 | divine sign | الآية الإلهية | الآية النبوية when specific to prophecy; not every Quranic verse | 3.6.1; 3.6.4 | P |
+| REV-009 | divine guidance | الهداية الإلهية | — | 3.6.2–3.6.6 | P |
+| REV-010 | divine election | الاصطفاء الإلهي | Not political election; not necessarily predestination | 3.6.2; 3.6.5 | P |
+| REV-011 | finality of prophethood | ختم النبوة | — | 3.6.6 | P |
+| REV-012 | imamate | الإمامة | Distinguish from general leadership | 3.6.6 | P |
+| REV-013 | reliability of testimony | موثوقية الشهادة | Distinguish reliability of narrator from truth of report | 3.6.1 original | P |
+| REV-014 | natural regularity | اطراد قوانين الطبيعة | اطراد السنن in same physical sense | 3.6.1 original; 3.8.3 | P |
+| REV-015 | causal principle | مبدأ السببية | قانون العلية in same context, not empirical causal laws in general | 3.6.1 original; 3.6.4 | P |
+
+### G. Ethics and morality (1.1.2; 2.1; 3.2.2; 3.7)
+
+| ID | Preferred English | Preferred Arabic | Variants / boundary | Evidence | Status |
+|---|---|---|---|---|---|
+| ETH-001 | moral objectivity | الموضوعية الأخلاقية | موضوعية الأخلاق; not moral absolutism | 3.2.2 original; 1.1.2 | P |
+| ETH-002 | moral subjectivity | الذاتية الأخلاقية | Distinguish moral subjectivism as a doctrine | 3.2.2 original | P |
+| ETH-003 | moral relativism | النسبية الأخلاقية | — | 1.1.2; 3.7.1 | I |
+| ETH-004 | moral absolutism | الإطلاقية الأخلاقية | إطلاق الأخلاق; distinguish objectivity | 3.2.2 original distinguishes objectivity and إطلاقية الأخلاق | P |
+| ETH-005 | moral nihilism | العدمية الأخلاقية | Distinguish from epistemic nihilism | 3.2.2 original | P |
+| ETH-006 | moral realism | الواقعية الأخلاقية | Distinguish objectivity and realism where source differentiates | 1.1.2 | P |
+| ETH-007 | moral obligation | الإلزام الأخلاقي | الإلزام الخلقي when same sense; distinguish individual duty | 3.7.1 original; 3.2.2 original | P |
+| ETH-008 | moral goodness and badness | الحسن والقبح الأخلاقيان | الحسن والقبح in ethical sense; keep technical Islamic-theological distinction | 3.7.1 original | P |
+| ETH-009 | moral responsibility | المسؤولية الأخلاقية | — | 1.1.2; 3.5.1; 3.7.1 | P |
+| ETH-010 | virtue | الفضيلة | — | 1.1.2; 3.7.2–3.7.3 | I |
+| ETH-011 | virtue ethics | أخلاق الفضيلة | Not every discussion of virtue | 1.1.2 | P |
+| ETH-012 | utility | المنفعة | Do not substitute utilitarianism for utility | 1.1.2; 3.7.1–3.7.3 | I |
+| ETH-013 | utilitarianism | مذهب المنفعة | النفعية as same doctrine; confirm house standard against Arabic originals | 1.1.2; 2.1.5 | P |
+| ETH-014 | pleasure | اللذة | Distinguish hedonism | 3.7.1–3.7.3 | P |
+| ETH-015 | hedonism | مذهب اللذة | — | 3.7.1 review target | P |
+| ETH-016 | conscience | الضمير | — | 3.7.3 original | P |
+| ETH-017 | highest good | الخير الأقصى | Kantian specific notion; not general moral good | 3.2.1 original/dossier | P |
+| ETH-018 | naturalistic fallacy | المغالطة الطبيعيانية | أغلوطة الطبيعيانية as variant; Moore's term, not every is–ought inference | 1.1.2 | P |
+| ETH-019 | non-cognitivism | اللا معرفية الأخلاقية | اللامعرفية الأخلاقية as orthographic form; verify specialist usage | 1.1.2 | P |
+| ETH-020 | rights | الحقوق | — | 1.1.2; 3.7.2–3.7.3 | I |
+| ETH-021 | duties | الواجبات | Distinguish moral obligation as a principle | 1.1.2; 3.7.3 | I |
+| ETH-022 | normative ethics | الأخلاق المعيارية | Distinguish descriptive ethics | 1.1.2 review target | P |
+| ETH-023 | metaethics | ما وراء الأخلاق | Not applied ethics or normative ethics | 1.1.2 review target | P |
+
+### H. Science and religion (3.3; 3.8; 1.1.3)
+
+| ID | Preferred English | Preferred Arabic | Variants / boundary | Evidence | Status |
+|---|---|---|---|---|---|
+| SCI-001 | natural sciences | العلوم الطبيعية | — | 3.3.6; 3.8.3 original | I |
+| SCI-002 | empirical science | العلم التجريبي | Distinguish empirical knowledge generally | 3.8.4 source title | P |
+| SCI-003 | conflict between science and religion | التعارض بين العلم والدين | النزاع when logical or intellectual conflict is meant, not every historical dispute | 3.8.2–3.8.3 | P |
+| SCI-004 | compatibility | التوافق | عدم التعارض where same consistency claim; not positive mutual support | 3.3.6; 3.8.2–3.8.3 review targets | P |
+| SCI-005 | mutual support | التعاضد المتبادل | الخدمات المتبادلة in same supportive relationship; not merely compatibility | 3.8.3 | P |
+| SCI-006 | scientific theory | النظرية العلمية | Distinguish theory, hypothesis, and law | 3.4.2; 3.8.2 | P |
+| SCI-007 | scientific hypothesis | الفرضية العلمية | — | 3.4.2; 3.8.2 review targets | P |
+| SCI-008 | scientific law | القانون العلمي | In natural sciences; compare REV-005 | 1.1.3; 3.6.1 | P |
+| SCI-009 | scientific explanation | التفسير العلمي | Distinguish causal, mechanistic, and ultimate explanations when source does | 3.1.3; 3.4 | P |
+| SCI-010 | demarcation criterion | معيار التمييز | In philosophy of science: demarcation of science/non-science | 1.1.3 | P |
+| SCI-011 | reductionism | الاختزالية | Distinguish reduction as method and irreducible complexity as a specific concept | 1.1.3; 3.4 review targets | P |
+| SCI-012 | natural law (moral/jurisprudential) | القانون الطبيعي | Do not substitute قوانين الطبيعة when ethical or legal natural law is intended | 2.1; 3.7 review targets | H |
+
+### I. Earlier sections: political philosophy and general twentieth-century philosophy (1.1; 2.1)
+
+These starter entries extend the register's scope; their Arabic originals have not yet undergone the same source check as the selected Section 3 originals.
+
+| ID | Preferred English | Preferred Arabic | Variants / boundary | Evidence | Status |
+|---|---|---|---|---|---|
+| GEN-001 | political philosophy | الفلسفة السياسية | — | 2.1.1–2.1.6 | P |
+| GEN-002 | common good | الصالح العام | الخير العام as same-sense variant; verify source-specific concept | 2.1.2 | P |
+| GEN-003 | public interest | المصلحة العامة | Distinguish common good and specific technical المصالح المرسلة | 2.1.2; 2.1.7 | P |
+| GEN-004 | political authority | السلطة السياسية | Distinguish power and legitimacy | 2.1.1–2.1.4 | P |
+| GEN-005 | legitimacy | المشروعية | الشرعية where same political concept, not every religious/legal usage | 2.1 | P |
+| GEN-006 | sovereignty | السيادة | — | 2.1.3 | P |
+| GEN-007 | justice | العدالة | العدل where equivalent; preserve technical distinctions | 2.1.6; 2.1.8 | P |
+| GEN-008 | philosopher-king | الملك الفيلسوف | الفيلسوف الملك where same Platonic model | 2.1.4; 2.1.8 | P |
+| GEN-009 | democracy | الديمقراطية | — | 2.1.4 | P |
+| GEN-010 | individualism | الفردانية | الفردية as candidate variant; distinguish individuality | 2.1.6 | P |
+| GEN-011 | liberty principle | مبدأ الحرية | Mill's specific principle; distinguish freedom of will | 2.1.5 | P |
+| GEN-012 | paternalism | الوصائية | الأبوية as candidate variant; distinguish patriarchy | 2.1.5 | P |
+| GEN-013 | just war theory | نظرية الحرب العادلة | — | 2.1.3 | P |
+| GEN-014 | pacifism | مذهب السلم | النزعة السلمية; not simple passivity | 2.1.3 | P |
+| GEN-015 | normative | معياري | Contrast descriptive (وصفي) | 2.1.4 | P |
+| GEN-016 | descriptive | وصفي | Contrast normative (معياري) | 2.1.4 | P |
+| GEN-017 | analytic philosophy | الفلسفة التحليلية | — | 1.1.1; 1.1.5 | P |
+| GEN-018 | Continental philosophy | الفلسفة القارية | — | 1.1.1; 1.1.5 | P |
+| GEN-019 | phenomenology | الظاهراتية | الفينومينولوجيا as candidate variant | 1.1.1 | P |
+| GEN-020 | existentialism | الوجودية | — | 1.1.4 | P |
+| GEN-021 | deconstruction | التفكيك | Derrida-specific technical sense; not simple destruction | 1.1.4 | P |
+| GEN-022 | episteme | الإبستيمي | Foucault's historically specific conditions of knowledge; check scholarly Arabic form | 1.1.4 | P |
+| GEN-023 | epistemic framework | الإطار المعرفي | Do not identify every framework with Foucault's episteme | 1.1.4 | P |
+| GEN-024 | wisdom | الحكمة | Distinguish from knowledge and prudence in source | 1.1.5 | P |
+| GEN-025 | disenchantment | نزع السحر عن العالم | In modernity/Weberian context, not ordinary disappointment | 1.1.5 | P |
+
+## 3. Priority normalization decisions
+
+These are working editorial decisions, not new authorial claims. The preferred expression is the only one shown in the compiled notes for a verified identical sense. The variants remain in this register for migration. S/I/E entries may be used in their verified sense; P/H require further review.
+
+| Preferred expression | Replace in same sense | Constraint |
+|---|---|---|
+| الانتخاب الطبيعي | الانتقاء الطبيعي | Original 3.4.3 attests both; quotation unchanged. |
+| الشر الأخلاقي | الشر الخلقي | Original 3.5.4 defines the latter through human choice; plural الشرور الأخلاقية as needed. |
+| العلة الأولى | السبب الأول | Candidate standard for metaphysical first cause; verify each passage before changing. |
+| السببية | العلية / العلّية | Candidate standard for causal principle generally; classical علة/معلول and specific philosophical technical usage must remain accurate. |
+| قوانين الطبيعة | القوانين الطبيعية | Only the physical sense; singular قانون الطبيعة where suitable. |
+| حرية الإرادة | الإرادة الحرة | Same concept; do not replace every حرية الاختيار. |
+| مغالطة التركيب | أغلوطة التركيب | User-approved standard; the original pairs the discarded Arabic variant with English. |
+| مغالطة الفئة | أغلوطة الفئة | User-approved standard; the original pairs the discarded Arabic variant with category fallacy. |
+| الإلزام الأخلاقي | الإلزام الخلقي | Same ethical sense; preserve exact source quotations. |
+| التعقيد غير القابل للاختزال | alternative renderings if encountered | Attested externally, not found in the supplied Arabic excerpts searched for this term. |
+
+### Explicit holds before editorial deployment
+
+- 3.8.2: the original itself uses **الطبيعية التكاملية (Evolutionary Naturalism)**. This is not an accidental dossier-only pairing. Verify scholarly translation and author's intended position before replacing the Arabic form.
+- 3.8.3: the original itself uses **Fideism** in relation to religious/faith-based motivations for science. Do not normalize all such motivations into the technical doctrine of fideism.
+- 3.5.1: the author associates the evidential and probabilistic problems of evil, but the narrower probabilistic formulation may require its own term. Do not flatten both in every context.
+- 3.4: **common descent**, **common ancestry**, and **common ancestor** are related, not synonymous; preserve entity versus historical relation versus universal claim.
+- 3.1.2: **necessary independence** is distinct from **necessary existence**. Do not translate both as وجوب الوجود.
+- 3.2.1: **الفطرة**, **النزوع الفطري**, and Calvin's **sensus divinitatis** are related in the argument but must not be universally substituted for one another.
+
+## 4. Original-source verification log (selected readings)
+
+The following original reading transcriptions were retrieved directly from the project Drive and searched contextually. Word/Google Docs texts were preferred over scanned PDFs. These checks are targeted, not full concordances. The English dossier side of an I entry is the existing active HTML unless otherwise stated. Original wording and modern editorial equivalents are distinguished above.
+
+| Reading | Original source | Verified findings / search limits |
+|---|---|---|
+| 3.1.4 | [نظريات حول نشوء الدين](https://docs.google.com/document/d/1bYpsKmpuxhZTyN8sUu_M-OKyFd3lvA3x/edit) | الاغتراب in Feuerbach discussion; exact إسقاط not found by targeted search, though used in compiled dossier. |
+| 3.2.1 | [برهان النزوع الفطري](https://docs.google.com/document/d/1uDwKOiAkD56Q8RPIvf10pl0buIOOC3LZ/edit) | العلم الحضوري / الحصولي contrast; Sensus divinitatis explicitly glossed as الإحساس الإلهي. |
+| 3.2.2 | [البرهان الأخلاقي](https://docs.google.com/document/d/15vOQO7NM-CKaDmudSsj4_pENtqd7GPhJ/edit) | objectivity explicitly paired with الموضوعية; contrast with إطلاقية الأخلاق and الذاتية. |
+| 3.2.3 | [برهان الضبط الدقيق](https://docs.google.com/document/d/1Lyi4sbXFd79X5A5StQerjfQu_ab9F8YFVxlv8L1UL1E/edit) | الضبط الدقيق، دليل العناية، الثوابت الكونية، الضرورة المادية، الصدفة. |
+| 3.2.4 | [الدلالة العقلية الأولى على وجود الله](https://docs.google.com/document/d/1TmqKVfXepOAGBdTe1Ip0tyNACr9dSF1-9v4O4bpN3pI/edit) | الفاعل المختار؛ السبب أو العلة؛ author gives a family of cosmological argument names, not necessarily all universally identical. |
+| 3.2.5 | [الإلحاد الجديد](https://docs.google.com/document/d/1Aoxcc0kkhencPY1KRprkJ-CcUd1hLMydiunQdW9D8Co/edit) | Explicit New Atheism and Agnostic pairings; distinguish positions toward God and religion. |
+| 3.3.4 | [فمن خلق الله؟](https://docs.google.com/document/d/1BofMRNQ2Nq173L3d-Ci4-aR4FQgivPS9/edit) | Explicit category fallacy / أغلوطة الفئة and fallacy of composition / أغلوطة التركيب. |
+| 3.3.5 | [نهاية حلم وهم الإله](https://docs.google.com/document/d/1cpcD5scJJpM5CMM0zocmyXJeFvMEkIv-/edit) | Explicit Intelligent Design / التصميم الذكي; targeted search did not find اختزال or تعقيد. |
+| 3.4.2 | [برهان النظم في عالم الأحياء](https://docs.google.com/document/d/1lGzL4OYYlNoF5DSRTZuHQEc7DAchUN6M/edit) | الانتخاب الطبيعي، الطفرات العشوائية، الحوض الجيني، الأصل المشترك، السلف المشترك؛ no اختزال hit in targeted search. |
+| 3.4.3 | [نظرية داروين](https://docs.google.com/document/d/1Chwfk5K_OH7iv-J_SU-wMB297bfyvKjfpdVWuifCgm8/edit) | Both الانتخاب الطبيعي and الانتقاء الطبيعي; التصميم الذكي; no اختزال or تعقيد hit in targeted search. |
+| 3.5.1 | [مشكلة الشر ووجود الله](https://docs.google.com/document/d/1Ntj3AUB6Rzc_a6o5W7X49VXJJOjMwLbj/edit) | الشر الأخلاقي، الطبيعي، المادي، المجاني؛ الثيوديسيا؛ المشكلة البرهانية أو الاحتمالية. |
+| 3.5.4 | [إجابة ابن سينا عن مفارقة العناية الإلهية والشر](https://docs.google.com/document/d/13-OoqUxjE2yArTnJgQDwhES7UKi44Vx_/edit) | الشر الخلقي defined as bad phenomena brought about by human choice; العناية الإلهية؛ العدم. |
+| 3.6.1 | [براهين النبوة](https://docs.google.com/document/d/1JXUlB4s-eZz1tjeTuhdfJe4vun2n50Yh/edit) | المعجزة، قوانين الطبيعة، القانون الطبيعي، الشهادة، الاستقراء، مبدأ السببية. |
+| 3.6.2 | [عالم دون أنبياء](https://docs.google.com/document/d/1BkK6qkb8cQZJXvBnhyPuadJWJMIOYf6y/edit) | Explicit Deism / الربوبية. |
+| 3.7.1 | [الادعاء بأن الأديان تفسد الأخلاق الإنسانية](https://docs.google.com/document/d/1Hr2FpadL0AiBranT7K-86gmKq74bc9lH/edit) | مبدأ الإلزام الخلقي، حرية الإرادة، الحسن والقبح، الجبر. |
+| 3.7.3 | [منشأ الأخلاق والكتاب الصالح](https://docs.google.com/document/d/1bCYNtOCbBxUwpe-dIggOlxsT_bSljS0n/edit) | الضمير، الدليل العقلي البرهاني، الدليل العلمي التجريبي. |
+| 3.8.2 | [النظريات في نسبة العلم والدين](https://docs.google.com/document/d/1H6YV0viAgtQHZeaLKwwS6mpNVHmoLG6_/edit) | Explicit but questionable pairing الطبيعية التكاملية / Evolutionary Naturalism. Hold for review. |
+| 3.8.3 | [الخدمات المتبادلة بين العلم والدين](https://docs.google.com/document/d/1MlbmSo5-zgy8W-ZbgnWvmQQreemlKv7H/edit) | Fideism original parenthesis; association of الافتراضات المسبقة and القبليات المعرفية. |
+
+### External terminology references (not additional dossier argument sources)
+
+- [X1] [مركز براهين، تعقيد الحياة: أسرار الخلية مع مايكل بيهي](https://www.braheen.com/videos/%D8%AA%D8%B9%D9%82%D9%8A%D8%AF-%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9-%D8%A3%D8%B3%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%A9-%D9%85%D8%B9-%D9%85%D8%A7%D9%8A%D9%83%D9%84-%D8%A8%D9%8A%D9%87%D9%8A-%D8%A7%D9%84%D8%AD%D9%84%D9%82%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9) and [إعادة المحاكمة: الداروينية في قفص الاتهام](https://www.braheen.com/articles/evolution-design/%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%83%D9%85%D8%A9-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1%D9%88%D9%8A%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D9%82%D9%81%D8%B5-%D8%A7%D9%84%D8%A7%D8%AA%D9%87%D8%A7%D9%85): attests التعقيد غير القابل للاختزال and related biological vocabulary. Used only for terminology, not for adjudicating the argument.
+- [X2] [الإنسانوية: مقدمة قصيرة جداً، الحجج المؤيدة لوجود الإله](https://www.safahat.org/books/51918185/2/): Arabic published-text mirror uses التعقيد غير القابل للاختزال in the same Behe context. Corroborating lexical evidence, not a replacement source for Behe's chapter.
+
+## 5. Dossier implementation checklist
+
+For each active dossier: (1) read its authored exposition and relevant aids, (2) locate its actual original reading and inspect ambiguous or technical expressions, (3) match concepts to this register before proposing new entries, (4) adjudicate any P/H entry in context, (5) normalize all verified equivalent variants in compiled text, (6) insert opposite-language parentheses at useful occurrences, (7) inspect language-direction rendering, print/mobile wrapping and existing emphasis/companion anchors, and (8) perform targeted fidelity and structural checks. Do not alter original quotes or source references. Avoid raw blanket replace across HTML tags, attributes, IDs, JSON keys, or archive files. Preserve the existing build architecture. If future work changes text used by reading-companion anchors, update only the corresponding anchor text as required to maintain functioning behavior.
+
+## 6. Scope and current limitations
+
+Baseline: previous active-tree inventory found 62 chapter blocks across 11 subtopics (43 in Section 3); archived versions excluded. The original-source checks in this version cover the 18 readings listed above. This register is a substantial seed, not a claim of a completed exhaustive term-by-term source concordance across all 62 dossiers. Proposed terms must not be deployed as if verified. No dossier HTML, original reading, or live reader feature has been modified by creation of this register. Future passes should extend the same single register, with source evidence and contextual restrictions, rather than generating competing chapter glossaries.
