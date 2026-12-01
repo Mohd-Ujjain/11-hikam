@@ -32,7 +32,7 @@ class CountLayers(HTMLParser):
                 self.stack = self.stack[:i]
                 break
     def handle_data(self, text):
-        words = re.findall(r"[\w’'-]+", text, flags=re.UNICODE)
+        words = [w for w in text.split() if any(c.isalnum() for c in w)]
         if any(depth for _,depth,_ in self.stack):
             self.counts["depth"] += len(words)
         elif any(aid for _,_,aid in self.stack):
@@ -50,7 +50,10 @@ assert hashlib.sha1(f"blob {len(archive)}\0".encode()+archive).hexdigest()=="c55
 previous=archive.decode("utf-8")
 previous_body=previous[previous.index('<div class="chapter-body">'):previous.index('<nav class="chapter-endnav"')]
 print("BEFORE:",count(previous_body),flush=True)
-print("AFTER:",count(body),flush=True)
+counts=count(body)
+assert 0 < counts["prose"] <= 850 and 0 < counts["aids"] <= 1150, counts
+assert counts["prose"] + counts["aids"] <= 2000 and counts["depth"] > 0, counts
+print("AFTER:",counts,flush=True)
 assert 'id="ch1-1-2" style="--hue:228;"' in chapter
 assert 'Original author: <strong>Rowland Stout</strong>' in chapter
 assert '<h1 class="chapter-title">Twentieth-Century Moral Philosophy</h1>' in chapter
@@ -59,7 +62,7 @@ assert "Source Example — Yellow (p. 854)." in body
 assert "Source Example — The tree surgeon (p. 866)." in body
 assert "EL10" not in body
 assert "a rights-capable holder’s interest grounds a right when sufficient" in body
-assert "person capable of holding rights has a right if their interest is sufficient reason" in body
+assert "well-being must supply sufficient reason" in body
 assert len(re.findall(r'<h2 class="sec">',body))==7
 assert all(f'class="{k}"' not in body for k in ("box tip","checkpoint","hierarchy"))
 visible=re.sub(r'<details class="hikam-source-depth-inline"[\s\S]*?</details>',"",body)
@@ -68,8 +71,11 @@ def flat(s):
 def words(s):
     return sum(any(c.isalnum() for c in w) for w in flat(s).split())
 vis=flat(visible).lower()
-for term in ("extension","intension","open question argument","internalism","quine's","reflective equilibrium","weaker construction","stronger","westermarck","perry","ideal-observer","brandt","harman","homeostatic clusters","rational ethical reflection","interpersonal open question","morally relevant","geach","blackburn","gibbard","brandom","marks of truth","metaphysically queer","epistemologically queer","secondary-quality","altruism","practical identity","perceptional intuitionism","dogmatic intuitionism","philosophical intuitionism","fidelity","reparation","gratitude","non-maleficence","beauchamp","non-inferential","dancy","rationally","thick ethical concepts","gilligan","murdoch","buber","levinas","scheler","anscombe","macintyre","motivational set","normative reasons","davidson","causal origination","alternative possibilities","chisholm","dennett","frankfurt","reactive attitudes","radical choice","ambiguity","experience-machine","ramsey","harsanyi","cost–benefit","sentient beings","future generations","release the murderer","motive-utilitarian","critical thinking","generalization principle","lyons","prisoners' dilemma","gauthier","gewirth","thomson","raz","dworkin","scanlon","veil of ignorance","habermas"):
+for term in ["extension","intension","open question argument","internalism","reflective equilibrium","weaker construction","stronger","westermarck","perry","ideal-observer","brandt","harman","rational ethical reflection","interpersonal open question","morally relevant","geach","blackburn","gibbard","marks of truth","metaphysically queer","epistemologically queer","secondary-quality","altruism","practical identity","perceptional intuitionism","dogmatic intuitionism","philosophical intuitionism","fidelity","reparation","gratitude","non-maleficence","non-inferential","dancy","rationally","thick ethical concepts","gilligan","murdoch","buber","levinas","scheler","anscombe","macintyre","motivational set","davidson","causal origination","alternative possibilities","chisholm","dennett","frankfurt","reactive attitudes","radical choice","ambiguity","experience-machine","ramsey","harsanyi","sentient beings","future generations","release the murderer","generalization principle","lyons","prisoners' dilemma","gauthier","gewirth","thomson","raz","scanlon","veil of ignorance","habermas"]:
     assert term in vis,term
+# Extended discussion remains in the full reading, including adjacent optional detail.
+for term in ["quine's","homeostatic clusters","brandom","beauchamp","normative reasons","cost–benefit","motive-utilitarian","dworkin","critical level","alternative possibilities","motivational set","beauchamp","cost–benefit","von wright","nussbaum","galen strawson","well-being must supply sufficient reason"]:
+    assert term in flat(body).lower(),term
 front=chapter[:chapter.index('<div class="chapter-body">')]
 roadmap=re.findall(r'<li>([\s\S]*?)</li>',front)
 assert len(roadmap)==5 and all(7<=words(x)<=15 and x.startswith("<strong>") for x in roadmap)
@@ -84,22 +90,22 @@ for kind,label,payload in re.findall(r'<div class="box (concept|definition|mista
         assert 1<=len(paras)<=2 and all(words(x)<=20 for x in paras)
     if kind=="memory":
         memory.append((flat(label).removeprefix("MMemory — "),flat(paras[0])))
-assert {k:len(v) for k,v in inventory.items()}=={"concept":1,"definition":13,"mistake":2,"highyield":1,"memory":11},inventory
+assert {k:len(v) for k,v in inventory.items()}=={"concept":1,"definition":11,"mistake":2,"highyield":1,"memory":3},inventory
 assert 40<=inventory["concept"][0]<=75
 assert memory==[(flat(a),flat(b)) for a,b in re.findall(r"<li><b>(.*?)</b><span>(.*?)</span></li>",revision)]
 assert body.count('class="analogy"')==2 and body.count('class="golden-quote"')==1
-assert body.count('class="concept-rel"')==1
+assert body.count('class="concept-rel"')==0
 for term,definition in re.findall(r'<div class="kd-term">(.*?)</div><div class="kd-def">(.*?)</div>',revision):
     assert words(term+" "+definition)<=20,term
-for region,shapes in ((body,[[3,5],[3,4],[3,5],[3,3],[3,3],[3,3],[3,5],[3,3]]),(revision,[(3,6)])):
+for region,shapes in ((body,[[2,5],[3,5],[3,4],[3,4],[3,5],[2,5],[3,3],[3,3],[3,7]]),(revision,[(3,6)])):
     tables=re.findall(r'<table class="comparison">([\s\S]*?)</table>',region)
     assert len(tables)==len(shapes)
     for table,(ncols,nrows) in zip(tables,shapes):
         assert "<caption>" in table and table.count('scope="col"')==ncols and table.count('scope="row"')==nrows
         assert all(words(cell)<=20 for cell in re.findall(r'<t[dh](?: [^>]*)?>([\s\S]*?)</t[dh]>',table))
 blocks=re.findall(r'<details class="hikam-source-depth-inline"[\s\S]*?</details>',body)
-assert len(blocks)==19
-assert body.count('class="hikam-source-depth-item"')==24
+assert len(blocks)==20
+assert body.count('class="hikam-source-depth-item"')==33
 for block in blocks:
     assert " open" not in block.split(">",1)[0]
     assert body[:body.index(block)].rstrip().endswith("</p>")
@@ -110,6 +116,11 @@ assert len(cues)==24
 assert all(x["source"]["author"]=="Rowland Stout" and all(851<=p<=878 for p in x["source"]["printedPages"]) for x in cues)
 assert all(x.get("simple") and x.get("why_here") and x.get("remember") for x in cues)
 assert revision.count('<h2 class="endh">')==6
+assert revision.count('class="rev-item"')==14
+assert revision.count('class="keydef-item"')==19
+assert revision.count('class="keydefs"')==5
+prior=(ROOT/"src/archive/pre-redevelopment-2026-11-21/dossier-1.1.2-before-2026-12-01-concise-release.html").read_text(encoding="utf-8")
+assert all(x in chapter for x in re.findall(r'<bdi[^>]*>.*?</bdi>',prior))
 for cat in ["Short Answer","Long Answer","Comparison","Conceptual","Application"]:
     assert f'<div class="examq-cat">{cat}</div>' in revision
 assert '<table class="comparison">' in revision

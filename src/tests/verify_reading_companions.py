@@ -90,7 +90,7 @@ for chapter_id, items in [('ch1-1-1', moran), ('ch1-1-2', stout)]:
     blocks = list(re.finditer(r'<details class="hikam-source-depth-inline"[\s\S]*?</details>', body))
     assert len(blocks) >= 1, chapter_id
     assert all(' open' not in x.group(0).split('>', 1)[0] for x in blocks), chapter_id
-    assert body.count('class="hikam-source-depth-item"') == (23 if chapter_id == 'ch1-1-1' else len(items))
+    assert body.count('class="hikam-source-depth-item"') == (23 if chapter_id == 'ch1-1-1' else 33)
     assert 'hikam-source-depth-ch1-1-1' not in body
     for item in items:
         assert all(isinstance(item.get(k), str) and item[k].strip()
@@ -102,7 +102,15 @@ for chapter_id, items in [('ch1-1-1', moran), ('ch1-1-2', stout)]:
         callout = next(x.group(0) for x in blocks if 'id="' + item['sourceDepthId'] + '"' in x.group(0))
         assert item['source']['author'] in unescape(callout), item['id']
         for pg in item['source']['printedPages']:
-            assert str(pg) in callout, (item['id'], pg)
+            if chapter_id == 'ch1-1-2':
+                local = re.search(r'<section class="hikam-source-depth-item" id="' + re.escape(item['sourceDepthId']) + r'">([\s\S]*?)</section>', callout).group(1)
+                citation = re.search(r'<p class="hikam-source-depth-citation">([\s\S]*?)</p>',local).group(1)
+                pages = set()
+                for lo, hi in re.findall(r'(\d{3})(?:[–-](\d{3}))?', citation):
+                    pages.update(range(int(lo),int(hi or lo)+1))
+                assert pg in pages, (item['id'], pg, citation)
+            else:
+                assert str(pg) in callout, (item['id'], pg)
         source_text = normalized(re.sub('<[^>]+>', '', unescape(callout)))
         assert len(source_text.split()) >= 25, item['id']
         if chapter_id in ('ch1-1-1', 'ch1-1-2'):

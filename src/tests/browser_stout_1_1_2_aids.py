@@ -2,6 +2,8 @@
 """Targeted real-Chromium checks for 1.1.2 study-aid refinement: English tables, Source Depth and A4."""
 from __future__ import annotations
 from io import BytesIO
+import re
+import unicodedata
 from pypdf import PdfReader
 from playwright.sync_api import sync_playwright
 from browser_quality import ARTIFACTS, context, launch, load, no_errors, site
@@ -18,8 +20,8 @@ def screen(browser, url):
         assert "--hue:228" in (chapter.get_attribute("style") or "")
         assert chapter.evaluate("(e)=>getComputedStyle(e).direction")=="ltr"
         tables=chapter.locator(":scope > .chapter-body .tbl-wrap")
-        assert tables.count()==8,(width,tables.count())
-        for i,(cols,expected_rows) in enumerate([[3,5],[3,4],[3,5],[3,3],[3,3],[3,3],[3,5],[3,3]]):
+        assert tables.count()==9,(width,tables.count())
+        for i,(cols,expected_rows) in enumerate([[2,5],[3,5],[3,4],[3,4],[3,5],[2,5],[3,3],[3,3],[3,7]]):
             wrap=tables.nth(i)
             table=wrap.locator("table.comparison")
             assert table.locator('thead th[scope="col"]').count()==cols
@@ -27,21 +29,23 @@ def screen(browser, url):
             assert wrap.evaluate("(e)=>getComputedStyle(e).overflowX")=="auto"
             assert table.evaluate("(e)=>getComputedStyle(e).direction")=="ltr"
         for selector,n in ((".hierarchy",0),(".box.mistake",2),
-                           (".box.definition",13),(".box.memory",11),(".box.concept",1),(".box.highyield",1),(".golden-quote",1),
+                           (".box.definition",11),(".box.memory",3),(".box.concept",1),(".box.highyield",1),(".golden-quote",1),
                            (".box.tip",0),(".analogy",2),
-                           (".concept-rel",1),(".checkpoint",0)):
+                           (".concept-rel",0),(".checkpoint",0)):
             got=chapter.locator(":scope > .chapter-body "+selector).count()
             assert got==n,(selector,width,got)
         details=chapter.locator(":scope > .chapter-body details.hikam-source-depth-inline")
-        assert details.count()==19
-        assert all(details.nth(i).get_attribute("open") is None for i in range(19))
+        assert details.count()==20
+        assert all(details.nth(i).get_attribute("open") is None for i in range(20))
         assert chapter.locator(":scope > .end-block .endh").count()==6
         assert chapter.locator(":scope > .end-block .examq-cat").count()==5
         assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2"), width
         if width==390:
             tables.nth(7).scroll_into_view_if_needed()
             tables.nth(7).screenshot(path=str(ARTIFACTS/"stout-112-tables-mobile-ltr.png"))
-        assert chapter.locator(".hikam-companion-trigger").count()==24
+        assert chapter.locator(".hikam-companion-trigger").count()==24, page.evaluate("window.__hikamReadingCompanions.failed()")
+        assert chapter.locator('[data-companion-id="h112-ross-medicine"]').count()==1
+        assert chapter.locator('[data-companion-id="h112-ross-duties"]').count()==1
         cue=chapter.locator(".hikam-companion-trigger").first
         cue.scroll_into_view_if_needed()
         cue.focus()
@@ -61,12 +65,23 @@ def screen(browser, url):
         assert details.first.get_attribute("open") is None
         no_errors(page,f"1.1.2 fine-tuning LTR {width}")
         ctx.close()
-    print("PASS 1.1.2 scoped mobile/desktop LTR, 8 accessible comparisons and 19 optional Source Depth groups",flush=True)
+    print("PASS 1.1.2 scoped mobile/desktop LTR, 9 accessible comparisons and 20 optional Source Depth groups",flush=True)
 
 def print_a4(browser,url):
     ctx=context(browser,1024)
     page=load(ctx,url)
     ids=page.evaluate("Array.from(document.querySelectorAll('section.chapter')).map(e=>e.id)")
+    revision=page.locator("#ch1-1-2 > .end-block")
+    revision_entries=revision.locator(".rev-item span").all_text_contents()
+    definition_entries=revision.locator(".kd-def").all_text_contents()
+    examination_entries=revision.locator(".examq li").all_text_contents()
+    assert len(examination_entries)==21
+    assert revision.locator(".examq").count()==5
+    assert len(revision_entries)==14
+    assert len(definition_entries)==19
+    groups=revision.locator(".keydefs")
+    assert groups.count()==5
+    assert all(groups.nth(i).locator(".keydef-item").count()<=4 for i in range(groups.count()))
     page.evaluate("""() => {
         window.__printControl.setFilter(['ch1-1-2']);
         window.__printControl.includeRevision(true);
@@ -89,6 +104,22 @@ def print_a4(browser,url):
     assert len(pages)==n+1,(len(pages),n)
     assert all(abs(float(p.mediabox.width)-595.28)<2 and abs(float(p.mediabox.height)-841.89)<2 for p in pages)
     (ARTIFACTS/"stout-112-fine-tuning-a4.pdf").write_bytes(data)
+    # Horizontal overflow and cloned node counts cannot catch vertically clipped
+    # atomic blocks. Verify complete revision content in the real PDF itself.
+    def normalized(s):
+        return re.sub(r"[\s\u00ad]+", "", unicodedata.normalize("NFKC", s)).casefold()
+    revision_pages=[p.extract_text() for p in pages if "REVISION · DOSSIER 1.1.2" in p.extract_text()]
+    sheet_pages=[p for p in revision_pages if "One-Page Revision Sheet" in p]
+    assert len(sheet_pages)==1, len(sheet_pages)
+    sheet_text=normalized(sheet_pages[0])
+    missing_sheet=[s for s in revision_entries if normalized(s) not in sheet_text]
+    assert not missing_sheet, ("clipped revision sheet",missing_sheet)
+    printed_revision=normalized("\n".join(revision_pages))
+    missing_definitions=[s for s in definition_entries if normalized(s) not in printed_revision]
+    assert not missing_definitions, ("clipped definitions",missing_definitions)
+    missing_examination=[s for s in examination_entries if normalized(s) not in printed_revision]
+    assert not missing_examination, ("clipped examination questions",missing_examination)
+    print("PASS 1.1.2 actual A4 PDF contains all 14 single-page revision cues, all 19 definitions and all 21 examination questions",flush=True)
     page.evaluate("window.dispatchEvent(new Event('afterprint'))")
     assert page.locator(".js-print-page").count()==0
     assert page.evaluate("Array.from(document.querySelectorAll('section.chapter')).map(e=>e.id)")==ids

@@ -30,7 +30,7 @@
     {
       "id": "h112-parfit-identity",
       "chapter": "ch1-1-2",
-      "passage": "Singer extends moral consideration to all and only sentient beings (الكائنات ذات الإحساس), accepting controversial implications for animal rights, abortion and euthanasia while acknowledging practical complications. Parfit argues that as yet unborn people count alongside existing beings: future generations matter. His account of personal identity (الهوية الشخصية) treats future selves as psychologically connected but distinct beings. These considerations reach into environmental and reproductive ethics.",
+      "passage": "Singer extends moral consideration to all and only sentient beings, allowing for practical complications. Parfit includes future generations and understands future selves through psychological continuity rather than strict identity.",
       "text": "future generations",
       "kind": "Contextual explanation",
       "title": "Why include people not yet born?",
@@ -51,7 +51,7 @@
     {
       "id": "h112-harrod-rule",
       "chapter": "ch1-1-2",
-      "passage": "Hare's intuitive level uses rules and dispositions developed for utility; critical thinking can override them when direct calculation demands it. Harrod instead combines an independently Kantian justification of following rules with a utilitarian way of selecting them: the generalization principle (مبدأ التعميم) judges rules by what would happen if everyone followed them. Smart argues the best universal rule may itself be act-utilitarian, so rule-utilitarianism collapses into act-utilitarianism. Lyons identifies formulations that avoid collapse, although these may be less plausible.",
+      "passage": "If releasing a known murderer prevents greater harm, the act-utilitarian judge must release the murderer despite justice. Rules of thumb and cultivated motives do not bind against clear utility; Hare's critical level may override intuitive rules. Harrod's generalization principle adds independent Kantian rule-following; Smart argues it collapses into act-utilitarianism, while Lyons distinguishes noncollapsing formulations.",
       "text": "generalization principle",
       "kind": "Contextual explanation",
       "title": "How are rules selected?",
@@ -181,8 +181,8 @@
     {
       "id": "h112-dewey-construction",
       "chapter": "ch1-1-2",
-      "passage": "Naturalistic ethics (الأخلاق الطبيعيانية) can anchor morality in human experience without reducing moral terms to natural predicates. Aristotle links virtue with fulfilling human nature but does not reduce virtue to it. John Dewey rejects both an empty rationalism detached from experience and a sensationalism that cannot direct conduct. Moral principles are hypotheses: testing and revising moral principles in imagination and practice validates them, anticipating reflective equilibrium. The weaker construction of value concerns how interaction defines the moral problem; the stronger says rational experimentation constitutes goodness itself. Only the latter invites Moore's objection, and attributing that strong anti-realism to Dewey is doubtful.",
-      "text": "testing and revising moral principles",
+      "passage": "Naturalistic grounding need not be reduction. Dewey's experimental ethics tests principles in experience, anticipating reflective equilibrium. Weaker construction concerns how moral problems are framed; stronger construction makes the process constitute value. Attributing the stronger anti-realism to Dewey is doubtful.",
+      "text": "experimental ethics",
       "kind": "Contextual explanation",
       "title": "How does experimental ethics work?",
       "explanation": "Treat principles as hypotheses; try them out and refine them in response to their ability to guide conduct. This anchors moral thought in experience without automatically defining goodness by experience.",
@@ -203,7 +203,7 @@
     {
       "id": "h112-ideal-observer",
       "chapter": "ch1-1-2",
-      "passage": "Firth's ideal-observer theory identifies ethical judgments with the reactions of a fully informed, dispassionate, disinterested and consistent observer. Why should an ideal observer's reaction settle my own? Brandt initially anchors ethical terms in attitudes worthy of endorsement, retaining an evaluative element; his stronger definition invokes policies endorsed by intelligent, informed reflection. Harman's relativism makes moral truth relative to a framework of conventions and attitudes. It remains an open question whether one's framework is right, or whether informed approval is itself worthy of approval.",
+      "passage": "Perry's treatment of value and Firth's ideal-observer theory risk confusing attitudes with authority. Harman's relativism similarly leaves a framework's rightness open. Cornell realists avoid simple definitions, but must explain why natural clusters align with rational ethical reflection.",
       "text": "ideal-observer theory",
       "kind": "Contextual explanation",
       "title": "Why is the ideal observer not decisive?",
@@ -225,7 +225,7 @@
     {
       "id": "h112-geach",
       "chapter": "ch1-1-2",
-      "passage": "Peter Geach's embedding objection asks how the same moral expression can operate inside an “if … then” argument. A conditional with stealing wrong as its antecedent does not itself express disapproval of stealing. Blackburn's quasi-realism interprets such conditionals as commitments to transitions between attitudes; Gibbard develops a related expressivism about rationality. An expressive account of truth, such as Brandom's, could even allow moral judgments to be true or false.",
+      "passage": "Hare makes moral prescriptions universalizable; whether that demand is logical or substantive remains disputed, and morally relevant similarity risks circularity. Geach's “if … then” argument challenges expression inside unasserted conditionals. Blackburn and Gibbard develop expressive accounts of logical transitions and rationality.",
       "text": "“if … then” argument",
       "kind": "Contextual explanation",
       "title": "Why does a conditional matter?",
@@ -246,7 +246,7 @@
     {
       "id": "h112-mackie-queerness",
       "chapter": "ch1-1-2",
-      "passage": "John Mackie's error theory instead takes ordinary moral language to claim objective values. Such values would be metaphysically queer because they would be external yet intrinsically action-guiding, and epistemologically queer because they would require an unusual faculty of recognition. Since Mackie denies such values exist, nearly every straightforward first-order moral judgment is strictly false on his view. Cornell realism directly contests the premise by allowing natural, causally explanatory moral properties.",
+      "passage": "Truth and realism need not coincide: deflationary accounts permit truth without external truth-makers. Mackie's error theory instead rejects the objective values ordinary judgments presuppose: such values would be metaphysically queer (external yet motivating) and epistemologically queer (requiring unusual recognition).",
       "text": "error theory",
       "kind": "Contextual explanation",
       "title": "Why call it an error?",
@@ -267,7 +267,7 @@
     {
       "id": "h112-sidgwick-phases",
       "chapter": "ch1-1-2",
-      "passage": "Sidgwick and Moore reject Mill's attempt to ground utility in definitions and proofs, but retain an intuitively known principle of maximizing good. Sidgwick distinguishes three phases: perceptional intuitionism judges cases directly; dogmatic intuitionism grounds them in accepted rules; philosophical intuitionism grounds rules in fundamental intuitive principles. Why should the last level escape further justification? The claim that the right act maximizes good is itself open to challenge. Moore rejects happiness as the only intrinsic good but accepts the maximizing principle.",
+      "passage": "Sidgwick's three phases end at fundamental intuitive principles; why should further justification stop there? Moore broadens intrinsic goodness beyond happiness but retains maximizing good as the criterion of rightness. Ross rejects that single criterion: prima facie duties can conflict, making particular judgments fallible. Medical ethics illustrates this pluralism.",
       "text": "fundamental intuitive principles",
       "kind": "Contextual explanation",
       "title": "Why does justification stop?",
@@ -289,7 +289,7 @@
     {
       "id": "h112-ross-duties",
       "chapter": "ch1-1-2",
-      "passage": "Ross, following Prichard and alongside Broad, denies that one overarching principle determines what is right. Past commitments and relationships matter as well as future consequences. Prima facie duties include fidelity, reparation, gratitude, justice, beneficence, self-improvement and non-maleficence. These duties can conflict, and we may overlook relevant considerations or misjudge consequences. Hence intuitive knowledge of the duties yields only fallible judgments about particular actions. The pluralist structure later informs Beauchamp and Childress's four principles of medical ethics.",
+      "passage": "Sidgwick's three phases end at fundamental intuitive principles; why should further justification stop there? Moore broadens intrinsic goodness beyond happiness but retains maximizing good as the criterion of rightness. Ross rejects that single criterion: prima facie duties can conflict, making particular judgments fallible. Medical ethics illustrates this pluralism.",
       "text": "duties can conflict",
       "kind": "Contextual explanation",
       "title": "Why are final judgments fallible?",
@@ -311,7 +311,7 @@
     {
       "id": "h112-prisoners",
       "chapter": "ch1-1-2",
-      "passage": "A parallel Hobbesian project grounds adherence to rules in self-interest, commitment, or rights. Baier treats moral reasons as overriding self-interest while seeking a self-interested basis for their priority; Toulmin appeals to harmony of interests instead. The Prisoners' Dilemma exposes the weakness of unqualified self-interest: cooperative rules benefit everyone, but each can benefit by cheating when others comply. Universal cheating leaves all worse off. Gauthier argues that rationality includes commitment sufficient to sustain cooperation; Gewirth argues it is irrational to insist on one's own generic rights while denying others' comparable rights.",
+      "passage": "The Prisoners' Dilemma exposes the limits of self-interest: individually advantageous cheating can destroy cooperative benefits. Gauthier makes commitment rationally binding; Gewirth requires consistency between one's own generic rights and others' rights.",
       "text": "Prisoners' Dilemma",
       "kind": "Contextual explanation",
       "title": "Why can cooperation fail?",
@@ -332,7 +332,7 @@
     {
       "id": "h112-rawls-agreement",
       "chapter": "ch1-1-2",
-      "passage": "Contractualism grounds moral or institutional commitment in actual or hypothetical agreement. Scanlon assesses acts by rules that no one could reasonably reject as a basis for informed, unforced general agreement. Scanlon, Rawls, and Habermas share an agreement-based approach, not a single test: Rawls asks what institutional system would be chosen behind a veil of ignorance about one's own position; Habermas requires inclusive discussion respecting every participant's perspective. The issue thus enters political philosophy.",
+      "passage": "Thomson distinguishes trolley diversion from killing for organ harvest through rights, not numbers alone. Raz connects interests to duties and rights without treating rights as morally basic. Scanlon, Rawls, and Habermas ground authority in different forms of reasonable agreement.",
       "text": "Scanlon, Rawls, and Habermas",
       "kind": "Contextual explanation",
       "title": "How do their agreement tests differ?",
@@ -440,7 +440,7 @@
     {
       "id": "h112-westermarck-perry",
       "chapter": "ch1-1-2",
-      "passage": "More reductive naturalists remain vulnerable to Moore's test. Westermarck links wrongness to individual or social disapproval; Perry's treatment of value makes an object valuable through someone's interest in it. Being valued differs from being valuable. Perry's later appeal to harmony of interests may clarify overall value, but if reflective agreement itself constitutes ultimate goodness, the open question returns.",
+      "passage": "Perry's treatment of value and Firth's ideal-observer theory risk confusing attitudes with authority. Harman's relativism similarly leaves a framework's rightness open. Cornell realists avoid simple definitions, but must explain why natural clusters align with rational ethical reflection.",
       "text": "Perry's treatment of value",
       "kind": "Contextual explanation",
       "title": "What is the difference between valued and valuable?",
@@ -461,7 +461,7 @@
     {
       "id": "h112-brandt-harman",
       "chapter": "ch1-1-2",
-      "passage": "Firth's ideal-observer theory identifies ethical judgments with the reactions of a fully informed, dispassionate, disinterested and consistent observer. Why should an ideal observer's reaction settle my own? Brandt initially anchors ethical terms in attitudes worthy of endorsement, retaining an evaluative element; his stronger definition invokes policies endorsed by intelligent, informed reflection. Harman's relativism makes moral truth relative to a framework of conventions and attitudes. It remains an open question whether one's framework is right, or whether informed approval is itself worthy of approval.",
+      "passage": "Perry's treatment of value and Firth's ideal-observer theory risk confusing attitudes with authority. Harman's relativism similarly leaves a framework's rightness open. Cornell realists avoid simple definitions, but must explain why natural clusters align with rational ethical reflection.",
       "text": "relativism",
       "kind": "Contextual explanation",
       "title": "Why does a moral framework not settle everything?",
@@ -483,7 +483,7 @@
     {
       "id": "h112-cornell-cluster",
       "chapter": "ch1-1-2",
-      "passage": "The Cornell realists treat moral properties as natural kinds, analogous to health, without offering a simple intensional definition. Boyd's homeostatic clusters comprise mutually supporting natural properties; Sturgeon argues moral properties can causally explain judgments and actions. Jackson likewise seeks the property filling the rightness role in mature folk psychology. The challenge is to establish why membership in a natural cluster matters morally. If critical reflection helps fix that cluster, the natural causal grouping must coincide with the results of rational ethical reflection.",
+      "passage": "Perry's treatment of value and Firth's ideal-observer theory risk confusing attitudes with authority. Harman's relativism similarly leaves a framework's rightness open. Cornell realists avoid simple definitions, but must explain why natural clusters align with rational ethical reflection.",
       "text": "Cornell realists",
       "kind": "Contextual explanation",
       "title": "How might a moral property be natural?",
@@ -505,11 +505,11 @@
     {
       "id": "h112-ross-medicine",
       "chapter": "ch1-1-2",
-      "passage": "Ross, following Prichard and alongside Broad, denies that one overarching principle determines what is right. Past commitments and relationships matter as well as future consequences. Prima facie duties include fidelity, reparation, gratitude, justice, beneficence, self-improvement and non-maleficence. These duties can conflict, and we may overlook relevant considerations or misjudge consequences. Hence intuitive knowledge of the duties yields only fallible judgments about particular actions. The pluralist structure later informs Beauchamp and Childress's four principles of medical ethics.",
-      "text": "Prima facie duties",
+      "passage": "Sidgwick's three phases end at fundamental intuitive principles; why should further justification stop there? Moore broadens intrinsic goodness beyond happiness but retains maximizing good as the criterion of rightness. Ross rejects that single criterion: prima facie duties can conflict, making particular judgments fallible. Medical ethics illustrates this pluralism.",
+      "text": "Medical ethics",
       "kind": "Contextual explanation",
-      "title": "What is a prima facie duty?",
-      "explanation": "It is a morally relevant reason that may be outweighed by another reason. Plural duties help explain why medical decisions can involve several independent principles.",
+      "title": "Why does pluralism matter in medicine?",
+      "explanation": "Medical decisions can involve several independent principles, not one master principle. Beauchamp and Childress illustrate how Ross's plural approach can guide applied ethical practice.",
       "source": {
         "author": "Rowland Stout",
         "work": "Twentieth-Century Moral Philosophy",
@@ -518,15 +518,15 @@
         ]
       },
       "added_value": "Clarifies the immediate distinction and its role in the visible reasoning.",
-      "simple": "It is a morally relevant reason that may be outweighed by another reason.",
-      "why_here": "Plural duties help explain why medical decisions can involve several independent principles.",
-      "remember": "Several reasons, one decision.",
+      "simple": "Medical decisions can involve several independent principles, not one master principle.",
+      "why_here": "Beauchamp and Childress illustrate how Ross's plural approach can guide applied ethical practice.",
+      "remember": "Several principles, one decision.",
       "sourceDepthId": "source-depth-h112-ross-medicine"
     },
     {
       "id": "h112-continental-sensibility",
       "chapter": "ch1-1-2",
-      "passage": "Continental discussions of our responsibility to others parallel this particularist approach. Buber's I–Thou relationship treats the other as an end rather than an object, yet answers the infinitely particular situation instead of applying Kant's moral law; it also constitutes one's relationship with God. Levinas develops ethics through encounter with the unknowable Other. Scheler's axiology makes emotions disclose objective values; our nature as feeling creatures and our perception of value partly constitute one another.",
+      "passage": "Williams's thick ethical concepts combine description and evaluation. Gilligan's ethics of care can reframe a problem instead of pitting principles against each other. Murdoch's attentive perception and Continental discussions of our responsibility to others extend concern for particular people.",
       "text": "Continental discussions of our responsibility to others",
       "kind": "Contextual explanation",
       "title": "What connects these approaches?",
@@ -548,8 +548,8 @@
     {
       "id": "h112-existential-ambiguity",
       "chapter": "ch1-1-2",
-      "passage": "Charles Taylor understands free self-definition as a rationally revisable reconceptualization of conflicting evaluations. By contrast existentialists understand radical choice as unconstrained even by rationality as a whole: value is created through choice and cannot guide it externally. Beauvoir treats freedom as an end, criticizing dishonesty, inauthenticity and tyranny. Yet free self-definition fixes meaning and thereby constrains freedom, the tension she calls ambiguity.",
-      "text": "existentialists understand radical choice",
+      "passage": "Charles Taylor makes self-definition rationally revisable; existentialists understand radical choice as unconstrained even by rationality. Beauvoir makes freedom an end, yet each act of self-definition fixes meaning and thus restricts freedom: ambiguity.",
+      "text": "radical choice",
       "kind": "Contextual explanation",
       "title": "Why does freedom produce ambiguity?",
       "explanation": "A radical choice creates meaning rather than following an already fixed value. Giving a situation settled meaning is also a constraint on freedom.",
@@ -570,7 +570,7 @@
     {
       "id": "h112-preference-ramsey",
       "chapter": "ch1-1-2",
-      "passage": "Ramsey's measures of utility through choices and belief through bets support rational choice theory, game theory and Harsanyi's preference utilitarianism. The preference satisfaction approach can measure utility for welfare economics and cost–benefit analysis. But moving from the truism that we do what we prefer to the claim that we ought to maximize preference satisfaction is unjustified. Preferences may themselves require rational and moral evaluation rather than being fixed outside practical reason.",
+      "passage": "Nozick's experience-machine example challenges mental-state accounts of happiness. Ramsey's preference satisfaction approach makes utility measurable; moving from what people prefer to what they should prefer is nonetheless unjustified.",
       "text": "preference satisfaction approach",
       "kind": "Contextual explanation",
       "title": "Does measuring preference settle what is rational?",
@@ -592,7 +592,7 @@
     {
       "id": "h112-agent-causation",
       "chapter": "ch1-1-2",
-      "passage": "Hard determinists regard the scientific picture as threatening responsibility; compatibilists deny the threat; libertarians reject determinism (الحتمية). Richard Taylor's agent causation insists that the agent's role cannot be reduced to mental events causing behavior. Chisholm argues free agency requires some events caused by the agent alone, a metaphysically costly proposal. Dennett warns that the possibility of doing otherwise depends on what is held fixed; moving from determinism to personal inability can equivocate.",
+      "passage": "Davidson unites Humean causation with Kantian rational intelligibility: belief–desire reasons rationalize and cause action. Responsibility poses further problems: causal origination and alternative possibilities. Taylor and Chisholm defend agent causation; Dennett challenges equivocation about what could have happened otherwise.",
       "text": "agent causation",
       "kind": "Contextual explanation",
       "title": "What is the agent's causal role?",
@@ -614,7 +614,7 @@
     {
       "id": "h112-singer-sentience",
       "chapter": "ch1-1-2",
-      "passage": "Singer extends moral consideration to all and only sentient beings (الكائنات ذات الإحساس), accepting controversial implications for animal rights, abortion and euthanasia while acknowledging practical complications. Parfit argues that as yet unborn people count alongside existing beings: future generations matter. His account of personal identity (الهوية الشخصية) treats future selves as psychologically connected but distinct beings. These considerations reach into environmental and reproductive ethics.",
+      "passage": "Singer extends moral consideration to all and only sentient beings, allowing for practical complications. Parfit includes future generations and understands future selves through psychological continuity rather than strict identity.",
       "text": "Singer extends moral consideration",
       "kind": "Contextual explanation",
       "title": "Why is sentience important?",
@@ -635,7 +635,7 @@
     {
       "id": "h112-rule-collapse",
       "chapter": "ch1-1-2",
-      "passage": "Hare's intuitive level uses rules and dispositions developed for utility; critical thinking can override them when direct calculation demands it. Harrod instead combines an independently Kantian justification of following rules with a utilitarian way of selecting them: the generalization principle (مبدأ التعميم) judges rules by what would happen if everyone followed them. Smart argues the best universal rule may itself be act-utilitarian, so rule-utilitarianism collapses into act-utilitarianism. Lyons identifies formulations that avoid collapse, although these may be less plausible.",
+      "passage": "If releasing a known murderer prevents greater harm, the act-utilitarian judge must release the murderer despite justice. Rules of thumb and cultivated motives do not bind against clear utility; Hare's critical level may override intuitive rules. Harrod's generalization principle adds independent Kantian rule-following; Smart argues it collapses into act-utilitarianism, while Lyons distinguishes noncollapsing formulations.",
       "text": "collapses into act-utilitarianism",
       "kind": "Contextual explanation",
       "title": "Why might rule-utilitarianism collapse?",
@@ -657,7 +657,7 @@
     {
       "id": "h112-moore-meaning",
       "chapter": "ch1-1-2",
-      "passage": "G. E. Moore distinguishes determining which things are good from defining the meaning of good. The first is an extensional inquiry; the second is intensional. The naturalistic fallacy consists in mistaking an extensional analysis for an intensional definition. The open question argument tests the distinction: even knowing that something gives pleasure, we can genuinely ask whether it is good. If goodness simply meant pleasure, this would be as closed as asking whether a vixen is a fox. The test needs care because competence with a word does not guarantee transparent knowledge of its meaning.",
+      "passage": "Moore's open question argument tests whether a description defines goodness: even knowing something gives pleasure, we can ask whether it is good. The test needs care because meaning is not always transparent. Humean internalism adds a motivational question: why care about the proposed property?",
       "text": "open question argument",
       "kind": "Contextual explanation",
       "title": "Why is the question open?",
@@ -678,7 +678,7 @@
     {
       "id": "h112-nozick-experience",
       "chapter": "ch1-1-2",
-      "passage": "Consequentialism evaluates outcomes independently of the agent's particular obligations, interests and entitlements. Utilitarianism understands the good as happiness; ideal utilitarianism includes other goods. Sidgwick takes happiness hedonistically, as pleasure and enjoyment; Moore includes beauty; Griffin includes accomplishment, understanding, flourishing and relationships. Nozick's experience-machine example challenges any account of value exhausted by internal mental states: refusing simulated achievement suggests we value actual achievement.",
+      "passage": "Nozick's experience-machine example challenges mental-state accounts of happiness. Ramsey's preference satisfaction approach makes utility measurable; moving from what people prefer to what they should prefer is nonetheless unjustified.",
       "text": "experience-machine example",
       "kind": "Contextual explanation",
       "title": "Why might someone refuse the machine?",
@@ -699,8 +699,8 @@
     {
       "id": "h112-baier-gewirth",
       "chapter": "ch1-1-2",
-      "passage": "A parallel Hobbesian project grounds adherence to rules in self-interest, commitment, or rights. Baier treats moral reasons as overriding self-interest while seeking a self-interested basis for their priority; Toulmin appeals to harmony of interests instead. The Prisoners' Dilemma exposes the weakness of unqualified self-interest: cooperative rules benefit everyone, but each can benefit by cheating when others comply. Universal cheating leaves all worse off. Gauthier argues that rationality includes commitment sufficient to sustain cooperation; Gewirth argues it is irrational to insist on one's own generic rights while denying others' comparable rights.",
-      "text": "self-interest, commitment, or rights",
+      "passage": "The Prisoners' Dilemma exposes the limits of self-interest: individually advantageous cheating can destroy cooperative benefits. Gauthier makes commitment rationally binding; Gewirth requires consistency between one's own generic rights and others' rights.",
+      "text": "limits of self-interest",
       "kind": "Contextual explanation",
       "title": "Why introduce commitment or rights?",
       "explanation": "A rational agent may need to keep a commitment even when immediate advantage points elsewhere. These approaches seek constraints beyond calculating individual gain on every occasion.",
@@ -720,7 +720,7 @@
     {
       "id": "h112-foot-thick",
       "chapter": "ch1-1-2",
-      "passage": "Moral perception unites reason, perception and cultivated emotion. Emotions can themselves be justified. McDowell's account makes virtue the capacity to recognize what is right, not a procedure of imitating a virtuous person from outside moral practice. For this reason Moore's open question has no force against thoroughgoing Aristotelian sensibility theory. Williams distinguishes thick ethical concepts, rich in both description and evaluation, from thin terms such as good and right; Foot's example of rudeness illustrates their inseparability.",
+      "passage": "Williams's thick ethical concepts combine description and evaluation. Gilligan's ethics of care can reframe a problem instead of pitting principles against each other. Murdoch's attentive perception and Continental discussions of our responsibility to others extend concern for particular people.",
       "text": "thick ethical concepts",
       "kind": "Contextual explanation",
       "title": "What makes an ethical concept thick?",
