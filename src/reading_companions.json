@@ -6,11 +6,11 @@
     {
       "id": "h111-russell-idealism",
       "chapter": "ch1-1-1",
-      "passage": "Russell initially described analysis as finding simpler elements within a complex claim.",
-      "text": "Russell initially described analysis",
+      "passage": "Analysis became a way of identifying, diagnosing and solving philosophical problems.",
+      "text": "decompositional analysis",
       "kind": "Contextual explanation",
-      "title": "What does Russell mean by analysis?",
-      "explanation": "Russell tries to understand a complicated statement by examining its simpler parts and how they fit together. Moran introduces this as an early method of analytic philosophy. Later thinkers change the method, so this is a starting point rather than the definition of the entire tradition.",
+      "title": "What decompositional analysis does",
+      "explanation": "A complex is understood by identifying the simpler elements on which it depends. This is an early analytic method, not a doctrine accepted unchanged by every later analyst.",
       "source": {
         "author": "Dermot Moran",
         "work": "Towards an Assessment of Twentieth-Century Philosophy",
@@ -19,10 +19,10 @@
           29
         ]
       },
-      "added_value": "Resolves the immediate reader question by restating the nearby point in simpler words and showing its role in Moran's current argument. Extra original-source detail lives in the separate optional Source Depth appendix.",
-      "simple": "Russell tries to understand a complicated statement by examining its simpler parts and how they fit together.",
-      "why_here": "Moran introduces this as an early method of analytic philosophy. Later thinkers change the method, so this is a starting point rather than the definition of the entire tradition.",
-      "remember": "Russell: examine the parts of a complex claim.",
+      "added_value": "Clarifies the local concept and its role; the adjacent Source Depth record supplies further primary-source particulars.",
+      "simple": "A complex is understood by identifying the simpler elements on which it depends.",
+      "why_here": "This is an early analytic method, not a doctrine accepted unchanged by every later analyst.",
+      "remember": "Complexes presuppose simples.",
       "sourceDepthId": "source-depth-h111-russell-idealism"
     },
     {
@@ -70,11 +70,11 @@
     {
       "id": "h111-naturalism-critique",
       "chapter": "ch1-1-1",
-      "passage": "while Kantian and phenomenological thinkers continued to ask how an objective world can be known by a subject.",
+      "passage": "across epistemology, ethics, philosophy of mind and science",
       "text": "Naturalism expanded",
       "kind": "Contextual explanation",
-      "title": "What is naturalism doing in this discussion?",
-      "explanation": "Naturalism looks mainly to nature and the sciences when explaining how things work. Moran contrasts its growing influence with philosophers who also ask how our knowledge can be objective. He is comparing approaches to a shared question, not changing the subject.",
+      "title": "Why naturalism and transcendental philosophy conflict",
+      "explanation": "Naturalist approaches seek philosophical understanding through nature and natural science. The transcendental response instead asks how objective knowledge is possible for a knowing subject.",
       "source": {
         "author": "Dermot Moran",
         "work": "Towards an Assessment of Twentieth-Century Philosophy",
@@ -82,20 +82,20 @@
           5
         ]
       },
-      "added_value": "Resolves the immediate reader question by restating the nearby point in simpler words and showing its role in Moran's current argument. Extra original-source detail lives in the separate optional Source Depth appendix.",
-      "simple": "Naturalism looks mainly to nature and the sciences when explaining how things work.",
-      "why_here": "Moran contrasts its growing influence with philosophers who also ask how our knowledge can be objective. He is comparing approaches to a shared question, not changing the subject.",
-      "remember": "Two approaches; one question about knowledge.",
+      "added_value": "Clarifies the local concept and its role; the adjacent Source Depth record supplies further primary-source particulars.",
+      "simple": "Naturalist approaches seek philosophical understanding through nature and natural science.",
+      "why_here": "The transcendental response instead asks how objective knowledge is possible for a knowing subject.",
+      "remember": "Nature versus the conditions of objectivity.",
       "sourceDepthId": "source-depth-h111-naturalism-critique"
     },
     {
       "id": "h111-freud-later",
       "chapter": "ch1-1-1",
-      "passage": "Around 1900, Freud's work,",
-      "text": "Freud's work",
+      "passage": "The years around 1900 mark multiple beginnings",
+      "text": "Freud’s work",
       "kind": "Contextual explanation",
-      "title": "Why does Freud appear among philosophers?",
-      "explanation": "Moran is pointing to different intellectual beginnings around 1900. Their effects were not all the same. Freud represents a major new way of thinking about the mind, while the other names in this paragraph mark developments in logic and philosophy. This is a historical overview, not a list of one school.",
+      "title": "Why Freud belongs to this account",
+      "explanation": "Psychoanalysis begins at the turn of the century, but its academic philosophical reception is delayed. A work can inaugurate a cultural movement before becoming central to professional philosophy.",
       "source": {
         "author": "Dermot Moran",
         "work": "Towards an Assessment of Twentieth-Century Philosophy",
@@ -104,20 +104,20 @@
           10
         ]
       },
-      "added_value": "Resolves the immediate reader question by restating the nearby point in simpler words and showing its role in Moran's current argument. Extra original-source detail lives in the separate optional Source Depth appendix.",
-      "simple": "Moran is pointing to different intellectual beginnings around 1900. Their effects were not all the same.",
-      "why_here": "Freud represents a major new way of thinking about the mind, while the other names in this paragraph mark developments in logic and philosophy. This is a historical overview, not a list of one school.",
-      "remember": "One period can have several different beginnings.",
+      "added_value": "Clarifies the local concept and its role; the adjacent Source Depth record supplies further primary-source particulars.",
+      "simple": "Psychoanalysis begins at the turn of the century, but its academic philosophical reception is delayed.",
+      "why_here": "A work can inaugurate a cultural movement before becoming central to professional philosophy.",
+      "remember": "Beginnings and reception need not coincide.",
       "sourceDepthId": "source-depth-h111-freud-later"
     },
     {
       "id": "h111-husserl-development",
       "chapter": "ch1-1-1",
-      "passage": "Husserl opposed psychologism and developed phenomenology as a description of what appears to consciousness.",
-      "text": "phenomenology as a description",
+      "passage": "thinking and knowing must be clarified through what presents itself in intuition.",
+      "text": "phenomenological description",
       "kind": "Contextual explanation",
-      "title": "What does phenomenological description mean here?",
-      "explanation": "Husserl asks us to describe carefully how something appears in conscious experience before forcing it into an explanation. Moran uses this method to show another influential route into questions about knowledge. Husserl and Frege both cared about logic and objectivity, even though their methods developed differently.",
+      "title": "What is phenomenological description?",
+      "explanation": "Phenomenology describes what appears in experience as it is given. This method distinguishes the ideal object from the acts through which consciousness reaches it.",
       "source": {
         "author": "Dermot Moran",
         "work": "Towards an Assessment of Twentieth-Century Philosophy",
@@ -126,20 +126,20 @@
           11
         ]
       },
-      "added_value": "Resolves the immediate reader question by restating the nearby point in simpler words and showing its role in Moran's current argument. Extra original-source detail lives in the separate optional Source Depth appendix.",
-      "simple": "Husserl asks us to describe carefully how something appears in conscious experience before forcing it into an explanation.",
-      "why_here": "Moran uses this method to show another influential route into questions about knowledge. Husserl and Frege both cared about logic and objectivity, even though their methods developed differently.",
-      "remember": "Husserl: begin by describing experience.",
+      "added_value": "Clarifies the local concept and its role; the adjacent Source Depth record supplies further primary-source particulars.",
+      "simple": "Phenomenology describes what appears in experience as it is given.",
+      "why_here": "This method distinguishes the ideal object from the acts through which consciousness reaches it.",
+      "remember": "Given object; intentional act.",
       "sourceDepthId": "source-depth-h111-husserl-development"
     },
     {
       "id": "h111-quine-holism",
       "chapter": "ch1-1-1",
-      "passage": "Quine attacked the analytic–synthetic distinction and argued that our beliefs meet experience as an interconnected body, not one statement at a time.",
+      "passage": "statements about the external world confront sense experience together",
       "text": "analytic–synthetic distinction",
       "kind": "Contextual explanation",
-      "title": "Which distinction did Quine challenge?",
-      "explanation": "The analytic–synthetic distinction separates truths said to depend on meaning from truths said to depend on how the world is. Quine questions whether this neat separation holds. Moran includes him to show that analytic philosophy revised some of its own earlier assumptions.",
+      "title": "What Quine’s two criticisms target",
+      "explanation": "Quine denies an absolute split between truths of meaning and truths of fact. He also rejects individual verification, so empirical testing concerns an interconnected system of claims.",
       "source": {
         "author": "Dermot Moran",
         "work": "Towards an Assessment of Twentieth-Century Philosophy",
@@ -148,20 +148,20 @@
           19
         ]
       },
-      "added_value": "Resolves the immediate reader question by restating the nearby point in simpler words and showing its role in Moran's current argument. Extra original-source detail lives in the separate optional Source Depth appendix.",
-      "simple": "The analytic–synthetic distinction separates truths said to depend on meaning from truths said to depend on how the world is.",
-      "why_here": "Quine questions whether this neat separation holds. Moran includes him to show that analytic philosophy revised some of its own earlier assumptions.",
-      "remember": "Quine challenged a familiar boundary between kinds of truth.",
+      "added_value": "Clarifies the local concept and its role; the adjacent Source Depth record supplies further primary-source particulars.",
+      "simple": "Quine denies an absolute split between truths of meaning and truths of fact.",
+      "why_here": "He also rejects individual verification, so empirical testing concerns an interconnected system of claims.",
+      "remember": "Two dogmas: analyticity and reductionism.",
       "sourceDepthId": "source-depth-h111-quine-holism"
     },
     {
       "id": "h111-europe-concept",
       "chapter": "ch1-1-1",
-      "passage": "Husserl, Patočka, Derrida, and Habermas debated its intellectual inheritance and the limits of European identity.",
+      "passage": "his remedy is self-reflective meditation",
       "text": "Europe itself became a philosophical question",
       "kind": "Contextual explanation",
-      "title": "Why is Europe a philosophical question?",
-      "explanation": "Here 'Europe' means more than a place on a map. Philosophers also argue about the ideas and traditions associated with it. Moran has been discussing wars, migration and changing intellectual centres. He now asks how that history changes the way philosophers understand Europe's identity.",
+      "title": "Why Europe is a philosophical concept",
+      "explanation": "Europe designates a disputed cultural and philosophical inheritance, not just a place. The very terms used to classify twentieth-century philosophy have their own contested histories.",
       "source": {
         "author": "Dermot Moran",
         "work": "Towards an Assessment of Twentieth-Century Philosophy",
@@ -170,10 +170,10 @@
           27
         ]
       },
-      "added_value": "Resolves the immediate reader question by restating the nearby point in simpler words and showing its role in Moran's current argument. Extra original-source detail lives in the separate optional Source Depth appendix.",
-      "simple": "Here 'Europe' means more than a place on a map. Philosophers also argue about the ideas and traditions associated with it.",
-      "why_here": "Moran has been discussing wars, migration and changing intellectual centres. He now asks how that history changes the way philosophers understand Europe's identity.",
-      "remember": "Europe is both a place and a contested intellectual idea.",
+      "added_value": "Clarifies the local concept and its role; the adjacent Source Depth record supplies further primary-source particulars.",
+      "simple": "Europe designates a disputed cultural and philosophical inheritance, not just a place.",
+      "why_here": "The very terms used to classify twentieth-century philosophy have their own contested histories.",
+      "remember": "Europe: geographical name and contested inheritance.",
       "sourceDepthId": "source-depth-h111-europe-concept"
     },
     {
@@ -351,11 +351,11 @@
     {
       "id": "h111-frege-politics",
       "chapter": "ch1-1-1",
-      "passage": "Frege helped establish the precise logical treatment of statements and meanings.",
+      "passage": "His influence on epistemology and ethics was limited.",
       "text": "precise logical treatment",
       "kind": "Contextual explanation",
-      "title": "What does Frege contribute to this story?",
-      "explanation": "Frege used precise logic to study how statements work, including forms that ordinary grammar may hide. Moran identifies this as a major foundation of twentieth-century philosophy. Frege's role here is to show a new tool for questions about language and thought.",
+      "title": "What makes Frege foundational?",
+      "explanation": "Frege developed logical tools for identifying the structure and content of thought. Their influence crosses language, science, mind and metaphysics, rather than being confined to mathematics.",
       "source": {
         "author": "Dermot Moran",
         "work": "Towards an Assessment of Twentieth-Century Philosophy",
@@ -364,20 +364,20 @@
           13
         ]
       },
-      "added_value": "Resolves the immediate reader question by restating the nearby point in simpler words and showing its role in Moran's current argument. Extra original-source detail lives in the separate optional Source Depth appendix.",
-      "simple": "Frege used precise logic to study how statements work, including forms that ordinary grammar may hide.",
-      "why_here": "Moran identifies this as a major foundation of twentieth-century philosophy. Frege's role here is to show a new tool for questions about language and thought.",
-      "remember": "Frege: clearer tools for logical structure.",
+      "added_value": "Clarifies the local concept and its role; the adjacent Source Depth record supplies further primary-source particulars.",
+      "simple": "Frege developed logical tools for identifying the structure and content of thought.",
+      "why_here": "Their influence crosses language, science, mind and metaphysics, rather than being confined to mathematics.",
+      "remember": "Logical form and content.",
       "sourceDepthId": "source-depth-h111-frege-politics"
     },
     {
       "id": "h111-tradition-labels",
       "chapter": "ch1-1-1",
-      "passage": "The later opposition between analytic and Continental philosophy can obscure their shared origins.",
+      "passage": "Geographical labels become unreliable as methods and thinkers cross national boundaries.",
       "text": "analytic and Continental philosophy",
       "kind": "Contextual explanation",
-      "title": "Why are analytic and Continental philosophy mentioned together?",
-      "explanation": "They are names for influential philosophical traditions, but they do not describe two completely separate groups. Moran explains that both faced some of the same older questions. Their later differences make more sense once those shared beginnings are understood.",
+      "title": "Why the two labels are difficult",
+      "explanation": "The labels distinguish influential traditions, but neither geography nor a single method defines them exactly. Their shared problems and internal changes make a simple opposition misleading.",
       "source": {
         "author": "Dermot Moran",
         "work": "Towards an Assessment of Twentieth-Century Philosophy",
@@ -386,20 +386,20 @@
           14
         ]
       },
-      "added_value": "Resolves the immediate reader question by restating the nearby point in simpler words and showing its role in Moran's current argument. Extra original-source detail lives in the separate optional Source Depth appendix.",
-      "simple": "They are names for influential philosophical traditions, but they do not describe two completely separate groups.",
-      "why_here": "Moran explains that both faced some of the same older questions. Their later differences make more sense once those shared beginnings are understood.",
-      "remember": "Different methods can grow from shared questions.",
+      "added_value": "Clarifies the local concept and its role; the adjacent Source Depth record supplies further primary-source particulars.",
+      "simple": "The labels distinguish influential traditions, but neither geography nor a single method defines them exactly.",
+      "why_here": "Their shared problems and internal changes make a simple opposition misleading.",
+      "remember": "Different methods, overlapping problems.",
       "sourceDepthId": "source-depth-h111-tradition-labels"
     },
     {
       "id": "h111-political-philosophy-return",
       "chapter": "ch1-1-1",
-      "passage": "Political philosophy became prominent again through writers such as Arendt and, later, Rawls.",
+      "passage": "Marxist-Leninist doctrine and Western Marxism followed distinct paths.",
       "text": "Political philosophy became prominent again",
       "kind": "Contextual explanation",
-      "title": "Why does political philosophy enter the history?",
-      "explanation": "Political philosophy asks about questions such as justice, government and how people should live together. Moran is showing how war, persecution and changes in academic life affected what philosophers studied. Political philosophy's growing prominence is part of that historical development.",
+      "title": "Why political philosophy’s timing matters",
+      "explanation": "Political conflict shaped the century long before political philosophy became a major academic field again. The timing shows that historical events and the development of academic disciplines do not move in simple parallel.",
       "source": {
         "author": "Dermot Moran",
         "work": "Towards an Assessment of Twentieth-Century Philosophy",
@@ -407,20 +407,20 @@
           31
         ]
       },
-      "added_value": "Resolves the immediate reader question by restating the nearby point in simpler words and showing its role in Moran's current argument. Extra original-source detail lives in the separate optional Source Depth appendix.",
-      "simple": "Political philosophy asks about questions such as justice, government and how people should live together.",
-      "why_here": "Moran is showing how war, persecution and changes in academic life affected what philosophers studied. Political philosophy's growing prominence is part of that historical development.",
-      "remember": "Historical events also change philosophical priorities.",
+      "added_value": "Clarifies the local concept and its role; the adjacent Source Depth record supplies further primary-source particulars.",
+      "simple": "Political conflict shaped the century long before political philosophy became a major academic field again.",
+      "why_here": "The timing shows that historical events and the development of academic disciplines do not move in simple parallel.",
+      "remember": "Political upheaval precedes disciplinary revival.",
       "sourceDepthId": "source-depth-h111-political-philosophy-return"
     },
     {
       "id": "h111-history-philosophy",
       "chapter": "ch1-1-1",
-      "passage": "Philosophy must also examine its own history: ideas, names, and inherited problems do not have fixed meanings outside the debates that formed them.",
+      "passage": "An intelligible history must recognize a rationale in intellectual developments",
       "text": "Philosophy must also examine its own history",
       "kind": "Contextual explanation",
-      "title": "Why must philosophy study its own past?",
-      "explanation": "A philosophical idea can be understood differently as later thinkers question or reinterpret it. Moran is warning against a history that simply lists winners, losers and dates. The changing meaning of ideas helps explain why philosophy's development is not one straight line.",
+      "title": "Why philosophical history matters",
+      "explanation": "Understanding a concept includes understanding the problems and assumptions from which it developed. History is part of philosophical inquiry, not merely a catalogue of names and dates.",
       "source": {
         "author": "Dermot Moran",
         "work": "Towards an Assessment of Twentieth-Century Philosophy",
@@ -429,10 +429,10 @@
           25
         ]
       },
-      "added_value": "Resolves the immediate reader question by restating the nearby point in simpler words and showing its role in Moran's current argument. Extra original-source detail lives in the separate optional Source Depth appendix.",
-      "simple": "A philosophical idea can be understood differently as later thinkers question or reinterpret it.",
-      "why_here": "Moran is warning against a history that simply lists winners, losers and dates. The changing meaning of ideas helps explain why philosophy's development is not one straight line.",
-      "remember": "Understanding an idea also involves its history.",
+      "added_value": "Clarifies the local concept and its role; the adjacent Source Depth record supplies further primary-source particulars.",
+      "simple": "Understanding a concept includes understanding the problems and assumptions from which it developed.",
+      "why_here": "History is part of philosophical inquiry, not merely a catalogue of names and dates.",
+      "remember": "Rationale without a predetermined destiny.",
       "sourceDepthId": "source-depth-h111-history-philosophy"
     },
     {

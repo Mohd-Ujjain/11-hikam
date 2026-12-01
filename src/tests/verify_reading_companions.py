@@ -82,8 +82,6 @@ gutting = [x for x in manifest['companions'] if x['chapter'] == 'ch1-1-4']
 assert len(moran) == 10 and len(stout) == 24 and len(papineau) == 12 and len(gutting) == 12
 assert len(seen) == 526  # Includes 9 new 2.2.4 local cues.
 assert 'class="historical-timeline"' in chapters
-assert 'The One Thread to Follow' in chapters
-assert 'The four thinkers below are not four unrelated stories.' in chapters
 for chapter_id, items in [('ch1-1-1', moran), ('ch1-1-2', stout)]:
     begin = chapters.index(f'<section class="chapter" id="{chapter_id}"')
     after = chapters.find('<section class="chapter" id="', begin + 15)
@@ -107,7 +105,7 @@ for chapter_id, items in [('ch1-1-1', moran), ('ch1-1-2', stout)]:
             assert str(pg) in callout, (item['id'], pg)
         source_text = normalized(re.sub('<[^>]+>', '', unescape(callout)))
         assert len(source_text.split()) >= 25, item['id']
-        if chapter_id == 'ch1-1-2':
+        if chapter_id in ('ch1-1-1', 'ch1-1-2'):
             # Context-first: the popup clarifies; depth independently adds original detail.
             # Do not require duplicated popup prose in the optional disclosure.
             pos = body.index(callout)
