@@ -41,7 +41,7 @@ class CountLayers(HTMLParser):
                 self.stack = self.stack[:i]
                 break
     def handle_data(self, text):
-        words = re.findall(r"[\w’'-]+", text, flags=re.UNICODE)
+        words = [w for w in text.split() if any(c.isalnum() for c in w)]
         if any(depth for _,depth,_ in self.stack):
             self.counts["depth"] += len(words)
         elif any(aid for _,_,aid in self.stack):
@@ -52,16 +52,18 @@ class CountLayers(HTMLParser):
 parser = CountLayers()
 parser.feed(body)
 counts = parser.counts
-# Source-proportionate planning bands, not hard ceilings for a 30-page reading.
-assert all(v > 0 for v in counts.values()), counts
+# Strict user-approved ceilings; meaningful headings and labels included.
+assert 0 < counts["prose"] <= 850, counts
+assert 0 < counts["aids"] <= 1150, counts
+assert counts["prose"] + counts["aids"] <= 2000 and counts["depth"] > 0, counts
 assert counts["depth"] > 300, "Further source details not retained"
 assert 'id="ch1-1-3" style="--hue:248;"' in chapter
 assert 'Original author: <strong>David Papineau</strong>' in chapter
 assert 'Blackwell Companion to Philosophy' in chapter
 assert "In This Chapter — Two Questions About Science" in chapter
 assert len(re.findall(r'<h3 class="subsec">', body)) == 15
-assert len(re.findall(r'<details class="hikam-source-depth-inline"', body)) == 9
-assert len(re.findall(r' class="hikam-source-depth-item"', body)) == 9
+assert len(re.findall(r'<details class="hikam-source-depth-inline"', body)) == 18
+assert len(re.findall(r' class="hikam-source-depth-item"', body)) == 18
 
 # The three source quotations are exact excerpts from printed pp. 286, 288, 306.
 for quote in [
@@ -102,7 +104,7 @@ for phrase in ("positive knowledge", "pure research", "established truth", "suit
 for retired in ("box tip","checkpoint","hierarchy"):
     assert f'class="{retired}"' not in body
 blocks = re.findall(r'<details class="hikam-source-depth-inline"[\s\S]*?</details>', body)
-assert len(blocks)==9
+assert len(blocks)==18
 for block in blocks:
     assert " open" not in block.split(">",1)[0]
     assert body[:body.index(block)].rstrip().endswith("</p>")
@@ -128,20 +130,20 @@ for kind,label,payload in re.findall(r'<div class="box (concept|definition|mista
         assert 1<=len(paras)<=2 and all(words(x)<=20 for x in paras)
     if kind=="memory":
         mem.append((flat(label).removeprefix("MMemory — "),flat(paras[0])))
-assert {k:len(v) for k,v in inventory.items()}=={"concept":1,"definition":9,"mistake":2,"highyield":3,"memory":8},inventory
+assert {k:len(v) for k,v in inventory.items()}=={"concept":1,"definition":9,"mistake":2,"highyield":3,"memory":3},inventory
 assert 40<=inventory["concept"][0]<=75
 assert mem==[(flat(a),flat(b)) for a,b in re.findall(r"<li><b>(.*?)</b><span>(.*?)</span></li>",revision)]
 for term,definition in re.findall(r'<div class="kd-term">(.*?)</div><div class="kd-def">(.*?)</div>',revision):
     assert words(term+" "+definition)<=20,term
-assert body.count('class="analogy"')==3
+assert body.count('class="analogy"')==2
 assert "Source Example — Sodium and Potassium (pp. 286–287)" in body
-assert "Source Argument — The Dutch Book (p. 293)" in body
+assert "The Dutch Book argument motivates coherence" in visible
 assert "Source Illustration — Müller–Lyer (Figure 9.1, p. 296)" in body
 assert body.count('class="concept-rel"')==1
 assert body.count('class="golden-quote"')==3
 assert "P(H|E) = P(H) × P(E|H) / P(E)" in body
 assert "P(B|A) &lt; P(B)" in body and body.count("Source-text note:")==2
-for region,shapes in ((body,[[3,3],[3,4],[3,4],[3,3],[3,4],[3,3],[3,4]]),(revision,[(3,6)])):
+for region,shapes in ((body,[[3,3],[3,4],[3,4],[3,3],[3,4],[3,4],[3,3],[3,4]]),(revision,[(3,6)])):
     tables=re.findall(r'<table class="comparison">([\s\S]*?)</table>',region)
     assert len(tables)==len(shapes)
     for table,(ncols,nrows) in zip(tables,shapes):
@@ -149,6 +151,8 @@ for region,shapes in ((body,[[3,3],[3,4],[3,4],[3,3],[3,4],[3,3],[3,4]]),(revisi
         assert all(words(cell)<=20 for cell in re.findall(r'<t[dh](?: [^>]*)?>([\s\S]*?)</t[dh]>',table))
 archive=(ROOT/"src/archive/pre-redevelopment-2026-11-21/dossier-1.1.3-before-2026-12-01-study-aid-refinement.html").read_bytes()
 assert hashlib.sha1(f"blob {len(archive)}\0".encode()+archive).hexdigest()=="8876cec6816cb37e5237d890960a2d094da4ffbe"
+new_archive=(ROOT/"src/archive/pre-redevelopment-2026-11-21/dossier-1.1.3-before-2026-12-01-concise-correction.html").read_bytes()
+assert hashlib.sha1(f"blob {len(new_archive)}\0".encode()+new_archive).hexdigest()=="7413057afe5855739bacad8b087346fe926a00a6"
 assert revision.count('<h2 class="endh">')==6
 assert revision.count('class="examq-cat"')==5
 assert all(x.get("simple") and x.get("why_here") and x.get("remember") for x in json.loads((ROOT/"src/reading_companions.json").read_text(encoding="utf-8"))["companions"] if x["chapter"]=="ch1-1-3")
