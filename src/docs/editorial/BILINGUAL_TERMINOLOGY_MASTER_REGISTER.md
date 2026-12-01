@@ -1,7 +1,7 @@
 # Takhassus Dossiers — Bilingual Terminology Master Register
 
 **توحيد المصطلحات الفلسفية والعلمية بين العربية والإنجليزية**  
-Version 0.5 · 1 December 2026 · Editorial working register  
+Version 0.6 · 1 December 2026 · Editorial working register  
 Suggested repository location: `src/docs/editorial/BILINGUAL_TERMINOLOGY_MASTER_REGISTER.md`
 
 ## 1. Binding rules for this pass
@@ -698,7 +698,7 @@ Source baseline: d53d0c57997ad99f4642d87306119cf4b15379be. All nineteen active a
 | deists | الطبيعيون الإلهيون | 2.2.2 |
 | natural theology | اللاهوت الطبيعي | 2.2.2 |
 | Dasein | الوجود المتعين | 2.2.2 |
-| actual existence | الوجود الواقعي | 2.2.2 |
+| facticity | الوجود الواقعي | 2.2.2 (source explicitly identifies Facticity; context-specific) |
 | rational theology | اللاهوت العقلي | 2.2.2 |
 | physical evil | الشر الفيزيقي | 2.2.2 |
 | cosmology | الكسمولوجيا | 2.2.2 |
@@ -715,7 +715,7 @@ Source baseline: d53d0c57997ad99f4642d87306119cf4b15379be. All nineteen active a
 | material cause | العلة المادية | 2.2.3 |
 | formal cause | العلة الصورية | 2.2.3 |
 | efficient cause | العلة الفاعلة | 2.2.3 |
-| completing cause | العلة المتممة | 2.2.3 |
+| final cause | العلة المتممة | 2.2.3 (source definition: that for the sake of which the thing exists) |
 | first existent | الموجود الأول | 2.2.3 |
 | divine science | العلم الإلهي | 2.2.3 |
 | contingent existent | ممكن الوجود | 2.2.3 |
@@ -753,3 +753,427 @@ Source baseline: d53d0c57997ad99f4642d87306119cf4b15379be. All nineteen active a
 | thisness | الهوية الفردية | 2.2.6 |
 | essence | الماهية | 2.2.6 |
 | species | النوع | 2.2.6 |
+
+
+## Whole-book technical depth supplement — 1 December 2026
+
+The following are contextual placements, not claims of universally interchangeable translations or explicitly bilingual original wording. The source's definitions and distinctions govern every occurrence. See [technical depth pass](WHOLE_BOOK_TECHNICAL_TERMINOLOGY_DEPTH_PASS_2026_12_01.md) and [review data](data/whole_book_terminology_review_2026_12_01.json). Terms held for sense, placement or protected-text reasons are not approved for automatic insertion.
+
+| English contextual form | Arabic contextual form | Dossier placements |
+|---|---|---|
+| absence of evidence | عدم الوجدان | 3-2-7 |
+| absolute existence | الوجود المطلق | 2-2-3 |
+| actualization of deeds | إظهار العمل | 3-5-2 |
+| agent's end | الهدف الفاعلي | 3-6-4 |
+| alienation | الاغتراب | 2-2-1 |
+| Alterable practice | الممارسة القابلة للتغيير | 2-1-1 |
+| amino acids | الأحماض الأمينية | 3-4-4, 3-4-5, 3-4-9 |
+| Analogy | القياس التمثيلي | 3-4-6 |
+| analytic philosophy | الفلسفة التحليلية | 1-1-5 |
+| analytic–synthetic distinction | التمييز بين التحليلي والتركيبي | 1-1-1 |
+| Anarchists | الفوضويون | 2-1-5 |
+| animistic theory | المذهب الحيوي | 3-1-5 |
+| antibody-based immunity | المناعة بالأجسام المضادة | 3-4-7 |
+| anxiety | القلق | 2-2-1 |
+| apparent conflict | التعارض الظاهري | 3-8-2 |
+| Argument | الحجة | 3-1-1 |
+| assent | التصديق | 3-6-4 |
+| ATP hydrolysis | التحلل المائي لـATP | 3-4-7 |
+| authentic religion | الدين الأصيل | 3-3-5 |
+| authority of society | سلطة المجتمع | 3-7-1 |
+| avoidance of possible harm | دفع الضرر المحتمل | 3-6-2 |
+| awareness | الوعي | 3-2-6 |
+| Axoneme | الأكسونيم | 3-4-4 |
+| basic function | الوظيفة الأساسية | 3-4-7 |
+| Basic type | النمط الأساسي | 3-4-8 |
+| Bayes's theorem | مبرهنة بايز | 1-1-3 |
+| being-with-others | الوجود مع الآخرين | 2-2-1 |
+| beneficial mutations | الطفرات النافعة | 3-4-2 |
+| Besinnung | التأمل الذاتي النقدي | 1-1-1 |
+| binary oppositions | التقابل الثنائي | 1-1-4 |
+| Biochemistry | الكيمياء الحيوية | 3-4-4 |
+| biological evolution | تطور الأحياء | 3-4-3 |
+| BioLogos | الحياة بالكلمة الإلهية | 3-4-8 |
+| Black box | الصندوق الأسود | 3-4-6 |
+| bodily punishment | العقاب الجسمي | 3-5-4 |
+| bodily resurrection | بعث الأجساد | 2-2-3 |
+| bodily resurrection | المعاد الجسماني | 3-5-4 |
+| bringing into existence | الإيجاد | 3-2-4 |
+| caliphate | الخلافة | 3-6-3 |
+| Cambrian explosion | الانفجار الكمبري | 3-4-2 |
+| Catalyst | العامل الحفاز | 3-4-9 |
+| Catalyst specificity | نوعية العامل الحفاز | 3-4-9 |
+| causal circularity | الدور القبلي | 3-2-4 |
+| Causal origination | النشوء السببي | 1-1-2 |
+| causality | العلية | 3-1-4, 3-5-3 |
+| cGMP | غوانوزين أحادي الفوسفات الحلقي | 3-4-4, 3-4-5 |
+| challenge | التحدّي | 3-6-1, 3-6-4 |
+| change | التغير | 3-2-6 |
+| chemical fitness | الملاءمة الكيميائية | 3-2-3 |
+| chloroquine-complexity cluster | عنقود تعقيد مقاومة الكلوروكين | 3-4-8 |
+| choice | الاختيار | 3-7-3 |
+| Christological filter | المنظور الكريستولوجي | 3-3-7 |
+| Chronometer | الكرونومتر | 3-4-7 |
+| circularity | الدور | 3-6-5 |
+| clear and ambiguous cosmic signs | المحكم والمتشابه الكوني | 3-2-5 |
+| coercion | الإكراه | 2-1-1 |
+| combatants | المقاتلون | 2-1-3 |
+| common cause | العلة المشتركة | 1-1-3 |
+| common good | الصالح العام | 2-1-1 |
+| compensation | العوض | 3-6-3 |
+| completion of moral justice | المتمّم الأخلاقي | 3-7-2 |
+| Complex object | الجسم المعقد | 3-3-8 |
+| Compound irreducibility | عدم القابلية المركبة للاختزال | 3-4-6 |
+| compulsion | الإلجاء | 3-6-6 |
+| Computer simulations | المحاكاة الحاسوبية | 3-3-8 |
+| conception | التصور | 3-2-1, 3-3-4 |
+| Conceptual Scheme | المخطط المفهومي | 1-1-1 |
+| conflation of models | الخلط بين النماذج | 3-8-3 |
+| constant conjunction | الاقتران المطرد | 1-1-3 |
+| consultation | الشورى | 2-1-7 |
+| contingent existent | الممكن | 3-2-4, 3-3-3, 3-3-4 |
+| contingent existents | الممكنات | 3-5-4 |
+| contradiction | التناقض | 3-3-2, 3-8-2 |
+| contrariety | التضاد | 3-8-2 |
+| conventional existence | الوجود الاعتباري | 3-3-3 |
+| Corban | القربان المكرّس | 3-3-7 |
+| corroborating evidence | القرائن | 3-6-1 |
+| cosmological constant | الثابت الكوني | 3-2-3 |
+| covenant | الميثاق | 3-5-3 |
+| creation without prior matter | الخلق لا من شيء | 3-2-7 |
+| culpably negligent person | المقصّر | 3-6-4 |
+| Cult | الشعائر التعبدية | 3-3-7 |
+| cumulative corroboration | جمع القرائن والشواهد | 3-6-4 |
+| decompositional analysis | التحليل إلى العناصر | 1-1-1 |
+| defective father | الوالد المشوّه | 3-2-5 |
+| dependence | الافتقار | 3-2-1 |
+| descriptive content | المضمون الوصفي | 1-1-2 |
+| detailed certain assent | التصديق اليقيني التفصيلي | 3-6-4 |
+| detailed system of rights and duties | النظام الحقوقي التفصيلي | 3-7-3 |
+| determinism | الحتمية | 1-1-2 |
+| determinism | الجبرية | 3-1-5 |
+| determinism and choice | الجبر والاختيار | 2-2-2 |
+| devotional prescriptions | التعبّد | 3-8-3 |
+| dialectic | الجدل | 2-1-8 |
+| discursive practices | الممارسات الخطابية | 1-1-4 |
+| disenchantment of nature | نزع السحر عن العالم | 1-1-5 |
+| divine command | الأمر الإلهي | 3-1-3 |
+| divine decree | القضاء | 3-5-4 |
+| divine determination | القدر | 3-5-4 |
+| divine effective will | المشيئة | 3-5-1 |
+| divine election | الاصطفاء | 3-6-2 |
+| divine philosophy | الفلسفة الإلهية | 3-3-5 |
+| divine self-sufficiency | الغنى الإلهي | 3-3-2 |
+| divine witnessing | الشهود الإلهي | 3-7-1 |
+| divinity | الألوهية | 3-3-3 |
+| DNA | الحمض النووي | 3-4-2 |
+| DNA | الحمض النووي الريبوزي منقوص الأكسجين | 3-4-4, 3-4-6, 3-4-9 |
+| domain beyond unaided reason | منطقة الفراغ العقلي | 3-7-3 |
+| Duhem–Quine | أطروحة دوهيم–كواين | 1-1-3 |
+| dynein | الداينين | 3-4-4, 3-4-7 |
+| effects of agency | الأفاعيل | 3-2-7 |
+| Ekstasis | الخروج عن الذات المعتادة | 3-2-8 |
+| electromagnetic force | القوّة الكهرومغناطيسية | 3-2-3 |
+| Embedding Problem | مشكلة التضمين | 1-1-2 |
+| empirical method | المنهج الحسي التجريبي | 3-3-5 |
+| empirical testing | التجربة | 3-6-6 |
+| end of the act | الهدف الفعلي | 3-6-4 |
+| Enlightenment | عصر التنوير | 2-2-1 |
+| entropy | الإنتروبيا | 3-2-3, 3-4-9 |
+| entropy | الإنتروبي | 3-2-4 |
+| enzymes | الإنزيمات | 3-4-5 |
+| epistemic existence | الوجود المعرفي | 3-3-2 |
+| epistemology | نظرية المعرفة | 1-1-1 |
+| epistemology of science | نظرية المعرفة العلمية | 1-1-3 |
+| ethics | الأخلاق | 3-1-2 |
+| evidence of absence | دليل العدم | 3-2-7 |
+| evil prompting | الوسوسة | 3-5-3 |
+| evolution | التطور | 3-2-5 |
+| Evolutionary epistemology | نظرية المعرفة التطورية | 1-1-5 |
+| Evolutionary synthesis | التركيب التطوري | 3-4-5 |
+| excluded middle | الثالث المرفوع | 2-2-4 |
+| existence as a meaning | الوجود المعنوي | 3-3-2 |
+| existential meaning | المعنى الوجودي | 1-1-5 |
+| existential philosophy | الفلسفة الوجودية | 2-2-1 |
+| expertise | الخبرة المتخصصة | 2-1-4 |
+| explicit designation by a prior prophet | نصّ النبيّ السابق | 3-6-4 |
+| Extension | الماصدق | 1-1-2 |
+| fear | الخوف | 2-2-1 |
+| fibrin | الفيبرين | 3-4-4 |
+| Fibrinogen | الفيبرينوجين | 3-4-4 |
+| first cause | العلة الأولى | 2-2-1, 2-2-3 |
+| first principles | المبادئ الأولى | 2-2-1 |
+| first truth | الحق الأول | 2-2-3 |
+| following authority | التقليد | 3-6-4 |
+| foundational principle | الأصل البنائي | 3-7-1 |
+| free will | حرية الإرادة | 2-2-2 |
+| freedom of thought | حرية الفكر | 2-1-5 |
+| fundamentals of religion | أصول الدين | 3-6-6 |
+| GDP | غوانوزين ثنائي الفوسفات | 3-4-5 |
+| Gene regulatory network | شبكة تنظيم الجينات | 3-4-4 |
+| general assent | الإيمان الإجمالي | 3-6-4 |
+| general pairing | الزوجية العامة | 3-8-2 |
+| generalization principle | مبدأ التعميم | 1-1-2 |
+| genetic code | الشفرة الوراثية | 3-4-3 |
+| Genetic homeostasis | الاتزان الوراثي | 3-4-8 |
+| genetic relatedness | القرابة الوراثية | 3-4-8 |
+| Genetically directed organization | التنظيم الموجّه وراثيًا | 3-4-9 |
+| gnosis | العلم اللدني | 3-6-1 |
+| Gnosticism | الغنوصية | 3-6-1 |
+| God of the gaps | إله الفجوات | 3-8-2 |
+| governing authority | السلطة الحاكمة | 2-1-8 |
+| grace beyond justice | الفضل | 3-6-5 |
+| gradualism | التدرج | 3-4-3 |
+| gratitude for beneficence | الشكر على الإنعام | 3-7-2 |
+| gravitation | الجاذبية | 3-2-3 |
+| GTP | غوانوزين ثلاثي الفوسفات | 3-4-5 |
+| Guanylate cyclase | إنزيم محلقة الغوانيلات | 3-4-5 |
+| guardians | الحراس | 2-1-8 |
+| habituation | الاعتياد | 3-2-6 |
+| heat death | الموت الحراري | 3-2-4 |
+| hermeneutics | التأويلية | 1-1-1 |
+| hidden divine element | الإلهي الخفي | 3-7-1 |
+| hidden wisdoms | الحِكَم المكنونة | 3-8-3 |
+| human receptivity | الحاضنة الإنسانية | 3-7-2 |
+| hybridization | التهجين | 3-4-8 |
+| Hypothetical prescription | التوجيه الشرطي | 1-1-3 |
+| illicit gain | السحت | 3-6-3 |
+| Illusion | الوهم | 3-1-3 |
+| immaterial cause | العلة المجرّدة | 3-2-7 |
+| immaterial existent | المجرد | 3-3-3 |
+| incidental evil | الشر بالعرض | 3-5-3 |
+| Indirect route | المسار غير المباشر | 3-4-7 |
+| individual liberty | الحرية الفردية | 2-1-5 |
+| Induction | الاستقراء | 3-4-6 |
+| Inference | الاستدلال | 3-4-6 |
+| infinite regress | التسلسل | 3-3-4, 3-6-5 |
+| infinite regress of causes | تسلسل العلل | 3-2-4 |
+| innate demonstrative reason | العقل الفطري البرهاني | 3-7-3 |
+| innate disposition toward faith | الفطرة في الإيمان | 3-2-1 |
+| innate moral guidance | الهدي الأخلاقي | 3-7-2 |
+| innate nature | الفطرة | 3-7-1 |
+| innate nature in the general sense | الفطرة بمعناها العام | 3-2-1 |
+| innateness of religion | فطرية الدين | 3-6-6 |
+| integrity | العدالة | 3-6-1 |
+| integrity and precision | العدالة والضبط | 3-6-1 |
+| intellect, intellector and intelligible | عقل وعاقل ومعقول | 2-2-3 |
+| intelligent designer | الناظم المدرك | 3-2-7 |
+| Intension | المفهوم | 1-1-2 |
+| intentionality | القصدية | 1-1-1 |
+| Intermediate form | الشكل الوسيط | 3-4-8 |
+| interval between prophetic missions | الفترة | 3-6-5 |
+| intrinsic impossibility | المحال لذاته | 3-3-2 |
+| intrinsic self-sufficiency | الغنى بالذات | 3-5-3 |
+| Intuition | الحدس الأخلاقي | 1-1-2 |
+| ion channel | القناة الأيونية | 3-4-4, 3-4-5 |
+| jihad | الجهاد | 3-6-6 |
+| jizya | الجزية | 3-6-6 |
+| Just war theory | نظرية الحرب العادلة | 2-1-3 |
+| justice | العدل | 3-6-5 |
+| justice | العدالة | 3-7-1 |
+| Kantian critique | النقد الكانطي | 2-2-2 |
+| Knack | ملكة مكتسبة بالممارسة | 3-2-8 |
+| language-games | ألعاب اللغة | 1-1-1 |
+| last resort | الملاذ الأخير | 2-1-3 |
+| law of nature | القانون الطبيعي | 3-6-1 |
+| lemur | الليمور | 3-4-3 |
+| logically impossible | مستحيل منطقيًا | 3-1-2 |
+| logically possible | ممكن منطقيًا | 3-1-2 |
+| Logos | الكلمة الإلهية | 3-3-8, 3-4-8 |
+| Lord | الربّ | 3-6-2 |
+| macroevolution | التطور الكبروي | 3-4-2 |
+| major premise | الكبرى | 3-8-3 |
+| majority rule | حكم الأغلبية | 2-1-4 |
+| mass transmission | التواتر | 3-7-3 |
+| master–slave relation | علاقة السيد والعبد | 2-1-2 |
+| materialism | المادية | 3-1-4, 3-1-5, 3-2-2, 3-8-2 |
+| Maximal excellence | الكمال الأقصى | 3-1-3 |
+| measurement problem | مشكلة القياس | 1-1-3 |
+| mental existence | الوجود الذهني | 3-3-3 |
+| messenger | الرسول | 3-6-6 |
+| messengership | الرسالة | 3-6-2 |
+| Metabolism-first | الأيض أولًا | 3-4-9 |
+| metaphysics | الميتافيزيقا | 1-1-1, 2-2-6 |
+| metaphysics of science | ميتافيزيقا العلم | 1-1-3 |
+| methodological naturalism | الطبيعية المنهجية | 3-4-2 |
+| MicroRNA | الحمض النووي الريبوزي الميكروي | 3-4-7 |
+| microtubules | الأنيبيبات الدقيقة | 3-4-4 |
+| mind-body problem | مشكلة التفاعل بين النفس والبدن | 2-2-2 |
+| minor premise | الصغرى | 3-8-3 |
+| miraculous attestation | الإعجاز | 3-6-4 |
+| misinterpretation | سوء الفهم | 3-8-3 |
+| monotheism | التوحيد | 3-2-1 |
+| moral absolutism | الإطلاقية | 3-2-2 |
+| moral bond | الرابطة الأخلاقية | 2-1-6 |
+| moral judgment | الحكم الأخلاقي | 1-1-2 |
+| moral judgments | الأحكام الأخلاقية | 3-2-2 |
+| moral perfection | الكمال الأخلاقي | 3-1-3 |
+| moral values | القيم الأخلاقية | 3-7-1 |
+| morphology | المورفولوجيا | 3-4-2 |
+| motivational set | مجموعة الدوافع | 1-1-2 |
+| mutation | الطفرة | 3-4-3 |
+| mutual forbearance | الامتناع المتبادل عن العدوان | 2-1-3 |
+| My station and its duties | مقامي وواجباته | 2-1-6 |
+| nasnas | النسناس | 3-4-3 |
+| natural religion | الدين الطبيعي | 3-1-3, 3-6-2 |
+| naturalism | الطبيعية | 3-1-4 |
+| Naturalistic ethics | الأخلاق الطبيعيانية | 1-1-2 |
+| necessary concomitance | التلازم القهري | 3-5-4 |
+| necessary existent | واجب الوجود | 3-2-4 |
+| necessity proceeding from God | الوجوب عن الله | 3-6-4 |
+| Negative argument | الحجة السلبية | 3-4-7 |
+| Neo-Darwinian synthesis | التركيب الدارويني الحديث | 3-4-8 |
+| Non sequitur | مغالطة عدم اللزوم | 3-4-6 |
+| non-culpably ignorant person | القاصر | 3-6-4 |
+| non-discursive practices | الممارسات غير الخطابية | 1-1-4 |
+| Non-theism | عدم الإيمان بوجود إله | 3-1-1 |
+| nonexistence | العدم | 3-2-4, 3-3-4 |
+| nothingness | العدم | 2-2-1 |
+| Nuclear magnetic resonance | الرنين المغناطيسي النووي | 3-4-5 |
+| nucleotides | النيوكليوتيدات | 3-4-4 |
+| obligation incumbent on God | الوجوب على الله | 3-6-4 |
+| observable order | النظم الظاهر | 3-2-6 |
+| omnipotence | القدرة المطلقة | 3-1-3 |
+| omniscience | العلم المحيط | 3-1-3 |
+| ontological question | السؤال الوجودي | 3-2-2 |
+| option to rescind for defect | خيار العيب | 3-6-3 |
+| option to rescind for unfair price | خيار الغبن | 3-6-3 |
+| original sin | الخطيئة الأولى | 2-2-1 |
+| overextension of a judgment | التوسع الحكمي | 3-8-3 |
+| paleontology | علم الأحافير | 3-4-5 |
+| partial overlap | الاشتراك الجزئي | 3-8-2 |
+| particular | الجزئي | 2-2-4 |
+| Peptide bond | الرابطة الببتيدية | 3-4-9 |
+| personal identity | الهوية الشخصية | 1-1-2 |
+| philosophical introspection | الاستبطان الفلسفي | 2-1-2 |
+| philosophy of mind | فلسفة العقل | 1-1-1 |
+| phosphodiesterase | الفوسفوديستيراز | 3-4-4, 3-4-5 |
+| Platonism | الأفلاطونية | 2-2-5 |
+| pleiotropy | تعدد وظائف الجين | 3-4-2 |
+| Polemic | الجدل الهجومي | 3-3-6 |
+| polis | دولة المدينة | 1-1-5 |
+| political action | الفعل السياسي | 2-1-1 |
+| political authority | السلطة السياسية | 2-1-1 |
+| political obligation | الالتزام السياسي | 2-1-6 |
+| political practice | الممارسة السياسية | 2-1-1 |
+| popular morality | الأخلاق السائدة | 2-1-5 |
+| population genetics | جينات السكان | 3-4-2 |
+| positivist philosophy | الفلسفة الوضعية | 2-1-8 |
+| possible world | العالم الممكن | 3-1-3 |
+| Post-Europe | ما بعد أوروبا | 1-1-1 |
+| potentiality and actuality | القوة والفعل | 2-2-4 |
+| practical improbability | الاستبعاد في حدود العادة | 3-2-3 |
+| practical reason | العقل العملي | 3-2-1 |
+| practice of rational agents | السيرة العقلائية | 3-3-5 |
+| predestination | التقدير | 2-2-2 |
+| predication | الحمل | 2-2-6 |
+| predisposition and crisis | القابلية والتأزم | 3-2-5 |
+| primacy of clear evidence | تحكيم الواضح | 3-2-6 |
+| principle of non-contradiction | عدم التناقض | 2-2-4 |
+| Probabilistic cause | العلة الاحتمالية | 1-1-3 |
+| probability | الاحتمال | 3-3-8 |
+| problem of textual meaning | المشكلة الدلالية | 3-7-3 |
+| problem of textual transmission | المشكلة السندية | 3-7-3 |
+| Propensity | النزوع الاحتمالي | 1-1-3 |
+| prophet | النبي | 3-6-6 |
+| prophetic mission | البعثة | 3-6-4 |
+| proportionality | التناسب | 2-1-3 |
+| Protein | البروتين | 3-4-5 |
+| proximate cause | العلة القريبة | 3-3-5 |
+| Punctuated equilibrium | التوازن المتقطع | 3-4-8 |
+| pure good | الخير المحض | 3-5-1, 3-5-4 |
+| Quantum mechanics | ميكانيكا الكم | 1-1-3 |
+| radical freedom | الحرية الجذرية | 1-1-4 |
+| Radical pacifism | مذهب السلم الجذري | 2-1-3 |
+| rational apprehension | التعقل | 3-3-4 |
+| rational demonstration | البرهان العقلي | 3-3-4 |
+| realism | الواقعية | 3-3-5 |
+| reason | العقل | 3-7-2 |
+| receipt of the proof | بلوغ الحجة | 3-3-2 |
+| recipient of actualization | القابل | 3-5-4 |
+| recognized good | المعروف | 3-7-2 |
+| recognized good and condemned wrong | المعروف والمنكر | 3-7-2 |
+| Reference (Bedeutung) | المرجع | 1-1-1 |
+| reliability of testimony | الثقة في الرواية | 3-6-1 |
+| reliance on conjecture | الاعتماد على الظنون | 3-8-3 |
+| religious language | اللغة الدينية | 3-1-1, 3-1-3 |
+| Religious violence | العنف الديني | 3-3-7 |
+| remote cause | العلة البعيدة | 3-3-5 |
+| replication | التضاعف | 3-4-9 |
+| Representative points | المسائل النموذجية | 3-3-6 |
+| resurrection | المعاد | 2-2-3 |
+| Reticence | التحفظ في القول | 3-2-8 |
+| retinal | الريتينال | 3-4-4, 3-4-5 |
+| revealed law | الشريعة | 3-6-6 |
+| revealed laws | الشرائع | 3-6-6 |
+| rhodopsin | الرودوبسين | 3-4-4, 3-4-5 |
+| righteous action | العمل الصالح | 3-6-3 |
+| righteousness | الصلاح | 3-7-3 |
+| RNA | الحمض النووي الريبوزي | 3-4-9 |
+| rolls | لفائف الكتب | 2-2-5 |
+| science as actually practiced | العلم الموجود | 3-8-2 |
+| science as true knowledge | العلم المطلوب | 3-8-2 |
+| scientific fact | الحقيقة العلمية | 3-8-3 |
+| scientific knowledge | المعرفة العلمية | 1-1-5 |
+| secondary philosophical intelligible | المعقول الفلسفي الثانوي | 3-5-4 |
+| self as normative standard | معيارية الذات | 3-6-5 |
+| self-contradictory question | السؤال المتناقض | 3-5-2 |
+| self-evident rational principles | البديهيات العقلية | 3-6-6 |
+| self-rule | الحكم الذاتي | 2-1-4 |
+| self-scrutiny | محاسبة الذات | 1-1-4 |
+| Sense (Sinn) | المعنى | 1-1-1 |
+| sensible substance | الجوهر المحسوس | 2-2-4 |
+| sensory indication | الإشارة الحسية | 3-3-3 |
+| sentient beings | الكائنات ذات الإحساس | 1-1-2 |
+| sequence comparison | مقارنة التسلسلات | 3-4-7 |
+| series of originated events | جنس الحوادث | 3-2-4 |
+| simple existent | البسيط | 3-3-3 |
+| Social demarcator | محدد الحدود الاجتماعية | 3-3-7 |
+| socialization | التنشئة الاجتماعية | 2-1-1 |
+| spatial occupancy | التحيز | 3-3-3 |
+| Specificity | النوعية | 3-4-6 |
+| spirit of compliance | روح الامتثال | 3-6-2 |
+| spiritual discipline | الرياضة النفسية | 3-6-1 |
+| spiritual punishment | العقاب الروحي | 3-5-4 |
+| spontaneous generation | التولد التلقائي | 3-4-5 |
+| state of nature | حالة الطبيعة | 2-1-3 |
+| Structuralism | البنيوية | 1-1-4 |
+| substance | الجوهر | 2-2-4 |
+| substantial generation | الكون الجوهري | 2-2-6 |
+| sudden appearance | الظهور المفاجئ | 3-4-8 |
+| supererogatory level | مستوى الفضل | 3-7-2 |
+| supplication | الدعاء | 3-3-5 |
+| synergy | التآزر | 3-4-3 |
+| teleological view | التصور الغائي | 1-1-5 |
+| teleology | الغائية | 2-2-2, 3-4-4 |
+| temporally originated existent | الحادث | 3-2-4, 3-3-4 |
+| the impossible | المحال | 3-3-3 |
+| the promised Mahdi | المهدي الموعود | 3-6-3 |
+| Theism | الإيمان بوجود إله | 3-1-1 |
+| theory of Forms | نظرية المثل | 2-2-4 |
+| therapeutic asylum | المصح العلاجي | 1-1-4 |
+| Thermodynamics | الديناميكا الحرارية | 3-4-9 |
+| Thick concept | المفاهيم الأخلاقية الكثيفة | 1-1-2 |
+| thrombin | الثرومبين | 3-4-4 |
+| transducin | الترانسديوسين | 3-4-4, 3-4-5 |
+| transformation as punishment | المسخ | 3-4-3 |
+| transformation of essence | انقلاب الذات | 3-5-4 |
+| Transitional form | الشكل الانتقالي | 3-4-8 |
+| tree of life | شجرة الحياة | 3-4-2 |
+| trial | البلاء | 3-6-3 |
+| trust in God | التوكّل | 3-3-2 |
+| underlying order | النظم الباطن | 3-2-6 |
+| unity of religion | وحدة الدين | 3-6-2 |
+| universal major premise | الكبرى الكلية | 3-8-3 |
+| unseen realm | عالم الغيب | 3-6-6 |
+| utilitarian principle | المبدأ النفعي | 3-7-1 |
+| vestigial organs | الأعضاء الأثرية | 3-4-2 |
+| voluntary almsgiving | الصدقة المستحبة | 3-6-3 |
+| well-being | الرفاهية | 3-2-2 |
+| well-being | الرفاه | 3-3-7 |
+| will of love and approval | إرادة المحبة والرضا | 3-5-1 |
+| willed for another end | المراد لغيره | 3-6-5 |
+| willed for its own sake | المراد لذاته | 3-6-5 |
+| worldly livelihood | المعاش | 3-6-3 |
+| worthiness of worship | استحقاق العبادة | 3-3-3 |
+| X-ray crystallography | علم البلورات بالأشعة السينية | 3-4-5 |
