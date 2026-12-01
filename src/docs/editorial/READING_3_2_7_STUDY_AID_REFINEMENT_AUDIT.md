@@ -1,0 +1,3 @@
+# 3.2.7 source-led study-aid refinement
+
+Editable original and three Total Recalls consulted. Assigned printed pages 27, 29–34; p. 28 absent. Three objections, four responses to first objection, distinction between dialectical entailment and independent evidence, design alternatives and nature dilemma, independence from human benefit, origination syllogism and essential/temporal distinction, material change, creation not from anything and concluding al-Kafi narration preserved. Main teaching rebuilt with direct exposition and bounded comparison cells. Preliminary whitespace counts 674 prose / 633 aids; source-proportionate variance if below planning bands. No shared design changes. Verification pending.
