@@ -6,7 +6,7 @@
     {
       "id": "h111-russell-idealism",
       "chapter": "ch1-1-1",
-      "passage": "Analysis became a way of identifying, diagnosing and solving philosophical problems.",
+      "passage": "Russell’s decompositional analysis discovers simples presupposed by complexes. Yet Hylton’s account of Bradley and McTaggart shows that Russell and Moore inherited idealist criticisms of empiricism even while rejecting idealism.",
       "text": "decompositional analysis",
       "kind": "Contextual explanation",
       "title": "What decompositional analysis does",
@@ -15,6 +15,8 @@
         "author": "Dermot Moran",
         "work": "Towards an Assessment of Twentieth-Century Philosophy",
         "printedPages": [
+          16,
+          17,
           28,
           29
         ]
@@ -70,7 +72,7 @@
     {
       "id": "h111-naturalism-critique",
       "chapter": "ch1-1-1",
-      "passage": "across epistemology (نظرية المعرفة), ethics, philosophy of mind and science",
+      "passage": "Naturalism expanded, but transcendental inquiry resists naturalizing normativity. Husserl sees naturalism as threatening rigorous philosophy: objectivity is correlated with subjectivity, not a thing in itself independent of the knower.",
       "text": "Naturalism expanded",
       "kind": "Contextual explanation",
       "title": "Why naturalism and transcendental philosophy conflict",
@@ -91,7 +93,7 @@
     {
       "id": "h111-freud-later",
       "chapter": "ch1-1-1",
-      "passage": "The years around 1900 mark multiple beginnings",
+      "passage": "Nietzsche’s death, Freud’s work, Husserl’s Prolegomena, Moore’s objective propositions and Russell’s encounter with Peano mark the beginnings around 1900. Nietzsche and Freud influenced philosophy unevenly and relatively late. Heidegger and Wittgenstein probably dominated; Husserl and Frege have rival foundational claims.",
       "text": "Freud’s work",
       "kind": "Contextual explanation",
       "title": "Why Freud belongs to this account",
@@ -113,7 +115,7 @@
     {
       "id": "h111-husserl-development",
       "chapter": "ch1-1-1",
-      "passage": "thinking and knowing must be clarified through what presents itself in intuition.",
+      "passage": "Husserl’s phenomenological description clarifies what appears in intuition. Ideal meanings and numbers exist independently of being thought, yet intentional acts give access to them. Their relation to the transcendental ego motivates the later transcendental turn.",
       "text": "phenomenological description",
       "kind": "Contextual explanation",
       "title": "What is phenomenological description?",
@@ -135,7 +137,7 @@
     {
       "id": "h111-quine-holism",
       "chapter": "ch1-1-1",
-      "passage": "statements about the external world confront sense experience together",
+      "passage": "Quine’s 1951 critique rejects the analytic–synthetic distinction as illusory and reductionism as mistaken. Experience tests statements collectively: every statement, even a logical law, is revisable. Davidson’s third dogma rejects scheme/content separation; empiricism’s distinctive character becomes doubtful. These successive critiques illustrate continuity through revision.",
       "text": "analytic–synthetic distinction",
       "kind": "Contextual explanation",
       "title": "What Quine’s two criticisms target",
@@ -157,7 +159,7 @@
     {
       "id": "h111-europe-concept",
       "chapter": "ch1-1-1",
-      "passage": "his remedy is self-reflective meditation",
+      "passage": "Europe itself became a philosophical question. Husserl sees mathematized nature separating objective properties from subjective experience and fact from value; his remedy is Besinnung, but his concept excludes nomadic Roma. Patočka, Derrida and Habermas offer distinct responses.",
       "text": "Europe itself became a philosophical question",
       "kind": "Contextual explanation",
       "title": "Why Europe is a philosophical concept",
@@ -351,7 +353,7 @@
     {
       "id": "h111-frege-politics",
       "chapter": "ch1-1-1",
-      "passage": "His influence on epistemology and ethics was limited.",
+      "passage": "Frege’s precise logical treatment of content and quantification shapes language, science, mind and metaphysics, less so ethics and epistemology. His association with Bruno Bauch’s right-wing society and anti-Catholic and anti-Semitic diary entries belong to the historical assessment.",
       "text": "precise logical treatment",
       "kind": "Contextual explanation",
       "title": "What makes Frege foundational?",
@@ -373,8 +375,8 @@
     {
       "id": "h111-tradition-labels",
       "chapter": "ch1-1-1",
-      "passage": "Geographical labels become unreliable as methods and thinkers cross national boundaries.",
-      "text": "analytic and Continental philosophy",
+      "passage": "Analytic and Continental philosophy share nineteenth-century origins: logic, mathematics, psychology and resistance to speculative idealism and reductive naturalism. Both confront skepticism, relativism and meaning. Neither geography nor one fixed method defines either tradition.",
+      "text": "Analytic and Continental philosophy",
       "kind": "Contextual explanation",
       "title": "Why the two labels are difficult",
       "explanation": "The labels distinguish influential traditions, but neither geography nor a single method defines them exactly. Their shared problems and internal changes make a simple opposition misleading.",
@@ -395,7 +397,7 @@
     {
       "id": "h111-political-philosophy-return",
       "chapter": "ch1-1-1",
-      "passage": "Marxist-Leninist doctrine and Western Marxism followed distinct paths.",
+      "passage": "Political philosophy became prominent again relatively late. Western Marxism differs from doctrinaire Marxism-Leninism; Arendt, Berlin and Popper precede Rawls’s theoretical transformation. Sartre, Merleau-Ponty, Fanon and Marcuse contribute critiques of colonialism, imperialism and advanced industrial society.",
       "text": "Political philosophy became prominent again",
       "kind": "Contextual explanation",
       "title": "Why political philosophy’s timing matters",
@@ -416,7 +418,7 @@
     {
       "id": "h111-history-philosophy",
       "chapter": "ch1-1-1",
-      "passage": "An intelligible history must recognize a rationale in intellectual developments",
+      "passage": "Philosophy must also examine its own history. Hegel makes history philosophical self-comprehension. An intelligible rationale must coexist with contingency; concepts’ histories challenge present assumptions.",
       "text": "Philosophy must also examine its own history",
       "kind": "Contextual explanation",
       "title": "Why philosophical history matters",

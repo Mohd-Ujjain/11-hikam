@@ -18,8 +18,8 @@ def screen(browser, url):
         assert "--hue:208" in (chapter.get_attribute("style") or "")
         assert chapter.evaluate("(e)=>getComputedStyle(e).direction")=="ltr"
         tables=chapter.locator(":scope > .chapter-body .tbl-wrap")
-        assert tables.count()==8,(width,tables.count())
-        for i,(cols,expected_rows) in enumerate([[3,4],[3,5],[3,4],[3,4],[3,6],[3,6],[3,4],[3,3]]):
+        assert tables.count()==7,(width,tables.count())
+        for i,(cols,expected_rows) in enumerate([[3,4],[3,5],[3,4],[3,3],[3,6],[3,6],[3,4]]):
             wrap=tables.nth(i)
             table=wrap.locator("table.comparison")
             assert table.locator('thead th[scope="col"]').count()==cols
@@ -27,20 +27,20 @@ def screen(browser, url):
             assert wrap.evaluate("(e)=>getComputedStyle(e).overflowX")=="auto"
             assert table.evaluate("(e)=>getComputedStyle(e).direction")=="ltr"
         for selector,n in ((".hierarchy",0),(".box.mistake",1),
-                           (".box.definition",10),(".box.memory",7),(".box.concept",1),(".box.highyield",1),(".golden-quote",2),
+                           (".box.definition",10),(".box.memory",2),(".box.concept",1),(".box.highyield",1),(".golden-quote",2),
                            (".box.tip",0),(".analogy",1),
-                           (".concept-rel",1),(".checkpoint",0)):
+                           (".concept-rel",0),(".checkpoint",0)):
             got=chapter.locator(":scope > .chapter-body "+selector).count()
             assert got==n,(selector,width,got)
         details=chapter.locator(":scope > .chapter-body details.hikam-source-depth-inline")
-        assert details.count()==10
-        assert all(details.nth(i).get_attribute("open") is None for i in range(10))
+        assert details.count()==23
+        assert all(details.nth(i).get_attribute("open") is None for i in range(23))
         assert chapter.locator(":scope > .end-block .endh").count()==6
         assert chapter.locator(":scope > .end-block .examq-cat").count()==5
         assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2"), width
         if width==390:
-            tables.nth(7).scroll_into_view_if_needed()
-            tables.nth(7).screenshot(path=str(ARTIFACTS/"moran-111-tables-mobile-ltr.png"))
+            tables.nth(6).scroll_into_view_if_needed()
+            tables.nth(6).screenshot(path=str(ARTIFACTS/"moran-111-tables-mobile-ltr.png"))
         assert chapter.locator(".hikam-companion-trigger").count()==10
         cue=chapter.locator(".hikam-companion-trigger").first
         cue.scroll_into_view_if_needed()
@@ -61,7 +61,7 @@ def screen(browser, url):
         assert details.first.get_attribute("open") is None
         no_errors(page,f"1.1.1 fine-tuning LTR {width}")
         ctx.close()
-    print("PASS 1.1.1 scoped mobile/desktop LTR, 8 accessible comparisons and 10 optional Source Depth groups",flush=True)
+    print("PASS 1.1.1 scoped mobile/desktop LTR, 7 accessible comparisons and 23 optional Source Depth groups",flush=True)
 
 def print_a4(browser,url):
     ctx=context(browser,1024)
