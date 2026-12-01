@@ -739,11 +739,11 @@
     {
       "id": "h113-induction",
       "chapter": "ch1-1-3",
-      "passage": "Scientists observe heated sodium glowing orange and expect it always to do so. Induction moves from finite observations to a universal claim. But past cases cannot logically guarantee future ones.",
+      "passage": "Scientific knowledge claims typically extend beyond finite observations to general principles about how nature will behave. Induction supports such claims, but unlike deduction its premises do not guarantee its conclusion. Even if every observed A has been B, future As may not be Bs. The problem of induction is how past evidence can justify generalizations or predictions despite that logical gap.",
       "text": "finite observations",
       "kind": "Contextual explanation",
       "title": "Why is the number of observations a problem?",
-      "explanation": "The scientist saw only some cases, but the law claims to cover every case. Papineau first asks why those unobserved cases should follow the same rule. Limited evidence, unlimited claim.",
+      "explanation": "The observed cases are limited, but a universal law also describes unobserved and future cases. This gap explains why induction differs from a deductively valid inference.",
       "source": {
         "author": "David Papineau",
         "work": "Philosophy of Science",
@@ -752,19 +752,19 @@
           287
         ]
       },
-      "added_value": "Directly clarifies the immediate argument in Papineau's current paragraph, without opening an unrelated discussion.",
-      "simple": "The scientist saw only some cases, but the law claims to cover every case.",
-      "why_here": "Papineau first asks why those unobserved cases should follow the same rule.",
-      "remember": "Limited evidence, unlimited claim."
+      "added_value": "Explains the immediate concept and its argumentative role.",
+      "simple": "The observed cases are limited, but a universal law also describes unobserved and future cases.",
+      "why_here": "This gap explains why induction differs from a deductively valid inference.",
+      "remember": "Finite evidence, general conclusion."
     },
     {
       "id": "h113-popper-test",
       "chapter": "ch1-1-3",
-      "passage": "Karl Popper rejects induction as science’s foundation. Scientists propose conjectures, predict and test. One contrary case refutes a universal claim; a theory can survive a test without being proved.",
+      "passage": "Karl Popper rejects induction as the foundation of science. The scientist formulates a conjecture, derives a definite prediction and tests it; a failed prediction deductively refutes the universal claim, while a theory can survive a test without being proved. His demarcation criterion distinguishes science from superstition by falsifiability rather than provability. Astrology, Marxism and psychoanalysis are his examples of purportedly unfalsifiable systems: their defenders can reinterpret adverse outcomes instead of conceding failure.",
       "text": "a theory can survive a test",
       "kind": "Contextual explanation",
       "title": "What does surviving a test mean?",
-      "explanation": "The prediction succeeded, so this test did not disprove the theory. Popper treats it as an undefeated conjecture, not a proven truth. Survival is not proof.",
+      "explanation": "The prediction succeeds, so the test has not refuted the theory. For Popper, survival leaves an undefeated conjecture rather than proof of truth.",
       "source": {
         "author": "David Papineau",
         "work": "Philosophy of Science",
@@ -773,20 +773,20 @@
           288
         ]
       },
-      "added_value": "Directly clarifies the immediate argument in Papineau's current paragraph, without opening an unrelated discussion.",
-      "simple": "The prediction succeeded, so this test did not disprove the theory.",
-      "why_here": "Popper treats it as an undefeated conjecture, not a proven truth.",
-      "remember": "Survival is not proof.",
+      "added_value": "Explains the immediate concept and its argumentative role.",
+      "simple": "The prediction succeeds, so the test has not refuted the theory.",
+      "why_here": "For Popper, survival leaves an undefeated conjecture rather than proof of truth.",
+      "remember": "Survival is not deductive proof.",
       "sourceDepthId": "source-depth-h113-popper"
     },
     {
       "id": "h113-bayesian-update",
       "chapter": "ch1-1-3",
-      "passage": "Bayesians express belief on a scale from zero to one. Bayesian updating increases confidence when surprising evidence fits a hypothesis. Light bending supported relativity more than ordinary tides, which Newtonian theory also predicts.",
+      "passage": "Bayesians treat degrees of belief as subjective probabilities. Different people may assign different credences to one proposition, provided each conforms to the probability axioms. Bayesian updating revises belief in H on learning E by setting the new probability of H equal to its previous conditional probability given E. Evidence strongly supports H when it is probable given H but otherwise surprising. Light bending near the sun supports relativity much more than ordinary tides, which Newtonian theory also predicts. Repeated instances become less surprising and add progressively less support.",
       "text": "Bayesian updating",
       "kind": "Contextual explanation",
       "title": "How does evidence change belief?",
-      "explanation": "You become more or less confident in a hypothesis when new evidence appears. Papineau introduces degrees of belief to explain positive support for theories. Update confidence as evidence arrives.",
+      "explanation": "Evidence raises belief when it is likely if the hypothesis is true but otherwise unlikely. The updating recommendation sets the new credence to the old conditional credence given the evidence.",
       "source": {
         "author": "David Papineau",
         "work": "Philosophy of Science",
@@ -795,20 +795,20 @@
           292
         ]
       },
-      "added_value": "Directly clarifies the immediate argument in Papineau's current paragraph, without opening an unrelated discussion.",
-      "simple": "You become more or less confident in a hypothesis when new evidence appears.",
-      "why_here": "Papineau introduces degrees of belief to explain positive support for theories.",
-      "remember": "Update confidence as evidence arrives.",
+      "added_value": "Explains the immediate concept and its argumentative role.",
+      "simple": "Evidence raises belief when it is likely if the hypothesis is true but otherwise unlikely.",
+      "why_here": "The updating recommendation sets the new credence to the old conditional credence given the evidence.",
+      "remember": "Expected on H, surprising otherwise.",
       "sourceDepthId": "source-depth-h113-bayes"
     },
     {
       "id": "h113-convergence",
       "chapter": "ch1-1-3",
-      "passage": "Different starting beliefs can converge with enough evidence, but the convergence argument does not explain why a person expecting nature to change tomorrow is irrational.",
+      "passage": "The convergence argument promises that sufficient evidence and Bayesian updating can erase differences in initial beliefs within a suitable range. It does not work for every coherent prior, however. Someone who always expects nature to change tomorrow need never converge on Galileo's law. Bayesianism rightly regards this expectation as irrational but does not explain why; the problem of induction remains. Bayes's mathematical theorem constrains beliefs at one time, whereas the recommendation to update across times requires separate justification.",
       "text": "convergence argument",
       "kind": "Contextual explanation",
       "title": "Why do starting beliefs matter?",
-      "explanation": "Two scientists can begin with different expectations; the same evidence may not settle their disagreement. Papineau asks why some initial expectations count as rational and others do not. The prior needs justification too.",
+      "explanation": "Different reasonable priors can converge as evidence accumulates, but not all coherent priors have this property. A thinker who always expects nature to change tomorrow illustrates the unresolved justification of induction.",
       "source": {
         "author": "David Papineau",
         "work": "Philosophy of Science",
@@ -816,20 +816,20 @@
           292
         ]
       },
-      "added_value": "Directly clarifies the immediate argument in Papineau's current paragraph, without opening an unrelated discussion.",
-      "simple": "Two scientists can begin with different expectations; the same evidence may not settle their disagreement.",
-      "why_here": "Papineau asks why some initial expectations count as rational and others do not.",
-      "remember": "The prior needs justification too.",
+      "added_value": "Explains the immediate concept and its argumentative role.",
+      "simple": "Different reasonable priors can converge as evidence accumulates, but not all coherent priors have this property.",
+      "why_here": "A thinker who always expects nature to change tomorrow illustrates the unresolved justification of induction.",
+      "remember": "Convergence has conditions.",
       "sourceDepthId": "source-depth-h113-bayes"
     },
     {
       "id": "h113-observability",
       "chapter": "ch1-1-3",
-      "passage": "The observability problem differs from induction: can evidence justify belief in unseen entities, such as electrons? Realists say indirect evidence can; instrumentalists use theories as calculating tools without accepting their truth.",
+      "passage": "The observability problem concerns lack of sensory access, not the generality of a claim: even a particular electron attached to an oil drop poses it. Realists hold that observable facts can provide good indirect evidence for unobservables. Instrumentalists accept the usefulness of theories as calculating instruments but doubt our entitlement to believe them. Earlier semantic instrumentalism denied the literal meaningfulness of such claims; contemporary instrumentalism accepts their meaning while remaining sceptical about their truth.",
       "text": "observability problem",
       "kind": "Contextual explanation",
       "title": "How is this different from induction?",
-      "explanation": "Induction reaches beyond observed cases; unobservability concerns entities beyond direct sensation. Papineau now asks if indirect evidence can justify beliefs about invisible things. Unseen entity is not the same as untested case.",
+      "explanation": "Even a claim about one electron raises the question of evidence for an unobservable entity. Induction concerns the extension beyond observed cases; unobservability concerns sensory access to the subject.",
       "source": {
         "author": "David Papineau",
         "work": "Philosophy of Science",
@@ -837,20 +837,20 @@
           294
         ]
       },
-      "added_value": "Directly clarifies the immediate argument in Papineau's current paragraph, without opening an unrelated discussion.",
-      "simple": "Induction reaches beyond observed cases; unobservability concerns entities beyond direct sensation.",
-      "why_here": "Papineau now asks if indirect evidence can justify beliefs about invisible things.",
-      "remember": "Unseen entity is not the same as untested case.",
+      "added_value": "Explains the immediate concept and its argumentative role.",
+      "simple": "Even a claim about one electron raises the question of evidence for an unobservable entity.",
+      "why_here": "Induction concerns the extension beyond observed cases; unobservability concerns sensory access to the subject.",
+      "remember": "Unobserved case is not unobservable entity.",
       "sourceDepthId": "source-depth-h113-realism"
     },
     {
       "id": "h113-hanson",
       "chapter": "ch1-1-3",
-      "passage": "Norwood Hanson notes that two astronomers interpret sunrise differently; a physicist sees a particle pair where others see marks. Kuhn and Feyerabend argue that rival theories can lack a shared standard, or be incommensurable.",
+      "passage": "Norwood Hanson argues that pre- and post-Copernican astronomers interpret sunrise differently; an experienced physicist sees an electron–positron pair where a lay observer sees marks. The Müller–Lyer illusion likewise reveals background assumptions even in simple perception. Theory-dependence initially threatens instrumentalism's sharp distinction between observation and theory, but can also threaten realism by undermining confidence in observations themselves. Kuhn and Feyerabend call competing theories incommensurable when no theory-independent observational standard decides between them.",
       "text": "interpret sunrise differently",
       "kind": "Contextual explanation",
       "title": "How can the same sunrise be seen differently?",
-      "explanation": "Our beliefs shape how we understand the sight in front of us. Hanson’s example introduces disagreement about theory-independent observation. Seeing includes interpretation.",
+      "explanation": "A geocentric astronomer treats the Sun as moving around the Earth; a Copernican treats the Earth as rotating. Theoretical assumptions can shape immediate observation judgments, without showing that every judgment lacks independent authority.",
       "source": {
         "author": "David Papineau",
         "work": "Philosophy of Science",
@@ -859,19 +859,19 @@
           296
         ]
       },
-      "added_value": "Directly clarifies the immediate argument in Papineau's current paragraph, without opening an unrelated discussion.",
-      "simple": "Our beliefs shape how we understand the sight in front of us.",
-      "why_here": "Hanson’s example introduces disagreement about theory-independent observation.",
-      "remember": "Seeing includes interpretation."
+      "added_value": "Explains the immediate concept and its argumentative role.",
+      "simple": "A geocentric astronomer treats the Sun as moving around the Earth; a Copernican treats the Earth as rotating.",
+      "why_here": "Theoretical assumptions can shape immediate observation judgments, without showing that every judgment lacks independent authority.",
+      "remember": "Background theory shapes perception."
     },
     {
       "id": "h113-utd-support",
       "chapter": "ch1-1-3",
-      "passage": "For Papineau, consistent with the evidence does not mean equally supported by it. One theory may fit the data yet be less plausible than another. This challenges Popper’s demarcation criterion.",
+      "passage": "Being consistent with the evidence does not make theories equally well supported. Newtonian gravitation can be adjusted to fit contrary observations; this gives no reason to prefer it over general relativity. Underdetermination is particularly troublesome for Popperians because they reject positive inductive support. Duhem–Quine also challenges demarcation: even Newtonian physics can evade straightforward falsification by revising auxiliaries. The wider inductive inference to the most plausible compatible theory is legitimate, although why induction is legitimate remains unexplained.",
       "text": "consistent with the evidence",
       "kind": "Contextual explanation",
       "title": "Why is fitting evidence not enough?",
-      "explanation": "A theory may avoid contradicting observations yet still be less plausible than another. Papineau uses this difference to answer underdetermination and Popper. Fits is not best supported.",
+      "explanation": "Two rivals can avoid contradiction with the same data while one remains much more plausible. This distinction answers underdetermination only if evidence provides positive inductive support.",
       "source": {
         "author": "David Papineau",
         "work": "Philosophy of Science",
@@ -880,20 +880,20 @@
           299
         ]
       },
-      "added_value": "Directly clarifies the immediate argument in Papineau's current paragraph, without opening an unrelated discussion.",
-      "simple": "A theory may avoid contradicting observations yet still be less plausible than another.",
-      "why_here": "Papineau uses this difference to answer underdetermination and Popper.",
-      "remember": "Fits is not best supported.",
+      "added_value": "Explains the immediate concept and its argumentative role.",
+      "simple": "Two rivals can avoid contradiction with the same data while one remains much more plausible.",
+      "why_here": "This distinction answers underdetermination only if evidence provides positive inductive support.",
+      "remember": "Consistency is not equal support.",
       "sourceDepthId": "source-depth-h113-utd"
     },
     {
       "id": "h113-naturalism",
       "chapter": "ch1-1-3",
-      "passage": "Naturalized epistemology studies science through history, psychology and sociology. A hypothetical prescription says: if you want goal Y, use method X when evidence shows X achieves Y.",
+      "passage": "Naturalized epistemology investigates science empirically through history, sociology and psychology rather than seeking a priori criteria. Hume's is–ought gap prevents description alone from yielding unconditional prescriptions. Given an agreed aim Y and evidence that method X achieves it, a hypothetical prescription recommends X to achieve Y. The aim may be theoretical truth as well as predictive accuracy or technological fertility. Historical evidence might vindicate some inductive strategies as reliable, though this inference itself uses induction. Whether the circularity is vicious remains open: empirical reliability may suffice without a deductive guarantee.",
       "text": "hypothetical prescription",
       "kind": "Contextual explanation",
       "title": "How does studying science tell us what to do?",
-      "explanation": "Pick a goal first; then investigate which practices achieve it. This lets a naturalist recommend methods without deriving an ought from a bare is. If goal Y, choose effective method X.",
+      "explanation": "If Y is a chosen goal, empirical evidence that strategy X achieves Y gives a reason to choose X. The agreed aim supplies the normative condition missing from bare description.",
       "source": {
         "author": "David Papineau",
         "work": "Philosophy of Science",
@@ -902,20 +902,20 @@
           303
         ]
       },
-      "added_value": "Directly clarifies the immediate argument in Papineau's current paragraph, without opening an unrelated discussion.",
-      "simple": "Pick a goal first; then investigate which practices achieve it.",
-      "why_here": "This lets a naturalist recommend methods without deriving an ought from a bare is.",
-      "remember": "If goal Y, choose effective method X.",
+      "added_value": "Explains the immediate concept and its argumentative role.",
+      "simple": "If Y is a chosen goal, empirical evidence that strategy X achieves Y gives a reason to choose X.",
+      "why_here": "The agreed aim supplies the normative condition missing from bare description.",
+      "remember": "If Y, use effective means X.",
       "sourceDepthId": "source-depth-h113-naturalism"
     },
     {
       "id": "h113-causal-direction",
       "chapter": "ch1-1-3",
-      "passage": "Defining causal direction by earlier and later becomes circular if time’s order is explained by causes. David Lewis instead uses an event’s multiple future traces, such as fingerprints and recordings.",
+      "passage": "Defining causal direction by earlier and later faces two objections: simultaneous causes and effects seem possible, and explaining time's direction through causation would then be circular. Lewis appeals to the asymmetry of overdetermination: an ordinary effect has no multiple independent sufficient earlier causes, while a present action leaves many future traces. Remove the cause and the effect would normally disappear; remove one effect and the other traces still fix the cause. Reichenbach's probabilistic alternative contrasts normally independent causes of a given effect with correlated effects of a common cause.",
       "text": "causal direction",
       "kind": "Contextual explanation",
       "title": "Why not define causes as earlier events?",
-      "explanation": "If time’s direction is explained through causes, that definition goes in circles. Papineau therefore examines traces and probabilistic relations. Earlier does not automatically mean cause.",
+      "explanation": "If the direction of time itself is defined through causes and effects, the proposed definition is circular. Lewis and Reichenbach instead examine asymmetries in counterfactual traces and probabilistic relations.",
       "source": {
         "author": "David Papineau",
         "work": "Philosophy of Science",
@@ -924,19 +924,19 @@
           307
         ]
       },
-      "added_value": "Directly clarifies the immediate argument in Papineau's current paragraph, without opening an unrelated discussion.",
-      "simple": "If time’s direction is explained through causes, that definition goes in circles.",
-      "why_here": "Papineau therefore examines traces and probabilistic relations.",
-      "remember": "Earlier does not automatically mean cause."
+      "added_value": "Explains the immediate concept and its argumentative role.",
+      "simple": "If the direction of time itself is defined through causes and effects, the proposed definition is circular.",
+      "why_here": "Lewis and Reichenbach instead examine asymmetries in counterfactual traces and probabilistic relations.",
+      "remember": "Do not define each arrow by the other."
     },
     {
       "id": "h113-screening",
       "chapter": "ch1-1-3",
-      "passage": "Smoking raises cancer risk without making cancer inevitable. A falling barometer and rain are correlated but share falling air pressure as a cause. This common cause can screen off their association.",
+      "passage": "Quantum mechanics motivates the rejection of universal determinism in this discussion. Salmon's account requires causes to raise the probability of effects, not to guarantee them or make them highly probable. Smoking may increase cancer probability while leaving it relatively low. Probability-raising alone is insufficient: falling atmospheric pressure causes both a falling barometer and rain. A common cause can screen off the association between its effects when its presence and absence are considered separately. Whether such probabilistic relationships fully analyse causation remains disputed.",
       "text": "screen off",
       "kind": "Contextual explanation",
       "title": "What gets screened off?",
-      "explanation": "Once the shared cause is known, the first effect offers no further clue about the second. Papineau uses the barometer and rain to test a probabilistic account of causes. Common cause explains shared effects.",
+      "explanation": "With falling pressure fixed, a falling barometer gives no extra reason to expect rain; the same holds when pressure has not fallen. The shared cause accounts for the association rather than one effect causing the other.",
       "source": {
         "author": "David Papineau",
         "work": "Philosophy of Science",
@@ -945,20 +945,20 @@
           308
         ]
       },
-      "added_value": "Directly clarifies the immediate argument in Papineau's current paragraph, without opening an unrelated discussion.",
-      "simple": "Once the shared cause is known, the first effect offers no further clue about the second.",
-      "why_here": "Papineau uses the barometer and rain to test a probabilistic account of causes.",
-      "remember": "Common cause explains shared effects.",
+      "added_value": "Explains the immediate concept and its argumentative role.",
+      "simple": "With falling pressure fixed, a falling barometer gives no extra reason to expect rain; the same holds when pressure has not fallen.",
+      "why_here": "The shared cause accounts for the association rather than one effect causing the other.",
+      "remember": "Condition on the common cause.",
       "sourceDepthId": "source-depth-h113-screening"
     },
     {
       "id": "h113-single-case",
       "chapter": "ch1-1-3",
-      "passage": "Subjective probability measures belief; objective probability describes chance in nature. Frequency theories use repeated outcomes but struggle with single-case probabilities and hypothetical infinite sequences. Propensity theories take chance as a physical disposition.",
+      "passage": "Subjective probability measures belief; objective probability concerns chance in nature. Von Mises's frequency theory defines chance by relative frequencies. But single-case probabilities depend on choosing a relevant reference class, and finite sequences may deviate by luck. Infinite hypothetical sequences avoid finite sampling fluctuations but introduce abstract entities. Popper's early propensity theory restricts frequencies to a given experimental set-up; later propensity accounts treat single-case chances as primitive physical dispositions. The law of large numbers connects propensities with frequencies without defining one through the other. Both accounts still face the problem of statistical inference from finite samples.",
       "text": "single-case probabilities",
       "kind": "Contextual explanation",
-      "title": "Why is a single toss difficult for frequency theory?",
-      "explanation": "One coin toss belongs to different possible groups with different observed rates. Papineau asks how any one group can define the objective chance of that toss. One case; many reference classes.",
+      "title": "Why is one coin toss difficult for frequency theory?",
+      "explanation": "One toss belongs to multiple reference classes with potentially different relative frequencies. The frequency account needs a principled choice of relevant class; later propensity theories take single-case chance as primitive.",
       "source": {
         "author": "David Papineau",
         "work": "Philosophy of Science",
@@ -967,19 +967,19 @@
           309
         ]
       },
-      "added_value": "Directly clarifies the immediate argument in Papineau's current paragraph, without opening an unrelated discussion.",
-      "simple": "One coin toss belongs to different possible groups with different observed rates.",
-      "why_here": "Papineau asks how any one group can define the objective chance of that toss.",
-      "remember": "One case; many reference classes."
+      "added_value": "Explains the immediate concept and its argumentative role.",
+      "simple": "One toss belongs to multiple reference classes with potentially different relative frequencies.",
+      "why_here": "The frequency account needs a principled choice of relevant class; later propensity theories take single-case chance as primitive.",
+      "remember": "Which reference class?"
     },
     {
       "id": "h113-reduction",
       "chapter": "ch1-1-3",
-      "passage": "Historical reduction fails as a universal account because newer theories sometimes replace older ones. Metaphysical reduction asks whether everything is physical. Papineau distinguishes this possibility from reducing every special-science law to physics.",
+      "passage": "Historical reduction asks whether newer theories routinely explain earlier theories as true. It fails as a universal claim because some sciences replace false theories, though reduction may be normal where earlier theories are retained. Metaphysical reduction asks whether the sciences describe one physical reality. Higher-level events have physical effects, suggesting physical composition, but this does not establish full reduction. Token identity equates each particular higher-level event with a particular physical event. Aggression in different species can have different physical realizations, so no uniform physical definition or law need cover them. Special-science laws can remain sui generis.",
       "text": "Metaphysical reduction",
       "kind": "Contextual explanation",
       "title": "What does this kind of reduction ask?",
-      "explanation": "It asks if higher-level events are ultimately physical, not whether new theories preserve old ones. Papineau distinguishes this from the history of scientific theory change. Physical event need not have one type-law.",
+      "explanation": "The question is whether different sciences describe a single physical reality at different levels. Physical realization of each event does not establish a uniform lower-level definition or explanation of every higher-level law.",
       "source": {
         "author": "David Papineau",
         "work": "Philosophy of Science",
@@ -988,10 +988,10 @@
           313
         ]
       },
-      "added_value": "Directly clarifies the immediate argument in Papineau's current paragraph, without opening an unrelated discussion.",
-      "simple": "It asks if higher-level events are ultimately physical, not whether new theories preserve old ones.",
-      "why_here": "Papineau distinguishes this from the history of scientific theory change.",
-      "remember": "Physical event need not have one type-law.",
+      "added_value": "Explains the immediate concept and its argumentative role.",
+      "simple": "The question is whether different sciences describe a single physical reality at different levels.",
+      "why_here": "Physical realization of each event does not establish a uniform lower-level definition or explanation of every higher-level law.",
+      "remember": "Token identity is weaker than full reduction.",
       "sourceDepthId": "source-depth-h113-reduction"
     },
     {
