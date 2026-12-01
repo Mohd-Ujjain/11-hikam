@@ -128,7 +128,7 @@ for region,shapes in ((body,[(2,2),(3,3),(3,2),(3,3),(2,8)]),(revision,[(2,3)]))
     for table,(ncols,nrows) in zip(tables,shapes):
         assert "<caption>" in table and table.count('scope="col"')==ncols and table.count('scope="row"')==nrows
         assert all(words(cell)<=20 for cell in re.findall(r'<t[dh](?: [^>]*)?>([\s\S]*?)</t[dh]>',table))
-archive=(ROOT/"src/archive/pre-revamp-2026-11-05/dossier-1.1.5-before-2026-12-01-study-aid-refinement.html").read_bytes()
+archive=(ROOT/"src/archive/pre-redevelopment-2026-11-21/dossier-1.1.5-before-2026-12-01-study-aid-refinement.html").read_bytes()
 assert hashlib.sha1(f"blob {len(archive)}\0".encode()+archive).hexdigest()=="c8c70daa3c7d510e2c5cc801961fc617157832d9"
 
 headings = ("Chapter Summary", "One-Page Revision Sheet", "Key Definitions",
