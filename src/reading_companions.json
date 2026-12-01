@@ -2826,11 +2826,11 @@
     {
       "id": "h215-majority",
       "chapter": "ch2-1-5",
-      "passage": "Even representative government can produce tyranny of the majority. Mill therefore limits both s",
+      "passage": "Even representative government can produce tyranny of the majority. A fair electoral procedure cannot guarantee that minorities will be treated justly. Mill therefore reserves considerable power for the individual, limiting both state intervention and the proper use of public opinion to shape belief and behaviour.",
       "text": "tyranny of the majority",
       "kind": "Contextual explanation",
-      "title": "How can democracy still threaten liberty?",
-      "explanation": "People who win elections can enact laws that disadvantage those who did not vote with them. Wolff begins by showing why a fair procedure is not by itself a guarantee of fair treatment.",
+      "title": "Why is democracy not enough to protect liberty?",
+      "explanation": "A majority may use a fair voting procedure to impose laws that unjustly restrict a minority. This is why Mill seeks limits on the powers of representative government as well as on social pressure.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised Oxford University Press edition (2006), chapter 4: The Place of Liberty (printed pages)",
@@ -2838,20 +2838,20 @@
           104
         ]
       },
-      "added_value": "A precise local clarification of Wolff's current claim and why it occurs here; distinct source particulars remain separately cited in local optional depth.",
-      "simple": "People who win elections can enact laws that disadvantage those who did not vote with them.",
-      "why_here": "Wolff begins by showing why a fair procedure is not by itself a guarantee of fair treatment.",
-      "remember": "A majority can still oppress.",
+      "added_value": "Clarifies the local concept and its argumentative role.",
+      "simple": "A majority may use a fair voting procedure to impose laws that unjustly restrict a minority.",
+      "why_here": "This is why Mill seeks limits on the powers of representative government as well as on social pressure.",
+      "remember": "A fair vote can still produce injustice.",
       "sourceDepthId": "source-depth-h215-spectrum"
     },
     {
       "id": "h215-spectrum",
       "chapter": "ch2-1-5",
-      "passage": "Anarchists reject state restraint, but Mill fears that unrestrained people exploit one another;",
+      "passage": "Anarchists deny justified state restraint; without law, however, some people would exploit others. Hobbesian absolutism denies that sovereign power must respect individual liberty. Neither extreme is acceptable to Mill. Religion, press censorship and restrictions on sexual conduct test the grounds of interference: legitimate limits require a principle rather than arbitrary custom and popular morality.",
       "text": "Anarchists",
       "kind": "Contextual explanation",
-      "title": "Why doesn't more liberty simply mean no state?",
-      "explanation": "Without legal restraints, powerful or aggressive people can use their own freedom to exploit others. Wolff explains why Mill seeks a limit on government rather than eliminating all government.",
+      "title": "Why does Mill reject the absence of state restraint?",
+      "explanation": "If there is no enforceable law, some people may use their freedom to exploit others. Mill’s liberty requires restraints on harmful conduct without granting the sovereign unlimited power.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised Oxford University Press edition (2006), chapter 4: The Place of Liberty (printed pages)",
@@ -2859,20 +2859,20 @@
           105
         ]
       },
-      "added_value": "A precise local clarification of Wolff's current claim and why it occurs here; distinct source particulars remain separately cited in local optional depth.",
-      "simple": "Without legal restraints, powerful or aggressive people can use their own freedom to exploit others.",
-      "why_here": "Wolff explains why Mill seeks a limit on government rather than eliminating all government.",
-      "remember": "Liberty also needs some restraint.",
+      "added_value": "Clarifies the local concept and its argumentative role.",
+      "simple": "If there is no enforceable law, some people may use their freedom to exploit others.",
+      "why_here": "Mill’s liberty requires restraints on harmful conduct without granting the sovereign unlimited power.",
+      "remember": "Liberty is not the absence of all law.",
       "sourceDepthId": "source-depth-h215-spectrum"
     },
     {
       "id": "h215-custom",
       "chapter": "ch2-1-5",
-      "passage": "Anarchists reject state restraint, but Mill fears that unrestrained people exploit one another;",
+      "passage": "Anarchists deny justified state restraint; without law, however, some people would exploit others. Hobbesian absolutism denies that sovereign power must respect individual liberty. Neither extreme is acceptable to Mill. Religion, press censorship and restrictions on sexual conduct test the grounds of interference: legitimate limits require a principle rather than arbitrary custom and popular morality.",
       "text": "arbitrary custom and popular morality",
       "kind": "Contextual explanation",
-      "title": "Why can't custom define the correct limit?",
-      "explanation": "People may support a restriction because they are accustomed to it or dislike the conduct, without showing that it is justified. This is why Mill proposes a single principle that should be applied to each case.",
+      "title": "Why is prevailing custom not a sufficient standard?",
+      "explanation": "Social preferences can become restrictions simply because people dislike an activity. A principled test must judge interference on its merits rather than reproduce the preferences of the majority.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised Oxford University Press edition (2006), chapter 4: The Place of Liberty (printed pages)",
@@ -2881,20 +2881,20 @@
           106
         ]
       },
-      "added_value": "A precise local clarification of Wolff's current claim and why it occurs here; distinct source particulars remain separately cited in local optional depth.",
-      "simple": "People may support a restriction because they are accustomed to it or dislike the conduct, without showing that it is justified.",
-      "why_here": "This is why Mill proposes a single principle that should be applied to each case.",
-      "remember": "Popularity is not justification.",
+      "added_value": "Clarifies the local concept and its argumentative role.",
+      "simple": "Social preferences can become restrictions simply because people dislike an activity.",
+      "why_here": "A principled test must judge interference on its merits rather than reproduce the preferences of the majority.",
+      "remember": "Custom does not settle justification.",
       "sourceDepthId": "source-depth-h215-restrictions"
     },
     {
       "id": "h215-principle",
       "chapter": "ch2-1-5",
-      "passage": "Mill's Liberty Principle or Harm Principle permits coercion to prevent harm to others, not simpl",
+      "passage": "Mill’s Liberty Principle, or Harm Principle, permits coercion only to prevent harm to others, not simply for a mature person's own good. This rejects paternalism as a sufficient warrant. A friend's drug addiction poses a difficulty: may force save her if she threatens only herself? Probably no society has fully applied Mill’s rule; Mill himself avoided some unconventional consequences.",
       "text": "Harm Principle",
       "kind": "Contextual explanation",
-      "title": "What does the principle actually prohibit?",
-      "explanation": "It denies that a mature person's own physical or moral benefit is enough to justify coercion against their will. Wolff uses the principle to separate the individual's protected choices from conduct threatening others.",
+      "title": "What is the ground of coercion?",
+      "explanation": "For persons covered by Mill’s principle, preventing harm to another is the legitimate ground. Their own welfare alone does not warrant force. This distinguishes limits on harmful conduct from paternalistic interference.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised Oxford University Press edition (2006), chapter 4: The Place of Liberty (printed pages)",
@@ -2903,20 +2903,20 @@
           106
         ]
       },
-      "added_value": "A precise local clarification of Wolff's current claim and why it occurs here; distinct source particulars remain separately cited in local optional depth.",
-      "simple": "It denies that a mature person's own physical or moral benefit is enough to justify coercion against their will.",
-      "why_here": "Wolff uses the principle to separate the individual's protected choices from conduct threatening others.",
-      "remember": "Another person's harm is the stated test.",
+      "added_value": "Clarifies the local concept and its argumentative role.",
+      "simple": "For persons covered by Mill’s principle, preventing harm to another is the legitimate ground. Their own welfare alone does not warrant force.",
+      "why_here": "This distinguishes limits on harmful conduct from paternalistic interference.",
+      "remember": "Harm to others, not personal welfare alone.",
       "sourceDepthId": "source-depth-h215-addiction"
     },
     {
       "id": "h215-addiction",
       "chapter": "ch2-1-5",
-      "passage": "Mill's Liberty Principle or Harm Principle permits coercion to prevent harm to others, not simpl",
+      "passage": "Mill’s Liberty Principle, or Harm Principle, permits coercion only to prevent harm to others, not simply for a mature person's own good. This rejects paternalism as a sufficient warrant. A friend's drug addiction poses a difficulty: may force save her if she threatens only herself? Probably no society has fully applied Mill’s rule; Mill himself avoided some unconventional consequences.",
       "text": "drug addiction",
       "kind": "Contextual explanation",
-      "title": "Why introduce a friend's addiction?",
-      "explanation": "It makes the principle difficult to accept: saving a person from their own injury seems compassionate, yet the rule denies that this alone justifies force. Wolff is testing how demanding Mill's distinction between self-harm and harm to others really is.",
+      "title": "Why is the addiction example difficult?",
+      "explanation": "A friend may suffer serious harm from her own conduct, even if she threatens no one else. This tests whether the refusal of paternalistic coercion is plausible; the question is not resolved by simply restating the principle.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised Oxford University Press edition (2006), chapter 4: The Place of Liberty (printed pages)",
@@ -2924,20 +2924,20 @@
           106
         ]
       },
-      "added_value": "A precise local clarification of Wolff's current claim and why it occurs here; distinct source particulars remain separately cited in local optional depth.",
-      "simple": "It makes the principle difficult to accept: saving a person from their own injury seems compassionate, yet the rule denies that this alone justifies force.",
-      "why_here": "Wolff is testing how demanding Mill's distinction between self-harm and harm to others really is.",
-      "remember": "A hard case for paternalism.",
+      "added_value": "Clarifies the local concept and its argumentative role.",
+      "simple": "A friend may suffer serious harm from her own conduct, even if she threatens no one else.",
+      "why_here": "This tests whether the refusal of paternalistic coercion is plausible; the question is not resolved by simply restating the principle.",
+      "remember": "A difficult implication, not a finished rule.",
       "sourceDepthId": "source-depth-h215-addiction"
     },
     {
       "id": "h215-maturity",
       "chapter": "ch2-1-5",
-      "passage": "Mill limits the principle to those with maturity of their faculties, improvable through free and",
+      "passage": "The principle applies to persons in the maturity of their faculties, capable of improvement through free and equal discussion. Mill excludes children and peoples he calls “barbarians”: liberty is valuable as a means to moral progress, but before the requisite capacities exist, he considers other means of improvement necessary.",
       "text": "maturity of their faculties",
       "kind": "Contextual explanation",
-      "title": "What qualifies someone for Mill's liberty principle?",
-      "explanation": "Mill says the person must be developed enough to improve through their own discussion and judgment. Wolff highlights this stated limitation before testing where individual freedom ends.",
+      "title": "What does maturity have to do with liberty?",
+      "explanation": "Mill applies his rule to those capable of improvement through free and equal discussion, excluding children and peoples he classifies as barbarians. Liberty is valuable as a means of progress under that condition; Mill allows other means before it is met.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised Oxford University Press edition (2006), chapter 4: The Place of Liberty (printed pages)",
@@ -2946,20 +2946,20 @@
           107
         ]
       },
-      "added_value": "A precise local clarification of Wolff's current claim and why it occurs here; distinct source particulars remain separately cited in local optional depth.",
-      "simple": "Mill says the person must be developed enough to improve through their own discussion and judgment.",
-      "why_here": "Wolff highlights this stated limitation before testing where individual freedom ends.",
-      "remember": "The rule has a maturity condition.",
+      "added_value": "Clarifies the local concept and its argumentative role.",
+      "simple": "Mill applies his rule to those capable of improvement through free and equal discussion, excluding children and peoples he classifies as barbarians.",
+      "why_here": "Liberty is valuable as a means of progress under that condition; Mill allows other means before it is met.",
+      "remember": "Maturity conditions the rule.",
       "sourceDepthId": "source-depth-h215-maturity"
     },
     {
       "id": "h215-three-views",
       "chapter": "ch2-1-5",
-      "passage": "Mill defends freedom of thought and discussion, even for a lone dissenter. An opinion may be tru",
+      "passage": "Mill defends freedom of thought and discussion even for a lone dissenter: an unpopular view may be true, false or partly true. Silencing it deprives present and future generations of the chance to correct error, strengthen understanding or recover missing elements of truth.",
       "text": "partly true",
       "kind": "Contextual explanation",
-      "title": "Why discuss partial truth as a separate case?",
-      "explanation": "An established belief and its challenger may each capture something that the other misses. Mill thinks discussion can reveal those missing parts rather than forcing one side into silence.",
+      "title": "Why hear an opinion containing only part of the truth?",
+      "explanation": "Both sides may hold some truths and some errors. Discussion makes it possible to recover what each side is missing. This is the third case alongside hearing a true or false opposing opinion.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised Oxford University Press edition (2006), chapter 4: The Place of Liberty (printed pages)",
@@ -2968,20 +2968,20 @@
           111
         ]
       },
-      "added_value": "A precise local clarification of Wolff's current claim and why it occurs here; distinct source particulars remain separately cited in local optional depth.",
-      "simple": "An established belief and its challenger may each capture something that the other misses.",
-      "why_here": "Mill thinks discussion can reveal those missing parts rather than forcing one side into silence.",
-      "remember": "Different views may each add truth.",
+      "added_value": "Clarifies the local concept and its argumentative role.",
+      "simple": "Both sides may hold some truths and some errors. Discussion makes it possible to recover what each side is missing.",
+      "why_here": "This is the third case alongside hearing a true or false opposing opinion.",
+      "remember": "Mixed opinions can yield fuller truth.",
       "sourceDepthId": "source-depth-h215-socrates"
     },
     {
       "id": "h215-infallibility",
       "chapter": "ch2-1-5",
-      "passage": "Being convinced is not being right: suppression assumes infallibility. Mill cites Socrates and J",
+      "passage": "Being certain of a view is not the same as the view being certain. Suppression assumes infallibility. Mill invokes Socrates and Jesus, condemned by judges acting in good faith. A story about the destruction of the Library of Alexandria, attributed to Abulfaragius, “apparently a highly unreliable source”, further illustrates the danger of insulating alleged truths from refutation.",
       "text": "infallibility",
       "kind": "Contextual explanation",
-      "title": "What is the censor assuming?",
-      "explanation": "Someone who bans disagreement on the strength of their own belief treats their judgment as unable to err. Wolff uses Mill's examples to separate conviction from genuine certainty.",
+      "title": "Why does silencing disagreement assume infallibility?",
+      "explanation": "A censor can feel certain and still be wrong. Refusing contest treats that certainty as if error were impossible. Fallibility explains why even deeply held convictions must remain open to challenge.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised Oxford University Press edition (2006), chapter 4: The Place of Liberty (printed pages)",
@@ -2990,20 +2990,20 @@
           108
         ]
       },
-      "added_value": "A precise local clarification of Wolff's current claim and why it occurs here; distinct source particulars remain separately cited in local optional depth.",
-      "simple": "Someone who bans disagreement on the strength of their own belief treats their judgment as unable to err.",
-      "why_here": "Wolff uses Mill's examples to separate conviction from genuine certainty.",
-      "remember": "Confidence can be mistaken.",
+      "added_value": "Clarifies the local concept and its argumentative role.",
+      "simple": "A censor can feel certain and still be wrong. Refusing contest treats that certainty as if error were impossible.",
+      "why_here": "Fallibility explains why even deeply held convictions must remain open to challenge.",
+      "remember": "Confidence is not immunity from error.",
       "sourceDepthId": "source-depth-h215-socrates"
     },
     {
       "id": "h215-alexandria",
       "chapter": "ch2-1-5",
-      "passage": "Being convinced is not being right: suppression assumes infallibility. Mill cites Socrates and J",
+      "passage": "Being certain of a view is not the same as the view being certain. Suppression assumes infallibility. Mill invokes Socrates and Jesus, condemned by judges acting in good faith. A story about the destruction of the Library of Alexandria, attributed to Abulfaragius, “apparently a highly unreliable source”, further illustrates the danger of insulating alleged truths from refutation.",
       "text": "Library of Alexandria",
       "kind": "Contextual explanation",
-      "title": "How should the library story be read here?",
-      "explanation": "Wolff presents the story as an illustration of censorship but explicitly says the later source reporting it appears unreliable. The example must remain a qualified historical report, not a documented fact about the library's destruction.",
+      "title": "What role does the library account play?",
+      "explanation": "The reported story portrays the destruction of books whether they agree with or contradict an accepted belief; its source is expressly called highly unreliable. The illustration contrasts testing beliefs by open discussion with protecting them from all possible refutation. Its historicity is not established.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised Oxford University Press edition (2006), chapter 4: The Place of Liberty (printed pages)",
@@ -3011,20 +3011,20 @@
           108
         ]
       },
-      "added_value": "A precise local clarification of Wolff's current claim and why it occurs here; distinct source particulars remain separately cited in local optional depth.",
-      "simple": "Wolff presents the story as an illustration of censorship but explicitly says the later source reporting it appears unreliable.",
-      "why_here": "The example must remain a qualified historical report, not a documented fact about the library's destruction.",
-      "remember": "Report is not verification.",
+      "added_value": "Clarifies the local concept and its argumentative role.",
+      "simple": "The reported story portrays the destruction of books whether they agree with or contradict an accepted belief; its source is expressly called highly unreliable.",
+      "why_here": "The illustration contrasts testing beliefs by open discussion with protecting them from all possible refutation. Its historicity is not established.",
+      "remember": "An illustration with an explicit unreliable-source qualification.",
       "sourceDepthId": "source-depth-h215-alexandria"
     },
     {
       "id": "h215-rousseau",
       "chapter": "ch2-1-5",
-      "passage": "Rousseau's Discourse on the Arts and Sciences questions whether learning improves morals or happ",
-      "text": "Rousseau's",
+      "passage": "Rousseau’s Discourse on the Arts and Sciences challenges the assumption that knowledge promotes happiness and improves morals. Religious beliefs might be defended as necessary for social peace irrespective of their truth; discoveries leading to nuclear weapons illustrate why knowledge can appear damaging. The argument for suppression rests on utility rather than truth.",
+      "text": "Rousseau’s",
       "kind": "Contextual explanation",
-      "title": "Why does Rousseau challenge a defence of knowledge?",
-      "explanation": "Rousseau argues that advances in learning can corrupt morals and increase unhappiness rather than improve lives. Wolff tests whether learning the truth is always socially useful, not merely whether opinions are true.",
+      "title": "Why challenge the value of knowledge?",
+      "explanation": "Rousseau’s critique suggests that developments in learning can corrupt morals and diminish happiness. If a true belief could weaken social peace, a defence of discussion based on happiness needs more than an appeal to truth.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised Oxford University Press edition (2006), chapter 4: The Place of Liberty (printed pages)",
@@ -3032,20 +3032,20 @@
           109
         ]
       },
-      "added_value": "A precise local clarification of Wolff's current claim and why it occurs here; distinct source particulars remain separately cited in local optional depth.",
-      "simple": "Rousseau argues that advances in learning can corrupt morals and increase unhappiness rather than improve lives.",
-      "why_here": "Wolff tests whether learning the truth is always socially useful, not merely whether opinions are true.",
-      "remember": "Truth and usefulness can be questioned.",
+      "added_value": "Clarifies the local concept and its argumentative role.",
+      "simple": "Rousseau’s critique suggests that developments in learning can corrupt morals and diminish happiness.",
+      "why_here": "If a true belief could weaken social peace, a defence of discussion based on happiness needs more than an appeal to truth.",
+      "remember": "Truth and utility are not automatically identical.",
       "sourceDepthId": "source-depth-h215-rousseau"
     },
     {
       "id": "h215-usefulness",
       "chapter": "ch2-1-5",
-      "passage": "Mill replies that the usefulness or danger of an opinion is itself disputable, citing Roman supp",
+      "passage": "Mill replies that the usefulness or danger of an opinion is itself disputable: the Romans suppressed Christianity as harmful to society. But uncertainty alone favours neither permission nor suppression. If truth’s consequences are equally uncertain, freedom is no better supported than censorship on that ground. Mill must assume that believing the truth is generally beneficial to happiness.",
       "text": "usefulness or danger of an opinion is itself disputable",
       "kind": "Contextual explanation",
-      "title": "How does Mill answer the claim that truth harms society?",
-      "explanation": "Predictions that an idea will damage society may be as uncertain as claims that the idea is false. Wolff gives Mill's reply to the case for suppressing beliefs for their alleged social effects.",
+      "title": "Why is utility open to debate as well?",
+      "explanation": "Predicting the effects of a belief can be mistaken, just as deciding whether it is true can be mistaken. This extends Mill’s fallibility argument to the claim that censorship benefits society.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised Oxford University Press edition (2006), chapter 4: The Place of Liberty (printed pages)",
@@ -3053,20 +3053,20 @@
           110
         ]
       },
-      "added_value": "A precise local clarification of Wolff's current claim and why it occurs here; distinct source particulars remain separately cited in local optional depth.",
-      "simple": "Predictions that an idea will damage society may be as uncertain as claims that the idea is false.",
-      "why_here": "Wolff gives Mill's reply to the case for suppressing beliefs for their alleged social effects.",
-      "remember": "Utility claims also need discussion.",
+      "added_value": "Clarifies the local concept and its argumentative role.",
+      "simple": "Predicting the effects of a belief can be mistaken, just as deciding whether it is true can be mistaken.",
+      "why_here": "This extends Mill’s fallibility argument to the claim that censorship benefits society.",
+      "remember": "Claims about consequences are also fallible.",
       "sourceDepthId": "source-depth-h215-utility-belief"
     },
     {
       "id": "h215-reservation",
       "chapter": "ch2-1-5",
-      "passage": "Mill replies that the usefulness or danger of an opinion is itself disputable, citing Roman supp",
-      "text": "Wolff does not treat Mill's answer as conclusive",
+      "passage": "Mill replies that the usefulness or danger of an opinion is itself disputable: the Romans suppressed Christianity as harmful to society. But uncertainty alone favours neither permission nor suppression. If truth’s consequences are equally uncertain, freedom is no better supported than censorship on that ground. Mill must assume that believing the truth is generally beneficial to happiness.",
+      "text": "uncertainty alone favours neither permission nor suppression",
       "kind": "Contextual explanation",
-      "title": "What remains unresolved after Mill's reply?",
-      "explanation": "If we are unsure whether truth promotes happiness, that uncertainty by itself cannot prove that permission to discuss is preferable. Wolff identifies the extra assumption the argument appears to need.",
+      "title": "What is missing from Mill’s reply?",
+      "explanation": "If the consequences of truth are unknown, that uncertainty alone cannot show that discussion is preferable to censorship. The argument needs the further premise that believing the truth generally promotes happiness.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised Oxford University Press edition (2006), chapter 4: The Place of Liberty (printed pages)",
@@ -3074,20 +3074,20 @@
           110
         ]
       },
-      "added_value": "A precise local clarification of Wolff's current claim and why it occurs here; distinct source particulars remain separately cited in local optional depth.",
-      "simple": "If we are unsure whether truth promotes happiness, that uncertainty by itself cannot prove that permission to discuss is preferable.",
-      "why_here": "Wolff identifies the extra assumption the argument appears to need.",
-      "remember": "Fallibility alone favours neither option.",
+      "added_value": "Clarifies the local concept and its argumentative role.",
+      "simple": "If the consequences of truth are unknown, that uncertainty alone cannot show that discussion is preferable to censorship.",
+      "why_here": "The argument needs the further premise that believing the truth generally promotes happiness.",
+      "remember": "Fallibility alone does not establish the preference.",
       "sourceDepthId": "source-depth-h215-utility-belief"
     },
     {
       "id": "h215-dogma",
       "chapter": "ch2-1-5",
-      "passage": "Without challenge, truth becomes “dead dogma”: people repeat claims but forget their reasons. Wo",
+      "passage": "Even known truth becomes dead dogma without frequent challenge: its meaning and influence on conduct fade, and its defenders may fail against plausible error. Mill likens this to guards neglecting their post when no enemy appears. In the United States, “according to some accounts”, defenders of evolutionary theory were unprepared for skilfully packaged creationist objections.",
       "text": "dead dogma",
       "kind": "Contextual explanation",
-      "title": "How can a true belief still become weak?",
-      "explanation": "People may repeat it without remembering its reasons or knowing how to answer objections. Mill thinks challenge keeps a correct belief intellectually alive and influential in conduct.",
+      "title": "How can a true belief become dead dogma?",
+      "explanation": "Without challenge, people may repeat a correct view while forgetting its grounds and practical significance. The danger explains the value of hearing even a false opinion: it can keep a true belief understood and defensible.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised Oxford University Press edition (2006), chapter 4: The Place of Liberty (printed pages)",
@@ -3096,20 +3096,20 @@
           111
         ]
       },
-      "added_value": "A precise local clarification of Wolff's current claim and why it occurs here; distinct source particulars remain separately cited in local optional depth.",
-      "simple": "People may repeat it without remembering its reasons or knowing how to answer objections.",
-      "why_here": "Mill thinks challenge keeps a correct belief intellectually alive and influential in conduct.",
-      "remember": "True but unexamined is not fully understood.",
+      "added_value": "Clarifies the local concept and its argumentative role.",
+      "simple": "Without challenge, people may repeat a correct view while forgetting its grounds and practical significance.",
+      "why_here": "The danger explains the value of hearing even a false opinion: it can keep a true belief understood and defensible.",
+      "remember": "Truth requires active understanding.",
       "sourceDepthId": "source-depth-h215-evolution"
     },
     {
       "id": "h215-corn",
       "chapter": "ch2-1-5",
-      "passage": "Mill distinguishes discussion from harmful provocation. Criticising corn-dealers in print may be",
+      "passage": "Mill distinguishes censoring opinions from restricting expression that threatens harm. Criticism of corn-dealers in the press should remain free; the same charge delivered to an excited mob outside a dealer’s home may justly be punished. The context creates a near-certain threat of harm to others.",
       "text": "corn-dealers",
       "kind": "Contextual explanation",
-      "title": "Why does the same statement receive different treatment?",
-      "explanation": "Public discussion of an opinion can be protected while speaking it to an agitated crowd at someone's house can create a threat. Wolff uses Mill's example to connect liberty of expression with the harm principle.",
+      "title": "Why can the same opinion receive different treatment?",
+      "explanation": "An ordinary published criticism differs from repeating it to an excited crowd outside the dealer’s home, where harm is almost certain. Mill protects discussion but permits restraint when the circumstances make expression a threat to others.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised Oxford University Press edition (2006), chapter 4: The Place of Liberty (printed pages)",
@@ -3118,20 +3118,20 @@
           112
         ]
       },
-      "added_value": "A precise local clarification of Wolff's current claim and why it occurs here; distinct source particulars remain separately cited in local optional depth.",
-      "simple": "Public discussion of an opinion can be protected while speaking it to an agitated crowd at someone's house can create a threat.",
-      "why_here": "Wolff uses Mill's example to connect liberty of expression with the harm principle.",
-      "remember": "Setting can turn speech into danger.",
+      "added_value": "Clarifies the local concept and its argumentative role.",
+      "simple": "An ordinary published criticism differs from repeating it to an excited crowd outside the dealer’s home, where harm is almost certain.",
+      "why_here": "Mill protects discussion but permits restraint when the circumstances make expression a threat to others.",
+      "remember": "The setting changes the risk.",
       "sourceDepthId": "source-depth-h215-corn"
     },
     {
       "id": "h215-self",
       "chapter": "ch2-1-5",
-      "passage": "Mill calls self-regarding actions those that affect the actor or consenting participants; other-",
+      "passage": "Purely self-regarding actions concern the agent or freely consenting participants; other-regarding actions affect others. Private worship without coercion may offend a zealot or frustrate conversion. Choosing black over brown shoes affects trade and friends’ sensibilities. If every indirect effect justified regulation, liberty would have almost no scope. Being affected is not automatically being harmed; mere offence is no harm for Mill.",
       "text": "self-regarding actions",
       "kind": "Contextual explanation",
-      "title": "What is self-regarding conduct?",
-      "explanation": "It concerns the person acting, or others who freely agree to participate. Wolff uses the distinction to identify a sphere where society should not interfere simply because it disapproves.",
+      "title": "What belongs to the protected personal sphere?",
+      "explanation": "An action is purely self-regarding when it concerns only its agent, or includes other people with their free consent. Finding some indirect effect on someone else is not enough to establish a justification for interference.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised Oxford University Press edition (2006), chapter 4: The Place of Liberty (printed pages)",
@@ -3139,20 +3139,20 @@
           112
         ]
       },
-      "added_value": "A precise local clarification of Wolff's current claim and why it occurs here; distinct source particulars remain separately cited in local optional depth.",
-      "simple": "It concerns the person acting, or others who freely agree to participate.",
-      "why_here": "Wolff uses the distinction to identify a sphere where society should not interfere simply because it disapproves.",
-      "remember": "The action may be personal.",
+      "added_value": "Clarifies the local concept and its argumentative role.",
+      "simple": "An action is purely self-regarding when it concerns only its agent, or includes other people with their free consent.",
+      "why_here": "Finding some indirect effect on someone else is not enough to establish a justification for interference.",
+      "remember": "Consent and actual harm matter.",
       "sourceDepthId": "source-depth-h215-offence"
     },
     {
       "id": "h215-affected",
       "chapter": "ch2-1-5",
-      "passage": "Mill calls self-regarding actions those that affect the actor or consenting participants; other-",
+      "passage": "Purely self-regarding actions concern the agent or freely consenting participants; other-regarding actions affect others. Private worship without coercion may offend a zealot or frustrate conversion. Choosing black over brown shoes affects trade and friends’ sensibilities. If every indirect effect justified regulation, liberty would have almost no scope. Being affected is not automatically being harmed; mere offence is no harm for Mill.",
       "text": "Being affected is not automatically being harmed",
       "kind": "Contextual explanation",
-      "title": "Why isn't every effect on someone a harm?",
-      "explanation": "An action can alter someone's opportunities or cause annoyance without giving them a justified claim to stop it. Wolff is protecting Mill's liberty principle from expanding to almost every ordinary choice.",
+      "title": "Why is a third-party effect insufficient?",
+      "explanation": "An action may annoy someone or reduce a business’s prospects without being a harmful act that warrants restraint. The worship and shoe-colour examples show why defining harm by every social effect would eliminate meaningful liberty.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised Oxford University Press edition (2006), chapter 4: The Place of Liberty (printed pages)",
@@ -3161,20 +3161,20 @@
           113
         ]
       },
-      "added_value": "A precise local clarification of Wolff's current claim and why it occurs here; distinct source particulars remain separately cited in local optional depth.",
-      "simple": "An action can alter someone's opportunities or cause annoyance without giving them a justified claim to stop it.",
-      "why_here": "Wolff is protecting Mill's liberty principle from expanding to almost every ordinary choice.",
-      "remember": "Effect does not equal wrongful harm.",
+      "added_value": "Clarifies the local concept and its argumentative role.",
+      "simple": "An action may annoy someone or reduce a business’s prospects without being a harmful act that warrants restraint.",
+      "why_here": "The worship and shoe-colour examples show why defining harm by every social effect would eliminate meaningful liberty.",
+      "remember": "Effect is not automatically harm.",
       "sourceDepthId": "source-depth-h215-offence"
     },
     {
       "id": "h215-competition",
       "chapter": "ch2-1-5",
-      "passage": "Violence, theft and fraud damage security or property. Still, injury to someone's interests is s",
+      "passage": "Reading harm as damage to interests includes financial interests, safety and security: violence, theft and fraud warrant restraint. Yet injury to someone's interests is still not sufficient: winners in an overcrowded profession or competitive examination disadvantage others, but Mill permits competition. There is even reason to question whether injury is always necessary. The issue becomes which interests deserve protection.",
       "text": "injury to someone's interests is still not sufficient",
       "kind": "Contextual explanation",
-      "title": "Why doesn't losing a competition justify a ban?",
-      "explanation": "The winner's success may disappoint or disadvantage others, yet Mill does not think ordinary success should be prohibited. Wolff separates real setbacks from the special interests society ought to protect.",
+      "title": "Why can a competitive loss be permissible?",
+      "explanation": "A successful competitor may cause another candidate a real loss, but Mill does not grant that loser a right to stop the competition. The fact of injury to interests is insufficient; the necessity of such injury also remains open.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised Oxford University Press edition (2006), chapter 4: The Place of Liberty (printed pages)",
@@ -3183,20 +3183,20 @@
           114
         ]
       },
-      "added_value": "A precise local clarification of Wolff's current claim and why it occurs here; distinct source particulars remain separately cited in local optional depth.",
-      "simple": "The winner's success may disappoint or disadvantage others, yet Mill does not think ordinary success should be prohibited.",
-      "why_here": "Wolff separates real setbacks from the special interests society ought to protect.",
-      "remember": "Loss alone is not enough.",
+      "added_value": "Clarifies the local concept and its argumentative role.",
+      "simple": "A successful competitor may cause another candidate a real loss, but Mill does not grant that loser a right to stop the competition.",
+      "why_here": "The fact of injury to interests is insufficient; the necessity of such injury also remains open.",
+      "remember": "Lost advantage is not a sufficient reason.",
       "sourceDepthId": "source-depth-h215-competition"
     },
     {
       "id": "h215-rights",
       "chapter": "ch2-1-5",
-      "passage": "Mill speaks of interests that ought to be treated as rights. But why those interests? Claims to",
+      "passage": "Mill turns to interests that ought to be treated as rights. Protection against forcible seizure of property differs from protection against competitors. A rich aunt who removes someone from her will damages an interest without infringing a right. But what justifies the distinction? Mill’s appeal to rights seems to conflict with his refusal to invoke abstract rights independent of utility.",
       "text": "ought to be treated as rights",
       "kind": "Contextual explanation",
-      "title": "Why shift from interests to rights?",
-      "explanation": "Many things matter to people, but only some merit a claim that others must respect or protect. Wolff needs a further standard to distinguish injury from justified limits on action.",
+      "title": "Why introduce rights-based interests?",
+      "explanation": "Some interests deserve social protection; others, such as an expected inheritance or freedom from competitors, do not automatically create a right. The problem changes from identifying losses to justifying which interests ought to be protected.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised Oxford University Press edition (2006), chapter 4: The Place of Liberty (printed pages)",
@@ -3204,20 +3204,20 @@
           114
         ]
       },
-      "added_value": "A precise local clarification of Wolff's current claim and why it occurs here; distinct source particulars remain separately cited in local optional depth.",
-      "simple": "Many things matter to people, but only some merit a claim that others must respect or protect.",
-      "why_here": "Wolff needs a further standard to distinguish injury from justified limits on action.",
-      "remember": "Some interests deserve special protection.",
+      "added_value": "Clarifies the local concept and its argumentative role.",
+      "simple": "Some interests deserve social protection; others, such as an expected inheritance or freedom from competitors, do not automatically create a right.",
+      "why_here": "The problem changes from identifying losses to justifying which interests ought to be protected.",
+      "remember": "A protected right needs justification.",
       "sourceDepthId": "source-depth-h215-aunt"
     },
     {
       "id": "h215-natural",
       "chapter": "ch2-1-5",
-      "passage": "Mill speaks of interests that ought to be treated as rights. But why those interests? Claims to",
+      "passage": "Basic natural rights appear principled because they ground further decisions; precisely for that reason their existence is difficult to defend to sceptics, and incompatible lists lack an agreed basis of adjudication. Bentham treats rights as creations of law; Locke denies this assumption. Yet the laws already in force cannot provide Mill’s standard of reform without returning to custom and prejudice.",
       "text": "natural rights",
       "kind": "Contextual explanation",
-      "title": "What difficulty does Wolff find with natural rights?",
-      "explanation": "If the rights are treated as basic truths, people who disagree may find no shared reason to decide which list is correct. This motivates Mill's search for a foundation that can defend rights rather than merely assert them.",
+      "title": "Why are basic rights difficult to defend?",
+      "explanation": "Treating rights as ultimate axioms leaves no more fundamental argument to offer a sceptic and no agreed standard to reconcile rival lists. Mill refuses to base his principle on abstract rights independent of utility.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised Oxford University Press edition (2006), chapter 4: The Place of Liberty (printed pages)",
@@ -3226,20 +3226,20 @@
           116
         ]
       },
-      "added_value": "A precise local clarification of Wolff's current claim and why it occurs here; distinct source particulars remain separately cited in local optional depth.",
-      "simple": "If the rights are treated as basic truths, people who disagree may find no shared reason to decide which list is correct.",
-      "why_here": "This motivates Mill's search for a foundation that can defend rights rather than merely assert them.",
-      "remember": "Rights lists need reasons.",
+      "added_value": "Clarifies the local concept and its argumentative role.",
+      "simple": "Treating rights as ultimate axioms leaves no more fundamental argument to offer a sceptic and no agreed standard to reconcile rival lists.",
+      "why_here": "Mill refuses to base his principle on abstract rights independent of utility.",
+      "remember": "Axiomatic status creates a justificatory difficulty.",
       "sourceDepthId": "source-depth-h215-bentham"
     },
     {
       "id": "h215-law",
       "chapter": "ch2-1-5",
-      "passage": "Bentham calls pre-legal rights “nonsense on stilts,” while Locke disputes that law alone creates",
+      "passage": "Basic natural rights appear principled because they ground further decisions; precisely for that reason their existence is difficult to defend to sceptics, and incompatible lists lack an agreed basis of adjudication. Bentham treats rights as creations of law; Locke denies this assumption. Yet the laws already in force cannot provide Mill’s standard of reform without returning to custom and prejudice.",
       "text": "laws already in force",
       "kind": "Contextual explanation",
-      "title": "Why can't Mill rely on current law for rights?",
-      "explanation": "Existing law could embody the very customary prejudices and restrictions his theory aims to change. Wolff shows that a reforming moral argument cannot merely repeat the status quo.",
+      "title": "Why not rely on existing law?",
+      "explanation": "The rights currently enforced may reflect prejudice and arbitrary custom rather than justified protections. Mill wants a standard that can reform existing laws, not one that simply repeats them.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised Oxford University Press edition (2006), chapter 4: The Place of Liberty (printed pages)",
@@ -3247,20 +3247,20 @@
           116
         ]
       },
-      "added_value": "A precise local clarification of Wolff's current claim and why it occurs here; distinct source particulars remain separately cited in local optional depth.",
-      "simple": "Existing law could embody the very customary prejudices and restrictions his theory aims to change.",
-      "why_here": "Wolff shows that a reforming moral argument cannot merely repeat the status quo.",
-      "remember": "Existing law cannot be the final test.",
+      "added_value": "Clarifies the local concept and its argumentative role.",
+      "simple": "The rights currently enforced may reflect prejudice and arbitrary custom rather than justified protections.",
+      "why_here": "Mill wants a standard that can reform existing laws, not one that simply repeats them.",
+      "remember": "Existing law is not the reforming standard.",
       "sourceDepthId": "source-depth-h215-bentham"
     },
     {
       "id": "h215-utility",
       "chapter": "ch2-1-5",
-      "passage": "Mill appeals to utility “in the largest sense,” and humans as progressive beings. In Utilitarian",
+      "passage": "Mill’s ultimate ethical appeal is to utility “in the largest sense,” grounded in the permanent interests of human beings as progressive beings. Happiness is pleasure and absence of pain, although pleasures differ qualitatively. A right is something society ought to defend in a person’s possession; general utility supplies the reason. The proposed rights framework should achieve more general happiness than alternative systems.",
       "text": "utility “in the largest sense,”",
       "kind": "Contextual explanation",
-      "title": "What does utility supply as the basis of rights?",
-      "explanation": "A right should be defended because its protection serves general human happiness and enduring development. Wolff introduces this as Mill's proposed justification in place of abstract or merely conventional rights.",
+      "title": "What justifies protected rights for Mill?",
+      "explanation": "The ultimate appeal is to general happiness understood through the permanent interests of progressive human beings. A system of rights is proposed because it can enable greater happiness than alternative systems, not because the rights are fundamental axioms.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised Oxford University Press edition (2006), chapter 4: The Place of Liberty (printed pages)",
@@ -3269,20 +3269,20 @@
           117
         ]
       },
-      "added_value": "A precise local clarification of Wolff's current claim and why it occurs here; distinct source particulars remain separately cited in local optional depth.",
-      "simple": "A right should be defended because its protection serves general human happiness and enduring development.",
-      "why_here": "Wolff introduces this as Mill's proposed justification in place of abstract or merely conventional rights.",
-      "remember": "Protection must serve general utility.",
+      "added_value": "Clarifies the local concept and its argumentative role.",
+      "simple": "The ultimate appeal is to general happiness understood through the permanent interests of progressive human beings.",
+      "why_here": "A system of rights is proposed because it can enable greater happiness than alternative systems, not because the rights are fundamental axioms.",
+      "remember": "Utility is the proposed foundation.",
       "sourceDepthId": "source-depth-h215-utility"
     },
     {
       "id": "h215-legislator",
       "chapter": "ch2-1-5",
-      "passage": "Wolff imagines a utilitarian legislator arranging laws for happiness. Would simply commanding ev",
+      "passage": "Consider a utilitarian legislator designing a legal system to maximise happiness. Would a single law, “Act to maximize happiness”, suffice? The supplied extract ends before the subsequent justification, with the reservation “this is not so obvious.” The indirect-utilitarian argument is introduced here, not completed.",
       "text": "utilitarian legislator",
       "kind": "Contextual explanation",
-      "title": "Why does Wolff end with a lawmaker?",
-      "explanation": "A legislator must choose what rules will promote happiness, not merely announce a good objective. The extract raises the practical question of how a utilitarian system of laws should be designed but stops before its answer.",
+      "title": "Why imagine a lawmaker aiming at happiness?",
+      "explanation": "A lawmaker must decide what system of laws best promotes happiness; one general command might at first appear sufficient. The supplied page ends with doubt about that proposal, before the further justification of the rights framework.",
       "source": {
         "author": "Jonathan Wolff",
         "work": "An Introduction to Political Philosophy, revised Oxford University Press edition (2006), chapter 4: The Place of Liberty (printed pages)",
@@ -3290,10 +3290,10 @@
           117
         ]
       },
-      "added_value": "A precise local clarification of Wolff's current claim and why it occurs here; distinct source particulars remain separately cited in local optional depth.",
-      "simple": "A legislator must choose what rules will promote happiness, not merely announce a good objective.",
-      "why_here": "The extract raises the practical question of how a utilitarian system of laws should be designed but stops before its answer.",
-      "remember": "A goal is not yet a system of laws.",
+      "added_value": "Clarifies the local concept and its argumentative role.",
+      "simple": "A lawmaker must decide what system of laws best promotes happiness; one general command might at first appear sufficient.",
+      "why_here": "The supplied page ends with doubt about that proposal, before the further justification of the rights framework.",
+      "remember": "A question about laws, not a completed proof.",
       "sourceDepthId": "source-depth-h215-ending"
     },
     {

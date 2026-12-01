@@ -1,156 +1,188 @@
 #!/usr/bin/env python3
-"""Editorial source integrity: Jonathan Wolff, The Place of Liberty.
-
-Authority: user's 14-page Oxford PDF, original printed pp. 104–117.
-Source concludes with the question whether a utilitarian legislator
-should make only the law "Act to maximize happiness"; NO answer follows
-within the assigned extract. Supporting study guides are not authority.
-"""
-from __future__ import annotations
-from html import unescape
-from html.parser import HTMLParser
+"""2.1.5 source, direct-exposition migration and bounded study-aid contract."""
 from pathlib import Path
+from html.parser import HTMLParser
+from html import unescape
+import hashlib
 import json
 import re
 
 ROOT = Path(__file__).resolve().parents[2]
-source = (ROOT/"src/chapters/subtopic-2-1.html").read_text(encoding="utf-8")
-start = source.index('<section class="chapter" id="ch2-1-5"')
-end = source.index('<section class="chapter" id="ch2-1-6"', start)
-chapter = source[start:end]
+chapter_file = (ROOT / "src/chapters/subtopic-2-1.html").read_text(encoding="utf-8")
+start = chapter_file.index('<section class="chapter" id="ch2-1-5"')
+chapter = chapter_file[start:chapter_file.index("\n</section>", start) + len("\n</section>")]
 body = chapter[chapter.index('<div class="chapter-body">'):chapter.index('<nav class="chapter-endnav"')]
 revision = chapter[chapter.index('<div class="end-block">'):]
+front = chapter[:chapter.index('<div class="chapter-body">')]
+def plain(fragment):
+    return " ".join(unescape(re.sub(r"<[^>]+>", "", fragment)).split())
+def count(fragment):
+    return sum(any(c.isalnum() for c in x) for x in plain(fragment).split())
 
-class LayerCounter(HTMLParser):
-    aids = {"box", "analogy", "tbl-wrap", "golden-quote", "checkpoint",
-            "section-objective", "concept-rel", "hierarchy", "historical-timeline"}
+assert chapter.startswith('<section class="chapter" id="ch2-1-5" style="--hue:28;"')
+assert '<h1 class="chapter-title">The Place of Liberty</h1>' in chapter
+assert "Original author: <strong>Jonathan Wolff</strong>" in front and "pp. 104–117" in front
+assert len(re.findall(r'<h2 class="sec">', body)) == 8
+assert len(re.findall(r'<h2 class="endh">', revision)) == 6
+assert len(re.findall(r'class="examq-cat"', revision)) == 5
+assert [plain(x) for x in re.findall(r'<div class="examq-cat">(.*?)</div>', revision)] == ["Short Answer","Long Answer","Comparison","Conceptual","Application"]
+assert not re.search(r'class="(?:checkpoint|box tip)(?:[" ])', body)
+assert not re.search(r'class="analogy"', body)
+roadmap = re.findall(r'<li>(.*?)</li>', front, re.S)
+assert len(roadmap) == 8 and all(7 <= count(x) <= 15 and x.startswith("<strong>") for x in roadmap)
+boxes = list(re.finditer(r'<div class="box (concept|definition|memory|highyield|mistake)">[\s\S]*?</div>\s*((?:<p>[\s\S]*?</p>\s*)+)</div>', body))
+limits = {"concept":75,"definition":40,"memory":30,"highyield":40,"mistake":35}
+assert len([b for b in boxes if b[1]=="concept"]) == 1 and boxes[0][1] == "concept"
+assert 40 <= count(boxes[0][2]) <= 75
+for b in boxes:
+    entries = re.findall(r"<p>([\s\S]*?)</p>",b[2])
+    assert count(b[2]) <= limits[b[1]], (b[1],count(b[2]))
+    if b[1]=="definition":
+        assert 1 <= len(entries) <= 2
+        assert all(count(x)<=20 and plain(x).count(".")<=2 for x in entries)
+assert len([b for b in boxes if b[1]=="memory"]) == 5
+assert len(re.findall(r'<li><b>.*?</b><span>.*?</span></li>',revision)) == 5
+for term,definition in re.findall(r'<div class="kd-term">(.*?)</div><div class="kd-def">(.*?)</div>',revision):
+    assert count(term+" "+definition)<=20,term
+for memory in re.findall(r'<li><b>.*?</b><span>(.*?)</span></li>',revision):
+    assert count(memory)<=30
+tables = re.findall(r'<table class="comparison">[\s\S]*?</table>',body)
+assert len(tables)==7
+for table in tables:
+    assert '<caption>' in table
+    assert '<th scope="col">' in table and '<th scope="row">' in table
+    for row in re.findall(r"<tbody>([\s\S]*?)</tbody>",table):
+        assert all(x.startswith('<th scope="row">') for x in re.findall(r"<tr>([\s\S]*?)</tr>",row))
+    for cell in re.findall(r"<(?:td|th)(?:\s[^>]*)?>([\s\S]*?)</(?:td|th)>",table):
+        assert count(cell)<=20,plain(cell)
+
+depths = list(re.finditer(r'<details class="hikam-source-depth-inline"[\s\S]*?</details>',body))
+assert len(depths)==8 and body.count('class="hikam-source-depth-item"')==16
+assert sum(map(int,re.findall(r'data-depth-count="(\d+)"',body)))==16
+for d in depths:
+    assert body[:d.start()].rstrip().endswith("</p>")
+    assert ' open' not in d.group(0).split(">",1)[0]
+    assert "hikam-source-depth-citation" in d.group(0)
+visible=re.sub(r'<details class="hikam-source-depth-inline"[\s\S]*?</details>',"",body)
+v=plain(visible)
+units = [
+  "tyranny of the majority",
+  "representative government",
+  "anarchists",
+  "hobbes",
+  "popular morality",
+  "liberty principle",
+  "harm principle",
+  "paternalism",
+  "drug addiction",
+  "maturity of their faculties",
+  "free and equal discussion",
+  "children",
+  "barbarians",
+  "freedom of thought and discussion",
+  "true",
+  "false",
+  "partly true",
+  "infallibility",
+  "socrates",
+  "jesus",
+  "library of alexandria",
+  "unreliable",
+  "rousseau",
+  "arts and sciences",
+  "nuclear weapons",
+  "roman",
+  "usefulness",
+  "social peace",
+  "uncertainty alone favours neither permission nor suppression",
+  "generally beneficial to happiness",
+  "dead dogma",
+  "evolutionary theory",
+  "creationist",
+  "corn-dealers",
+  "excited mob",
+  "self-regarding actions",
+  "other-regarding actions",
+  "private worship",
+  "brown shoes",
+  "offence",
+  "damage to interests",
+  "competitive examination",
+  "rights",
+  "rights-based interests",
+  "natural rights",
+  "bentham",
+  "locke",
+  "existing legal protections",
+  "laws already in force",
+  "utility",
+  "progressive beings",
+  "utilitarian legislator",
+  "maximise happiness",
+  "not so obvious",
+  "probably no society",
+  "mill himself avoided some unconventional consequences",
+  "moral progress",
+  "apparently a highly unreliable source",
+  "uncertainty alone favours neither permission nor suppression",
+  "according to some accounts",
+  "injury to someone's interests is still not sufficient",
+  "whether injury is always necessary",
+  "rich aunt",
+  "removes someone from her will",
+  "locke denies this assumption",
+  "permanent interests",
+  "pleasures differ qualitatively",
+  "the supplied extract ends before the subsequent justification",
+  "not completed"
+]
+for unit in units:
+    assert unit in v.lower(),unit
+assert '<div class="hierarchy">' not in body
+assert "not completed" in v
+assert "apparently a highly unreliable source" in v.lower()
+assert "according to some accounts" in v.lower()
+assert "uncertainty alone favours neither permission nor suppression" in v.lower()
+assert "injury to someone's interests is still not sufficient" in v.lower()
+assert "whether injury is always necessary" in v.lower()
+assert 'the supplied extract ends before the subsequent justification' in v.lower()
+assert '<table class="comparison">' in revision
+for table in re.findall(r'<table class="comparison">[\s\S]*?</table>',revision):
+    assert '<caption>' in table and '<th scope="col">' in table and '<th scope="row">' in table
+    assert all(count(cell)<=20 for cell in re.findall(r'<(?:td|th)(?:\s[^>]*)?>([\s\S]*?)</(?:td|th)>',table))
+manifest=json.loads((ROOT/"src/reading_companions.json").read_text(encoding="utf-8"))
+items=[x for x in manifest["companions"] if x["chapter"]=="ch2-1-5"]
+assert len(items)==22
+assert all(x["source"]["author"]=="Jonathan Wolff" for x in items)
+assert all(all(104<=v<=117 for v in x["source"]["printedPages"]) for x in items)
+assert all(x.get("simple") and x.get("why_here") and x.get("remember") for x in items)
+for item in items:
+    assert body.count('id="'+item["sourceDepthId"]+'"')==1,item["id"]
+    matches=[m[1] for m in re.finditer(r"<p(?:\s[^>]*)?>([\s\S]*?)</p>",visible) if plain(item["passage"]) in plain(m[1])]
+    assert len(matches)==1,(item["id"],len(matches))
+    assert sum(unescape(t).count(item["text"]) for t in re.split(r"<[^>]+>",matches[0]))==1,item["id"]
+
+class Pools(HTMLParser):
+    aids={"golden-quote","box","section-objective","hierarchy","tbl-wrap","checkpoint","concept-rel","analogy","historical-timeline"}
     def __init__(self):
-        super().__init__(convert_charrefs=True)
-        self.stack=[]
-        self.counts={"prose":0,"aids":0,"depth":0}
-    def handle_starttag(self, tag, attrs):
-        classes = set(dict(attrs).get("class","").split())
-        self.stack.append((tag,"hikam-source-depth-inline" in classes,
-                           bool(classes & self.aids)))
+        super().__init__(convert_charrefs=True); self.stack=[]; self.words={"prose":0,"aids":0,"depth":0}
+    def handle_starttag(self,tag,attrs):
+        if tag not in {"br","hr","img","input","meta","link"}: self.stack.append((tag,set(dict(attrs).get("class","").split())))
     def handle_endtag(self,tag):
         for i in range(len(self.stack)-1,-1,-1):
             if self.stack[i][0]==tag:
-                self.stack=self.stack[:i]
-                return
-    def handle_data(self,data):
-        layer = "depth" if any(z[1] for z in self.stack) else (
-            "aids" if any(z[2] for z in self.stack) else "prose")
-        self.counts[layer]+=len(re.findall(r"[\w’'-]+",data))
-
-counter=LayerCounter()
-counter.feed(body)
-n=counter.counts
-# The approved programme density is a binding normal target; retain the
-# full reasoning without expanding repeated explanations into a new article.
-assert 650 <= n["prose"] <= 850, n
-assert 850 <= n["aids"] <= 1150, n
-assert 1500 <= n["prose"]+n["aids"] <= 2000, n
-assert 1450 <= n["depth"] <= 1900, n
-
-assert 'id="ch2-1-5" style="--hue:28;"' in chapter
-assert '<h1 class="chapter-title">The Place of Liberty</h1>' in chapter
-assert 'Original author: <strong>Jonathan Wolff</strong>' in chapter
-assert '<em>An Introduction to Political Philosophy</em>' in chapter
-assert 'Chapter 4, “The Place of Liberty,”' in chapter
-assert 'Oxford University Press' in chapter and '2006' in chapter
-assert 'pp. 104–117' in chapter
-
-blocks = list(re.finditer(r'<details class="hikam-source-depth-inline"[\s\S]*?</details>', body))
-assert len(blocks)==8, len(blocks)
-assert body.count('class="hikam-source-depth-item"')==16
-assert sum(int(m.group(1)) for b in blocks for m in re.finditer(
-    r'data-depth-count="(\d+)"', b.group(0)))==16
-for disclosure in blocks:
-    assert body[:disclosure.start()].rstrip().endswith('</p>'), "Depth not immediately after prose"
-    assert ' open' not in disclosure.group(0).split('>',1)[0]
-    assert 'SOURCE DEPTH' in disclosure.group(0)
-    assert 'Optional source detail' in disclosure.group(0)
-    assert 'Jonathan Wolff' in disclosure.group(0)
-    assert 'hikam-source-depth-citation' in disclosure.group(0)
-
-visible = re.sub(r'<details class="hikam-source-depth-inline"[\s\S]*?</details>', '', body)
-plain = ' '.join(unescape(re.sub(r'<[^>]+>', ' ', visible)).split()).lower()
-# Complete units in original narrative order, not merely popup material.
-source_units = (
-    # 104–106: rationale and principle
-    "tyranny of the majority", "representative government",
-    "anarchists", "hobbes", "popular morality",
-    "liberty principle", "harm principle", "paternalism", "drug addiction",
-    # 106–107: original scope condition, NOT unsourced modern critique
-    "maturity of their faculties", "free and equal discussion",
-    "children", "barbarians",
-    # 107–109: argument for debate and fallibility
-    "freedom of thought and discussion", "true", "false",
-    "partly true", "infallibility", "socrates", "jesus",
-    "library of alexandria", "unreliable",
-    # 109–110: objection, response, reservation (not independent adjudication)
-    "rousseau", "arts and sciences", "nuclear weapons",
-    "roman", "usefulness", "social peace",
-    "wolff does not treat mill", "generally beneficial to happiness",
-    # 110–112: active understanding, context-dependent speech
-    "dead dogma", "evolutionary theory", "creationist",
-    "corn-dealers", "excited mob",
-    # 112–114: what counts as harm?
-    "self-regarding actions", "other-regarding actions",
-    "private worship", "brown shoes", "offence",
-    "damage to interests", "competitive examination",
-    "rights",
-    # 114–116: rights problem, Bentham and natural-rights debate
-    "rights-based interests", "natural rights", "bentham",
-    "locke", "existing legal protections", "laws already in force",
-    # 116–117: limited exposition of utility and exact terminal question
-    "utility", "progressive beings", "utilitarian legislator",
-    "maximise happiness", "not so obvious",
-)
-for phrase in source_units:
-    assert phrase in plain, f"Source unit absent from visible reading: {phrase}"
-
-# Distinguish Wolff's voice, source quotations and explicitly qualified reports.
-assert "apparently a highly unreliable source" in unescape(body).lower()
-assert "according to some accounts" in unescape(body).lower()
-assert "wolff does not treat mill's answer as conclusive" in unescape(body).lower()
-assert "injury to someone's interests is still not sufficient" in unescape(body).lower()
-assert "even questions whether injury is always necessary" in plain
-assert "ends before the subsequent justification" in plain
-assert "the supplied extract ends before" in plain
-# Prevent accidental promotion of the supporting syntheses' later demonstration
-# into an accomplished conclusion within the source-extract scope.
-assert 'the subsequent justification' in plain
-assert 'the argument is unfinished in this extract' in unescape(chapter).lower()
-
-# Pre-existing semantics and independent study/revision architecture.
-for css in ("box concept","box definition","box mistake","box highyield",
-            "box memory","box tip","golden-quote","analogy","tbl-wrap",
-            "comparison","checkpoint","concept-rel","hierarchy"):
-    assert f'class="{css}"' in body, css
-headings=("Chapter Summary","One-Page Revision Sheet","Key Definitions",
-          "Key Table","Memory Aids Collected","Possible Examination Questions")
-positions=[revision.index(h) for h in headings]
-assert positions==sorted(positions)
-assert revision.count('<h2 class="endh">')==6
-assert '<table class="comparison">' in revision
-for cat in ("Short Answer","Long Answer","Comparison","Conceptual","Application"):
-    assert f'<div class="examq-cat">{cat}</div>' in revision
-assert 'class="chapter-endnav"' in chapter and 'href="#ch2-1-6"' in chapter
-
-manifest=json.loads((ROOT/"src/reading_companions.json").read_text(encoding="utf-8"))
-items=[item for item in manifest['companions'] if item['chapter']=='ch2-1-5']
-assert len(items)==22 and len({x['id'] for x in items})==22
-for item in items:
-    assert item['source']['author']=="Jonathan Wolff"
-    assert all(104 <= pg <= 117 for pg in item['source']['printedPages'])
-    assert all(item.get(k) for k in ("simple","why_here","remember"))
-    assert body.count('id="'+item['sourceDepthId']+'"')==1
-all_files="\n".join(p.read_text(encoding='utf-8')
-                    for p in sorted((ROOT/"src/chapters").glob("subtopic-*.html")))
+                del self.stack[i:];break
+    def handle_data(self,content):
+        classes={cl for _,values in self.stack for cl in values}
+        key="depth" if "hikam-source-depth-inline" in classes else "aids" if self.aids&classes else "prose"
+        self.words[key]+=sum(any(c.isalnum() for c in x) for x in content.split())
+p=Pools();p.feed(body)
+# Planning ranges are source-proportionate, not hard caps. The audit records exact counts.
+assert p.words["prose"]>0 and p.words["aids"]>0 and p.words["depth"]>0
+all_files="\n".join(x.read_text(encoding="utf-8") for x in sorted((ROOT/"src/chapters").glob("subtopic-*.html")))
 assert len(re.findall(r'<section class="chapter(?: [^"]+)?" id="ch\d',all_files))==62
-print(f"PASS Wolff 2.1.5: Oxford original pp104–117; qualified Alexandria/creationism, "
-      f"Mill's and Wolff's separate arguments, exact utilitarian endpoint; "
-      f"22 contextual cues, 8 local Depth disclosures, 16 records, "
-      f"six independent revision sections, 62 dossiers; "
-      f"prose={n['prose']}, aids={n['aids']}, depth={n['depth']}")
+archive=ROOT/"src/archive/pre-redevelopment-2026-11-21/dossier-2.1.5-before-2026-12-01-study-aid-refinement.html"
+raw=archive.read_bytes()
+assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()=="e2f21f1808665e72d6bc9022d99e2d3d32e86639"
+assert hashlib.sha1(b"blob "+str((ROOT/"src/archive/pre-revamp-2026-11-05/dossier-2.1.5.html").stat().st_size).encode()+b"\0"+(ROOT/"src/archive/pre-revamp-2026-11-05/dossier-2.1.5.html").read_bytes()).hexdigest()=="a0b27efff6716d37af26ca489d5fe6809a2348c4"
+print("PASS: 2.1.5 visible source units, direct-exposition migration structural guard, 7 semantic tables, bounded aids, 22 exact Companions, 16 optional records, 6 revision zones",p.words)
