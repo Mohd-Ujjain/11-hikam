@@ -108,7 +108,13 @@ for chapter_id, items in [('ch1-1-1', moran), ('ch1-1-2', stout)]:
         source_text = normalized(re.sub('<[^>]+>', '', unescape(callout)))
         assert len(source_text.split()) >= 25, item['id']
         if chapter_id == 'ch1-1-2':
-            assert normalized(item['explanation']) in source_text, item['id']
+            # Context-first: the popup clarifies; depth independently adds original detail.
+            # Do not require duplicated popup prose in the optional disclosure.
+            pos = body.index(callout)
+            prior = list(re.finditer(r'<p(?:\s[^>]*)?>([\s\S]*?)</p>', body[:pos]))[-1]
+            assert not body[prior.end():pos].strip(), item['id']
+            assert normalized(item['passage']) in normalized(re.sub(r'<[^>]+>', '', prior.group(1))), item['id']
+            assert normalized(item['explanation']) not in source_text, item['id']
 # New Papineau cues resolve local source concepts; optional depth records have
 # independent selection, not one depth box per Companion.
 begin = chapters.index('<section class="chapter" id="ch1-1-3"')
