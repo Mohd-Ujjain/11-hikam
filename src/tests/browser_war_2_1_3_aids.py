@@ -120,11 +120,21 @@ def print_a4(browser,url):
     pages=PdfReader(BytesIO(data)).pages
     assert len(pages)==n+1,(len(pages),n)
     assert all(abs(float(p.mediabox.width)-595.28)<2 and abs(float(p.mediabox.height)-841.89)<2 for p in pages)
-    (ARTIFACTS/"war-213-fine-tuning-a4.pdf").write_bytes(data)
+    pdf_path=ARTIFACTS/"war-213-fine-tuning-a4.pdf"
+    pdf_path.write_bytes(data)
+    # Chromium applies CSS text-transform to revision headings. pypdf also
+    # drops all but the first word of some Arabic BDI labels in this LTR PDF.
+    # Poppler preserves their complete text; compare normalized character
+    # counts on each exact physical revision page, not the whole document.
+    import subprocess
+    extracted=subprocess.run(["pdftotext","-layout",str(pdf_path),"-"],check=True,capture_output=True,text=True).stdout.split("\f")
+    if extracted and not extracted[-1].strip():
+        extracted.pop()
+    assert len(extracted)==len(pages),(len(extracted),len(pages))
     def letters(s):
-        return Counter(c for c in unicodedata.normalize("NFKC",s) if c.isalnum())
-    for i,(expected,actual) in enumerate(zip(allocation,pages[-len(allocation):]),1):
-        needed=letters(" ".join(expected)); available=letters(actual.extract_text() or "")
+        return Counter(c for c in unicodedata.normalize("NFKC",s).casefold() if c.isalnum())
+    for i,(expected,actual) in enumerate(zip(allocation,extracted[-len(allocation):]),1):
+        needed=letters(" ".join(expected)); available=letters(actual)
         assert not (needed-available),("physical revision PDF missing text",i,dict(needed-available))
     # The one-page retrieval sheet must actually occupy a single page and
     # all fourteen consolidated cue bodies must be physically present.

@@ -48,7 +48,7 @@ jobs:
         run: |
           python -m pip install playwright==1.57.0 pypdf==5.9.0
           python -m playwright install chromium
-          sudo apt-get -o Acquire::Retries=1 -o Acquire::http::Timeout=15 -o Acquire::https::Timeout=15 install -y fonts-hosny-amiri fonts-noto-core
+          sudo apt-get -o Acquire::Retries=1 -o Acquire::http::Timeout=15 -o Acquire::https::Timeout=15 install -y fonts-hosny-amiri fonts-noto-core poppler-utils
           fc-match Amiri
       - name: Real Chromium and physical A4
         run: python src/tests/browser_war_2_1_3_aids.py
