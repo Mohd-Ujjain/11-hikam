@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Targeted real DOM and A4 verification for four component-only repairs."""
 from io import BytesIO
+import unicodedata
 from pypdf import PdfReader
 from playwright.sync_api import sync_playwright
 from browser_quality import ARTIFACTS,context,launch,load,no_errors,site
@@ -37,6 +38,26 @@ def print_check(browser,url,ident):
     page=load(ctx,url)
     chapter=page.locator('#'+ident)
     before=chapter.locator(':scope > .chapter-body .box.concept').text_content()
+    # Capture the actual screen revision definitions before pagination. Match
+    # their exact term and definition strings, not Playwright's has_text engine.
+    def collect_definitions(scope):
+        return scope.evaluate_all("""nodes=>nodes.flatMap(root=>[...root.querySelectorAll('.kd-term')].map(t=>{
+          const d=t.nextElementSibling,w=t.parentElement;
+          const page=t.closest('.js-print-page');
+          const pages=page?[...page.closest('section.chapter').querySelectorAll(':scope > .js-print-page')]:[];
+          let clearance=null;
+          if(page){
+            const footer=page.querySelector('.js-page-footer');
+            clearance=Math.min(footer.getBoundingClientRect().top,page.getBoundingClientRect().bottom)-w.getBoundingClientRect().bottom;
+          }
+          return {term:t.textContent,definition:d?.textContent,
+                  pair:w.matches('.keydef-item')&&d?.matches('.kd-def')&&w.children.length===2,
+                  page:pages.indexOf(page),clearance};
+        }))""")
+    original=collect_definitions(chapter.locator(':scope > .end-block'))
+    assert original and all(x['pair'] for x in original),(ident,'invalid original definition pairs')
+    if ident=='ch3-6-4':
+        roadmap=chapter.locator('.in-this-chapter').text_content()
     page.evaluate("(id)=>{window.__printControl.setFilter([id]);window.__printControl.includeRevision(true);}",ident)
     page.emulate_media(media='print')
     page.evaluate("window.dispatchEvent(new Event('beforeprint'))")
@@ -49,10 +70,12 @@ def print_check(browser,url,ident):
     assert first.locator('.js-page-content').evaluate('(n)=>n.firstElementChild.matches(".box.concept")')
     assert first.locator('.box.concept').text_content()==before
     assert parts.locator('.hikam-source-depth-inline,.hikam-companion-trigger').count()==0
-    entries=chapter.locator(':scope > .end-block .kd-term,:scope > .end-block .kd-def').all_text_contents()
     dark=chapter.locator(':scope > .js-print-page.js-dark')
     assert dark.locator('.endh').count()==6
-    assert dark.locator('.kd-term,.kd-def').all_text_contents()==entries
+    cloned=collect_definitions(dark)
+    assert all(x['pair'] for x in cloned),(ident,'invalid print definition pairs')
+    assert [(x['term'],x['definition']) for x in cloned]==[(x['term'],x['definition']) for x in original],(ident,'missing or reordered print definitions')
+    print(f'{ident}: {len(original)} original and {len(cloned)} exact cloned definition pairs',flush=True)
     pdf=page.pdf(print_background=True,prefer_css_page_size=True)
     (ARTIFACTS/(ident+'-component-a4.pdf')).write_bytes(pdf)
     reader=PdfReader(BytesIO(pdf))
@@ -60,14 +83,29 @@ def print_check(browser,url,ident):
     assert all(abs(float(p.mediabox.width)-595.28)<2 and abs(float(p.mediabox.height)-841.89)<2 for p in reader.pages)
     # Verify the modified first concept in the physical first light sheet.
     assert not (letters(before)-letters(reader.pages[1].extract_text() or '')),(ident,'opening concept missing from actual PDF')
+    if ident=='ch3-6-4':
+        assert not (letters(roadmap)-letters(reader.pages[0].extract_text() or '')),(ident,'roadmap incomplete in actual frontmatter PDF')
     if ident=='ch3-2-5':
-        # Check each modified bilingual entry on the precise dark page that contains it.
+        # Exact screen-to-clone pair comparison above also detects missing
+        # or split wrappers. Resolve the two modified bilingual definitions
+        # by their original headword; verify each real destination PDF page.
+        def norm(text): return ' '.join(unicodedata.normalize('NFC',text).split())
         for needle in ['القابلية والتأزم','المحكم والمتشابه الكوني']:
-            candidates=dark.locator('.keydef-item').filter(has_text=needle)
-            assert candidates.count()==1,(needle,candidates.count())
-            text=candidates.text_content()
-            index=candidates.evaluate("(n)=>[...n.closest('section.chapter').querySelectorAll(':scope > .js-print-page')].indexOf(n.closest('.js-print-page'))")
-            assert not (letters(text)-letters(reader.pages[index+1].extract_text() or '')),(needle,'incomplete physical PDF entry')
+            matches=[i for i,x in enumerate(original) if norm(x['term']).startswith(needle+' ')]
+            assert len(matches)==1,(needle,'original matches',matches)
+            i=matches[0]
+            entry=cloned[i]
+            assert (entry['term'],entry['definition'])==(original[i]['term'],original[i]['definition'])
+            index=entry['page']
+            assert 0<=index<n,(needle,'no allocated print page',index)
+            assert entry['clearance']>=-1,(needle,'definition intersects footer',entry['clearance'])
+            actual=reader.pages[index+1].extract_text() or ''
+            deficit=letters(entry['term']+' '+entry['definition'])-letters(actual)
+            assert not deficit,(needle,'incomplete physical PDF entry',dict(deficit))
+            # Retain the original selector count as diagnostic evidence only;
+            # the exact DOM pairing and physical PDF tests above are the gate.
+            legacy_count=dark.locator('.keydef-item').filter(has_text=needle).count()
+            print(f'PASS {needle}: exact term and body on physical PDF page {index+2}, clearance {entry["clearance"]:.1f}px; old has_text count={legacy_count}',flush=True)
     # This pass preserves all existing page geometry. Report, rather than
     # hide, inherited unrelated print risks found in these selected chapters.
     print(f'PASS {ident}: {len(reader.pages)} A4 pages, opening and modified entries present; minimum content clearance {min(x["clearance"] for x in layout):.1f}px, minimum footer text clearance {min(x["footer_text_clearance"] for x in layout):.1f}px',flush=True)
