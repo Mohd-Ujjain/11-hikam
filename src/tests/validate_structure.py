@@ -141,7 +141,9 @@ def verify_authored_architecture(files):
         tree = ExplicitTree(path.name)
         tree.feed(path.read_text(encoding='utf-8'))
         tree.close()
-        for chapter in tree.root.children:
+        dividers = [n for n in tree.root.children if n.tag == 'div' and n.has('page') and n.has('part-divider')]
+        assert len(dividers) == 1 and tree.root.children[0] is dividers[0], (path.name, 'module divider')
+        for chapter in tree.root.children[1:]:
             assert chapter.tag == 'section' and chapter.has('chapter'), (path.name, 'unexpected module root', chapter.line)
             values = verify_chapter_architecture(chapter)
             counts[0] += 1

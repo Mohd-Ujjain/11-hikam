@@ -77,7 +77,8 @@ def print_a4(browser,url,ident):
     page.emulate_media(media='print')
     page.evaluate("window.dispatchEvent(new Event('beforeprint'))")
     parts=chapter.locator(':scope > .js-print-page')
-    assert parts.count()>=3
+    n=parts.count()
+    assert n>=3
     layout=parts.evaluate_all("""nodes=>nodes.map(p=>{
       const c=p.querySelector('.js-page-content'), f=p.querySelector('.js-page-footer');
       const cb=c.getBoundingClientRect(), fb=f.getBoundingClientRect(), pb=p.getBoundingClientRect();
@@ -100,7 +101,7 @@ def print_a4(browser,url,ident):
     data=page.pdf(print_background=True,prefer_css_page_size=True)
     (ARTIFACTS/(ident+'-architecture-a4.pdf')).write_bytes(data)
     pdf=PdfReader(BytesIO(data))
-    assert len(pdf.pages)==parts.count()+1,(ident,len(pdf.pages),parts.count())
+    assert len(pdf.pages)==n+1,(ident,len(pdf.pages),n)
     assert all(abs(float(p.mediabox.width)-595.28)<2 and abs(float(p.mediabox.height)-841.89)<2 for p in pdf.pages)
     # Real PDF pages must contain the characters needed by every revision
     # entry allocated to that page; geometry and exact clone comparison
