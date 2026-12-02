@@ -1,0 +1,3453 @@
+{
+  "base": "b79a3a74746b69ede2aa4fd61a3b36ffcfe0979e",
+  "predecessorBlob": "31dcafc8dfbc4b71e17097153d92aa043f6d3b05",
+  "scope": "ordinary main prose and Source Depth explanatory paragraphs only; exact source wording and non-emphasis markup preserved",
+  "sources": [
+    "Bird Introduction, PDF pp. 1–11",
+    "Bird Common Good, PDF pp. 1–10",
+    "Bird War, PDF pp. 1–30",
+    "Wolff Introduction pp. 1–5 and Who Should Rule? pp. 62–77",
+    "Wolff Place of Liberty pp. 104–117",
+    "Wolff Individualism, Justice, Feminism pp. 177–182",
+    "تطور علم السياسة, assigned Word original",
+    "أفلاطون: المدينة الفاضلة, assigned Word original"
+  ],
+  "statistics": [
+    {
+      "chapter": "ch2-1-1",
+      "main": {
+        "paragraphs": 11,
+        "words": 892,
+        "boldWords": 310,
+        "runs": 36
+      },
+      "depth": {
+        "paragraphs": 6,
+        "words": 399,
+        "boldWords": 121,
+        "runs": 14
+      }
+    },
+    {
+      "chapter": "ch2-1-2",
+      "main": {
+        "paragraphs": 11,
+        "words": 797,
+        "boldWords": 290,
+        "runs": 40
+      },
+      "depth": {
+        "paragraphs": 6,
+        "words": 423,
+        "boldWords": 147,
+        "runs": 18
+      }
+    },
+    {
+      "chapter": "ch2-1-3",
+      "main": {
+        "paragraphs": 15,
+        "words": 755,
+        "boldWords": 366,
+        "runs": 63
+      },
+      "depth": {
+        "paragraphs": 14,
+        "words": 1090,
+        "boldWords": 380,
+        "runs": 50
+      }
+    },
+    {
+      "chapter": "ch2-1-4",
+      "main": {
+        "paragraphs": 16,
+        "words": 866,
+        "boldWords": 402,
+        "runs": 55
+      },
+      "depth": {
+        "paragraphs": 17,
+        "words": 1458,
+        "boldWords": 503,
+        "runs": 54
+      }
+    },
+    {
+      "chapter": "ch2-1-5",
+      "main": {
+        "paragraphs": 16,
+        "words": 857,
+        "boldWords": 402,
+        "runs": 52
+      },
+      "depth": {
+        "paragraphs": 16,
+        "words": 1176,
+        "boldWords": 412,
+        "runs": 46
+      }
+    },
+    {
+      "chapter": "ch2-1-6",
+      "main": {
+        "paragraphs": 13,
+        "words": 861,
+        "boldWords": 360,
+        "runs": 44
+      },
+      "depth": {
+        "paragraphs": 2,
+        "words": 102,
+        "boldWords": 37,
+        "runs": 5
+      }
+    },
+    {
+      "chapter": "ch2-1-7",
+      "main": {
+        "paragraphs": 16,
+        "words": 813,
+        "boldWords": 374,
+        "runs": 58
+      },
+      "depth": {
+        "paragraphs": 9,
+        "words": 485,
+        "boldWords": 192,
+        "runs": 32
+      }
+    },
+    {
+      "chapter": "ch2-1-8",
+      "main": {
+        "paragraphs": 16,
+        "words": 805,
+        "boldWords": 375,
+        "runs": 60
+      },
+      "depth": {
+        "paragraphs": 11,
+        "words": 414,
+        "boldWords": 191,
+        "runs": 32
+      }
+    }
+  ],
+  "before": [
+    {
+      "chapter": "ch2-1-1",
+      "main": {
+        "paragraphs": 11,
+        "withBold": 10,
+        "words": 892,
+        "boldWords": 49
+      },
+      "depth": {
+        "paragraphs": 6,
+        "withBold": 0,
+        "words": 399,
+        "boldWords": 0
+      }
+    },
+    {
+      "chapter": "ch2-1-2",
+      "main": {
+        "paragraphs": 11,
+        "withBold": 10,
+        "words": 797,
+        "boldWords": 119
+      },
+      "depth": {
+        "paragraphs": 6,
+        "withBold": 0,
+        "words": 423,
+        "boldWords": 0
+      }
+    },
+    {
+      "chapter": "ch2-1-3",
+      "main": {
+        "paragraphs": 15,
+        "withBold": 14,
+        "words": 755,
+        "boldWords": 101
+      },
+      "depth": {
+        "paragraphs": 14,
+        "withBold": 0,
+        "words": 1090,
+        "boldWords": 0
+      }
+    },
+    {
+      "chapter": "ch2-1-4",
+      "main": {
+        "paragraphs": 16,
+        "withBold": 16,
+        "words": 866,
+        "boldWords": 64
+      },
+      "depth": {
+        "paragraphs": 17,
+        "withBold": 0,
+        "words": 1458,
+        "boldWords": 0
+      }
+    },
+    {
+      "chapter": "ch2-1-5",
+      "main": {
+        "paragraphs": 16,
+        "withBold": 16,
+        "words": 857,
+        "boldWords": 88
+      },
+      "depth": {
+        "paragraphs": 16,
+        "withBold": 0,
+        "words": 1176,
+        "boldWords": 0
+      }
+    },
+    {
+      "chapter": "ch2-1-6",
+      "main": {
+        "paragraphs": 13,
+        "withBold": 5,
+        "words": 861,
+        "boldWords": 16
+      },
+      "depth": {
+        "paragraphs": 2,
+        "withBold": 0,
+        "words": 102,
+        "boldWords": 0
+      }
+    },
+    {
+      "chapter": "ch2-1-7",
+      "main": {
+        "paragraphs": 16,
+        "withBold": 8,
+        "words": 813,
+        "boldWords": 22
+      },
+      "depth": {
+        "paragraphs": 9,
+        "withBold": 0,
+        "words": 485,
+        "boldWords": 0
+      }
+    },
+    {
+      "chapter": "ch2-1-8",
+      "main": {
+        "paragraphs": 16,
+        "withBold": 13,
+        "words": 805,
+        "boldWords": 46
+      },
+      "depth": {
+        "paragraphs": 11,
+        "withBold": 0,
+        "words": 414,
+        "boldWords": 0
+      }
+    }
+  ],
+  "paragraphs": [
+    {
+      "chapter": "ch2-1-1",
+      "main": [
+        {
+          "paragraph": 1,
+          "words": 62,
+          "boldWords": 21,
+          "selected": [
+            "Politics has two contrasting faces",
+            "stable, predictable routines",
+            "equates the first face with good politics and the second with bad politics"
+          ],
+          "markupSpans": [
+            "Politics has two contrasting faces",
+            "stable, predictable routines",
+            "equates the first face with good politics and the second with bad politics"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "words": 101,
+          "boldWords": 29,
+          "selected": [
+            "might in some circumstances be justified for a legitimate political end",
+            "Few, if any, significant political achievements have been entirely bloodless",
+            "ordinary criminal punishment may be more readily defensible"
+          ],
+          "markupSpans": [
+            "might in some circumstances be justified for a legitimate political end",
+            "Few, if any, significant political achievements have been entirely bloodless",
+            "ordinary criminal punishment may be more readily defensible"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "words": 68,
+          "boldWords": 31,
+          "selected": [
+            "stable and routine practices are not necessarily legitimate",
+            "Freedom, equality and justice may require sweeping such traditions aside",
+            "not identical to order versus disorder",
+            "by what means, and toward what ends?"
+          ],
+          "markupSpans": [
+            "stable and routine practices are not necessarily legitimate",
+            "Freedom, equality and justice may require sweeping such traditions aside",
+            "not identical to order versus disorder",
+            "by what means, and toward what ends?"
+          ]
+        },
+        {
+          "paragraph": 4,
+          "words": 46,
+          "boldWords": 24,
+          "selected": [
+            "alterable objects of choice, even if we recognise that choice only retrospectively",
+            "Why continue organising ourselves this way when we could have done otherwise?"
+          ],
+          "markupSpans": [
+            "alterable objects of choice, even if we recognise that choice only retrospectively",
+            "Why continue organising ourselves this way when we could have done otherwise?"
+          ]
+        },
+        {
+          "paragraph": 5,
+          "words": 71,
+          "boldWords": 19,
+          "selected": [
+            "Judgments of political forms also change",
+            "The diversity of political arrangements and judgments makes the demand for justification unavoidable"
+          ],
+          "markupSpans": [
+            "Judgments of political forms also change",
+            "The diversity of political arrangements and judgments makes the demand for justification unavoidable"
+          ]
+        },
+        {
+          "paragraph": 6,
+          "words": 74,
+          "boldWords": 35,
+          "selected": [
+            "habitual and unreflective, but it is not wholly mindless",
+            "require well-reasoned answers",
+            "If proposed justifications do not convince us, we may conclude that the relevant practice should be changed or eliminated",
+            "rational criticism and choice"
+          ],
+          "markupSpans": [
+            "habitual and unreflective, but it is not wholly mindless",
+            "require well-reasoned answers",
+            "If proposed justifications do not convince us, we may conclude that the relevant practice should be changed or eliminated",
+            "rational criticism and choice"
+          ]
+        },
+        {
+          "paragraph": 7,
+          "words": 81,
+          "boldWords": 27,
+          "selected": [
+            "Two kinds of concept play distinct roles in justification",
+            "invoked to defend or condemn practices",
+            "identify aspects of political practice that themselves stand in need of justification"
+          ],
+          "markupSpans": [
+            "Two kinds of concept play distinct roles in justification",
+            "invoked to defend or condemn practices",
+            "identify aspects of political practice that themselves stand in need of justification"
+          ]
+        },
+        {
+          "paragraph": 8,
+          "words": 102,
+          "boldWords": 28,
+          "selected": [
+            "whether they can justify anything, and how to establish what they justify",
+            "understand what political authority is",
+            "Does it differ from power?",
+            "clarify what is to be justified"
+          ],
+          "markupSpans": [
+            "whether they can justify anything, and how to establish what they justify",
+            "understand what political authority is",
+            "Does it differ from power?",
+            "clarify what is to be justified"
+          ]
+        },
+        {
+          "paragraph": 9,
+          "words": 83,
+          "boldWords": 22,
+          "selected": [
+            "academic diversion from practical engagement",
+            "make the right kind of difference",
+            "reflection on which goals and causes deserve our time and energy"
+          ],
+          "markupSpans": [
+            "academic diversion from practical engagement",
+            "make the right kind of difference",
+            "reflection on which goals and causes deserve our time and energy"
+          ]
+        },
+        {
+          "paragraph": 10,
+          "words": 83,
+          "boldWords": 32,
+          "selected": [
+            "Political actions and beliefs about their ends are usually inseparable",
+            "If the beliefs on which we act do not make sense, our actions may not make sense either",
+            "relatively sophisticated, defensible beliefs"
+          ],
+          "markupSpans": [
+            "Political actions and beliefs about their ends are usually inseparable",
+            "If the beliefs on which we act do not make sense, our actions may not make sense either",
+            "relatively sophisticated, defensible beliefs"
+          ]
+        },
+        {
+          "paragraph": 11,
+          "words": 121,
+          "boldWords": 42,
+          "selected": [
+            "Political involvement does not depend on volunteering",
+            "political experience comes in the passive voice",
+            "agents of its projects despite ourselves",
+            "These beliefs purport to justify the state and its collective activities",
+            "forms of collective action and organisation that partly constitute our lives"
+          ],
+          "markupSpans": [
+            "Political involvement does not depend on volunteering",
+            "political experience comes in the passive voice",
+            "agents of its projects despite ourselves",
+            "These beliefs purport to justify the state and its collective activities",
+            "forms of collective action and organisation that partly constitute our lives"
+          ]
+        }
+      ],
+      "depth": [
+        {
+          "paragraph": 1,
+          "record": "source-depth-h211-violence",
+          "words": 79,
+          "boldWords": 20,
+          "selected": [
+            "no longer widely defended",
+            "Opposition to the Nazis nevertheless enjoyed nearly universal acceptance",
+            "ordinary criminal punishment is more readily defensible"
+          ],
+          "markupSpans": [
+            "no longer widely defended",
+            "Opposition to the Nazis nevertheless enjoyed nearly universal acceptance",
+            "ordinary criminal punishment is more readily defensible"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "record": "source-depth-h211-history",
+          "words": 72,
+          "boldWords": 19,
+          "selected": [
+            "same institutional form can receive sharply different assessments over time",
+            "variety of institutions and assessments makes alternative arrangements conceivable"
+          ],
+          "markupSpans": [
+            "same institutional form can receive sharply different assessments over time",
+            "variety of institutions and assessments makes alternative arrangements conceivable"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "record": "source-depth-h211-choice",
+          "words": 34,
+          "boldWords": 17,
+          "selected": [
+            "presupposes that human political practices are open to reasoned criticism and choice",
+            "does not become wholly mindless"
+          ],
+          "markupSpans": [
+            "presupposes that human political practices are open to reasoned criticism and choice",
+            "does not become wholly mindless"
+          ]
+        },
+        {
+          "paragraph": 4,
+          "record": "source-depth-h211-authority",
+          "words": 60,
+          "boldWords": 18,
+          "selected": [
+            "Understanding the relationship is a distinct philosophical task from establishing whether it is justified",
+            "The questions remain open"
+          ],
+          "markupSpans": [
+            "Understanding the relationship is a distinct philosophical task from establishing whether it is justified",
+            "The questions remain open"
+          ]
+        },
+        {
+          "paragraph": 5,
+          "record": "source-depth-h211-activism",
+          "words": 72,
+          "boldWords": 22,
+          "selected": [
+            "making a difference is not sufficient: the difference must be the right kind",
+            "inadequacy of rejecting justice and equality as mere theory"
+          ],
+          "markupSpans": [
+            "making a difference is not sufficient: the difference must be the right kind",
+            "inadequacy of rejecting justice and equality as mere theory"
+          ]
+        },
+        {
+          "paragraph": 6,
+          "record": "source-depth-h211-state",
+          "words": 82,
+          "boldWords": 25,
+          "selected": [
+            "Political involvement often takes passive forms",
+            "reproduce it, promote its goals, perform its functions and fight its wars",
+            "examining the beliefs tests the arrangements themselves"
+          ],
+          "markupSpans": [
+            "Political involvement often takes passive forms",
+            "reproduce it, promote its goals, perform its functions and fight its wars",
+            "examining the beliefs tests the arrangements themselves"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": "ch2-1-2",
+      "main": [
+        {
+          "paragraph": 1,
+          "words": 73,
+          "boldWords": 18,
+          "selected": [
+            "escape the conventional “positive” practices",
+            "Before endorsing that doubt",
+            "classical common-good approach",
+            "classical utilitarianism offers a modern adaptation"
+          ],
+          "markupSpans": [
+            "escape the conventional “positive” practices",
+            "Before endorsing that doubt",
+            "classical common-good approach",
+            "classical utilitarianism offers a modern adaptation"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "words": 85,
+          "boldWords": 38,
+          "selected": [
+            "Probably apocryphal",
+            "political association as a ruler's private instrument",
+            "Rule is properly exercised on behalf of the whole community",
+            "a self-conscious corporate “we” with interests of its own",
+            "not the private advantage of any particular individual or group"
+          ],
+          "markupSpans": [
+            "Probably apocryphal",
+            "political association as a ruler's private instrument",
+            "Rule is properly exercised on behalf of the whole community",
+            "a self-conscious corporate “we” with interests of its own",
+            "not the private advantage of any particular individual or group"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "words": 89,
+          "boldWords": 25,
+          "selected": [
+            "countries are social and historical constructs",
+            "positive morality is likely an important part of any plausible answer, rather than an exhaustive explanation of political identity"
+          ],
+          "markupSpans": [
+            "countries are social and historical constructs",
+            "positive morality is likely an important part of any plausible answer, rather than an exhaustive explanation of political identity"
+          ]
+        },
+        {
+          "paragraph": 4,
+          "words": 76,
+          "boldWords": 31,
+          "selected": [
+            "shared norms that guide members impersonally",
+            "de jure warrant comes from prior, independent recognition of rules, not their de facto power to enforce them",
+            "not reducible to bilateral exercises of power"
+          ],
+          "markupSpans": [
+            "shared norms that guide members impersonally",
+            "de jure",
+            " warrant comes from prior, independent recognition of rules, not their ",
+            "de facto",
+            " power to enforce them",
+            "not reducible to bilateral exercises of power"
+          ]
+        },
+        {
+          "paragraph": 5,
+          "words": 18,
+          "boldWords": 6,
+          "selected": [
+            "distinction between right and practical power"
+          ],
+          "markupSpans": [
+            "distinction between right and practical power"
+          ]
+        },
+        {
+          "paragraph": 6,
+          "words": 60,
+          "boldWords": 23,
+          "selected": [
+            "not genuinely civic or political",
+            "only the master's interests count",
+            "minimal mutual parity and partnership",
+            "reasonable, reciprocal settlement",
+            "Absolute subordination destroys that parity"
+          ],
+          "markupSpans": [
+            "not genuinely civic or political",
+            "only the master's interests count",
+            "minimal mutual parity and partnership",
+            "reasonable, reciprocal settlement",
+            "Absolute subordination destroys that parity"
+          ]
+        },
+        {
+          "paragraph": 7,
+          "words": 85,
+          "boldWords": 30,
+          "selected": [
+            "pool resources and assume responsibility for each other's independent needs on reasonable terms",
+            "shared deliberation is displaced by blind contests for power",
+            "cannot survive either absolute subordination or such disintegration"
+          ],
+          "markupSpans": [
+            "pool resources and assume responsibility for each other's independent needs on reasonable terms",
+            "shared deliberation is displaced by blind contests for power",
+            "cannot survive either absolute subordination or such disintegration"
+          ]
+        },
+        {
+          "paragraph": 8,
+          "words": 64,
+          "boldWords": 16,
+          "selected": [
+            "demands we make of ourselves",
+            "both reflects and furthers cooperation",
+            "Their reasonableness remains open to challenge"
+          ],
+          "markupSpans": [
+            "demands we make of ourselves",
+            "both reflects and furthers cooperation",
+            "Their reasonableness remains open to challenge"
+          ]
+        },
+        {
+          "paragraph": 9,
+          "words": 78,
+          "boldWords": 37,
+          "selected": [
+            "political association is virtually inescapable",
+            "justice is open-ended and contested",
+            "same professed common good through radically different conceptions of justice",
+            "It is difficult to believe both conflicting conceptions are genuinely to the credit rather than the detriment"
+          ],
+          "markupSpans": [
+            "political association is virtually inescapable",
+            "justice is open-ended and contested",
+            "same professed common good through radically different conceptions of justice",
+            "It is difficult to believe both conflicting conceptions are genuinely to the credit rather than the detriment"
+          ]
+        },
+        {
+          "paragraph": 10,
+          "words": 63,
+          "boldWords": 27,
+          "selected": [
+            "“justice benefits its possessor.”",
+            "whether they improve the common life of those who internalise their precepts",
+            "distinguishes sincerely believing a regimen beneficial from actually benefiting from it"
+          ],
+          "markupSpans": [
+            "“justice benefits its possessor.”",
+            "whether they improve the common life of those who internalise their precepts",
+            "distinguishes sincerely believing a regimen beneficial from actually benefiting from it"
+          ]
+        },
+        {
+          "paragraph": 11,
+          "words": 106,
+          "boldWords": 39,
+          "selected": [
+            "must establish that it does not harm those who follow it",
+            "a working account of human well-being",
+            "If Plato is right, deeply held convictions about the value of liberal democratic institutions are confused",
+            "supposed common goods are common bads"
+          ],
+          "markupSpans": [
+            "must establish that it does not harm those who follow it",
+            "a working account of human well-being",
+            "If Plato is right, deeply held convictions about the value of liberal democratic institutions are confused",
+            "supposed common goods are common bads"
+          ]
+        }
+      ],
+      "depth": [
+        {
+          "paragraph": 1,
+          "record": "source-depth-h212-roadmap",
+          "words": 53,
+          "boldWords": 19,
+          "selected": [
+            "Before endorsing the challenge",
+            "classical account pioneered by Plato and Aristotle needs consideration",
+            "classical utilitarianism as a modern adaptation"
+          ],
+          "markupSpans": [
+            "Before endorsing the challenge",
+            "classical account pioneered by Plato and Aristotle needs consideration",
+            "classical utilitarianism as a modern adaptation"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "record": "source-depth-h212-identity",
+          "words": 74,
+          "boldWords": 23,
+          "selected": [
+            "“We, the people” may act collectively",
+            "States, however, have no naturally ordained life expectancy",
+            "a social and historical construct, not a biological type"
+          ],
+          "markupSpans": [
+            "“We, the people” may act collectively",
+            "States, however, have no naturally ordained life expectancy",
+            "a social and historical construct, not a biological type"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "record": "source-depth-h212-referee",
+          "words": 81,
+          "boldWords": 32,
+          "selected": [
+            "without the practical power to prevent a riot",
+            "independently recognise the rules necessary for orderly play",
+            "common responsibility for the activity",
+            "members accept them and know that others do so as well"
+          ],
+          "markupSpans": [
+            "without the practical power to prevent a riot",
+            "independently recognise the rules necessary for orderly play",
+            "common responsibility for the activity",
+            "members accept them and know that others do so as well"
+          ]
+        },
+        {
+          "paragraph": 4,
+          "record": "source-depth-h212-parity",
+          "words": 82,
+          "boldWords": 27,
+          "selected": [
+            "slave's capacities similarly count only among the master's available powers",
+            "recognise independent needs and pool powers to meet them on reasonable terms",
+            "absolute subordination or factional alienation"
+          ],
+          "markupSpans": [
+            "slave's capacities similarly count only among the master's available powers",
+            "recognise independent needs and pool powers to meet them on reasonable terms",
+            "absolute subordination or factional alienation"
+          ]
+        },
+        {
+          "paragraph": 5,
+          "record": "source-depth-h212-polities",
+          "words": 81,
+          "boldWords": 28,
+          "selected": [
+            "both claim to pursue justice as a common good despite their radically different conceptions of it",
+            "need to assess what justice actually does for those living under it"
+          ],
+          "markupSpans": [
+            "both claim to pursue justice as a common good despite their radically different conceptions of it",
+            "need to assess what justice actually does for those living under it"
+          ]
+        },
+        {
+          "paragraph": 6,
+          "record": "source-depth-h212-medicine",
+          "words": 52,
+          "boldWords": 18,
+          "selected": [
+            "actual benefit, or at least non-harm",
+            "working account of human well-being",
+            "Plato's conditional challenge to liberal democratic justice"
+          ],
+          "markupSpans": [
+            "actual benefit, or at least non-harm",
+            "working account of human well-being",
+            "Plato's conditional challenge to liberal democratic justice"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": "ch2-1-3",
+      "main": [
+        {
+          "paragraph": 1,
+          "words": 43,
+          "boldWords": 17,
+          "selected": [
+            "war is not mindless violence but an organised human practice",
+            "assessable in causes, conduct and possible elimination"
+          ],
+          "markupSpans": [
+            "war is not mindless violence but an organised human practice",
+            "assessable in causes, conduct and possible elimination"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "words": 10,
+          "boldWords": 4,
+          "selected": [
+            "institutional character of war"
+          ],
+          "markupSpans": [
+            "institutional character of war"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "words": 44,
+          "boldWords": 15,
+          "selected": [
+            "allow conditional justification",
+            "reject war as unjustifiable",
+            "international anarchy makes conflict endemic, possibly beyond justice"
+          ],
+          "markupSpans": [
+            "allow conditional justification",
+            "reject war as unjustifiable",
+            "international anarchy makes conflict endemic, possibly beyond justice"
+          ]
+        },
+        {
+          "paragraph": 4,
+          "words": 40,
+          "boldWords": 18,
+          "selected": [
+            "A known disposition to fight can constitute war without fighting",
+            "No common power means no law or injustice"
+          ],
+          "markupSpans": [
+            "A known disposition to fight can constitute war without fighting",
+            "No common power means no law or injustice"
+          ]
+        },
+        {
+          "paragraph": 5,
+          "words": 45,
+          "boldWords": 25,
+          "selected": [
+            "protecting against or authorising interference",
+            "aggression often generates the hostility it presupposes",
+            "affronted independence draws victims into defending rights",
+            "may frustrate hostility without preventing seizure"
+          ],
+          "markupSpans": [
+            "protecting against or authorising interference",
+            "aggression often generates the hostility it presupposes",
+            "affronted independence draws victims into defending rights",
+            "may frustrate hostility without preventing seizure"
+          ]
+        },
+        {
+          "paragraph": 6,
+          "words": 68,
+          "boldWords": 37,
+          "selected": [
+            "when anyone may resort to war (jus ad bellum)",
+            "how war is fought (jus in bello)",
+            "prior unjust aggression or grave injustice against innocents",
+            "weighs costs against aims",
+            "measures force against immediate military objectives",
+            "Traditional noncombatant immunity"
+          ],
+          "markupSpans": [
+            "when anyone may resort to war (",
+            "jus ad bellum",
+            ")",
+            "how war is fought (",
+            "jus in bello",
+            ")",
+            "prior unjust aggression or grave injustice against innocents",
+            "weighs costs against aims",
+            "measures force against immediate military objectives",
+            "Traditional noncombatant immunity"
+          ]
+        },
+        {
+          "paragraph": 7,
+          "words": 54,
+          "boldWords": 18,
+          "selected": [
+            "reflective equilibrium requires discriminating criteria",
+            "opposite, defensible judgments under just war criteria",
+            "Unanimity is unrealistic",
+            "substantially clear guidance"
+          ],
+          "markupSpans": [
+            "reflective equilibrium requires discriminating criteria",
+            "opposite, defensible judgments under just war criteria",
+            "Unanimity is unrealistic",
+            "substantially clear guidance"
+          ]
+        },
+        {
+          "paragraph": 8,
+          "words": 67,
+          "boldWords": 37,
+          "selected": [
+            "Traditional ad bellum and in bello duties are independent",
+            "civilian officials bear responsibility for resort; officials and soldiers share responsibility for conduct",
+            "narrow “supreme emergency” exception",
+            "Later unjust conduct does not undo the Allied cause's separate justice"
+          ],
+          "markupSpans": [
+            "Traditional ",
+            "ad bellum",
+            " and ",
+            "in bello",
+            " duties are independent",
+            "civilian officials bear responsibility for resort; officials and soldiers share responsibility for conduct",
+            "narrow “supreme emergency” exception",
+            "Later unjust conduct does not undo the Allied cause's separate justice"
+          ]
+        },
+        {
+          "paragraph": 9,
+          "words": 61,
+          "boldWords": 29,
+          "selected": [
+            "territorial sovereignty through mutual forbearance",
+            "cosmopolitan criterion considers persons' justified claims",
+            "justice in a state's basic structure and international effects of domestic policy",
+            "defend victims or punish grave abuses"
+          ],
+          "markupSpans": [
+            "territorial sovereignty",
+            " through mutual forbearance",
+            "cosmopolitan criterion considers persons' justified claims",
+            "justice in a state's basic structure and international effects of domestic policy",
+            "defend victims or punish grave abuses"
+          ]
+        },
+        {
+          "paragraph": 10,
+          "words": 51,
+          "boldWords": 25,
+          "selected": [
+            "just cause is necessary, not sufficient",
+            "proportion, prospects and last resort constrain force",
+            "may cultivate enmity before fighting",
+            "Whether justice must outrank peace remains disputed"
+          ],
+          "markupSpans": [
+            "just cause is necessary, not sufficient",
+            "proportion, prospects and last resort constrain force",
+            "may cultivate enmity before fighting",
+            "Whether justice must outrank peace remains disputed"
+          ]
+        },
+        {
+          "paragraph": 11,
+          "words": 56,
+          "boldWords": 27,
+          "selected": [
+            "Radical pacifists reject political violence",
+            "accept criteria but deny actual wars meet them",
+            "nonviolent direct action compels negotiation through crisis and tension",
+            "impartial justice rather than hostility"
+          ],
+          "markupSpans": [
+            "Radical pacifists reject political violence",
+            "accept criteria but deny actual wars meet them",
+            "nonviolent direct action compels negotiation through crisis and tension",
+            "impartial justice rather than hostility"
+          ]
+        },
+        {
+          "paragraph": 12,
+          "words": 49,
+          "boldWords": 19,
+          "selected": [
+            "whether combatants necessarily forfeit their right not to be killed",
+            "may be innocent of aggression",
+            "conditions of defensive necessity"
+          ],
+          "markupSpans": [
+            "whether combatants necessarily forfeit their right not to be killed",
+            "may be innocent of aggression",
+            "conditions of defensive necessity"
+          ]
+        },
+        {
+          "paragraph": 13,
+          "words": 58,
+          "boldWords": 34,
+          "selected": [
+            "permits force against an attacker, not bombing relatives",
+            "deliberate civilian targeting violates in bello rules",
+            "need not be unjust if every effort has been made to avoid them",
+            "lived experience can defy this distinction"
+          ],
+          "markupSpans": [
+            "permits force against an attacker, not bombing relatives",
+            "deliberate civilian targeting violates ",
+            "in bello",
+            " rules",
+            "need not be unjust if every effort has been made to avoid them",
+            "lived experience can defy this distinction"
+          ]
+        },
+        {
+          "paragraph": 14,
+          "words": 57,
+          "boldWords": 32,
+          "selected": [
+            "known attackers, imminent danger and no alternative to killing",
+            "It is not obvious that they justify war after a completed outrage or over nonlethal border crossings",
+            "may excuse killing without justifying it"
+          ],
+          "markupSpans": [
+            "known attackers, imminent danger and no alternative to killing",
+            "It is not obvious that they justify war after a completed outrage or over nonlethal border crossings",
+            "may excuse",
+            " killing without justifying it"
+          ]
+        },
+        {
+          "paragraph": 15,
+          "words": 52,
+          "boldWords": 29,
+          "selected": [
+            "If unjust attacking defeats the presumption against killing",
+            "may be more responsible than conscripts, challenging traditional civilian immunity",
+            "Whether just war is wholly congruent with ordinary morality remains unclear"
+          ],
+          "markupSpans": [
+            "If unjust attacking defeats the presumption against killing",
+            "may be more responsible than conscripts, challenging traditional civilian immunity",
+            "Whether just war is wholly congruent with ordinary morality remains unclear"
+          ]
+        }
+      ],
+      "depth": [
+        {
+          "paragraph": 1,
+          "record": "source-depth-h213-truce",
+          "words": 69,
+          "boldWords": 14,
+          "selected": [
+            "spontaneously and sporadically",
+            "some reportedly played soccer",
+            "returning to organised killing",
+            "war's institutional character"
+          ],
+          "markupSpans": [
+            "spontaneously and sporadically",
+            "some ",
+            "reportedly",
+            " played soccer",
+            "returning to organised killing",
+            "war's institutional character"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "record": "source-depth-h213-hobbes",
+          "words": 64,
+          "boldWords": 24,
+          "selected": [
+            "What matters is a continuing inclination to violent contention without assurance to the contrary",
+            "With no common power there is no law or injustice"
+          ],
+          "markupSpans": [
+            "What matters is a continuing inclination to violent contention without assurance to the contrary",
+            "With no common power there is no law or injustice"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "record": "source-depth-h213-aggression",
+          "words": 90,
+          "boldWords": 29,
+          "selected": [
+            "assign defined agencies responsibility",
+            "affronts independence and draws victims into violent defence of their rights",
+            "defiant refusal of the aggressor's terms while failing to prevent seizure",
+            "traditional public-authority requirement"
+          ],
+          "markupSpans": [
+            "assign defined agencies responsibility",
+            "affronts independence and draws victims into violent defence of their rights",
+            "defiant refusal of the aggressor's terms while failing to prevent seizure",
+            "traditional public-authority requirement"
+          ]
+        },
+        {
+          "paragraph": 4,
+          "record": "source-depth-h213-equivocation",
+          "words": 82,
+          "boldWords": 29,
+          "selected": [
+            "sharpens equivocal convictions into discriminating criteria",
+            "reasonably reach opposed conclusions using the same standards",
+            "does not settle judgments that are genuinely disputed",
+            "the promise fails if it is empty"
+          ],
+          "markupSpans": [
+            "sharpens equivocal convictions into discriminating criteria",
+            "reasonably reach opposed conclusions using the same standards",
+            "does not settle judgments that are genuinely disputed",
+            "the promise fails if it is empty"
+          ]
+        },
+        {
+          "paragraph": 5,
+          "record": "source-depth-h213-walzer",
+          "words": 82,
+          "boldWords": 33,
+          "selected": [
+            "Independence of the two wartime judgments",
+            "cannot be warranted simply by the worth of defeating Soviet communism",
+            "genuine supreme emergency until about 1942",
+            "does not undo the Allied cause's separate ad bellum standing"
+          ],
+          "markupSpans": [
+            "Independence of the two wartime judgments",
+            "cannot be warranted simply by the worth of defeating Soviet communism",
+            "genuine supreme emergency until about 1942",
+            "does not undo the Allied cause's separate ",
+            "ad bellum",
+            " standing"
+          ]
+        },
+        {
+          "paragraph": 6,
+          "record": "source-depth-h213-statism",
+          "words": 79,
+          "boldWords": 24,
+          "selected": [
+            "equality of sovereign states regardless of their strength",
+            "territorial integrity or political sovereignty",
+            "borders can be arbitrary products",
+            "may lack safety inside those lines"
+          ],
+          "markupSpans": [
+            "equality of sovereign states regardless of their strength",
+            "territorial integrity or political sovereignty",
+            "borders can be arbitrary products",
+            "may lack safety inside those lines"
+          ]
+        },
+        {
+          "paragraph": 7,
+          "record": "source-depth-h213-humanitarian",
+          "words": 70,
+          "boldWords": 37,
+          "selected": [
+            "intervention advancing justice in a state's basic structure or the international effects of its domestic policy",
+            "may be liable to attack to defend victims or punish past wrongdoing",
+            "broad humanitarian permission could commit states to widespread belligerence"
+          ],
+          "markupSpans": [
+            "intervention advancing justice in a state's basic structure or the international effects of its domestic policy",
+            "may be liable to attack to defend victims or punish past wrongdoing",
+            "broad humanitarian permission could commit states to widespread belligerence"
+          ]
+        },
+        {
+          "paragraph": 8,
+          "record": "source-depth-h213-enmity",
+          "words": 73,
+          "boldWords": 36,
+          "selected": [
+            "a known disposition to contend in battle constitutes war without actual fighting",
+            "Openly acknowledging just cause signals hostility even when prospects, proportionality or last resort prevent action",
+            "non-intervention can permit intolerable abuse",
+            "begs the disputed question"
+          ],
+          "markupSpans": [
+            "a known disposition to contend in battle constitutes war without actual fighting",
+            "Openly acknowledging just cause signals hostility even when prospects, proportionality or last resort prevent action",
+            "non-intervention can permit intolerable abuse",
+            "begs the disputed question"
+          ]
+        },
+        {
+          "paragraph": 9,
+          "record": "source-depth-h213-king",
+          "words": 56,
+          "boldWords": 21,
+          "selected": [
+            "nonviolent direct action deliberately creates crisis and tension",
+            "a community refusing negotiation must confront the issue",
+            "an active strategy, not acquiescence"
+          ],
+          "markupSpans": [
+            "nonviolent direct action deliberately creates crisis and tension",
+            "a community refusing negotiation must confront the issue",
+            "an active strategy, not acquiescence"
+          ]
+        },
+        {
+          "paragraph": 10,
+          "record": "source-depth-h213-penn",
+          "words": 55,
+          "boldWords": 18,
+          "selected": [
+            "not all violence expresses hostility",
+            "punishment channelled and restrained by law can express impartial justice or even benevolence"
+          ],
+          "markupSpans": [
+            "not all violence expresses hostility",
+            "punishment channelled and restrained by law can express impartial justice or even benevolence"
+          ]
+        },
+        {
+          "paragraph": 11,
+          "record": "source-depth-h213-cases",
+          "words": 94,
+          "boldWords": 22,
+          "selected": [
+            "activity of unjustly attacking defeats the presumption against killing innocent persons",
+            "Both cases require identifiable attackers and victims, imminence and no alternative"
+          ],
+          "markupSpans": [
+            "activity of unjustly attacking defeats the presumption against killing innocent persons",
+            "Both cases require identifiable attackers and victims, imminence and no alternative"
+          ]
+        },
+        {
+          "paragraph": 12,
+          "record": "source-depth-h213-joad",
+          "words": 82,
+          "boldWords": 26,
+          "selected": [
+            "defensive killing of combatants, not deliberate attacks on civilians",
+            "practical collateral damage to innocents and dependants",
+            "the fact that it was unintended may offer little consolation"
+          ],
+          "markupSpans": [
+            "defensive killing of combatants, not deliberate attacks on civilians",
+            "practical collateral damage to innocents and dependants",
+            "the fact that it was unintended may offer little consolation"
+          ]
+        },
+        {
+          "paragraph": 13,
+          "record": "source-depth-h213-imminence",
+          "words": 101,
+          "boldWords": 29,
+          "selected": [
+            "cannot be prevented retrospectively",
+            "Generic anxiety about recurrence differs from known and imminent assault",
+            "It is not obvious that the self-defence cases justify resort to war in these situations"
+          ],
+          "markupSpans": [
+            "cannot be prevented retrospectively",
+            "Generic anxiety about recurrence differs from known and imminent assault",
+            "It is not obvious that the self-defence cases justify resort to war in these situations"
+          ]
+        },
+        {
+          "paragraph": 14,
+          "record": "source-depth-h213-command",
+          "words": 93,
+          "boldWords": 38,
+          "selected": [
+            "may be excusable without becoming right",
+            "rarely confront that same necessity",
+            "expose a difficulty for the rule limiting permissible targets to combatants",
+            "a question about the consistency of the traditional rules and Moellendorf's principle, not a policy recommendation"
+          ],
+          "markupSpans": [
+            "may be excusable without becoming right",
+            "rarely confront that same necessity",
+            "expose a difficulty for the rule limiting permissible targets to combatants",
+            "a question about the consistency of the traditional rules and Moellendorf's principle, not a policy recommendation"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": "ch2-1-4",
+      "main": [
+        {
+          "paragraph": 1,
+          "words": 50,
+          "boldWords": 25,
+          "selected": [
+            "distribution of property, rights and liberties",
+            "distribution of political power",
+            "right to command and to punish disobedience",
+            "Why should wealth and political authority be linked?"
+          ],
+          "markupSpans": [
+            "distribution of property, rights and liberties",
+            "distribution of political power",
+            "right to command and to punish disobedience",
+            "Why should wealth and political authority be linked?"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "words": 44,
+          "boldWords": 13,
+          "selected": [
+            "claims the right to force obedience",
+            "individual autonomy",
+            "balance between autonomy and authority"
+          ],
+          "markupSpans": [
+            "claims the right to force obedience",
+            "individual autonomy",
+            "balance between autonomy and authority"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "words": 49,
+          "boldWords": 27,
+          "selected": [
+            "normative, asking what is right, just or morally correct",
+            "descriptive inquiry asks how things are",
+            "Facts about motivation constrain ideals",
+            "may fail as a proposal for society"
+          ],
+          "markupSpans": [
+            "normative, asking what is right, just or morally correct",
+            "descriptive inquiry asks how things are",
+            "Facts about motivation constrain ideals",
+            "may fail as a proposal for society"
+          ]
+        },
+        {
+          "paragraph": 4,
+          "words": 69,
+          "boldWords": 31,
+          "selected": [
+            "cannot be answered simply by observation",
+            "test logical consistency and deduce theses from accepted premises",
+            "power and property are distributed regardless of abstention",
+            "form informed judgements rather than impose an opinion"
+          ],
+          "markupSpans": [
+            "cannot be answered simply by observation",
+            "test logical consistency and deduce theses from accepted premises",
+            "power and property are distributed regardless of abstention",
+            "form informed judgements rather than impose an opinion"
+          ]
+        },
+        {
+          "paragraph": 5,
+          "words": 62,
+          "boldWords": 38,
+          "selected": [
+            "test of legitimacy despite its long history of rejection",
+            "may well be an exaggeration, but real tensions exist",
+            "could also be achieved through Voltaire’s benevolent dictatorship",
+            "democracy additionally requires self-rule and rejects a separate subject class or territory"
+          ],
+          "markupSpans": [
+            "test of legitimacy despite its long history of rejection",
+            "may well be an exaggeration, but real tensions exist",
+            "could also be achieved through Voltaire’s benevolent dictatorship",
+            "democracy additionally requires self-rule and rejects a separate subject class or territory"
+          ]
+        },
+        {
+          "paragraph": 6,
+          "words": 51,
+          "boldWords": 27,
+          "selected": [
+            "majority rule alone offers no protection",
+            "the people are not a homogeneous mass with one interest",
+            "protection of minorities makes individual rights a requirement of democracy"
+          ],
+          "markupSpans": [
+            "majority rule",
+            " alone offers no protection",
+            "the people are not a homogeneous mass with one interest",
+            "Madisonian protection of minorities makes individual rights a requirement of democracy"
+          ]
+        },
+        {
+          "paragraph": 7,
+          "words": 54,
+          "boldWords": 22,
+          "selected": [
+            "citizens decide laws or policies",
+            "representative democracy elects lawmakers",
+            "virtually unknown on a large modern scale",
+            "election versus lottery",
+            "strength of preference"
+          ],
+          "markupSpans": [
+            "citizens decide laws or policies",
+            "representative democracy elects lawmakers",
+            "virtually unknown on a large modern scale",
+            "election versus lottery",
+            "strength of preference"
+          ]
+        },
+        {
+          "paragraph": 8,
+          "words": 49,
+          "boldWords": 10,
+          "selected": [
+            "craft analogy",
+            "persuade people without the knowledge needed to govern"
+          ],
+          "markupSpans": [
+            "craft analogy",
+            "persuade people without the knowledge needed to govern"
+          ]
+        },
+        {
+          "paragraph": 9,
+          "words": 49,
+          "boldWords": 20,
+          "selected": [
+            "selected for ability through lifelong education",
+            "If ruling is a skill attainable only by a few",
+            "majority decision-making seem irrational"
+          ],
+          "markupSpans": [
+            "selected for ability through lifelong education",
+            "If ruling is a skill attainable only by a few",
+            "majority decision-making seem irrational"
+          ]
+        },
+        {
+          "paragraph": 10,
+          "words": 58,
+          "boldWords": 30,
+          "selected": [
+            "Deference to experts need not entail their unchecked coercive authority",
+            "prohibits private property to limit corruption",
+            "who guards the guardians?",
+            "Public scrutiny by an empowered electorate may be more reliable"
+          ],
+          "markupSpans": [
+            "Deference to experts need not entail their unchecked coercive authority",
+            "prohibits private property to limit corruption",
+            "who guards the guardians?",
+            "Public scrutiny by an empowered electorate may be more reliable"
+          ]
+        },
+        {
+          "paragraph": 11,
+          "words": 54,
+          "boldWords": 20,
+          "selected": [
+            "another non-democratic system might answer them",
+            "experts are fallible also fails to refute the craft analogy",
+            "Government really requires knowledge"
+          ],
+          "markupSpans": [
+            "another non-democratic system might answer them",
+            "experts are fallible also fails to refute the craft analogy",
+            "Government really requires knowledge"
+          ]
+        },
+        {
+          "paragraph": 12,
+          "words": 68,
+          "boldWords": 24,
+          "selected": [
+            "experts need information about citizens' competing interests",
+            "Philosophy cannot disclose factual preferences",
+            "short-term and long-term interests may divide",
+            "consultation alone does not establish democracy"
+          ],
+          "markupSpans": [
+            "experts need information about citizens' competing interests",
+            "Philosophy cannot disclose factual preferences",
+            "short-term and long-term interests may divide",
+            "consultation alone does not establish democracy"
+          ]
+        },
+        {
+          "paragraph": 13,
+          "words": 47,
+          "boldWords": 25,
+          "selected": [
+            "according to preference or moral judgement, even against personal interest",
+            "reveals only which option wins, not that most people desire it or judge it good"
+          ],
+          "markupSpans": [
+            "according to preference or moral judgement, even against personal interest",
+            "reveals only which option wins, not that most people desire it or judge it good"
+          ]
+        },
+        {
+          "paragraph": 14,
+          "words": 68,
+          "boldWords": 38,
+          "selected": [
+            "why trust popular judgement over experts?",
+            "better than chance average judgement and voting according to the common good",
+            "larger electorates approach certainty of a correct answer",
+            "below even competence, error becomes nearly certain",
+            "doubts competence in large-scale voting"
+          ],
+          "markupSpans": [
+            "why trust popular judgement over experts?",
+            "better than chance average judgement and voting according to the common good",
+            "larger electorates approach certainty of a correct answer",
+            "below even competence, error becomes nearly certain",
+            "doubts competence in large-scale voting"
+          ]
+        },
+        {
+          "paragraph": 15,
+          "words": 30,
+          "boldWords": 17,
+          "selected": [
+            "as a means of achieving the common good",
+            "good in itself even when outcomes are less desirable"
+          ],
+          "markupSpans": [
+            "as a means of achieving the common good",
+            "good in itself even when outcomes are less desirable"
+          ]
+        },
+        {
+          "paragraph": 16,
+          "words": 64,
+          "boldWords": 35,
+          "selected": [
+            "freedom is having a say in decisions affecting oneself; equality extends that freedom to everyone",
+            "how collective association can protect each person and their goods while each may still obey himself alone and remain free"
+          ],
+          "markupSpans": [
+            "freedom is having a say in decisions affecting oneself; equality extends that freedom to everyone",
+            "how collective association can protect each person and their goods while each may still obey himself alone and remain free"
+          ]
+        }
+      ],
+      "depth": [
+        {
+          "paragraph": 1,
+          "record": "source-depth-h214-locke",
+          "words": 66,
+          "boldWords": 22,
+          "selected": [
+            "claimed right to command others and punish disobedience",
+            "a right to force others to act, not merely the ability to do so"
+          ],
+          "markupSpans": [
+            "claimed right to command others and punish disobedience",
+            "a right to force others to act, not merely the ability to do so"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "record": "source-depth-h214-wealth",
+          "words": 58,
+          "boldWords": 17,
+          "selected": [
+            "leave the normative question open",
+            "should there be any connection at all between wealth and political power?"
+          ],
+          "markupSpans": [
+            "leave the normative question open",
+            "should there be any connection at all between wealth and political power?"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "record": "source-depth-h214-is-ought",
+          "words": 76,
+          "boldWords": 33,
+          "selected": [
+            "who actually possesses wealth or holds power",
+            "normative belief that one ought to obey",
+            "How things are helps establish how they can be, which is indispensable for deciding how they ought to be"
+          ],
+          "markupSpans": [
+            "who actually possesses wealth or holds power",
+            "normative belief that one ought to obey",
+            "How things are helps establish how they can be, which is indispensable for deciding how they ought to be"
+          ]
+        },
+        {
+          "paragraph": 4,
+          "record": "source-depth-h214-no-hiding",
+          "words": 67,
+          "boldWords": 23,
+          "selected": [
+            "society cannot avoid allocating property and political power",
+            "Refusing participation leaves political decisions to others",
+            "informed uncertainty can be progress beyond muddled ignorance"
+          ],
+          "markupSpans": [
+            "society cannot avoid allocating property and political power",
+            "Refusing participation leaves political decisions to others",
+            "informed uncertainty can be progress beyond muddled ignorance"
+          ]
+        },
+        {
+          "paragraph": 5,
+          "record": "source-depth-h214-triad",
+          "words": 92,
+          "boldWords": 35,
+          "selected": [
+            "serves the interests of the governed rather than its rulers",
+            "collective self-rule adds government by the people",
+            "state has power only over those who form the electorate",
+            "rejecting domination over a subject class or territory"
+          ],
+          "markupSpans": [
+            "serves the interests of the governed rather than its rulers",
+            "collective self-rule adds government by the people",
+            "state has power only over those who form the electorate",
+            "rejecting domination over a subject class or territory"
+          ]
+        },
+        {
+          "paragraph": 6,
+          "record": "source-depth-h214-rights",
+          "words": 66,
+          "boldWords": 21,
+          "selected": [
+            "satisfy bare majority rule if supported by 51%",
+            "one policy affects people differently",
+            "different standards of whether a decision is democratic"
+          ],
+          "markupSpans": [
+            "satisfy bare majority rule if supported by 51%",
+            "one policy affects people differently",
+            "different standards of whether a decision is democratic"
+          ]
+        },
+        {
+          "paragraph": 7,
+          "record": "source-depth-h214-voting-design",
+          "words": 50,
+          "boldWords": 20,
+          "selected": [
+            "unpopular people had less than an equal chance",
+            "weighting the strength of preferences",
+            "disagreements over democratic arrangements, not established solutions"
+          ],
+          "markupSpans": [
+            "unpopular people had less than an equal chance",
+            "weighting the strength of preferences",
+            "disagreements over democratic arrangements, not established solutions"
+          ]
+        },
+        {
+          "paragraph": 8,
+          "record": "source-depth-h214-franchise",
+          "words": 81,
+          "boldWords": 28,
+          "selected": [
+            "enfranchised only a tiny proportion of inhabitants",
+            "fully equal voting rights in 1928",
+            "introduced as an often-stated claim, not an independently demonstrated causal account",
+            "democracy’s meaning and value"
+          ],
+          "markupSpans": [
+            "enfranchised only a tiny proportion of inhabitants",
+            "fully equal voting rights in 1928",
+            "introduced as an often-stated claim, not an independently demonstrated causal account",
+            "democracy’s meaning and value"
+          ]
+        },
+        {
+          "paragraph": 9,
+          "record": "source-depth-h214-ship",
+          "words": 94,
+          "boldWords": 21,
+          "selected": [
+            "claim the helm without having learned navigation",
+            "dismiss the real navigator",
+            "an electorate swayed by persuasive politicians may ignore genuine knowledge"
+          ],
+          "markupSpans": [
+            "claim the helm without having learned navigation",
+            "dismiss the real navigator",
+            "an electorate swayed by persuasive politicians may ignore genuine knowledge"
+          ]
+        },
+        {
+          "paragraph": 10,
+          "record": "source-depth-h214-training",
+          "words": 80,
+          "boldWords": 26,
+          "selected": [
+            "Study of philosophy begins only at thirty",
+            "five years of philosophy precede fifteen years of military service",
+            "training should go to those suited to the craft"
+          ],
+          "markupSpans": [
+            "Study of philosophy begins only at thirty",
+            "five years of philosophy precede fifteen years of military service",
+            "training should go to those suited to the craft"
+          ]
+        },
+        {
+          "paragraph": 11,
+          "record": "source-depth-h214-corruption",
+          "words": 121,
+          "boldWords": 44,
+          "selected": [
+            "need not have the force of law",
+            "use the same skill to advance private advantage",
+            "If rulers can alter or break the prohibition, its protection remains uncertain",
+            "Public scrutiny is offered as a more reliable safeguard",
+            "citizens may not accept the chosen guardians’ authority"
+          ],
+          "markupSpans": [
+            "need not have the force of law",
+            "use the same skill to advance private advantage",
+            "If rulers can alter or break the prohibition, its protection remains uncertain",
+            "Public scrutiny is offered as a more reliable safeguard",
+            "citizens may not accept the chosen guardians’ authority"
+          ]
+        },
+        {
+          "paragraph": 12,
+          "record": "source-depth-h214-fallibility",
+          "words": 80,
+          "boldWords": 31,
+          "selected": [
+            "serious errors by trained doctors are compatible with a rational expectation that untrained people would do worse",
+            "Absolute certainty is not necessary for differences in expertise",
+            "ruling is largely a craft"
+          ],
+          "markupSpans": [
+            "serious errors by trained doctors are compatible with a rational expectation that untrained people would do worse",
+            "Absolute certainty is not necessary for differences in expertise",
+            "ruling is largely a craft"
+          ]
+        },
+        {
+          "paragraph": 13,
+          "record": "source-depth-h214-road",
+          "words": 104,
+          "boldWords": 36,
+          "selected": [
+            "governing should serve the people but denies that the people should therefore rule",
+            "cannot disclose factual preferences by themselves",
+            "judging competing claims, rather than merely accepting a majority’s wish",
+            "without establishing a case for democratic authority"
+          ],
+          "markupSpans": [
+            "governing should serve the people but denies that the people should therefore rule",
+            "cannot disclose factual preferences by themselves",
+            "judging competing claims, rather than merely accepting a majority’s wish",
+            "without establishing a case for democratic authority"
+          ]
+        },
+        {
+          "paragraph": 14,
+          "record": "source-depth-h214-smoking",
+          "words": 95,
+          "boldWords": 32,
+          "selected": [
+            "personal question of whether they prefer smoking",
+            "moral question of whether smoking ought to be permitted",
+            "neither a majority’s preferences nor its collective opinion of the common good follows from the result"
+          ],
+          "markupSpans": [
+            "personal question of whether they prefer smoking",
+            "moral question of whether smoking ought to be permitted",
+            "neither a majority’s preferences nor its collective opinion of the common good follows from the result"
+          ]
+        },
+        {
+          "paragraph": 15,
+          "record": "source-depth-h214-condorcet",
+          "words": 124,
+          "boldWords": 43,
+          "selected": [
+            "depends on average individual competence being better than even and each voter expressing a judgement of the common good",
+            "If average voters are more likely to be wrong, the majority is almost certainly wrong",
+            "personally pessimistic about the competence condition in large electorates"
+          ],
+          "markupSpans": [
+            "depends on average individual competence being better than even and each voter expressing a judgement of the common good",
+            "If average voters are more likely to be wrong, the majority is almost certainly wrong",
+            "personally pessimistic about the competence condition in large electorates"
+          ]
+        },
+        {
+          "paragraph": 16,
+          "record": "source-depth-h214-intrinsic",
+          "words": 106,
+          "boldWords": 35,
+          "selected": [
+            "woodworking can still enrich and test mental and physical powers and develop self-worth",
+            "exercise of a skill and shared activity may have value apart from its products",
+            "not necessarily the sole ground of democracy’s value"
+          ],
+          "markupSpans": [
+            "woodworking can still enrich and test mental and physical powers and develop self-worth",
+            "exercise of a skill and shared activity may have value apart from its products",
+            "not necessarily the sole ground of democracy’s value"
+          ]
+        },
+        {
+          "paragraph": 17,
+          "record": "source-depth-h214-rousseau",
+          "words": 98,
+          "boldWords": 36,
+          "selected": [
+            "association protecting each person and their goods through the common force",
+            "each remains as free as before while uniting with all",
+            "as a means to the common good and as an expression of freedom and equality"
+          ],
+          "markupSpans": [
+            "association protecting each person and their goods through the common force",
+            "each remains as free as before while uniting with all",
+            "as a means to the common good and as an expression of freedom and equality"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": "ch2-1-5",
+      "main": [
+        {
+          "paragraph": 1,
+          "words": 45,
+          "boldWords": 23,
+          "selected": [
+            "tyranny of the majority",
+            "cannot guarantee that minorities will be treated justly",
+            "limiting both state intervention and the proper use of public opinion"
+          ],
+          "markupSpans": [
+            "tyranny of the majority",
+            "cannot guarantee that minorities will be treated justly",
+            "limiting both state intervention and the proper use of public opinion"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "words": 59,
+          "boldWords": 27,
+          "selected": [
+            "Anarchists deny justified state restraint",
+            "Hobbesian absolutism denies that sovereign power must respect individual liberty",
+            "legitimate limits require a principle rather than arbitrary custom and popular morality"
+          ],
+          "markupSpans": [
+            "Anarchists",
+            " deny justified state restraint",
+            "Hobbesian absolutism denies that sovereign power must respect individual liberty",
+            "legitimate limits require a principle rather than arbitrary custom and popular morality"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "words": 59,
+          "boldWords": 31,
+          "selected": [
+            "permits coercion only to prevent harm to others, not simply for a mature person's own good",
+            "rejects paternalism as a sufficient warrant",
+            "may force save her if she threatens only herself?"
+          ],
+          "markupSpans": [
+            "permits coercion only to prevent harm to others, not simply for a mature person's own good",
+            "rejects paternalism as a sufficient warrant",
+            "may force save her if she threatens only herself?"
+          ]
+        },
+        {
+          "paragraph": 4,
+          "words": 49,
+          "boldWords": 24,
+          "selected": [
+            "maturity of their faculties",
+            "capable of improvement through free and equal discussion",
+            "before the requisite capacities exist, he considers other means of improvement necessary"
+          ],
+          "markupSpans": [
+            "maturity of their faculties",
+            "capable of improvement through free and equal discussion",
+            "before the requisite capacities exist, he considers other means of improvement necessary"
+          ]
+        },
+        {
+          "paragraph": 5,
+          "words": 45,
+          "boldWords": 25,
+          "selected": [
+            "even for a lone dissenter",
+            "an unpopular view may be true, false or partly true",
+            "correct error, strengthen understanding or recover missing elements of truth"
+          ],
+          "markupSpans": [
+            "even for a lone dissenter",
+            "an unpopular view may be true, false or partly true",
+            "correct error, strengthen understanding or recover missing elements of truth"
+          ]
+        },
+        {
+          "paragraph": 6,
+          "words": 57,
+          "boldWords": 22,
+          "selected": [
+            "Being certain of a view is not the same as the view being certain",
+            "Suppression assumes infallibility",
+            "“apparently a highly unreliable source”"
+          ],
+          "markupSpans": [
+            "Being certain of a view is not the same as the view being certain",
+            "Suppression assumes infallibility",
+            "“apparently a highly unreliable source”"
+          ]
+        },
+        {
+          "paragraph": 7,
+          "words": 52,
+          "boldWords": 20,
+          "selected": [
+            "challenges the assumption that knowledge promotes happiness and improves morals",
+            "irrespective of their truth",
+            "rests on utility rather than truth"
+          ],
+          "markupSpans": [
+            "challenges the assumption that knowledge promotes happiness and improves morals",
+            "irrespective of their truth",
+            "rests on utility rather than truth"
+          ]
+        },
+        {
+          "paragraph": 8,
+          "words": 57,
+          "boldWords": 28,
+          "selected": [
+            "usefulness or danger of an opinion is itself disputable",
+            "uncertainty alone favours neither permission nor suppression",
+            "Mill must assume that believing the truth is generally beneficial to happiness"
+          ],
+          "markupSpans": [
+            "usefulness or danger of an opinion is itself disputable",
+            "uncertainty alone favours neither permission nor suppression",
+            "Mill must assume that believing the truth is generally beneficial to happiness"
+          ]
+        },
+        {
+          "paragraph": 9,
+          "words": 43,
+          "boldWords": 20,
+          "selected": [
+            "Even known truth becomes dead dogma without frequent challenge",
+            "its meaning and influence on conduct fade",
+            "“according to some accounts”"
+          ],
+          "markupSpans": [
+            "Even known truth becomes dead dogma without frequent challenge",
+            "its meaning and influence on conduct fade",
+            "“according to some accounts”"
+          ]
+        },
+        {
+          "paragraph": 10,
+          "words": 45,
+          "boldWords": 21,
+          "selected": [
+            "censoring opinions from restricting expression that threatens harm",
+            "may justly be punished",
+            "context creates a near-certain threat of harm to others"
+          ],
+          "markupSpans": [
+            "censoring opinions from restricting expression that threatens harm",
+            "may justly be punished",
+            "context creates a near-certain threat of harm to others"
+          ]
+        },
+        {
+          "paragraph": 11,
+          "words": 61,
+          "boldWords": 32,
+          "selected": [
+            "self-regarding actions concern the agent or freely consenting participants",
+            "other-regarding actions affect others",
+            "If every indirect effect justified regulation, liberty would have almost no scope",
+            "Being affected is not automatically being harmed"
+          ],
+          "markupSpans": [
+            "self-regarding actions concern the agent or freely consenting participants",
+            "other-regarding actions affect others",
+            "If every indirect effect justified regulation, liberty would have almost no scope",
+            "Being affected is not automatically being harmed"
+          ]
+        },
+        {
+          "paragraph": 12,
+          "words": 59,
+          "boldWords": 23,
+          "selected": [
+            "injury to someone's interests is still not sufficient",
+            "Mill permits competition",
+            "reason to question whether injury is always necessary",
+            "which interests deserve protection"
+          ],
+          "markupSpans": [
+            "injury to someone's interests is still not sufficient",
+            "Mill permits competition",
+            "reason to question whether injury is always necessary",
+            "which interests deserve protection"
+          ]
+        },
+        {
+          "paragraph": 13,
+          "words": 60,
+          "boldWords": 23,
+          "selected": [
+            "interests that ought to be treated as rights",
+            "damages an interest without infringing a right",
+            "refusal to invoke abstract rights independent of utility"
+          ],
+          "markupSpans": [
+            "interests that ought to be treated as rights",
+            "damages an interest without infringing a right",
+            "refusal to invoke abstract rights independent of utility"
+          ]
+        },
+        {
+          "paragraph": 14,
+          "words": 60,
+          "boldWords": 37,
+          "selected": [
+            "their existence is difficult to defend to sceptics",
+            "incompatible lists lack an agreed basis of adjudication",
+            "Bentham treats rights as creations of law; Locke denies this assumption",
+            "laws already in force cannot provide Mill’s standard of reform"
+          ],
+          "markupSpans": [
+            "their existence is difficult to defend to sceptics",
+            "incompatible lists lack an agreed basis of adjudication",
+            "Bentham treats rights as creations of law; Locke denies this assumption",
+            "laws already in force cannot provide Mill’s standard of reform"
+          ]
+        },
+        {
+          "paragraph": 15,
+          "words": 62,
+          "boldWords": 33,
+          "selected": [
+            "utility “in the largest sense,” grounded in the permanent interests of human beings as progressive beings",
+            "pleasures differ qualitatively",
+            "something society ought to defend in a person’s possession",
+            "general utility supplies the reason"
+          ],
+          "markupSpans": [
+            "utility “in the largest sense,” grounded in the permanent interests of human beings as progressive beings",
+            "pleasures differ qualitatively",
+            "something society ought to defend in a person’s possession",
+            "general utility supplies the reason"
+          ]
+        },
+        {
+          "paragraph": 16,
+          "words": 44,
+          "boldWords": 13,
+          "selected": [
+            "Would a single law, “Act to maximize happiness”, suffice?",
+            "introduced here, not completed"
+          ],
+          "markupSpans": [
+            "Would a single law, “Act to maximize happiness”, suffice?",
+            "introduced here, not completed"
+          ]
+        }
+      ],
+      "depth": [
+        {
+          "paragraph": 1,
+          "record": "source-depth-h215-spectrum",
+          "words": 49,
+          "boldWords": 21,
+          "selected": [
+            "worth of human life in enforceable restraints on other people's conduct",
+            "correct combination of freedom and authority, not simply maximising either"
+          ],
+          "markupSpans": [
+            "worth of human life in enforceable restraints on other people's conduct",
+            "correct combination of freedom and authority, not simply maximising either"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "record": "source-depth-h215-restrictions",
+          "words": 69,
+          "boldWords": 20,
+          "selected": [
+            "state-imposed restrictions whose legitimacy is in question",
+            "rather than a list of permitted interventions or a description of present-day law"
+          ],
+          "markupSpans": [
+            "state-imposed restrictions whose legitimacy is in question",
+            "rather than a list of permitted interventions or a description of present-day law"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "record": "source-depth-h215-addiction",
+          "words": 62,
+          "boldWords": 27,
+          "selected": [
+            "worshipping a different god, or none, does not by itself harm other people",
+            "The question concerns coercion, not whether one may offer voluntary help",
+            "No comprehensive answer"
+          ],
+          "markupSpans": [
+            "worshipping a different god, or none, does not by itself harm other people",
+            "The question concerns coercion, not whether one may offer voluntary help",
+            "No comprehensive answer"
+          ]
+        },
+        {
+          "paragraph": 4,
+          "record": "source-depth-h215-maturity",
+          "words": 66,
+          "boldWords": 27,
+          "selected": [
+            "does not regard liberty as beneficial under every condition",
+            "improvement through free and equal discussion",
+            "liberty may hinder rather than aid progress when that condition is absent"
+          ],
+          "markupSpans": [
+            "does not regard liberty as beneficial under every condition",
+            "improvement through free and equal discussion",
+            "liberty may hinder rather than aid progress when that condition is absent"
+          ]
+        },
+        {
+          "paragraph": 5,
+          "record": "source-depth-h215-socrates",
+          "words": 65,
+          "boldWords": 26,
+          "selected": [
+            "honest judges acted in good faith",
+            "established convictions led to the suppression of Socratic philosophy and Christianity",
+            "between confidence and the truth of what is believed"
+          ],
+          "markupSpans": [
+            "honest judges acted in good faith",
+            "established convictions led to the suppression of Socratic philosophy and Christianity",
+            "between confidence and the truth of what is believed"
+          ]
+        },
+        {
+          "paragraph": 6,
+          "record": "source-depth-h215-alexandria",
+          "words": 87,
+          "boldWords": 26,
+          "selected": [
+            "“apparently a highly unreliable source”",
+            "illustrative reasoning does not establish that the event occurred",
+            "between presuming truth after open contest and assuming truth to prevent contest"
+          ],
+          "markupSpans": [
+            "“apparently a highly unreliable source”",
+            "illustrative reasoning does not establish that the event occurred",
+            "between presuming truth after open contest and assuming truth to prevent contest"
+          ]
+        },
+        {
+          "paragraph": 7,
+          "record": "source-depth-h215-rousseau",
+          "words": 86,
+          "boldWords": 21,
+          "selected": [
+            "whether the restoration of the arts and sciences purified morals",
+            "advances in the arts and sciences corrupted morals and increased unhappiness"
+          ],
+          "markupSpans": [
+            "whether the restoration of the arts and sciences purified morals",
+            "advances in the arts and sciences corrupted morals and increased unhappiness"
+          ]
+        },
+        {
+          "paragraph": 8,
+          "record": "source-depth-h215-utility-belief",
+          "words": 84,
+          "boldWords": 34,
+          "selected": [
+            "whether or not such beliefs are true",
+            "deciding whether a belief will harm society is itself a fallible judgement requiring discussion",
+            "whether truth generally produces happiness, not whether every true belief produces a benefit"
+          ],
+          "markupSpans": [
+            "whether or not such beliefs are true",
+            "deciding whether a belief will harm society is itself a fallible judgement requiring discussion",
+            "whether truth generally produces happiness, not whether every true belief produces a benefit"
+          ]
+        },
+        {
+          "paragraph": 9,
+          "record": "source-depth-h215-evolution",
+          "words": 80,
+          "boldWords": 20,
+          "selected": [
+            "“according to some accounts”",
+            "failure to defend a true position is a qualified account",
+            "not an independently established contemporary survey"
+          ],
+          "markupSpans": [
+            "“according to some accounts”",
+            "failure to defend a true position is a qualified account",
+            "not an independently established contemporary survey"
+          ]
+        },
+        {
+          "paragraph": 10,
+          "record": "source-depth-h215-corn",
+          "words": 66,
+          "boldWords": 18,
+          "selected": [
+            "altered circumstances make harm to others almost certain",
+            "does not make the popularity of the opinion the test"
+          ],
+          "markupSpans": [
+            "altered circumstances make harm to others almost certain",
+            "does not make the popularity of the opinion the test"
+          ]
+        },
+        {
+          "paragraph": 11,
+          "record": "source-depth-h215-offence",
+          "words": 83,
+          "boldWords": 20,
+          "selected": [
+            "Such effects cannot define harm merely by their existence",
+            "a literal self/other division cannot provide a serious sphere of liberty"
+          ],
+          "markupSpans": [
+            "Such effects cannot define harm merely by their existence",
+            "a literal self/other division cannot provide a serious sphere of liberty"
+          ]
+        },
+        {
+          "paragraph": 12,
+          "record": "source-depth-h215-competition",
+          "words": 63,
+          "boldWords": 30,
+          "selected": [
+            "expressly permits success in an overcrowded profession, competitive examination or contest for a desired object",
+            "Injury to interests is not a sufficient condition for restraint; its necessity remains a question"
+          ],
+          "markupSpans": [
+            "expressly permits success in an overcrowded profession, competitive examination or contest for a desired object",
+            "Injury to interests is not a sufficient condition for restraint; its necessity remains a question"
+          ]
+        },
+        {
+          "paragraph": 13,
+          "record": "source-depth-h215-aunt",
+          "words": 63,
+          "boldWords": 15,
+          "selected": [
+            "aunt infringes no right",
+            "justification of the boundary",
+            "interests that ought to be considered rights"
+          ],
+          "markupSpans": [
+            "aunt infringes no right",
+            "justification of the boundary",
+            "interests that ought to be considered rights"
+          ]
+        },
+        {
+          "paragraph": 14,
+          "record": "source-depth-h215-bentham",
+          "words": 100,
+          "boldWords": 44,
+          "selected": [
+            "If natural rights are ultimate axioms, there is no further principle",
+            "supposedly self-evident rights produce conflicting lists",
+            "right as the child of law",
+            "Locke rejects the premise that rights arise only by legal decree",
+            "uncritical adoption of conventional rights would defeat the reforming purpose"
+          ],
+          "markupSpans": [
+            "If natural rights are ultimate axioms, there is no further principle",
+            "supposedly self-evident rights produce conflicting lists",
+            "right as the child of law",
+            "Locke rejects the premise that rights arise only by legal decree",
+            "uncritical adoption of conventional rights would defeat the reforming purpose"
+          ]
+        },
+        {
+          "paragraph": 15,
+          "record": "source-depth-h215-utility",
+          "words": 89,
+          "boldWords": 38,
+          "selected": [
+            "utility understood through the permanent interests of progressive human beings",
+            "greater qualitative value of some intellectual pleasures",
+            "a right is what society ought to defend someone in possessing",
+            "general utility is the reason",
+            "enable greater happiness than alternatives"
+          ],
+          "markupSpans": [
+            "utility understood through the permanent interests of progressive human beings",
+            "greater qualitative value of some intellectual pleasures",
+            "a right is what society ought to defend someone in possessing",
+            "general utility is the reason",
+            "enable greater happiness than alternatives"
+          ]
+        },
+        {
+          "paragraph": 16,
+          "record": "source-depth-h215-ending",
+          "words": 64,
+          "boldWords": 25,
+          "selected": [
+            "A single command to maximise happiness might at first seem sufficient",
+            "no subsequent demonstration comparing alternative rules is supplied",
+            "still open within the assigned extract"
+          ],
+          "markupSpans": [
+            "A single command to maximise happiness might at first seem sufficient",
+            "no subsequent demonstration comparing alternative rules is supplied",
+            "still open within the assigned extract"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": "ch2-1-6",
+      "main": [
+        {
+          "paragraph": 1,
+          "words": 60,
+          "boldWords": 23,
+          "selected": [
+            "Political power — one person’s right to rule another — cannot simply be taken for granted",
+            "securing freedom and equality",
+            "naturally free, equal and independent"
+          ],
+          "markupSpans": [
+            "Political power — one person’s right to rule another — cannot simply be taken for granted",
+            "securing freedom and equality",
+            "naturally free, equal and independent"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "words": 94,
+          "boldWords": 38,
+          "selected": [
+            "“the individual is prior to society”",
+            "“society is prior to the individual”",
+            "customs and traditions that shape them through upbringing and social context",
+            "perhaps they are not even equal",
+            "Neither resolves the moral bond between individual and society"
+          ],
+          "markupSpans": [
+            "“the individual is prior to society”",
+            "“society is prior to the individual”",
+            "customs and traditions that shape them through upbringing and social context",
+            "perhaps they are not even equal",
+            "Neither resolves the moral bond",
+            " between individual and society"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "words": 45,
+          "boldWords": 11,
+          "selected": [
+            "deliberately constructed model",
+            "accepting one need not entail accepting the others"
+          ],
+          "markupSpans": [
+            "deliberately constructed model",
+            "accepting one need not entail accepting the others"
+          ]
+        },
+        {
+          "paragraph": 4,
+          "words": 73,
+          "boldWords": 27,
+          "selected": [
+            "does not entail belief in natural rights",
+            "rights ultimately promote happiness",
+            "paramount importance of freedom and equality",
+            "justice is the “first virtue” of social and political institutions"
+          ],
+          "markupSpans": [
+            "does not entail belief in natural rights",
+            "rights ultimately promote happiness",
+            "paramount importance of freedom and equality",
+            "justice is the “first virtue” of social and political institutions"
+          ]
+        },
+        {
+          "paragraph": 5,
+          "words": 54,
+          "boldWords": 27,
+          "selected": [
+            "duties to obey the state are understood through contracts or promises we have made",
+            "why and how individuals would create it if it did not already exist"
+          ],
+          "markupSpans": [
+            "duties to obey the state are understood through contracts or promises we have made",
+            "why and how individuals would create it if it did not already exist"
+          ]
+        },
+        {
+          "paragraph": 6,
+          "words": 51,
+          "boldWords": 18,
+          "selected": [
+            "give artistic achievement priority over justice",
+            "might have been impossible without slave labour",
+            "four theses are therefore separable"
+          ],
+          "markupSpans": [
+            "give artistic achievement priority over justice",
+            "might have been impossible without slave labour",
+            "four theses are therefore separable"
+          ]
+        },
+        {
+          "paragraph": 7,
+          "words": 94,
+          "boldWords": 29,
+          "selected": [
+            "rich, concrete accounts of what makes human society flourish",
+            "opposes the rational reconstruction of politics",
+            "accumulated wisdom of generations embodied in inherited institutions",
+            "Reform must be slow and careful"
+          ],
+          "markupSpans": [
+            "rich, concrete accounts of what makes human society flourish",
+            "opposes the rational reconstruction of politics",
+            "accumulated wisdom of generations embodied in inherited institutions",
+            "Reform must be slow and careful"
+          ]
+        },
+        {
+          "paragraph": 8,
+          "words": 77,
+          "boldWords": 35,
+          "selected": [
+            "isolated individual as a theoretical delusion",
+            "identity is deeply constituted by social, cultural and racial inheritance",
+            "duties applicable to that station",
+            "a living organism rather than a heap or a machine assembled from separate parts"
+          ],
+          "markupSpans": [
+            "isolated individual as a theoretical delusion",
+            "identity is deeply constituted by social, cultural and racial inheritance",
+            "duties applicable to that station",
+            "a living organism rather than a heap or a machine assembled from separate parts"
+          ]
+        },
+        {
+          "paragraph": 9,
+          "words": 44,
+          "boldWords": 28,
+          "selected": [
+            "individual is an organ, always working for the whole",
+            "relation to society or the state as a whole",
+            "given to them rather than created by their own actions"
+          ],
+          "markupSpans": [
+            "individual is an organ, always working for the whole",
+            "relation to society or the state as a whole",
+            "given to them rather than created by their own actions"
+          ]
+        },
+        {
+          "paragraph": 10,
+          "words": 71,
+          "boldWords": 30,
+          "selected": [
+            "Rejecting extreme individualism does not require accepting extreme holism",
+            "lies a range of possibilities",
+            "bind without any promise or other action creating them",
+            "obligations created by voluntary promises or contracts"
+          ],
+          "markupSpans": [
+            "Rejecting extreme individualism does not require accepting extreme holism",
+            "lies a range of possibilities",
+            "bind without any promise or other action creating them",
+            "obligations created by voluntary promises or contracts"
+          ]
+        },
+        {
+          "paragraph": 11,
+          "words": 94,
+          "boldWords": 49,
+          "selected": [
+            "closer to individualism than anti-individualism, but do not assume its entire extreme model",
+            "a false picture of human nature and social relations",
+            "conservatives say that liberal individualism promises more than is feasible; radicals that it offers less than is desirable",
+            "whether this criticism is well founded requires detailed inquiry"
+          ],
+          "markupSpans": [
+            "closer to individualism than anti-individualism, but do not assume its entire extreme model",
+            "a false picture of human nature and social relations",
+            "conservatives say that liberal individualism promises more than is feasible; radicals that it offers less than is desirable",
+            "whether this criticism is well founded requires detailed inquiry"
+          ]
+        },
+        {
+          "paragraph": 12,
+          "words": 58,
+          "boldWords": 30,
+          "selected": [
+            "important both in its own right and as a case study of the limits of liberal individualism",
+            "within the liberal individualist framework",
+            "challenges to its adequacy in theory and practice"
+          ],
+          "markupSpans": [
+            "important both in its own right and as a case study of the limits of liberal individualism",
+            "within the liberal individualist framework",
+            "challenges to its adequacy in theory and practice"
+          ]
+        },
+        {
+          "paragraph": 13,
+          "words": 46,
+          "boldWords": 15,
+          "selected": [
+            "Perhaps the earliest feminist demand was equal rights for women",
+            "not yet developed in detail"
+          ],
+          "markupSpans": [
+            "Perhaps the earliest feminist demand was equal rights for women",
+            "not yet developed in detail"
+          ]
+        }
+      ],
+      "depth": [
+        {
+          "paragraph": 1,
+          "record": "source-depth-h216-mill",
+          "words": 51,
+          "boldWords": 17,
+          "selected": [
+            "institutions once treated as necessary for society becoming condemned as injustice and tyranny",
+            "expects a similar transformation"
+          ],
+          "markupSpans": [
+            "institutions once treated as necessary for society becoming condemned as injustice and tyranny",
+            "expects a similar transformation"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "record": "source-depth-h216-priority",
+          "words": 51,
+          "boldWords": 20,
+          "selected": [
+            "its implications for political philosophy are unclear",
+            "nature of the moral relationship is a more philosophical question",
+            "requires precise formulation"
+          ],
+          "markupSpans": [
+            "its implications for political philosophy are unclear",
+            "nature of the moral relationship is a more philosophical question",
+            "requires precise formulation"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": "ch2-1-7",
+      "main": [
+        {
+          "paragraph": 1,
+          "words": 39,
+          "boldWords": 20,
+          "selected": [
+            "تعهّد الشيء بما يصلحه",
+            "رعاية المصالح وانتظام الأحوال",
+            "ضرورة بشرية تنقل الاجتماع من الفوضى والاقتتال إلى التعاون والتبادل السلمي المنظم"
+          ],
+          "markupSpans": [
+            "تعهّد الشيء بما يصلحه",
+            "رعاية المصالح وانتظام الأحوال",
+            "ضرورة بشرية تنقل الاجتماع من الفوضى والاقتتال إلى التعاون والتبادل السلمي المنظم"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "words": 49,
+          "boldWords": 20,
+          "selected": [
+            "ما كان به الناس أقرب إلى الصلاح، وأبعد عن الفساد",
+            "بتنفيذ أحكام الله والنظر في مصالح الرعية",
+            "خبرة السائس ودُربته"
+          ],
+          "markupSpans": [
+            "ما كان به الناس أقرب إلى الصلاح، وأبعد عن الفساد",
+            "بتنفيذ أحكام الله والنظر في مصالح الرعية",
+            "خبرة السائس ودُربته"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "words": 59,
+          "boldWords": 34,
+          "selected": [
+            "لا تعني موافقة الشرع اشتراط نطقه بدليل خاص لكل تدبير",
+            "ما دام لا يخالف الشرع",
+            "تعطيل الحدود وتضييع الحقوق وتوهم قصور الشريعة عن المصالح",
+            "التقصير في معرفة الشريعة ومعرفة الواقع وتنزيل أحدهما على الآخر"
+          ],
+          "markupSpans": [
+            "لا تعني موافقة الشرع اشتراط نطقه بدليل خاص لكل تدبير",
+            "ما دام لا يخالف الشرع",
+            "تعطيل الحدود وتضييع الحقوق وتوهم قصور الشريعة عن المصالح",
+            "التقصير في معرفة الشريعة ومعرفة الواقع وتنزيل أحدهما على الآخر"
+          ]
+        },
+        {
+          "paragraph": 4,
+          "words": 39,
+          "boldWords": 23,
+          "selected": [
+            "منهاج مرن لسياسة الواقع",
+            "للاجتهاد الذي يتجه حيث تتجه مقاصد التشريع",
+            "فن الحكم وإدارة الشؤون العامة",
+            "فن ممارسة النفوذ والصراع من أجل القوة"
+          ],
+          "markupSpans": [
+            "منهاج مرن لسياسة الواقع",
+            "للاجتهاد الذي يتجه حيث تتجه مقاصد التشريع",
+            "فن الحكم وإدارة الشؤون العامة",
+            "فن ممارسة النفوذ والصراع من أجل القوة"
+          ]
+        },
+        {
+          "paragraph": 5,
+          "words": 43,
+          "boldWords": 23,
+          "selected": [
+            "دراسة المؤسسات والعمليات والسلوكيات والعقائد السياسية",
+            "لا تستلزم منهج التجربة المعملية",
+            "الكينونة البشرية المتغيرة",
+            "يتوقف إطلاق اسم العلم عليها على تحديد المراد بالعلم"
+          ],
+          "markupSpans": [
+            "دراسة المؤسسات والعمليات والسلوكيات والعقائد السياسية",
+            "لا تستلزم منهج التجربة المعملية",
+            "الكينونة البشرية المتغيرة",
+            "يتوقف إطلاق اسم العلم عليها على تحديد المراد بالعلم"
+          ]
+        },
+        {
+          "paragraph": 6,
+          "words": 56,
+          "boldWords": 27,
+          "selected": [
+            "تعقّد العوامل السياسية",
+            "قد يدفعه شعوره بأنه موضع دراسة إلى مسايرة فروض الباحث أو معارضتها",
+            "تدخل قيم الباحث وصعوبة تقويم آثارها",
+            "فتتعذر الموضوعية الكاملة ويظل الخطأ متوقعًا"
+          ],
+          "markupSpans": [
+            "تعقّد العوامل السياسية",
+            "قد يدفعه شعوره بأنه موضع دراسة إلى مسايرة فروض الباحث أو معارضتها",
+            "تدخل قيم الباحث وصعوبة تقويم آثارها",
+            "فتتعذر الموضوعية الكاملة ويظل الخطأ متوقعًا"
+          ]
+        },
+        {
+          "paragraph": 7,
+          "words": 70,
+          "boldWords": 23,
+          "selected": [
+            "أول تراث سياسي مكتوب وصل إلينا",
+            "صلاح علاقات الفرد الأولى في الأسرة والمجتمع أساس الحكومة الفضلى",
+            "حيوان سياسي بطبعه",
+            "بالاندماج في العمل السياسي"
+          ],
+          "markupSpans": [
+            "أول تراث سياسي مكتوب وصل إلينا",
+            "صلاح علاقات الفرد الأولى في الأسرة والمجتمع أساس الحكومة الفضلى",
+            "حيوان سياسي بطبعه",
+            "بالاندماج في العمل السياسي"
+          ]
+        },
+        {
+          "paragraph": 8,
+          "words": 59,
+          "boldWords": 25,
+          "selected": [
+            "وجوب إقامة الدولة ونصب الحاكم",
+            "ولارتباطها بالإيمان حضرت الإمامة في كتب العقائد",
+            "امتزجت الفلسفة اليونانية باللاهوت تحت هيمنة الكنيسة البابوية",
+            "التوفيق بين السلطتين الدينية والزمنية"
+          ],
+          "markupSpans": [
+            "وجوب إقامة الدولة ونصب الحاكم",
+            "ولارتباطها بالإيمان حضرت الإمامة",
+            " في كتب العقائد",
+            "امتزجت الفلسفة اليونانية باللاهوت تحت هيمنة الكنيسة البابوية",
+            "التوفيق بين السلطتين الدينية والزمنية"
+          ]
+        },
+        {
+          "paragraph": 9,
+          "words": 65,
+          "boldWords": 26,
+          "selected": [
+            "استقل علم السياسة عن اللاهوت الكنسي",
+            "تحليل القوة السياسية داخل القانون",
+            "تنظيمات الدولة ووظائفها وحدود مسؤوليات الحاكم والرعية",
+            "البرلمان يسن القانون، والقضاء يحكم به، والتنفيذ ينفذه"
+          ],
+          "markupSpans": [
+            "استقل علم السياسة",
+            " عن اللاهوت الكنسي",
+            "تحليل القوة السياسية",
+            " داخل القانون",
+            "تنظيمات الدولة ووظائفها وحدود مسؤوليات الحاكم والرعية",
+            "البرلمان يسن القانون، والقضاء يحكم به، والتنفيذ ينفذه"
+          ]
+        },
+        {
+          "paragraph": 10,
+          "words": 52,
+          "boldWords": 26,
+          "selected": [
+            "التاريخ باعتباره ماضي العمل السياسي، وأن العمل السياسي الجاري تاريخ معاصر",
+            "ردًا على حصر السياسة في القانون أو التاريخ",
+            "تصف سلطات الأجهزة دون كيفية ممارستها للقوة"
+          ],
+          "markupSpans": [
+            "التاريخ باعتباره ماضي العمل السياسي، وأن العمل السياسي الجاري تاريخ معاصر",
+            "ردًا على حصر السياسة في القانون أو التاريخ",
+            "تصف سلطات الأجهزة دون كيفية ممارستها للقوة"
+          ]
+        },
+        {
+          "paragraph": 11,
+          "words": 40,
+          "boldWords": 13,
+          "selected": [
+            "طلب التعميمات والنظريات",
+            "السلوك القابل للملاحظة للأفراد والجماعات موضع البحث المباشر، لا المؤسسة"
+          ],
+          "markupSpans": [
+            "طلب التعميمات والنظريات",
+            "السلوك القابل للملاحظة للأفراد والجماعات موضع البحث المباشر، لا المؤسسة"
+          ]
+        },
+        {
+          "paragraph": 12,
+          "words": 50,
+          "boldWords": 20,
+          "selected": [
+            "إطار تحليلي شامل للعمل السياسي",
+            "المطالب والضغوط الشعبية معطيات للنظام",
+            "القرارات والمراسيم والقوانين نتائج تستجيب لها",
+            "فتدور العملية مرة أخرى"
+          ],
+          "markupSpans": [
+            "إطار تحليلي شامل للعمل السياسي",
+            "المطالب والضغوط الشعبية معطيات للنظام",
+            "القرارات والمراسيم والقوانين نتائج تستجيب لها",
+            "فتدور العملية مرة أخرى"
+          ]
+        },
+        {
+          "paragraph": 13,
+          "words": 39,
+          "boldWords": 22,
+          "selected": [
+            "الإفراط في المناهج وفصل القيم",
+            "إفقار علم السياسة وتجريده من بعض مضامينه",
+            "يختار الباحث قضية تافهة لقابليتها للمعالجة المنضبطة، ويهمل قضية أهم"
+          ],
+          "markupSpans": [
+            "الإفراط في المناهج وفصل القيم",
+            "إفقار علم السياسة وتجريده من بعض مضامينه",
+            "يختار الباحث قضية تافهة لقابليتها للمعالجة المنضبطة، ويهمل قضية أهم"
+          ]
+        },
+        {
+          "paragraph": 14,
+          "words": 45,
+          "boldWords": 24,
+          "selected": [
+            "ليس على سلامة منهج البحث أو الانتفاع بالعلوم الأخرى",
+            "قلب الأولويات وإفقار موضوع السياسة وطمس هويتها",
+            "الإنسان قادر على تغيير سلوكه أثناء التجربة نفسها"
+          ],
+          "markupSpans": [
+            "ليس على سلامة منهج البحث أو الانتفاع بالعلوم الأخرى",
+            "قلب الأولويات وإفقار موضوع السياسة وطمس هويتها",
+            "الإنسان قادر على تغيير سلوكه أثناء التجربة نفسها"
+          ]
+        },
+        {
+          "paragraph": 15,
+          "words": 52,
+          "boldWords": 26,
+          "selected": [
+            "مزيج من النظر السلوكي وما بعد السلوكي",
+            "مفاهيم أونتولوجية وقيم سياسية وأخلاقية",
+            "ومع ذلك ظل ولاء غالبية علماء السياسة وأوسع جوانب الفكر السياسي لمفاهيم السلوكية وتعاليمها"
+          ],
+          "markupSpans": [
+            "مزيج من النظر السلوكي وما بعد السلوكي",
+            "مفاهيم أونتولوجية وقيم سياسية وأخلاقية",
+            "ومع ذلك ظل ولاء غالبية علماء السياسة وأوسع جوانب الفكر السياسي لمفاهيم السلوكية وتعاليمها"
+          ]
+        },
+        {
+          "paragraph": 16,
+          "words": 56,
+          "boldWords": 22,
+          "selected": [
+            "الدراسات العليا في جامعة كولومبيا سنة ١٨٨٠م",
+            "لا يدل انتشار دراسة السياسة في الجامعات على تماثل تطورها",
+            "التأثير التقليدي للمدرسة القانونية الفرنسية"
+          ],
+          "markupSpans": [
+            "الدراسات العليا في جامعة كولومبيا سنة ١٨٨٠م",
+            "لا يدل انتشار دراسة السياسة في الجامعات على تماثل تطورها",
+            "التأثير التقليدي للمدرسة القانونية الفرنسية"
+          ]
+        }
+      ],
+      "depth": [
+        {
+          "paragraph": 1,
+          "record": "source-depth-h217-maqrizi",
+          "words": 35,
+          "boldWords": 13,
+          "selected": [
+            "بمعنى قام به",
+            "السَّوْسُ: الطبعُ والخُلُقُ",
+            "القانون الموضوع لرعاية الآداب والمصالح وانتظام الأحوال"
+          ],
+          "markupSpans": [
+            "بمعنى قام به",
+            "السَّوْسُ: الطبعُ والخُلُقُ",
+            "القانون الموضوع لرعاية الآداب والمصالح وانتظام الأحوال"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "record": "source-depth-h217-mawardi",
+          "words": 59,
+          "boldWords": 18,
+          "selected": [
+            "يحتذون أحكامه ويرعون مصالح الخلق",
+            "تنفيذ الحدود والفرائض والنظر في الحوائج والمنافع والمضار",
+            "إصلاح العقائد والتأليف بين البشر"
+          ],
+          "markupSpans": [
+            "يحتذون أحكامه ويرعون مصالح الخلق",
+            "تنفيذ الحدود والفرائض والنظر في الحوائج والمنافع والمضار",
+            "إصلاح العقائد والتأليف بين البشر"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "record": "source-depth-h217-ibnqayyim",
+          "words": 61,
+          "boldWords": 29,
+          "selected": [
+            "على عدم المخالفة صحيح",
+            "على اشتراط نطق الشرع بكل تدبير غلط",
+            "طرقًا صحيحة لمعرفة الحق وتنفيذه",
+            "نوع تقصير في معرفة الشريعة، وتقصير في معرفة الواقع، وتنزيل أحدهما على الآخر"
+          ],
+          "markupSpans": [
+            "على عدم المخالفة صحيح",
+            "على اشتراط نطق الشرع بكل تدبير غلط",
+            "طرقًا صحيحة لمعرفة الحق وتنفيذه",
+            "نوع تقصير في معرفة الشريعة، وتقصير في معرفة الواقع، وتنزيل أحدهما على الآخر"
+          ]
+        },
+        {
+          "paragraph": 4,
+          "record": "source-depth-h217-observer",
+          "words": 53,
+          "boldWords": 21,
+          "selected": [
+            "تجعل الإنسان المدروس على غير سلوكه الطبيعي",
+            "حرية الإنسان وتغير الظاهرة أثناء الدراسة ذاتها",
+            "بخلاف إمكان إخضاع المواد الطبيعية للدراسة والتحليل"
+          ],
+          "markupSpans": [
+            "تجعل الإنسان المدروس على غير سلوكه الطبيعي",
+            "حرية الإنسان وتغير الظاهرة أثناء الدراسة ذاتها",
+            "بخلاف إمكان إخضاع المواد الطبيعية للدراسة والتحليل"
+          ]
+        },
+        {
+          "paragraph": 5,
+          "record": "source-depth-h217-classical",
+          "words": 51,
+          "boldWords": 23,
+          "selected": [
+            "صلاح علاقة الحكام بالرعية",
+            "يرتبط اندماج الفرد في المجتمع السياسي بتأكيد وجوده وتطوير حياته",
+            "ويؤرخ النص للتراث اليوناني هنا بالقرن الثالث قبل الميلاد"
+          ],
+          "markupSpans": [
+            "صلاح علاقة الحكام بالرعية",
+            "يرتبط اندماج الفرد في المجتمع السياسي بتأكيد وجوده وتطوير حياته",
+            "ويؤرخ النص للتراث اليوناني هنا بالقرن الثالث قبل الميلاد"
+          ]
+        },
+        {
+          "paragraph": 6,
+          "record": "source-depth-h217-muslim-books",
+          "words": 60,
+          "boldWords": 12,
+          "selected": [
+            "مصنفات الحكم الدستوري",
+            "كتب فنون العمل السياسي",
+            "اجتهادات تجديد الفكر السياسي الإسلامي"
+          ],
+          "markupSpans": [
+            "مصنفات الحكم الدستوري",
+            "كتب فنون العمل السياسي",
+            "اجتهادات تجديد الفكر السياسي الإسلامي"
+          ]
+        },
+        {
+          "paragraph": 7,
+          "record": "source-depth-h217-christian",
+          "words": 47,
+          "boldWords": 25,
+          "selected": [
+            "تمتزج توجيهات الكنيسة بالفكر الأفلاطوني",
+            "سلطة إلهية تخوله الطاعة",
+            "يجمع الفكر الأرسطي بالدين",
+            "القانون الديني الشامل للقانون الطبيعي والبشري",
+            "مربية للشعب نحو الفضائل والمثل العليا"
+          ],
+          "markupSpans": [
+            "تمتزج توجيهات الكنيسة بالفكر الأفلاطوني",
+            "سلطة إلهية تخوله الطاعة",
+            "يجمع الفكر الأرسطي بالدين",
+            "القانون الديني الشامل للقانون الطبيعي والبشري",
+            "مربية للشعب نحو الفضائل والمثل العليا"
+          ]
+        },
+        {
+          "paragraph": 8,
+          "record": "source-depth-h217-easton",
+          "words": 63,
+          "boldWords": 25,
+          "selected": [
+            "إطاراً تحليلياً شاملاً",
+            "جميع المطالب التي تضغط الأحزاب والتنظيمات لتحقيقها",
+            "القرارات التي تستجيب لها",
+            "بمطالب جديدة متفاعلة مع الواقع عقب التنفيذ",
+            "المعطيات والنتائج والتغذية الراجعة"
+          ],
+          "markupSpans": [
+            "إطاراً تحليلياً شاملاً",
+            "جميع المطالب التي تضغط الأحزاب والتنظيمات لتحقيقها",
+            "القرارات التي تستجيب لها",
+            "بمطالب جديدة متفاعلة مع الواقع عقب التنفيذ",
+            "المعطيات والنتائج والتغذية الراجعة"
+          ]
+        },
+        {
+          "paragraph": 9,
+          "record": "source-depth-h217-universities",
+          "words": 56,
+          "boldWords": 26,
+          "selected": [
+            "أقسام الدراسات العليا لتدريب الأساتذة",
+            "٩٠٪ من أساتذة العلوم السياسية في العالم يوجدون بالولايات المتحدة",
+            "تقدير القراءة في سياقها التاريخي، لا رقم مستحدث عن الوضع الراهن"
+          ],
+          "markupSpans": [
+            "أقسام الدراسات العليا لتدريب الأساتذة",
+            "٩٠٪ من أساتذة العلوم السياسية في العالم يوجدون بالولايات المتحدة",
+            "تقدير القراءة في سياقها التاريخي، لا رقم مستحدث عن الوضع الراهن"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": "ch2-1-8",
+      "main": [
+        {
+          "paragraph": 1,
+          "words": 47,
+          "boldWords": 23,
+          "selected": [
+            "هزيمة أثينا في حرب البولوبونيز وإعدام أستاذه سقراط",
+            "لتجديد الروح الأثينية بفكر سياسي يصلح أحوالها",
+            "بتغير أخلاق البشر",
+            "بالخلاف بين أفراد السلطة الحاكمة"
+          ],
+          "markupSpans": [
+            "هزيمة أثينا في حرب البولوبونيز وإعدام أستاذه سقراط",
+            "لتجديد الروح الأثينية بفكر سياسي يصلح أحوالها",
+            "بتغير أخلاق البشر",
+            "بالخلاف بين أفراد السلطة الحاكمة"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "words": 39,
+          "boldWords": 21,
+          "selected": [
+            "فإذا جهل الحراس قانون تحديد أوقات التوالد المناسبة",
+            "جيل فاقد للمواهب المطلوبة للحكم",
+            "استخف بالتهذيب العقلي",
+            "ينشأ الفساد في الدولة المثلى"
+          ],
+          "markupSpans": [
+            "فإذا جهل الحراس قانون تحديد أوقات التوالد المناسبة",
+            "جيل فاقد للمواهب المطلوبة للحكم",
+            "استخف بالتهذيب العقلي",
+            "ينشأ الفساد في الدولة المثلى"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "words": 51,
+          "boldWords": 20,
+          "selected": [
+            "شرطاً مالياً لتولي الشأن السياسي",
+            "المال، لا الكفاءة، مؤهّل الحكم",
+            "مع تكدس المال وإسراف الأغنياء واشتداد الفقر والدين يثور الفقراء"
+          ],
+          "markupSpans": [
+            "شرطاً مالياً لتولي الشأن السياسي",
+            "المال، لا الكفاءة، مؤهّل الحكم",
+            "مع تكدس المال وإسراف الأغنياء واشتداد الفقر والدين يثور الفقراء"
+          ]
+        },
+        {
+          "paragraph": 4,
+          "words": 56,
+          "boldWords": 25,
+          "selected": [
+            "المساواة والحرية مطلقتين",
+            "فتسوي بين المتساوين وغير المتساوين",
+            "رفض الناس القانون والضبط",
+            "يطلب الحكام تأييد الجماهير بإرضاء مطالبها",
+            "فرفض القوانين والطاعة ينتهي بالشعب إلى الطاغوتية"
+          ],
+          "markupSpans": [
+            "المساواة والحرية مطلقتين",
+            "فتسوي بين المتساوين وغير المتساوين",
+            "رفض الناس القانون والضبط",
+            "يطلب الحكام تأييد الجماهير بإرضاء مطالبها",
+            "فرفض القوانين والطاعة ينتهي بالشعب إلى الطاغوتية"
+          ]
+        },
+        {
+          "paragraph": 5,
+          "words": 62,
+          "boldWords": 32,
+          "selected": [
+            "بانتقال الحكم إلى الفلاسفة أو بانتقال الفلسفة إلى عقول الحكام",
+            "إعداد الفلاسفة مقدماً على توليتهم الحكم",
+            "رجاحة العقل وسلامة الطبع وفضائل الخير",
+            "تنشئتهم تربية جماعية تجمع بين رهافة الإحساس والشجاعة وقوة الشكيمة"
+          ],
+          "markupSpans": [
+            "بانتقال الحكم إلى الفلاسفة أو بانتقال الفلسفة إلى عقول الحكام",
+            "إعداد الفلاسفة مقدماً على توليتهم الحكم",
+            "رجاحة العقل وسلامة الطبع وفضائل الخير",
+            "تنشئتهم تربية جماعية تجمع بين رهافة الإحساس والشجاعة وقوة الشكيمة"
+          ]
+        },
+        {
+          "paragraph": 6,
+          "words": 40,
+          "boldWords": 23,
+          "selected": [
+            "مرحلة «الوصول» و«الحلول»",
+            "ناصية المعارف الأزلية",
+            "في الفلسفة والجدل",
+            "ليكونوا حراسًا لا حكامًا",
+            "عند الخمسين بعد خمس عشرة سنة من العمل الإداري والعسكري"
+          ],
+          "markupSpans": [
+            "مرحلة «الوصول» و«الحلول»",
+            "ناصية المعارف الأزلية",
+            "في الفلسفة والجدل",
+            "ليكونوا حراسًا لا حكامًا",
+            "عند الخمسين بعد خمس عشرة سنة من العمل الإداري والعسكري"
+          ]
+        },
+        {
+          "paragraph": 7,
+          "words": 26,
+          "boldWords": 16,
+          "selected": [
+            "اللامساواة الوظيفية",
+            "كل طبقة تتخصص في الوظيفة التي تؤهلها لها طبيعتها دون التعدي إلى وظيفة غيرها"
+          ],
+          "markupSpans": [
+            "اللامساواة الوظيفية",
+            "كل طبقة تتخصص في الوظيفة التي تؤهلها لها طبيعتها دون التعدي إلى وظيفة غيرها"
+          ]
+        },
+        {
+          "paragraph": 8,
+          "words": 55,
+          "boldWords": 21,
+          "selected": [
+            "اختلال تقسيم العمل يؤدي إلى الفوضى",
+            "لا يدخل طبقة عامة الشعب في منهاجه التربوي",
+            "حتمية التفاوت الطبيعي بين الناس، ورفضه الديمقراطية"
+          ],
+          "markupSpans": [
+            "اختلال تقسيم العمل يؤدي إلى الفوضى",
+            "لا يدخل طبقة عامة الشعب في منهاجه التربوي",
+            "حتمية التفاوت الطبيعي بين الناس، ورفضه الديمقراطية"
+          ]
+        },
+        {
+          "paragraph": 9,
+          "words": 53,
+          "boldWords": 28,
+          "selected": [
+            "قصرها على الحكام والحراس دون الشعب",
+            "إعفاء القائمين بالحكم والدفاع من جميع ألوان الإنتاج والعمل الاقتصادي",
+            "تنحاز شيوعية أفلاطون إلى الطبقتين العليين",
+            "ليتفرغ أفرادهما للحكم والدفاع بالنزاهة والأمانة"
+          ],
+          "markupSpans": [
+            "قصرها على الحكام والحراس دون الشعب",
+            "إعفاء القائمين بالحكم والدفاع من جميع ألوان الإنتاج والعمل الاقتصادي",
+            "تنحاز شيوعية أفلاطون إلى الطبقتين العليين",
+            "ليتفرغ أفرادهما للحكم والدفاع بالنزاهة والأمانة"
+          ]
+        },
+        {
+          "paragraph": 10,
+          "words": 25,
+          "boldWords": 13,
+          "selected": [
+            "إنكار الذات",
+            "كالفرد الواحد",
+            "إشاعة النساء والأطفال والممتلكات",
+            "ضمان استقرار الدولة وانسجام مصالحها"
+          ],
+          "markupSpans": [
+            "إنكار الذات",
+            "كالفرد الواحد",
+            "إشاعة النساء والأطفال والممتلكات",
+            "ضمان استقرار الدولة وانسجام مصالحها"
+          ]
+        },
+        {
+          "paragraph": 11,
+          "words": 80,
+          "boldWords": 34,
+          "selected": [
+            "أفضل عند أفلاطون من القانون الجامد الذي تتجاوزه الظروف",
+            "ففصل القوانين ورتب الجزاءات",
+            "ويبدو أنه يئس من قيام المدينة المثالية",
+            "ربما قصد إلى استخراج الحكمة السياسية من عقل الملك الفيلسوف دفعة واحدة ليحلها محله"
+          ],
+          "markupSpans": [
+            "أفضل عند أفلاطون من القانون الجامد الذي تتجاوزه الظروف",
+            "ففصل القوانين ورتب الجزاءات",
+            "ويبدو أنه يئس من قيام المدينة المثالية",
+            "ربما قصد إلى استخراج الحكمة السياسية من عقل الملك الفيلسوف دفعة واحدة ليحلها محله"
+          ]
+        },
+        {
+          "paragraph": 12,
+          "words": 64,
+          "boldWords": 36,
+          "selected": [
+            "استغنى المجتمع عن الشيوعية احتاج إلى شبكة كثيفة من التشريعات",
+            "الثروة عند أفلاطون في المرتبة الثالثة بعد الروح والجسد",
+            "حق التصويت لكل المواطنين دون أن يجعل الديمقراطية نظاماً لازماً للحكم",
+            "عناصر معتدلة لتحقيق الحرية والوحدة والحكمة"
+          ],
+          "markupSpans": [
+            "استغنى المجتمع عن الشيوعية احتاج إلى شبكة كثيفة من التشريعات",
+            "الثروة عند أفلاطون في المرتبة الثالثة بعد الروح والجسد",
+            "حق التصويت لكل المواطنين دون أن يجعل الديمقراطية نظاماً لازماً للحكم",
+            "عناصر معتدلة لتحقيق الحرية والوحدة والحكمة"
+          ]
+        },
+        {
+          "paragraph": 13,
+          "words": 25,
+          "boldWords": 13,
+          "selected": [
+            "الدستور أساس الحكومة بدل الملك",
+            "قسّم السلطات بين الجهازين التنفيذي والتشريعي",
+            "حفظ التوازن"
+          ],
+          "markupSpans": [
+            "الدستور أساس الحكومة بدل الملك",
+            "قسّم السلطات بين الجهازين التنفيذي والتشريعي",
+            "حفظ التوازن"
+          ]
+        },
+        {
+          "paragraph": 14,
+          "words": 29,
+          "boldWords": 16,
+          "selected": [
+            "بقيت الفكرة الميتافيزيقية الأم",
+            "تربية النفس للحياة الأبدية بعد الموت",
+            "انبثاق نظام الدولة وقانونها عن العقل"
+          ],
+          "markupSpans": [
+            "بقيت الفكرة الميتافيزيقية الأم",
+            "تربية النفس للحياة الأبدية بعد الموت",
+            "انبثاق نظام الدولة وقانونها عن العقل"
+          ]
+        },
+        {
+          "paragraph": 15,
+          "words": 78,
+          "boldWords": 28,
+          "selected": [
+            "كثرة كتبه وما بينها من تناقضات وغموض ودقة",
+            "الاتجاه المثالي القائم على المدينة الفاضلة",
+            "المدرسة القانونية التي صاغت السياسة علمًا للقانون الدستوري",
+            "أثر واضح في أبي نصر الفارابي"
+          ],
+          "markupSpans": [
+            "كثرة كتبه وما بينها من تناقضات وغموض ودقة",
+            "الاتجاه المثالي القائم على المدينة الفاضلة",
+            "المدرسة القانونية",
+            " التي صاغت السياسة علمًا للقانون الدستوري",
+            "أثر واضح في أبي نصر الفارابي"
+          ]
+        },
+        {
+          "paragraph": 16,
+          "words": 75,
+          "boldWords": 26,
+          "selected": [
+            "حاكمية عليا فوق حاكمية البشر لأنفسهم",
+            "تنفي عالم الغيب وكل مرجعية للإنسان سوى العقل والحواس",
+            "إحياء أفكار أفلاطون الميتافيزيقية وإحداث توازن بين الفلسفة السياسية والعلوم السياسية"
+          ],
+          "markupSpans": [
+            "حاكمية عليا فوق حاكمية البشر لأنفسهم",
+            "تنفي عالم الغيب وكل مرجعية للإنسان سوى العقل والحواس",
+            "إحياء أفكار أفلاطون الميتافيزيقية وإحداث توازن بين الفلسفة السياسية والعلوم السياسية"
+          ]
+        }
+      ],
+      "depth": [
+        {
+          "paragraph": 1,
+          "record": "source-depth-h218-birth",
+          "words": 47,
+          "boldWords": 30,
+          "selected": [
+            "سلامة تكوين الحكام بإدراك الحراس قانون التوالد",
+            "لا تكون للنسل الذي يأتي من تزاوج في الوقت غير المناسب مواهب طبيعية ولا حظ",
+            "يتجاهلون التهذيب العقلي",
+            "فتضعف أهلية القيادة وينشأ النزاع"
+          ],
+          "markupSpans": [
+            "سلامة تكوين الحكام بإدراك الحراس قانون التوالد",
+            "لا تكون للنسل الذي يأتي من تزاوج في الوقت غير المناسب مواهب طبيعية ولا حظ",
+            "يتجاهلون التهذيب العقلي",
+            "فتضعف أهلية القيادة وينشأ النزاع"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "record": "source-depth-h218-wealth",
+          "words": 20,
+          "boldWords": 10,
+          "selected": [
+            "الفضيلة والثروة بكفتي ميزان",
+            "فساد جعل الثروة معيارًا لأهلية الحكم"
+          ],
+          "markupSpans": [
+            "الفضيلة والثروة بكفتي ميزان",
+            "فساد جعل الثروة معيارًا لأهلية الحكم"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "record": "source-depth-h218-revolt",
+          "words": 41,
+          "boldWords": 14,
+          "selected": [
+            "يدرك الفقير ضعف الغني",
+            "أن أصحاب الثروات تحت رحمتهم",
+            "تجمع صفوفهم لإسقاط الحكم الأوليجاركي"
+          ],
+          "markupSpans": [
+            "يدرك الفقير ضعف الغني",
+            "أن أصحاب الثروات تحت رحمتهم",
+            "تجمع صفوفهم لإسقاط الحكم الأوليجاركي"
+          ]
+        },
+        {
+          "paragraph": 4,
+          "record": "source-depth-h218-democracy",
+          "words": 39,
+          "boldWords": 7,
+          "selected": [
+            "تتعدى المساواة المطلقة المجال السياسي",
+            "انفلات الحرية"
+          ],
+          "markupSpans": [
+            "تتعدى المساواة المطلقة المجال السياسي",
+            "انفلات الحرية"
+          ]
+        },
+        {
+          "paragraph": 5,
+          "record": "source-depth-h218-study",
+          "words": 41,
+          "boldWords": 25,
+          "selected": [
+            "تفسير الكون والوجود تفسيرًا رياضيًا منطقيًا",
+            "عند الثلاثين يتابع المتفوقون برنامجًا لخمس سنين",
+            "حتى يتوصلوا إلى حقائق الكون العليا",
+            "مهام إدارة الدولة والجيش حتى الخمسين"
+          ],
+          "markupSpans": [
+            "تفسير الكون والوجود تفسيرًا رياضيًا منطقيًا",
+            "عند الثلاثين يتابع المتفوقون برنامجًا لخمس سنين",
+            "حتى يتوصلوا إلى حقائق الكون العليا",
+            "مهام إدارة الدولة والجيش حتى الخمسين"
+          ]
+        },
+        {
+          "paragraph": 6,
+          "record": "source-depth-h218-communism",
+          "words": 45,
+          "boldWords": 17,
+          "selected": [
+            "ولا يعرف الأب ابنه ولا الابن أباه",
+            "يعهد بالأطفال إلى مربيات",
+            "مثال الجسد الواحد يوضح اتحاد الشعور"
+          ],
+          "markupSpans": [
+            "ولا يعرف الأب ابنه ولا الابن أباه",
+            "يعهد بالأطفال إلى مربيات",
+            "مثال الجسد الواحد يوضح اتحاد الشعور"
+          ]
+        },
+        {
+          "paragraph": 7,
+          "record": "source-depth-h218-karam",
+          "words": 30,
+          "boldWords": 13,
+          "selected": [
+            "ربما اتجه إلى",
+            "فالقانون في هذا التفسير يستقل بوظيفة كانت منوطة بحكمة الشخص"
+          ],
+          "markupSpans": [
+            "ربما اتجه إلى",
+            "فالقانون في هذا التفسير يستقل بوظيفة كانت منوطة بحكمة الشخص"
+          ]
+        },
+        {
+          "paragraph": 8,
+          "record": "source-depth-h218-saunders",
+          "words": 34,
+          "boldWords": 13,
+          "selected": [
+            "بانقلاب تفاؤله ومثاليته إلى التشاؤم والواقعية",
+            "بالانتقال من اليوتوبيا إلى تحديد الواجبات والعقوبات"
+          ],
+          "markupSpans": [
+            "بانقلاب تفاؤله ومثاليته إلى التشاؤم والواقعية",
+            "بالانتقال من اليوتوبيا إلى تحديد الواجبات والعقوبات"
+          ]
+        },
+        {
+          "paragraph": 9,
+          "record": "source-depth-h218-mixed",
+          "words": 42,
+          "boldWords": 25,
+          "selected": [
+            "أقصى الاستبداد في فارس وأقصى الديمقراطية في أثينا",
+            "عناصر الاعتدال",
+            "أخذ أحد النظامين على حدة يدفع إلى التطرف في اتجاهه",
+            "غاية المزج الحرية والوحدة والحكمة"
+          ],
+          "markupSpans": [
+            "أقصى الاستبداد في فارس وأقصى الديمقراطية في أثينا",
+            "عناصر الاعتدال",
+            "أخذ أحد النظامين على حدة يدفع إلى التطرف في اتجاهه",
+            "غاية المزج الحرية والوحدة والحكمة"
+          ]
+        },
+        {
+          "paragraph": 10,
+          "record": "source-depth-h218-taha",
+          "words": 36,
+          "boldWords": 14,
+          "selected": [
+            "ضروب من التناقض",
+            "حدًا عظيمًا من الغموض والدقة",
+            "اختلاف الاتجاهين السياسيين اللذين نشآ عنهما"
+          ],
+          "markupSpans": [
+            "ضروب من التناقض",
+            "حدًا عظيمًا من الغموض والدقة",
+            "اختلاف الاتجاهين السياسيين اللذين نشآ عنهما"
+          ]
+        },
+        {
+          "paragraph": 11,
+          "record": "source-depth-h218-farabi",
+          "words": 39,
+          "boldWords": 23,
+          "selected": [
+            "صياغة حقائق الإسلام بما يتفق مع أصول الفكر الأفلاطوني",
+            "تعبير عن الفكر الأفلاطوني أكثر من تعبيره عن الفكر الإسلامي",
+            "امتدادًا واضحًا للمدرسة المثالية"
+          ],
+          "markupSpans": [
+            "صياغة حقائق الإسلام بما يتفق مع أصول الفكر الأفلاطوني",
+            "تعبير عن الفكر الأفلاطوني أكثر من تعبيره عن الفكر الإسلامي",
+            "امتدادًا واضحًا للمدرسة المثالية"
+          ]
+        }
+      ]
+    }
+  ],
+  "cueAdjustments": [
+    {
+      "id": "h214-majority",
+      "chapter": "ch2-1-4",
+      "paragraph": 6,
+      "text": "Madisonian protection of minorities"
+    }
+  ]
+}
