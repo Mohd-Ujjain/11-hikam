@@ -96,13 +96,13 @@ def main():
     assert len(changed_population) == 121, ("changed analogy count", len(changed_population))
     assert len({key for key, _ in changed_population}) == 50, ("affected dossiers", len({key for key, _ in changed_population}))
     counts = Counter(e["kind"] for c in CHANGES for e in c["annotations"])
-    assert counts == {"term": 64, "name": 5}, counts
+    assert counts == {"term": 68, "name": 5}, counts
     assert len(CHANGES) == 51 and len({c["dossier"] for c in CHANGES}) == 34
     assert Counter(c["role"] for c in CHANGES) == {"EL10": 25, "source": 26}
     for path in ("src/main.html", "src/reading_companions.json", "src/philosophy_notes.css", "src/philosophy_notes.js",
                  "src/reading_companions.js", "src/offline-reader.js", "src/service-worker.template.js", "src/build.py"):
         assert (ROOT / path).read_text(encoding="utf-8") == old(BASE, path), path
-    print("PASS 121 restored/revised analogy boxes reviewed; 69 exact reversible annotations in 51 boxes / 34 dossiers; all edited EL10 bodies bounded; reader and Companions unchanged")
+    print("PASS 121 restored/revised analogy boxes reviewed; 73 exact reversible annotations in 51 boxes / 34 dossiers; all edited EL10 bodies bounded; reader and Companions unchanged")
 
 if __name__ == "__main__":
     main()

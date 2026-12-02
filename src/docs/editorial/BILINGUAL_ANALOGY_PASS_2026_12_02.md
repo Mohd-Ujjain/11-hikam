@@ -7,7 +7,7 @@ The active canonical analogy text was compared to the pre-restoration edition. A
 ## Result
 
 - 121 changed/new analogy boxes in 50 dossiers reviewed (119 standard boxes, two revised legacy text boxes); 51 boxes in 34 dossiers receive additions.
-- 64 concept/technical-expression glosses and five name glosses. Of the 51 edited boxes, 25 are compiler EL10s and 26 source examples. Each edited EL10 remains within 20–30 visible body words, including the new parenthetical words (observed 23–28).
+- 68 concept/technical-expression glosses and five name glosses. Of the 51 edited boxes, 25 are compiler EL10s and 26 source examples. Each edited EL10 remains within 20–30 visible body words, including the new parenthetical words (observed 23–28).
 - New annotations in English notes use the established Arabic directional isolate; Arabic notes use the English isolate. Terms use a nonbreaking separator, names wrap before the isolate, and internal words are nonbreaking. All original characters are recoverable by removing the exact inserted annotation markup.
 - Rawls and Aristotle now have safe name placements previously held. Philip Yancey's gloss was displaced by the source-analogy promotion and is restored. Calvin and Hobbes are the fictional characters specified in the source example, not John Calvin or Thomas Hobbes. The earlier erroneous John Calvin association for 3.4.5 is recorded as superseded in the name register.
 - No duplicate name annotation merely because a name recurs in a box. Established terminology may be repeated in an independent teaching comparison when it clarifies the conceptual relation. Protected quotations and ordinary expressions are not mechanically glossed.
@@ -23,7 +23,7 @@ The active canonical analogy text was compared to the pre-restoration edition. A
 | 2.1.2 | 2 | 0 | 2 | 0 |
 | 2.1.4 | 1 | 0 | 1 | 0 |
 | 2.1.6 | 2 | 2 | 2 | 0 |
-| 2.1.8 | 2 | 0 | 2 | 0 |
+| 2.1.8 | 2 | 0 | 4 | 0 |
 | 2.2.1 | 1 | 1 | 1 | 0 |
 | 2.2.2 | 1 | 1 | 2 | 0 |
 | 3.1.1 | 1 | 1 | 2 | 0 |
@@ -45,14 +45,16 @@ The active canonical analogy text was compared to the pre-restoration edition. A
 | 3.5.4 | 4 | 0 | 5 | 0 |
 | 3.6.1 | 1 | 1 | 1 | 0 |
 | 3.6.2 | 2 | 1 | 2 | 0 |
-| 3.6.4 | 2 | 1 | 4 | 0 |
+| 3.6.4 | 2 | 1 | 5 | 0 |
 | 3.6.5 | 1 | 1 | 1 | 0 |
 | 3.7.1 | 2 | 2 | 2 | 0 |
 | 3.7.3 | 1 | 0 | 1 | 0 |
-| 3.8.2 | 2 | 0 | 4 | 0 |
-| Total | 51 | 25 | 64 | 5 |
+| 3.8.2 | 2 | 0 | 5 | 0 |
+| Total | 51 | 25 | 68 | 5 |
 
 ## Exact changes and verification
+
+The first mobile test identified overflow in the long grouped translation of Plato's faculties. The three faculties are now annotated individually, as are the two premises and the two creation types; the rights-legislation equivalent is compacted. The Arabic source text, direction isolates and shared styles remain unchanged.
 
 The two machine-readable ledgers preserve every original and revised box, exact inserted markup, scope, complete visible word count, and placement holds: [part A](data/bilingual_analogy_pass_2026_12_02_a.json) and [part B](data/bilingual_analogy_pass_2026_12_02_b.json). The existing source-fidelity ledgers are unchanged. The scoped check `python src/tests/verify_bilingual_analogy_pass_2026_12_02.py` verifies the actual changed-box population, the exact reversible insertions, name/direction contracts, EL10 limits and unchanged unrelated content; the normal canonical build, targeted static checks and bounded RTL/LTR screen and A4 checks are separate release verification. Historical prior-edition records are not rewritten to imply they checked the new edition.
 
