@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """2.1.5 source, direct-exposition migration and bounded study-aid contract."""
 from pathlib import Path
+from regression_text import primary_text
 from html.parser import HTMLParser
 from html import unescape
 import hashlib
@@ -65,7 +66,7 @@ for d in depths:
     assert ' open' not in d.group(0).split(">",1)[0]
     assert "hikam-source-depth-citation" in d.group(0)
 visible=re.sub(r'<details class="hikam-source-depth-inline"[\s\S]*?</details>',"",body)
-v=plain(visible)
+v=primary_text(visible)
 units = [
   "tyranny of the majority",
   "representative government",

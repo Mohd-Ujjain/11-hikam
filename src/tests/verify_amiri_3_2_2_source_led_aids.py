@@ -8,6 +8,7 @@ from html import unescape
 import json
 import re
 from pathlib import Path
+from regression_text import primary_text
 
 SRC = Path(__file__).resolve().parents[1]
 module = (SRC / "chapters/subtopic-3-2.html").read_text(encoding="utf-8")
@@ -76,7 +77,7 @@ assert visible.count('class="checkpoint"') == 0
 for required in (
     'الصيغة التفصيلية: خمس حلقات', 'الموضوعية والإطلاقية',
     'مصدر شخصي', 'كاي نيلسون',
-    'العدمية: ليست شكًا', 'الأنطولوجيا', 'الإبستيمولوجيا',
+    'ليست شكًا في قدرتنا على معرفة الصواب، بل', 'الأنطولوجيا', 'الإبستيمولوجيا',
     'روزنبرغ', 'ماكي', 'داوكنز', 'سي. إس. لويس',
     'شون كارول', 'العواقبية', 'أخلاق الواجب',
     'مايكل روس', 'الاعتراض البيولوجي', 'ص 262',
@@ -84,6 +85,7 @@ for required in (
 ):
     assert required in visible, (required, words.count)
 assert 'لا يكون «صالحًا» داخل منظومة مادية' in visible
+assert 'نفي لصدق الأحكام الأخلاقية من أصلها' in primary_text(visible)
 assert 'ما الذي لا يُستغنى به عنه؟' in ch
 assert 'الإطلاقية' in ch.split('<div class="end-block">', 1)[1]
 

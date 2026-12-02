@@ -5,6 +5,7 @@ from hashlib import sha1
 import json
 import re
 from pathlib import Path
+from regression_text import author_credit_matches
 
 SRC = Path(__file__).resolve().parents[1]
 MODULE = (SRC / "chapters/subtopic-3-2.html").read_text()
@@ -45,7 +46,7 @@ for n, (hue, author, pages, pinned, anchors) in SPEC.items():
     chap = MODULE[MODULE.index(opening):].split("\n</section>", 1)[0]
     old = (ARCHIVE / f"dossier-3.2.{n}.html").read_bytes()
     assert sha1(f"blob {len(old)}\0".encode() + old).hexdigest() == pinned
-    assert author in chap and re.search(r'<strong>' + author + r'</strong>', chap)
+    assert author_credit_matches(chap, author)
     assert author in next(line for line in TOC.splitlines() if f'href="#{key}"' in line)
     assert chap.count('class="endh"') == 6 and chap.count('class="examq-cat"') == 5
     assert ('href="#ch3-2-8"' if n == 7 else 'href="#ch3-3-2"') in chap

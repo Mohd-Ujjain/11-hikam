@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Verify source boundaries and established structure for dossiers 3.3.4–3.3.6."""
 from pathlib import Path
+from regression_text import exact_companion
 from html.parser import HTMLParser
 import html, json, re
 R=Path(__file__).resolve().parents[2]
@@ -66,7 +67,7 @@ for key,hue,prev,nxt in zip(ids,(308,328,348),('ch3-3-3','ch3-3-4','ch3-3-5'),('
         assert ' open' not in d[0].split('>',1)[0]
         if key in ('ch3-3-4','ch3-3-5','ch3-3-6'):
             anchor=re.search(r'<p id="'+re.escape(c['id'])+r'-p">(.*?)</p>\s*\Z',body[:d.start()],re.S)
-            assert anchor and html.unescape(re.sub(r'<[^>]+>','',anchor[1]))==c['passage'] and anchor[1].count(c['text'])==1,c['id']
+            assert anchor and exact_companion(anchor[1], c),c['id']
         else:
             i=body.rfind('<p>',0,d.start())
             assert c['text'] in body[i:d.start()] and body[:d.start()].rstrip().endswith('</p>')

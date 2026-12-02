@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Scoped source-local and role-limit checks for 3.5.4."""
 from pathlib import Path
+from regression_text import author_credit_matches, exact_companion
 from html import unescape
 from html.parser import HTMLParser
 import re,json,hashlib
@@ -19,7 +20,7 @@ for tag in re.finditer(r'</?section\b[^>]*>',src[start:]):
   break
 assert '--hue:128;' in sec.split('>',1)[0] and 'lang="ar"' in sec.split('>',1)[0]
 assert '@page '+key in css and '@page rev'+key[2:] in css
-assert 'محمد محمد رضائي وحسين رهنمائي' in re.search(r'<div class="chapter-source"[^>]*>(.*?)</div>',sec,re.S)[1]
+assert author_credit_matches(sec, 'محمد محمد رضائي وحسين رهنمائي')
 assert all(x in re.search(r'<div class="chapter-source"[^>]*>(.*?)</div>',sec,re.S)[1] for x in ('١٢٧–١٤٤','محمد فراس الحلباوي'))
 assert 'href="#ch3-5-3"' in sec and 'href="#ch3-6-1"' in sec
 assert sec.count('class="endh"')==6 and sec.count('class="examq-cat"')==5
@@ -89,8 +90,8 @@ for i,c in enumerate(cues):
  assert all(c.get(x) for x in ('simple','why_here','remember','sourceDepthId'))
  target=next(d for d in blocks if 'id="'+c['sourceDepthId']+'"' in d[0])
  preceding=re.search(r'<p(?:\s[^>]*)?>((?:(?!</p>)[\s\S])*)</p>\s*$',body[:target.start()])
- assert preceding and c['text'] in plain(preceding[1]) and c['passage']==plain(preceding[1])
-definitions=re.findall(r'<div class="kd-term">([^<]+)</div><div class="kd-def">([^<]+)</div>',rev)
+ assert preceding and exact_companion(preceding[1], c),c['id']
+definitions=re.findall(r'<div class="kd-term">([\s\S]*?)</div><div class="kd-def">([\s\S]*?)</div>',rev)
 assert len(definitions)==11 and all(words(x+' '+y)<=20 for x,y in definitions)
 mem=re.search(r'<ul class="memlist">([\s\S]*?)</ul>',rev)[1]
 assert [plain(x) for x in re.findall(r'<li>(.*?)</li>',mem)]==[plain(x) for x in found['memory']]

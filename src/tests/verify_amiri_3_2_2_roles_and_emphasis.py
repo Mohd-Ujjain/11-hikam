@@ -74,7 +74,7 @@ assert chapter.count('class="endh"')==6 and chapter.count('class="examq-cat"')==
 paragraphs=re.findall(r'(?m)^\s*<p>(.*?)</p>\s*$',visible)
 assert len(paragraphs)==10,('Ordinary teaching paragraphs',len(paragraphs))
 for paragraph in paragraphs:
-    bold=re.findall(r'<b>([^<>]+)</b>',paragraph)
+    bold=re.findall(r'<b>([\s\S]*?)</b>',paragraph)
     assert bold and all(1<=words(x)<=12 for x in bold),('Selective emphasis missing',plain(paragraph)[:90])
     assert sum(map(words,bold))<words(paragraph),'Whole paragraph emphasized'
     assert '<b><b>' not in paragraph
@@ -94,7 +94,7 @@ digest=sha1(f'blob {len(data)}\0'.encode()+data).hexdigest()
 assert digest=='d35f9150e6728b2ba4f85d051fe3579c98bb6fff',digest
 assert data.count(b'class="checkpoint"')==2
 assert 'الاعتراض البيولوجي الخامس' in visible and 'ثلاثة افتراضات' in visible
-assert 'لا يتضمن المقتطف تتمة تفنيده لها' in visible,'Do not reconstruct unassigned response'
+assert 'أما تتمة تفنيدها فخارج القراءة المقررة' in visible,'Do not reconstruct unassigned response'
 print(f'PASS 3.2.2 roles: opening {words(opening[0])}, memory {words(memory[0])}, '
       f'mistake {words(mistake[0])}, definitions {list(map(words,entries))}, '
       f'EL10 {words(eli10[0])}; 4 true main tables, 5 previews, '

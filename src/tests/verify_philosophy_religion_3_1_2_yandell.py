@@ -102,7 +102,7 @@ for role, lo, hi in [('concept',40,75),('definition',1,40),('highyield',1,40),('
         if role=='definition':
             entries=re.findall(r'<p>(.*?)</p>',value,re.S)
             assert 1<=len(entries)<=2 and all(count(e)<=20 for e in entries)
-el10_bodies = re.findall(r'<div class="analogy">(?:(?!<div class="analogy">)[\s\S])*?<div class="box-label">EL10[^<]*</div><p>(.*?)</p>',visible,re.S)
+el10_bodies = re.findall(r'<div class="analogy">(?:(?!<div class="analogy">)[\s\S])*?<div class="box-label">ELI?10[^<]*</div><p>(.*?)</p>',visible,re.S)
 assert len(el10_bodies)==2 and all(20 <= count(value) <= 30 for value in el10_bodies)
 for term, definition in re.findall(r'<div class="kd-term">(.*?)</div><div class="kd-def">(.*?)</div>',chapter,re.S):
     assert count(term+' '+definition)<=20,(term,count(term+' '+definition))

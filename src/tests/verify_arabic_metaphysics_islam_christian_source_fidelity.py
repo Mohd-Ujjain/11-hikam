@@ -49,7 +49,9 @@ previous = (ROOT / "src/archive/pre-el10-restoration-2026-12-02/dossier-2.2.3.ht
 previous_body = previous[previous.index('<div class="chapter-body">'):previous.index('<nav class="chapter-endnav"')]
 before = WordPools()
 before.feed(previous_body)
-assert p.counts == {**before.counts, "aids":before.counts["aids"]+30}, (before.counts,p.counts)
+# The deep-source ledger records the removal of the five-word duplicated
+# light/vision comparison from ordinary prose, while its source box remains.
+assert p.counts == {**before.counts, "prose":before.counts["prose"]-5, "aids":before.counts["aids"]+30}, (before.counts,p.counts)
 assert body.count("تقريب تعليمي من صياغة الملاحظات:")==1
 # Audited source-proportionate allocation; the optional layer has no quota.
 assert (ROOT / "src/docs/editorial/READING_2_2_3_STUDY_AID_REFINEMENT_AUDIT.md").is_file()
