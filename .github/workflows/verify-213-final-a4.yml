@@ -20,7 +20,7 @@ jobs:
           python - <<'PY'
           from pathlib import Path
           import subprocess
-          base='5f5338fc5fd7ff2d9d1f04aaf5c33bb18f8ba611'
+          base='f10debda5fbf1ef5094aaa383086ee1df52c230d'  # exact fork source of the four merged repairs
           for p in Path('src/chapters').glob('subtopic-*.html'):
               old=subprocess.check_output(['git','show',base+':'+str(p)])
               new=p.read_bytes()
