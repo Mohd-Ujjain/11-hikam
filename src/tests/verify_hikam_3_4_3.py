@@ -59,6 +59,10 @@ for c in cues:
 definitions=re.findall(r'<div class="kd-term">([^<]+)</div><div class="kd-def">([^<]+)</div>',rev)
 assert len(definitions)==10 and all(words(x+' '+y)<=20 for x,y in definitions)
 mem=re.search(r'<ul class="memlist">([\s\S]*?)</ul>',rev)[1]
-assert [plain(re.sub(r'^<b>.*?</b>\s*','',x)) for x in re.findall(r'<li>(.*?)</li>',mem)]==[plain(x) for x in found['memory']]
+# The revision copy reproduces the underlying Arabic cue, not its optional
+# bilingual glosses. Keep the substantive text equality exact.
+def cue_text(s):
+ return plain(re.sub(r'<bdi lang="en"[^>]*>[\s\S]*?</bdi>','',s))
+assert [cue_text(re.sub(r'^<b>.*?</b>\s*','',x)) for x in re.findall(r'<li>(.*?)</li>',mem)]==[cue_text(x) for x in found['memory']]
 assert all(x.casefold() in plain(visible).casefold() for x in ('لا تستلزم نظرية داروين نفي الخالق','عصر ما بعد الخلية','التغيرات الطفيفة المتعاقبة النافعة','إن ثبت','٢٠–٢٥ مليون سنة','٥–١٠ ملايين سنة','٤ لكل ١٠٠٬٠٠٠','٦٥ مليون سنة','٨٠٠ جيل','مع بقاء الشك','خشية هياج الرأي العام','ثلاثة أيام','فإن صح ذلك'))
 print(f'PASS 3.4.3: {len(tables)} semantic tables; {len(cells)} bounded cells; {len(cues)} exact cues; {len(ids)} local Source Depth records; role limits and revision')
