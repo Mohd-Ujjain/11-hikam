@@ -236,7 +236,7 @@ The register is a contextual inventory rather than a verified biographical dicti
 | PN-227 | Joanna Collicutt McGrath | جوانا كوليكوت ماكغراث | Joanna Collicutt McGrath | 3.3.6 (inserted); 3.3.7 (inserted) |
 | PN-228 | Joel Marks | جويل ماركس | Joel Marks | 3.2.2 (inserted) |
 | PN-229 | John C. Lennox | جون لينوكس | John C. Lennox | 3.3.8 (inserted); 3.4.2 (inserted); 3.4.8 (inserted); 3.4.9 (inserted) |
-| PN-230 | John Calvin | جون كالفن | John Calvin | 3.2.1 (inserted); 3.4.5 (inserted) |
+| PN-230 | John Calvin | جون كالفن | John Calvin | 3.2.1 (inserted); 3.4.5 (historical misidentification; superseded by PN-575, see 2 December addendum) |
 | PN-231 | John D. Barrow | جون بارو | John D. Barrow | 3.4.2 (inserted) |
 | PN-232 | John Hartung | جون هارتونغ | John Hartung | 3.3.7 (inserted) |
 | PN-233 | John Hawks | جون هوكس | John Hawks | 3.4.2 (inserted) |
@@ -1180,7 +1180,7 @@ The earlier inventory and IDs remain unchanged. Entries below record the additio
 | PN-270 | Ludwig Wittgenstein | لودفيغ فيتغنشتاين | 1.1.1 |
 | PN-432 | Saul Kripke | سول كريبكي | 1.1.1 |
 | PN-433 | Emmanuel Levinas | إيمانويل ليفيناس | 1.1.1 |
-| PN-434 | John Rawls | جون رولز | 1.1.1, 2.1.6 |
+| PN-434 | John Rawls | جون رولز | 1.1.1, 1.1.2, 2.1.6 |
 | PN-222 | Jean-Paul Sartre | جان بول سارتر | 1.1.1, 1.1.4 |
 | PN-435 | Simone de Beauvoir | سيمون دو بوفوار | 1.1.1 |
 | PN-436 | Ruth Barcan Marcus | روث باركان ماركوس | 1.1.1 |
@@ -1188,7 +1188,7 @@ The earlier inventory and IDs remain unchanged. Entries below record the additio
 | PN-438 | Edith Stein | إديث شتاين | 1.1.1 |
 | PN-163 | Gottlob Frege | غوتلوب فريغه | 1.1.1 |
 | PN-341 | Plato | أفلاطون | 1.1.1, 1.1.4, 1.1.5, 2.1.2, 2.1.4, 2.1.7, 2.1.8 |
-| PN-058 | Aristotle | أرسطو | 1.1.1, 1.1.2, 1.1.5, 2.2.1, 2.2.3, 2.2.4, 2.2.5, 2.2.6 |
+| PN-058 | Aristotle | أرسطو | 1.1.1, 1.1.2, 1.1.5, 2.1.1, 2.2.1, 2.2.3, 2.2.4, 2.2.5, 2.2.6 |
 | PN-439 | Arne Naess | آرنه نيس | 1.1.1 |
 | PN-440 | Theodor W. Adorno | تيودور أدورنو | 1.1.1 |
 | PN-075 | Bertrand Russell | برتراند راسل | 1.1.1 |
@@ -1285,3 +1285,17 @@ The earlier inventory and IDs remain unchanged. Entries below record the additio
 | PN-571 | Eduard Zeller | إدوارد تسيلر | 2.2.5 |
 | PN-572 | Ptolemy Chennus | بطليموس خينوس | 2.2.5 |
 | PN-574 | Hugh Lawson-Tancred | هيو لوسون تانكريد | 2.2.6 |
+
+## 2 December 2026 — post-restoration analogy placements and identity correction
+
+The original 1 December inventory and its historical occurrence rows remain dated evidence. Today's source-analogy and EL10 restoration is the authority for the current visible text. One contextual inline form per identity per dossier remains the rule; no repeat solely because the same name appears in an additional box.
+
+| ID | English / Roman name | Arabic | Dossier | Placement / disposition |
+| --- | --- | --- | --- | --- |
+| PN-434 | John Rawls | جون رولز | 1.1.2 | Newly available unquoted EL10 body, formerly held for placement |
+| PN-058 | Aristotle | أرسطو | 2.1.1 | Newly available unquoted Bird source comparison, formerly held for placement |
+| PN-575 | Calvin (fictional boy, Calvin and Hobbes) | كالفن | 3.4.5 | Source-example body; replaces the earlier erroneous PN-230 association, not a new claim about John Calvin |
+| PN-576 | Hobbes (fictional stuffed tiger, Calvin and Hobbes) | هوبز | 3.4.5 | Source-example body; distinct from Thomas Hobbes |
+| PN-338 | Philip Yancey | فيليب يانسي | 3.5.1 | Restored in the source-example label after the former Source Depth attribution was moved |
+
+Source-example provenance: the 3.4.5 example explicitly identifies a comic-strip boy and his stuffed tiger. Its work title and all original wording remain untouched. PN-230's former 3.4.5 occurrence line above is historical, not a live philosopher identification. See [post-restoration audit](BILINGUAL_ANALOGY_PASS_2026_12_02.md).
