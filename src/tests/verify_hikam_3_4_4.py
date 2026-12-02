@@ -16,7 +16,7 @@ assert not re.search(r'class="(?:box tip|checkpoint)\b',visible)
 assert sec.count('class="endh"')==6 and sec.count('class="examq-cat"')==5
 assert visible.count('class="section-objective"')==9
 assert visible.count('class="golden-quote"')==2
-assert visible.count('class="analogy"')==5 and visible.count('Source analogy —')==5
+assert visible.count('class="analogy"')==6 and visible.count('Source analogy —')==6
 caps={'concept':75,'definition':40,'memory':30,'mistake':35,'highyield':40}
 found={k:[] for k in caps}
 for k,c in re.findall(r'<div class="box (concept|definition|memory|mistake|highyield)"><div class="box-label">[\s\S]*?</div>([\s\S]*?)</div>',visible):

@@ -129,7 +129,7 @@ assert {k:len(v) for k,v in counts.items()}=={"concept":1,"definition":2,"mistak
 assert mem==[(plain(a),plain(b)) for a,b in re.findall(r"<li><b>(.*?)</b><span>(.*?)</span></li>",revision)]
 for term,definition in re.findall(r'<div class="kd-term">(.*?)</div><div class="kd-def">(.*?)</div>',revision):
     assert words(term+" "+definition)<=20,term
-assert body.count('class="analogy"')==1 and "Source Analogy — Plato's Medical Comparison" in body
+assert body.count('class="analogy"')==2 and "Source Analogy — Plato's Medical Comparison" in body
 for region,shapes in ((body,[(3,3),(3,3),(3,2),(3,3),(3,3)]),(revision,[(2,5)])):
     tables=re.findall(r'<table class="comparison">([\s\S]*?)</table>',region)
     assert len(tables)==len(shapes)

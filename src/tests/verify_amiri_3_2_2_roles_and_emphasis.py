@@ -46,7 +46,7 @@ assert len(entries)==2 and sum(map(words,entries))<=40
 assert all(0<words(e)<=20 and e.count('.')<=2 for e in entries),list(map(words,entries))
 
 eli10=re.findall(
-    r'<div class="analogy">[\s\S]*?<div class="box-label">[\s\S]*?</div>'
+    r'<div class="analogy">(?:(?!<div class="analogy">)[\s\S])*?<div class="box-label">تقريب تعليمي من صياغة الملاحظات[^<]*</div>'
     r'<p>([\s\S]*?)</p></div></div>',visible)
 assert len(eli10)==1 and 20<=words(eli10[0])<=30,('Compiler analogy',list(map(words,eli10)))
 assert 'تقريب تعليمي من صياغة الملاحظات' in visible

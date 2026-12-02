@@ -27,7 +27,8 @@ assert len(re.findall(r'<h2 class="endh">', revision)) == 6
 assert len(re.findall(r'class="examq-cat"', revision)) == 5
 assert [plain(x) for x in re.findall(r'<div class="examq-cat">(.*?)</div>', revision)] == ["Short Answer","Long Answer","Comparison","Conceptual","Application"]
 assert not re.search(r'class="(?:checkpoint|box tip)(?:[" ])', body)
-assert body.count('class="analogy"')==1 and body.count("EL10 — ")==1
+assert body.count('class="analogy"')==2 and body.count("EL10 — ")==1
+assert "Source metaphor — Mill’s sleeping guard" in body
 roadmap = re.findall(r'<li>(.*?)</li>', front, re.S)
 assert len(roadmap) == 8 and all(7 <= count(x) <= 15 and x.startswith("<strong>") for x in roadmap)
 boxes = list(re.finditer(r'<div class="box (concept|definition|memory|highyield|mistake)">[\s\S]*?</div>\s*((?:<p>[\s\S]*?</p>\s*)+)</div>', body))

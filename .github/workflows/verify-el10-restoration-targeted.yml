@@ -1,4 +1,4 @@
-name: EL10 restoration — scoped verification and baseline diagnosis
+name: EL10 and source analogy restoration — scoped verification
 on:
   push:
     branches: [editorial/el10-archive-restoration-2026-12-02]
@@ -23,13 +23,14 @@ jobs:
       - name: Recheck passed scoped contracts
         run: |
           set -e
-          for test in verify_el10_restoration verify_dossier_archive verify_reading_companions verify_publication validate_structure verify_moran_1_1_1_source_fidelity verify_stout_1_1_2_source_fidelity verify_gutting_source_fidelity verify_critchley_source_fidelity verify_arabic_politics_source_fidelity verify_arabic_plato_source_fidelity verify_arabic_metaphysics_source_fidelity verify_arabic_metaphysics_division_source_fidelity verify_philosophy_religion_3_1_2_yandell verify_kenny_3_1_3_source_fidelity verify_philosophy_religion_3_1_4_3_1_5_arabic verify_ajami_3_1_4_pedagogical_aids; do
+          for test in verify_source_analogy_restoration verify_el10_restoration verify_dossier_archive verify_reading_companions verify_publication validate_structure verify_moran_1_1_1_source_fidelity verify_stout_1_1_2_source_fidelity verify_gutting_source_fidelity verify_critchley_source_fidelity verify_arabic_politics_source_fidelity verify_arabic_metaphysics_source_fidelity verify_arabic_metaphysics_division_source_fidelity verify_kenny_3_1_3_source_fidelity verify_philosophy_religion_3_1_4_3_1_5_arabic verify_ajami_3_1_4_pedagogical_aids; do
             python "src/tests/$test.py"
           done
-      - name: Compare seven legacy failures with unchanged upstream
+      - name: Compare existing contracts with upstream or pre-source candidate
         id: legacy
         run: |
           git worktree add --detach "$RUNNER_TEMP/hikam-base" ec5190d8d6d4cfd5be2620943bb90a34f4ff5064
+          git worktree add --detach "$RUNNER_TEMP/hikam-before-source" e93e6a48555424c8122e1e61607fe1145acffb08
           mkdir -p test-artifacts
           set +e
           failures=0
@@ -47,9 +48,23 @@ jobs:
             if [ "$after" -ne 0 ]; then failures=$((failures+1)); fi
             if [ "$after" -ne 0 ] && [ "$before" -eq 0 ]; then new_failures=$((new_failures+1)); fi
           done
+          for test in verify_papineau_source_fidelity verify_bird_source_fidelity verify_common_good_source_fidelity verify_war_source_fidelity verify_wolff_source_fidelity verify_arabic_plato_source_fidelity verify_metaphysics_substance_2_2_6 verify_philosophy_religion_3_1_2_yandell verify_amiri_3_2_2_roles_and_emphasis verify_amiri_3_2_2_source_led_aids verify_amiri_3_2_3_source_led_aids verify_ujairi_3_2_4_source_led_aids verify_hikam_3_2_1_through_3_2_6 verify_hikam_3_4_4 verify_hikam_3_5_4; do
+            echo "=== $test (before source restoration) ==="
+            (cd "$RUNNER_TEMP/hikam-before-source" && python "src/tests/$test.py") >"test-artifacts/$test-before-source.log" 2>&1
+            before=$?
+            cat "test-artifacts/$test-before-source.log"
+            echo "=== $test (candidate) ==="
+            python "src/tests/$test.py" >"test-artifacts/$test-candidate.log" 2>&1
+            after=$?
+            cat "test-artifacts/$test-candidate.log"
+            echo "$test before-source=$before candidate=$after" | tee -a test-artifacts/legacy-status.txt
+            if [ "$after" -ne 0 ]; then failures=$((failures+1)); fi
+            if [ "$after" -ne 0 ] && [ "$before" -eq 0 ]; then new_failures=$((new_failures+1)); fi
+          done
           echo "failures=$failures" >> "$GITHUB_OUTPUT"
           echo "new_failures=$new_failures" >> "$GITHUB_OUTPUT"
-          if [ "$new_failures" -ne 0 ]; then exit 1; fi
+          # Keep diagnosis and rendering evidence even if a chapter contract fails.
+          # The final step fails the workflow for any unresolved regression.
       - name: Install browser and PDF inspection tools
         run: |
           python -m pip install playwright==1.57.0 pypdf==5.9.0
@@ -62,7 +77,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add index.html src/philosophy_study_notes.html service-worker.js
           if ! git diff --cached --quiet; then
-            git commit -m 'Generate scoped EL10 candidate reader [skip ci]'
+            git commit -m 'Generate combined analogy candidate reader [skip ci]'
             git push
           fi
           python src/build.py --check
