@@ -1,0 +1,109 @@
+{
+  "baseline": "3c8cd836de2584158c661384152d8bf2fd10a655",
+  "folder": "src/archive/pre-source-analogy-restoration-2026-12-02",
+  "records": [
+    {
+      "id": "3-2-2",
+      "label": "استعارة عامري من المصدر: الوجود غابة بلا حَكَم",
+      "source": "سامي عامري، البرهان الأخلاقي، المبحث الأول: البرهان الأخلاقي وسلطانه النفسي؛ الصفحات المقررة ٢٢١–٢٦٢ (الموضع بعد شاهد كاي نيلسون؛ لم تتوفر صفحة دقيقة من النص المستخرج)",
+      "mode": "استعادة استعارة المؤلف مع قيدها الصريح",
+      "body_words": 48
+    },
+    {
+      "id": "3-2-3",
+      "label": "مثال المصدر: حبة الرمل وتقدير بُعد الاحتمال (ص ٤٥٠–٤٥٢)",
+      "source": "سامي عامري، براهين وجود الله، المطلب الأول: رهافة برهان الضبط الدقيق، ص ٤٥٠–٤٥٢",
+      "mode": "إثبات نسبة المثال وإعادة تقدير المصدر",
+      "body_words": 44
+    },
+    {
+      "id": "3-2-3",
+      "label": "مثال المصدر: القطعة النقدية الحمراء (ص ٤٥٠–٤٥٢)",
+      "source": "سامي عامري، الموضع نفسه، تقدير الاحتمال للقطعة الحمراء",
+      "mode": "استعادة المثال الثاني بتفاصيله وتقديره المنقول",
+      "body_words": 45
+    },
+    {
+      "id": "3-2-4",
+      "label": "مثال ابن تيمية كما أورده العجيري: الصبي والسؤال عن الفاعل (ص ١٠٤–١٠٨)",
+      "source": "عبد الله بن صالح العجيري، شموع النهار، ص ١٠٤–١٠٨، نقل كلام ابن تيمية",
+      "mode": "نقل المثال إلى الظاهر مع إبقاء بقية التفصيل الاختياري",
+      "body_words": 28
+    },
+    {
+      "id": "3-2-6",
+      "label": "مثال المصدر: مشاهدة الحادثة واستنباط مسببها (ص ٧–١٠)",
+      "source": "محمد باقر السيستاني، أفي الله شك؟، ص ٧، ٨، ١٠، الوعي والمشاهدة",
+      "mode": "نقل مثال المؤلف من المتن مع إبقاء تعريف الوعي",
+      "body_words": 22
+    },
+    {
+      "id": "3-4-4",
+      "label": "Source analogy — Behe’s automobile (assigned PDF leaves 3–4)",
+      "source": "Michael J. Behe, A Mousetrap for Darwin, assigned PDF leaves 3–4, molecular sophistication",
+      "mode": "move source comparison; preserve original argument and paragraph id",
+      "body_words": 33
+    },
+    {
+      "id": "3-5-4",
+      "label": "مثال المصدر: نور الشمس والظل (ص ١٤١)",
+      "source": "محمد محمد رضائي وحسين رهنمائي، إجابة ابن سينا عن مفارقة العناية الإلهية والشر في العالم، ص ١٤١؛ استخراج PDF مشوش الاتجاه لكنه يحفظ موضع النور والظل؛ اعتمدت صياغة الدرس المعتمدة",
+      "mode": "نقل مثال المصدر مع إيضاح وجه المقارنة الموجود في تفصيل المصدر",
+      "body_words": 27
+    }
+  ],
+  "changes": [
+    {
+      "id": "3-2-2",
+      "old": 1,
+      "new": 2,
+      "sameRevision": true
+    },
+    {
+      "id": "3-2-3",
+      "old": 1,
+      "new": 2,
+      "sameRevision": true
+    },
+    {
+      "id": "3-2-4",
+      "old": 1,
+      "new": 2,
+      "sameRevision": true
+    },
+    {
+      "id": "3-2-6",
+      "old": 4,
+      "new": 5,
+      "sameRevision": true
+    },
+    {
+      "id": "3-4-4",
+      "old": 5,
+      "new": 6,
+      "sameRevision": true
+    },
+    {
+      "id": "3-5-4",
+      "old": 0,
+      "new": 1,
+      "sameRevision": true
+    }
+  ],
+  "cueUpdates": [
+    {
+      "id": "h326-awareness",
+      "prevPassage": "الوعي التفات إلى دلالة ما يشاهد الإنسان واعتباره بها. فقد يتساوى شخصان في مشاهدة الحادثة ويختلفان في استنباط مسببها، أو يسمعان كلامًا واحدًا ويفهم النابه منه التورية التي تغيب عن الآخر. كذلك تتجلى دلالات الكون بالتأمل والمقارنة واستنطاق المشاهد.",
+      "newPassage": "الوعي التفات إلى دلالة ما يشاهد الإنسان واعتباره بها. كذلك تتجلى دلالات الكون بالتأمل والمقارنة واستنطاق المشاهد.",
+      "prevText": "التفات إلى دلالة ما يشاهد",
+      "newText": "التفات إلى دلالة ما يشاهد"
+    },
+    {
+      "id": "h344-networks",
+      "prevPassage": "Postwar discoveries reached the molecular foundation of life. The 1950s breakthroughs overturned the image of a primitive cell. Sophisticated genetic control networks coordinate the production of molecules at the right times and places; multiple levels of codes, programs and controls govern cellular activity. Darwinian selection acts on small random variations without foresight. No proposed mechanism accounts for the whole of this molecular sophistication. The dents and scratches of a fine automobile do not erase its functional arrangement, which is the primary explanatory problem.",
+      "newPassage": "Postwar discoveries reached the molecular foundation of life. The 1950s breakthroughs overturned the image of a primitive cell. Sophisticated genetic control networks coordinate the production of molecules at the right times and places; multiple levels of codes, programs and controls govern cellular activity. Darwinian selection acts on small random variations without foresight. No proposed mechanism accounts for the whole of this molecular sophistication.",
+      "prevText": "genetic control networks",
+      "newText": "genetic control networks"
+    }
+  ]
+}
