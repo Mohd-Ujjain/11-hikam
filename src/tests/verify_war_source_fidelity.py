@@ -186,7 +186,7 @@ assert revision.count('<h2 class="endh">') == 6
 assert revision.count('class="keydefs"') == 3
 assert revision.count('class="examq"') == 5
 assert revision.count('class="keydef-item"') == 11
-assert revision.count('class="rev-item"') == 20
+assert revision.count('class="rev-item"') == 14
 assert '<caption>Five Critical Distinctions</caption>' in revision
 assert '<table class="comparison">' in revision, "Revision table must be self-contained"
 for category in ("Short Answer","Long Answer","Comparison","Conceptual","Application"):

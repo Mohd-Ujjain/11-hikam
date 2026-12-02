@@ -72,17 +72,19 @@ def print_a4(browser,url):
     original=page.locator("#ch2-1-3 > .end-block")
     selectors=".rev-item,.kd-term,.kd-def,.examq li"
     entries=original.locator(selectors).all_text_contents()
-    assert original.locator(".rev-item").count()==20
+    assert original.locator(".rev-item").count()==14
     assert original.locator(".keydef-item").count()==11
     assert original.locator(".examq li").count()==12
     assert original.locator(".examq").count()==5
-    assert len(entries)==54
+    assert len(entries)==48
     page.evaluate("""() => {
         window.__printControl.setFilter(['ch2-1-3']);
         window.__printControl.includeRevision(true);
-        window.dispatchEvent(new Event('beforeprint'));
     }""")
+    # Measure the print flow with print media active, matching the browser's
+    # physical print lifecycle and the existing architecture regression.
     page.emulate_media(media="print")
+    page.evaluate("window.dispatchEvent(new Event('beforeprint'))")
     parts=page.locator("#ch2-1-3 > .js-print-page")
     n=parts.count()
     assert n>=3,n
@@ -104,9 +106,15 @@ def print_a4(browser,url):
       const r=document.createRange(); r.selectNodeContents(f); const glyphs=[...r.getClientRects()];
       return {dark:p.classList.contains('js-dark'),clearance:Math.min(fb.top,pb.bottom)-bottom,footer:pb.bottom-fb.bottom,footer_text_clearance:glyphs.length?pb.bottom-Math.max(...glyphs.map(g=>g.bottom)):-10000};
     })""")
+    for i, info in enumerate(layout):
+        children=parts.nth(i).locator(".js-page-content").evaluate("""n=>[...n.children].map(x=>({tag:x.tagName,cls:x.className,head:x.textContent.trim().slice(0,90),height:Math.round(x.getBoundingClientRect().height)}))""")
+        print("A4 allocation", i+1, info, children, flush=True)
     assert min(x['clearance'] for x in layout)>=-1,layout
     assert min(x['footer_text_clearance'] for x in layout)>=-1,layout
     assert all(x['footer']>=-1 for x in layout if x['dark']),layout
+    sheet=dark.locator(".revision-sheet")
+    assert sheet.count()==1 and sheet.locator(".rev-item").count()==14
+    sheet_bodies=sheet.locator(".rev-item span").all_text_contents()
     data=page.pdf(print_background=True,prefer_css_page_size=True)
     assert data.startswith(b"%PDF") and len(data)>10000
     pages=PdfReader(BytesIO(data)).pages
@@ -118,7 +126,16 @@ def print_a4(browser,url):
     for i,(expected,actual) in enumerate(zip(allocation,pages[-len(allocation):]),1):
         needed=letters(" ".join(expected)); available=letters(actual.extract_text() or "")
         assert not (needed-available),("physical revision PDF missing text",i,dict(needed-available))
-    print("PASS actual A4 PDF contains all 20 revision cues, 11 definitions and 12 examination questions",flush=True)
+    # The one-page retrieval sheet must actually occupy a single page and
+    # all fourteen consolidated cue bodies must be physically present.
+    # Capture actual PDF page containing the heading and compare the entire
+    # set of cue text with that page (spacing and glyph normalization only).
+    def normalized(s):
+        return "".join(c for c in unicodedata.normalize("NFKC",s).casefold() if c.isalnum())
+    sheet_pages=[p.extract_text() or "" for p in pages if "One-Page Revision Sheet" in (p.extract_text() or "")]
+    assert len(sheet_pages)==1,len(sheet_pages)
+    assert all(normalized(body) in normalized(sheet_pages[0]) for body in sheet_bodies),"incomplete one-page revision sheet"
+    print("PASS actual A4 PDF contains all 14 consolidated revision cues on one sheet, 11 definitions and 12 examination questions",flush=True)
     page.evaluate("window.dispatchEvent(new Event('afterprint'))")
     assert page.locator(".js-print-page").count()==0
     assert page.evaluate("Array.from(document.querySelectorAll('section.chapter')).map(e=>e.id)")==ids
