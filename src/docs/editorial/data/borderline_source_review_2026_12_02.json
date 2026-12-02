@@ -1,0 +1,435 @@
+{
+  "baseline": "4759b8b5d00ed2fe5e614e04b0bf829f1896d215",
+  "date": "2026-12-02",
+  "scope": "Source-verified reconsideration of previously excluded comparisons; two new source illustration containers and one refined existing source comparison.",
+  "changes": [
+    {
+      "id": "1-1-3",
+      "source": "Papineau pp. 286–287 (orange and possible blue heated sodium)",
+      "old_analogies": 4,
+      "new_analogies": 4,
+      "counts_before": [
+        793,
+        1216,
+        2788
+      ],
+      "counts_after": [
+        793,
+        1146,
+        2788
+      ],
+      "edits": [
+        {
+          "before": "Deduction&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(الاستنباط)</bdi>: the substance is sodium or potassium; it is not sodium; therefore it is potassium. Induction&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(الاستقراء)</bdi>: samples of heated sodium have glowed orange; therefore all heated sodium will glow orange. The first conclusion follows necessarily; the second goes beyond the premises.",
+          "after": "Deduction&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(الاستنباط)</bdi>: sodium or potassium; not sodium; necessarily potassium. Induction&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(الاستقراء)</bdi>: heated sodium has glowed orange in observed cases; therefore it always will. But it could glow blue in future: the observations do not guarantee the generalization."
+        },
+        {
+          "before": "The epistemology&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(نظرية&nbsp;المعرفة)</bdi> of science asks what justifies scientific knowledge, especially general laws and claims about unobservable entities. The metaphysics of science&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(ميتافيزيقا&nbsp;العلم)</bdi> investigates the world those theories describe: causes, laws, probability, purpose and physical reality. Neither logical compatibility with evidence nor the physical realization of a phenomenon settles every question about explanation or justified belief.",
+          "after": "The epistemology&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(نظرية&nbsp;المعرفة)</bdi> of science asks what justifies general laws and beliefs about unobservable entities. The metaphysics of science&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(ميتافيزيقا&nbsp;العلم)</bdi> investigates the reality described: causes, laws, probability, purpose and physical constitution. Neither evidential compatibility nor physical realization alone settles explanation or justification."
+        },
+        {
+          "before": "Science requires justified beliefs about future outcomes. Denying induction denies the rational superiority of expecting a fall to cause injury over expecting to float down.",
+          "after": "Science needs positive knowledge: rejecting induction removes the rational grounds for expecting injury rather than floating down after a fall."
+        },
+        {
+          "before": "This mathematical identity does not itself justify the separate updating recommendation across times.",
+          "after": "This identity does not itself justify updating across times."
+        },
+        {
+          "before": "<td>Supports generalizations and best explanations</td>",
+          "after": "<td>Generalizes and infers best explanations</td>"
+        },
+        {
+          "before": "<td>Revises subjective degrees of belief</td>",
+          "after": "<td>Revises credences</td>"
+        },
+        {
+          "before": "<td>Rational priors and separate justification of updating</td>",
+          "after": "<td>Rational priors; separate justification of updating</td>"
+        },
+        {
+          "before": "<td>Revise auxiliaries after failed prediction</td>",
+          "after": "<td>Revise auxiliaries after failure</td>"
+        },
+        {
+          "before": "<td>Add unnecessary hidden mechanisms to successful theory</td>",
+          "after": "<td>Add unnecessary hidden mechanisms</td>"
+        },
+        {
+          "before": "<td>Assumes original predictions hold</td>",
+          "after": "<td>Retains original predictions</td>"
+        },
+        {
+          "before": "<td>Not fully specified in advance</td>",
+          "after": "<td>Not specified in advance</td>"
+        },
+        {
+          "before": "<td>Fully specified; same observable consequences</td>",
+          "after": "<td>Specified; observationally equivalent</td>"
+        },
+        {
+          "before": "Underdetermination threatens Popper's demarcation: even Newtonian physics can evade direct falsification. Induction permits unequal positive support among compatible rivals, though its legitimacy still needs explanation.",
+          "after": "Even Newtonian physics can evade direct falsification, threatening Popper's demarcation. Induction permits unequal positive support for compatible rivals; its legitimacy remains unexplained."
+        },
+        {
+          "before": "<td>Indirect evidence may establish truth</td>",
+          "after": "<td>Indirectly establishable truths</td>"
+        },
+        {
+          "before": "<td>Realism when secure; instrumentalism when tentative</td>",
+          "after": "<td>Realism if secure; instrumentalism if tentative</td>"
+        },
+        {
+          "before": "<td>True generalization need not be law</td>",
+          "after": "<td>True generalization ≠ law</td>"
+        },
+        {
+          "before": "<td>Deduction from effect does not explain cause</td>",
+          "after": "<td>Effect does not explain cause</td>"
+        },
+        {
+          "before": "<td>Explanation may succeed without confident prediction</td>",
+          "after": "<td>Explanation without confident prediction</td>"
+        },
+        {
+          "before": "<td>Part of an ideally simple deductive system</td>",
+          "after": "<td>Member of ideal simple deductive system</td>"
+        },
+        {
+          "before": "<td>Real relation of natural necessitation</td>",
+          "after": "<td>Natural necessitation relation</td>"
+        },
+        {
+          "before": "<td>True regularity outside ideal system</td>",
+          "after": "<td>Regularity outside ideal system</td>"
+        },
+        {
+          "before": "<td>Does not itself define objective chance</td>",
+          "after": "<td>Does not define objective chance</td>"
+        },
+        {
+          "before": "<td>Limiting relative frequency in a reference sequence</td>",
+          "after": "<td>Limit of relative frequency in a sequence</td>"
+        },
+        {
+          "before": "<td>Primitive disposition of a particular situation</td>",
+          "after": "<td>Primitive situational disposition</td>"
+        },
+        {
+          "before": "<td>No explicit definition by frequencies</td>",
+          "after": "<td>No definition by frequencies</td>"
+        },
+        {
+          "before": "<td>Reproducing predictions without apparently conflicting mechanisms</td>",
+          "after": "<td>Reproducing predictions without conflicting mechanisms</td>"
+        },
+        {
+          "before": "<td>New theories explain earlier truths</td>",
+          "after": "<td>Explain earlier truths</td>"
+        },
+        {
+          "before": "<td>All sciences describe one physical reality</td>",
+          "after": "<td>One physical reality</td>"
+        },
+        {
+          "before": "<td>Lower-level categories and laws explain higher-level ones</td>",
+          "after": "<td>Lower-level explanation of categories and laws</td>"
+        },
+        {
+          "before": "<td>Not established by token identity alone</td>",
+          "after": "<td>Token identity insufficient</td>"
+        },
+        {
+          "before": "What do probability, biological function and physical realization explain?",
+          "after": "What do chance, function and physical realization explain?"
+        },
+        {
+          "before": "What separates causal explanation from regularity and prediction?",
+          "after": "What separates explanation from regularity and prediction?"
+        },
+        {
+          "before": "When does indirect evidence warrant belief in unobservables?",
+          "after": "When does evidence warrant belief in unobservables?"
+        },
+        {
+          "before": "How can past observations justify a universal law?",
+          "after": "How do observations justify universal laws?"
+        },
+        {
+          "before": "<td>Indirectly establishable truths</td>",
+          "after": "<td>Indirect evidence may establish truth</td>"
+        },
+        {
+          "before": "<td>True generalization ≠ law</td>",
+          "after": "<td>True generalization need not be law</td>"
+        },
+        {
+          "before": "<td>Not specified in advance</td>",
+          "after": "<td>Not fully specified beforehand</td>"
+        },
+        {
+          "before": "<td>Add unnecessary hidden mechanisms</td>",
+          "after": "<td>Add idle mechanisms to successful theory</td>"
+        },
+        {
+          "before": "<td>No definition by frequencies</td>",
+          "after": "<td>No explicit frequency definition</td>"
+        },
+        {
+          "before": "<td>Reproducing predictions without conflicting mechanisms</td>",
+          "after": "<td>Reproducing predictions without apparently conflicting mechanisms</td>"
+        },
+        {
+          "before": "<td>Lower-level explanation of categories and laws</td>",
+          "after": "<td>Lower-level accounts of higher categories/laws</td>"
+        },
+        {
+          "before": "<td>Member of ideal simple deductive system</td>",
+          "after": "<td>Part of ideally simple deductive system</td>"
+        }
+      ],
+      "strict_split_counts_after": [
+        797,
+        1191,
+        2827
+      ]
+    },
+    {
+      "id": "2-1-8",
+      "source": "الفصل الرابع: أفلاطون: المدينة الفاضلة، ص ٢",
+      "old_analogies": 2,
+      "new_analogies": 3,
+      "counts_before": [
+        853,
+        818,
+        664
+      ],
+      "counts_after": [
+        847,
+        855,
+        652
+      ],
+      "edits": [
+        {
+          "before": "ويصور أفلاطون عيب هذا الشرط باختيار ربان السفينة لثروته دون خبرته بالملاحة. ",
+          "after": "فصار المال، لا الكفاءة، مؤهّل الحكم. "
+        },
+        {
+          "before": "يشبّه أفلاطون الفضيلة والثروة بكفتي ميزان: تنخفض إحداهما بارتفاع الأخرى. ولو اختير ربابنة السفن على أساس ثروتهم، لاستُبعد بعض الفقراء مع تفوقهم في الملاحة؛ وكذلك يخالف اختيار الحكام بمقدار المال أهلية الحكم.",
+          "after": "يشبّه أفلاطون الفضيلة والثروة بكفتي ميزان: تنخفض إحداهما بارتفاع الأخرى. ويعبّر المثال الملاحي عن فساد جعل الثروة معيارًا لأهلية الحكم."
+        },
+        {
+          "before": "    </div></details>\n\n    <p>وتجعل الديمقراطية عند أفلاطون",
+          "after": "    </div></details>\n\n    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تمثيل أفلاطون من المصدر: ربابنة السفن (ص ٢)</div><p>لو اختير ربابنة السفن لقيادتها على أساس ثروتهم، لاستُبعد الفقراء ولو كانوا أقدر على الملاحة. وكذلك في الأوليجاركية يصبح مقدار المال مؤهّلًا لتولي السلطة بدلًا من الكفاءة في الحكم.</p></div></div>\n\n    <p>وتجعل الديمقراطية عند أفلاطون"
+        }
+      ]
+    },
+    {
+      "id": "3-4-3",
+      "source": "علي آل محسن، جدلية الإلحاد والدين، ص ٢٨٧؛ نقل عمرو شريف",
+      "old_analogies": 1,
+      "new_analogies": 2,
+      "counts_before": [
+        775,
+        1164,
+        1889
+      ],
+      "counts_after": [
+        770,
+        1112,
+        1880
+      ],
+      "edits": [
+        {
+          "before": "ففي اعتراض عمرو شريف لا بد للتعديل الموروث من أن يقع في الخلايا التناسلية، وتتطلب الوظيفة تغيرات متآزرة ومتوافقة.",
+          "after": "ويجمع اعتراض عمرو شريف بين شرط التوارث وندرة الطفرات النافعة وتآزر التغيرات اللازمة للوظيفة."
+        },
+        {
+          "before": "الطفرة في كلام عمرو شريف خطأ يقع في تتابع حروف الشفرة الوراثية. ولكي يدخل هذا التعديل في تفسير التطور الموروث ينبغي أن يقع في الخلايا التي تنتج الحيوانات المنوية والبويضات، لا في سائر خلايا البدن.",
+          "after": "وفي كلام عمرو شريف لا يدخل تعديل تتابع الشفرة في تفسير التطور الموروث إلا إذا وقع في الخلايا التي تنتج الحيوانات المنوية والبويضات، لا في سائر خلايا البدن."
+        },
+        {
+          "before": "تتعلق الحجة بندرة النفع وبضرورة تعاون تغيّرات متعددة في الوظيفة الواحدة، لا بحساب جديد مضاف إلى كلامه.",
+          "after": "يسوق هذين التقديرين في سؤاله عن قدرة هذه الطفرات النافعة القليلة على توجيه تطور الأحياء."
+        },
+        {
+          "before": "</section></div></details>\n<div class=\"box definition\"><div class=\"box-label\">مصطلحات</div><p><b>الطفرة",
+          "after": "</section></div></details>\n<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تصوير المصدر: حروف الشفرة وتآزر التغيّرات (ص ٢٨٧)</div><p>يصف عمرو شريف الطفرات العشوائية بأنها أخطاء في تتابع حروف الشفرة الوراثية. فإذا كان تعديل وظيفة يتطلب تغيّرات عديدة تعمل في تآزر وتوافق، فهل تكفي النسبة الضئيلة من الطفرات النافعة لتوجيه تطور الأحياء؟</p></div></div>\n<div class=\"box definition\"><div class=\"box-label\">مصطلحات</div><p><b>الطفرة"
+        },
+        {
+          "before": "ما وجه الخلل في افتراض السائل، وما حدود البحث الشرعي في نظرية بيولوجية؟",
+          "after": "ما وجه خلل الافتراض وحدود الاختصاص الشرعي؟"
+        },
+        {
+          "before": "ما وجه الاستدلال بشهادة داروين، وما الحد الفاصل بين تطور الأحياء ونشأة الحياة؟",
+          "after": "كيف تدل شهادة داروين، وأين ينفصل التطور عن نشأة الحياة؟"
+        },
+        {
+          "before": "لماذا لا يصح أن يُطلب الإيمان بنظرية داروين دون تعيين الصيغة المقصودة؟",
+          "after": "لماذا يتوقف قبول النظرية على تعيين صيغتها؟"
+        },
+        {
+          "before": "ما الذي ثبت في الشق الأول، وأين يقع النزاع في الشق الثاني؟",
+          "after": "ما الثابت، وما موضع النزاع بين الشقين؟"
+        },
+        {
+          "before": "كيف تتصل ندرة الطفرات النافعة وضرورة اجتماع التغيرات باعتراض الزمن؟",
+          "after": "كيف يرتبط ندرة النفع والتآزر بقصر الزمن؟"
+        },
+        {
+          "before": "ما الفرق بين كتب النقد، وأخبار القوائم، وتاريخ الجدل في تحول الأنواع؟",
+          "after": "كيف تتميز مؤلفات النقد والقوائم وتاريخ الجدل؟"
+        },
+        {
+          "before": "كيف تتميز عبارة الأصل المشترك من تحديد الليمور ومن الاحتمال التفسيري؟",
+          "after": "كيف نميز الأصل المشترك وتعيين الليمور والاحتمال؟"
+        },
+        {
+          "before": "لماذا لا يلزم من الشبه في الخلقة أو الأحافير ثبوت الانحدار من سلف واحد؟",
+          "after": "لماذا لا يثبت الشبه الخَلقي أو الأحفوري النسب؟"
+        },
+        {
+          "before": "<caption>جهتا البحث في النظرية وحدود الاختصاص</caption>",
+          "after": "<caption>جهتا البحث وحدود الاختصاص</caption>"
+        },
+        {
+          "before": "<td>هل النظرية صحيحة على قواعد علم الأحياء؟</td>",
+          "after": "<td>هل تصح بيولوجيًا؟</td>"
+        },
+        {
+          "before": "<td>المتخصصون في علم الأحياء</td>",
+          "after": "<td>علماء الأحياء</td>"
+        },
+        {
+          "before": "<td>هل تستلزم النظرية نفي خالق الكون؟</td>",
+          "after": "<td>هل تستلزم نفي الخالق؟</td>"
+        },
+        {
+          "before": "<td>بحث الملازمة بين النظرية والإلحاد</td>",
+          "after": "<td>بحث الملازمة العقدية</td>"
+        },
+        {
+          "before": "<td>هل يلزمهم التصدي لكل مسألة بيولوجية؟</td>",
+          "after": "<td>هل يلزمهم بحث كل نظرية بيولوجية؟</td>"
+        },
+        {
+          "before": "<td>اختصاص الشريعة والعلوم المتصلة بها</td>",
+          "after": "<td>الشريعة وعلومها المتصلة بها</td>"
+        },
+        {
+          "before": "<td>بحث النظرية ومواضع خللها بإيجاز</td>",
+          "after": "<td>إيجاز وجوه الخلل</td>"
+        },
+        {
+          "before": "<td>لا ينتجه الانتخاب في النظرية الأولى</td>",
+          "after": "<td>لا ينتجه الانتخاب</td>"
+        },
+        {
+          "before": "<td>محاولات لتلافي الاعتراضات السابقة</td>",
+          "after": "<td>تلافي الاعتراضات</td>"
+        },
+        {
+          "before": "<td>كثير من الأتباع يرون التعارض مع وجوده</td>",
+          "after": "<td>كثير من الأتباع يرون التعارض</td>"
+        },
+        {
+          "before": "<caption>المقادير الزمنية في الاعتراض</caption>",
+          "after": "<caption>مقادير الاعتراض الزمني</caption>"
+        },
+        {
+          "before": "<caption>اعتراض عمرو شريف: من الطفرة إلى تعديل الوظيفة</caption>",
+          "after": "<caption>اعتراض عمرو شريف على الطفرات</caption>"
+        },
+        {
+          "before": "<th scope=\"col\">دلالته في الاعتراض</th>",
+          "after": "<th scope=\"col\">الدلالة</th>"
+        },
+        {
+          "before": "<td>مقارنة زمن التغير المحدود بتنوع الأحياء</td>",
+          "after": "<td>زمن التغير المحدود مقابل التنوع</td>"
+        },
+        {
+          "before": "<caption>وجوه الاعتراض عند العلماء المنقول عنهم</caption>",
+          "after": "<caption>اعتراضات العلماء المنقولة</caption>"
+        },
+        {
+          "before": "<td>ظهور ٣٤ شعبة في مدة قصيرة</td>",
+          "after": "<td>ظهور ٣٤ شعبة سريعًا</td>"
+        },
+        {
+          "before": "<td>عدم كفاية الزمن حتى مع فرض النفع</td>",
+          "after": "<td>قصور الزمن حتى مع فرض النفع</td>"
+        },
+        {
+          "before": "<td>الزمن القصير المتاح للتطور</td>",
+          "after": "<td>قصر زمن التطور</td>"
+        },
+        {
+          "before": "<caption>القوائم والأعداد في الأخبار المحال إليها</caption>",
+          "after": "<caption>القوائم والأعداد المنقولة</caption>"
+        },
+        {
+          "before": "<td>موقع يسجل الأسماء والدرجات والاعتراضات</td>",
+          "after": "<td>موقع: الأسماء والدرجات والاعتراضات</td>"
+        },
+        {
+          "before": "<td>خبر عن عدد المعارضين</td>",
+          "after": "<td>عدد المعارضين</td>"
+        },
+        {
+          "before": "<td>تقدير من الإحالات التاريخية</td>",
+          "after": "<td>تقدير تاريخي منقول</td>"
+        },
+        {
+          "before": "<caption>درجات الدعوى في أصل الإنسان</caption>",
+          "after": "<caption>درجات دعوى أصل الإنسان</caption>"
+        },
+        {
+          "before": "<td>تحديد الفرع الذي نشأ عنه الإنسان</td>",
+          "after": "<td>تحديد فرع نشأة الإنسان</td>"
+        },
+        {
+          "before": "<td>احتمال لا نص عن داروين</td>",
+          "after": "<td>احتمال، لا تصريح</td>"
+        },
+        {
+          "before": "<caption>الشواهد ووجه الاستدلال بها</caption>",
+          "after": "<caption>الشواهد ودلالتها</caption>"
+        },
+        {
+          "before": "<td>وجه شبه بين الإنسان والقرد</td>",
+          "after": "<td>شبه الإنسان والقرد</td>"
+        },
+        {
+          "before": "<td>ضرورة انحدار الإنسان من ذلك الخلق</td>",
+          "after": "<td>ضرورة الانحدار منه</td>"
+        },
+        {
+          "before": "<td>وجود مخلوقات تشبه الإنسان إن وجدت</td>",
+          "after": "<td>إن وجدت: مخلوقات شبيهة بالإنسان</td>"
+        },
+        {
+          "before": "كيف يرتبط ندرة النفع والتآزر بقصر الزمن؟",
+          "after": "ما صلة ندرة النفع والتآزر بقصر الزمن؟"
+        },
+        {
+          "before": "<td>الشريعة وعلومها المتصلة بها</td>",
+          "after": "<td>الشريعة وما يتصل بها</td>"
+        }
+      ],
+      "strict_split_counts_after": [
+        773,
+        1119,
+        1923
+      ]
+    }
+  ],
+  "cueUpdates": [
+    {
+      "id": "h218-oligarchy",
+      "prevPassage": "وتزداد المصادرات حتى تتكدس الأموال في أيدي الحكام وتتغير قيم المجتمع؛ فلا يتولى الحكم إلا الأغنياء. وتلك الأوليجاركية التي يجعل أصحابها شرطاً مالياً لتولي الشأن السياسي، يزيد مقداره بقوة طبقتهم وينقص بضعفها. ويصور أفلاطون عيب هذا الشرط باختيار ربان السفينة لثروته دون خبرته بالملاحة. ومع تكدس المال وإسراف الأغنياء واشتداد الفقر والدين يثور الفقراء ويستولون على الحكم.",
+      "newPassage": "وتزداد المصادرات حتى تتكدس الأموال في أيدي الحكام وتتغير قيم المجتمع؛ فلا يتولى الحكم إلا الأغنياء. وتلك الأوليجاركية التي يجعل أصحابها شرطاً مالياً لتولي الشأن السياسي، يزيد مقداره بقوة طبقتهم وينقص بضعفها. فصار المال، لا الكفاءة، مؤهّل الحكم. ومع تكدس المال وإسراف الأغنياء واشتداد الفقر والدين يثور الفقراء ويستولون على الحكم.",
+      "text": "شرطاً مالياً لتولي الشأن السياسي"
+    }
+  ]
+}

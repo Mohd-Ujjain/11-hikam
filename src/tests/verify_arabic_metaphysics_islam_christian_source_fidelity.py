@@ -7,6 +7,7 @@ The supplied source's last sentence is incomplete. No completion is invented.
 """
 from html.parser import HTMLParser
 from pathlib import Path
+from regression_text import primary_text, exact_companion
 import json
 import re
 
@@ -44,7 +45,15 @@ class WordPools(HTMLParser):
 
 p = WordPools()
 p.feed(body)
-assert p.counts == {"prose":870,"aids":853,"depth":1163}, p.counts
+# The pinned immediate predecessor and exact EL10 increment supersede the older edition's word snapshot.
+previous = (ROOT / "src/archive/pre-el10-restoration-2026-12-02/dossier-2.2.3.html").read_text(encoding="utf-8")
+previous_body = previous[previous.index('<div class="chapter-body">'):previous.index('<nav class="chapter-endnav"')]
+before = WordPools()
+before.feed(previous_body)
+# The deep-source ledger records the removal of the five-word duplicated
+# light/vision comparison from ordinary prose, while its source box remains.
+assert p.counts == {**before.counts, "prose":before.counts["prose"]-5, "aids":before.counts["aids"]+30}, (before.counts,p.counts)
+assert body.count("تقريب تعليمي من صياغة الملاحظات:")==1
 # Audited source-proportionate allocation; the optional layer has no quota.
 assert (ROOT / "src/docs/editorial/READING_2_2_3_STUDY_AID_REFINEMENT_AUDIT.md").is_file()
 
@@ -141,7 +150,7 @@ units = {
     "primary excerpt cut off": "ينتهي المصدر المرفق في أثناء الحديث عن مراهقته",
 }
 for label, phrase in units.items():
-    assert phrase in visible, f"Missing visible source unit: {label} ({phrase})"
+    assert phrase in primary_text(visible), f"Missing visible source unit: {label} ({phrase})"
 # The verbatim OCR/proofreading issue is not silently normalized.
 assert "حرثات الأجرام السماوية" in body
 assert "حركات الأجرام السماوية" in body
@@ -185,7 +194,7 @@ for x in re.findall(r'<div class="box definition">[\s\S]*?</p></div>',visible):
     assert 1 <= len(definitions) <= 2
     assert all(words(d)<=20 for d in definitions) and sum(map(words,definitions))<=40
 for item in items:
-    assert visible.count("<p>"+item["passage"]+"</p>")==1,item["id"]
+    assert sum(exact_companion(p, item) for p in re.findall(r'<p(?:\s[^>]*)?>([\s\S]*?)</p>', visible)) == 1, item["id"]
     assert item["passage"].count(item["text"])==1
     if item.get("sourceDepthId"):
         assert body.count('id="'+item["sourceDepthId"]+'"')==1,item["id"]

@@ -1,0 +1,80 @@
+{
+  "baseline": "63a795ec2894ce9c5b8926dd31e9cca49a8accd7",
+  "date": "2026-12-02",
+  "scope": "Three bounded added explanations and one replacement of an overlapping compiler analogy; twelve-case audit, no source, revision, Companion, CSS or print changes",
+  "analogy_count_before": 115,
+  "analogy_count_after": 118,
+  "changes": [
+    {
+      "id": "1-1-1",
+      "old_analogies": 3,
+      "new_analogies": 5,
+      "devices": [
+        {
+          "label": "EL10 — Describing a flower (Teaching analogy)",
+          "body": "Describe a flower as it appears before proposing a theory about it: similarly, phenomenology begins with what is given in intuition, not with speculation.",
+          "words": 24,
+          "provenance": "compiler",
+          "source": "Moran, Introduction, Husserl discussion of intuition and the avoidance of speculation, pp. 10–11"
+        },
+        {
+          "label": "EL10 — Two names for Venus (Frege’s separate 1892 essay)",
+          "body": "“Morning Star” and “Evening Star” name Venus in different ways. Their identity is informative; repeating one name is not. This distinguishes sense from reference.",
+          "words": 24,
+          "provenance": "compiler-selected external example, not Moran's illustration",
+          "source": "Moran, Introduction, discussion of Sinn/Bedeutung, pp. 17–18; Frege, Über Sinn und Bedeutung (1892), p. 27, separately verified"
+        }
+      ],
+      "edits": [
+        {
+          "before": "    <div class=\"box definition\"><div class=\"box-label\"><span class=\"ico\">D</span>Definition — Husserl’s method</div><p><strong>Phenomenology&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(الظاهراتية)</bdi>:</strong> Descriptive clarification of experiences and what appears in their essential forms.</p><p><strong>Intuition&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(الحدس)</bdi>:</strong> Primary grasp of entities as given.</p></div>",
+          "after": "    <div class=\"box definition\"><div class=\"box-label\"><span class=\"ico\">D</span>Definition — Husserl’s method</div><p><strong>Phenomenology&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(الظاهراتية)</bdi>:</strong> Descriptive clarification of experiences and what appears in their essential forms.</p><p><strong>Intuition&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(الحدس)</bdi>:</strong> Primary grasp of entities as given.</p></div>\n    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">EL10 — Describing a flower (Teaching analogy)</div><p>Describe a flower as it appears before proposing a theory about it: similarly, phenomenology begins with what is given in intuition, not with speculation.</p></div></div>"
+        },
+        {
+          "before": "    <div class=\"box definition\"><div class=\"box-label\"><span class=\"ico\">D</span>Definition — Frege’s semantic distinction</div><p><strong>Sense (Sinn)&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(المعنى)</bdi>:</strong> The way a referent is presented, enabling communication of thought.</p><p><strong>Reference (Bedeutung)&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(المرجع)</bdi>:</strong> What a linguistic expression refers to.</p></div>",
+          "after": "    <div class=\"box definition\"><div class=\"box-label\"><span class=\"ico\">D</span>Definition — Frege’s semantic distinction</div><p><strong>Sense (Sinn)&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(المعنى)</bdi>:</strong> The way a referent is presented, enabling communication of thought.</p><p><strong>Reference (Bedeutung)&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(المرجع)</bdi>:</strong> What a linguistic expression refers to.</p></div>\n    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">EL10 — Two names for Venus (Frege’s separate 1892 essay)</div><p>“Morning Star” and “Evening Star” name Venus in different ways. Their identity is informative; repeating one name is not. This distinguishes sense from reference.</p></div></div>"
+        }
+      ]
+    },
+    {
+      "id": "2-1-7",
+      "old_analogies": 1,
+      "new_analogies": 1,
+      "devices": [
+        {
+          "label": "تقريب تعليمي من صياغة الملاحظات: المجلس ووجوه النظر",
+          "body": "في مجلسٍ واحد قد ننظر في صلاح قراراته، أو موضع اتخاذها، أو تنازع الأطراف وتعاونها على النفوذ؛ فهذه وجوه مختلفة لتعريف السياسة.",
+          "words": 22,
+          "provenance": "compiler",
+          "source": "تطور علم السياسة، تعريفات الفقهاء ثم التعريفات المعاصرة، ص ١–٤؛ دي جريشيا وبلوم"
+        }
+      ],
+      "edits": [
+        {
+          "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: القافلة وتدبير شؤونها</div><p>في القافلة يمكن النظر إلى تدبير شؤون المسافرين أو إلى توزيع النفوذ بينهم؛ وكذلك تختلف تعريفات السياسة باختلاف إبراز الرعاية أو ممارسة القوة.</p></div></div>",
+          "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: المجلس ووجوه النظر</div><p>في مجلسٍ واحد قد ننظر في صلاح قراراته، أو موضع اتخاذها، أو تنازع الأطراف وتعاونها على النفوذ؛ فهذه وجوه مختلفة لتعريف السياسة.</p></div></div>"
+        }
+      ]
+    },
+    {
+      "id": "3-2-5",
+      "old_analogies": 1,
+      "new_analogies": 2,
+      "devices": [
+        {
+          "label": "تقريب تعليمي من صياغة الملاحظات: الميزان المقلوب — EL10",
+          "body": "لو ثبت وزن شيء بميزان موثوق ثم اضطربت قراءة ميزان آخر، لم ننقض الثابت بالمضطرب؛ كذلك يُردّ المتشابه إلى المحكم، لا العكس.",
+          "words": 22,
+          "provenance": "compiler",
+          "source": "هشام عزمي، الإلحاد للمبتدئين، المحكم والمتشابه الكوني، وقواعد ردّ الظني إلى القطعي"
+        }
+      ],
+      "edits": [
+        {
+          "before": "    <div class=\"hierarchy\"><div class=\"h-title\">أربع قواعد لترتيب الشواهد</div><div class=\"h-node l1\"><div class=\"h-tag\"><bdi>١</bdi> · المتشابه إلى المحكم</div><div class=\"h-val\">يُفهم خفيّ الحكمة في ضوء ما اتضحت دلالته، فلا يُلغى الواضح لأجل الغامض.</div></div><div class=\"h-node l1\"><div class=\"h-tag\"><bdi>٢</bdi> · الظني إلى القطعي</div><div class=\"h-val\">لا يُعارض الجازم باحتمال لم يبلغ مرتبته.</div></div><div class=\"h-node l1\"><div class=\"h-tag\"><bdi>٣</bdi> · الجمع قبل الترجيح</div><div class=\"h-val\">إذا أمكن العمل بالأدلة معًا لم يُطرح أحدها طلبًا للترجيح.</div></div><div class=\"h-node l1\"><div class=\"h-tag\"><bdi>٤</bdi> · الأقوى عند التعارض</div><div class=\"h-val\">إذا بقي التعارض قُدّم الدليل الأقوى على الأضعف.</div></div></div>",
+          "after": "    <div class=\"hierarchy\"><div class=\"h-title\">أربع قواعد لترتيب الشواهد</div><div class=\"h-node l1\"><div class=\"h-tag\"><bdi>١</bdi> · المتشابه إلى المحكم</div><div class=\"h-val\">يُفهم خفيّ الحكمة في ضوء ما اتضحت دلالته، فلا يُلغى الواضح لأجل الغامض.</div></div><div class=\"h-node l1\"><div class=\"h-tag\"><bdi>٢</bdi> · الظني إلى القطعي</div><div class=\"h-val\">لا يُعارض الجازم باحتمال لم يبلغ مرتبته.</div></div><div class=\"h-node l1\"><div class=\"h-tag\"><bdi>٣</bdi> · الجمع قبل الترجيح</div><div class=\"h-val\">إذا أمكن العمل بالأدلة معًا لم يُطرح أحدها طلبًا للترجيح.</div></div><div class=\"h-node l1\"><div class=\"h-tag\"><bdi>٤</bdi> · الأقوى عند التعارض</div><div class=\"h-val\">إذا بقي التعارض قُدّم الدليل الأقوى على الأضعف.</div></div></div>\n    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: الميزان المقلوب — EL10</div><p>لو ثبت وزن شيء بميزان موثوق ثم اضطربت قراءة ميزان آخر، لم ننقض الثابت بالمضطرب؛ كذلك يُردّ المتشابه إلى المحكم، لا العكس.</p></div></div>"
+        }
+      ]
+    }
+  ]
+}

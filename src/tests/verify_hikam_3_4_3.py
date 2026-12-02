@@ -16,8 +16,10 @@ assert not re.search(r'class="(?:box tip|checkpoint)\b',visible)
 assert sec.count('class="endh"')==6 and sec.count('class="examq-cat"')==5
 assert visible.count('class="section-objective"')==8
 assert visible.count('class="golden-quote"')==4
-assert visible.count('class="analogy"')==1 and visible.count('مثال للتقريب —')==1
-for item in re.findall(r'<div class="analogy">[\s\S]*?<p>([\s\S]*?)</p></div></div>',visible):assert 20<=words(item)<=30
+assert visible.count('class="analogy"')==2 and visible.count('مثال للتقريب —')==1
+assert visible.count("تصوير المصدر: حروف الشفرة وتآزر التغيّرات (ص ٢٨٧)")==1
+# The compiler's existing EL10 remains bounded; source illustrations are a distinct role.
+for item in re.findall(r'<div class="box-label">مثال للتقريب —[^<]*</div><p>([\s\S]*?)</p></div></div>',visible):assert 20<=words(item)<=30
 caps={'concept':75,'definition':40,'memory':30,'mistake':35,'highyield':40}
 found={k:[] for k in caps}
 for k,c in re.findall(r'<div class="box (concept|definition|memory|mistake|highyield)"><div class="box-label">[\s\S]*?</div>([\s\S]*?)</div>',visible):
@@ -51,10 +53,16 @@ for c in cues:
  assert not re.search(r'المؤلف|آل محسن|بحسب النص', ' '.join(c[k] for k in ('title','simple','why_here','remember','explanation','added_value')))
  target=next(d for d in blocks if 'id="'+c['sourceDepthId']+'"' in d[0])
  preceding=re.search(r'<p(?:\s[^>]*)?>((?:(?!</p>)[\s\S])*)</p>\s*$',body[:target.start()])
- assert preceding and c['text'] in plain(preceding[1]) and c['passage']==plain(preceding[1])
+ # Inline markup is not a text separator; preserve exact punctuation after bdi.
+ anchor=' '.join(unescape(re.sub(r'<[^>]+>','',preceding[1])).split()) if preceding else ''
+ assert preceding and c['text'] in anchor and c['passage']==anchor,c['id']
 definitions=re.findall(r'<div class="kd-term">([^<]+)</div><div class="kd-def">([^<]+)</div>',rev)
 assert len(definitions)==10 and all(words(x+' '+y)<=20 for x,y in definitions)
 mem=re.search(r'<ul class="memlist">([\s\S]*?)</ul>',rev)[1]
-assert [plain(re.sub(r'^<b>.*?</b>\s*','',x)) for x in re.findall(r'<li>(.*?)</li>',mem)]==[plain(x) for x in found['memory']]
+# The revision copy reproduces the underlying Arabic cue, not its optional
+# bilingual glosses. Keep the substantive text equality exact.
+def cue_text(s):
+ return plain(re.sub(r'<bdi lang="en"[^>]*>[\s\S]*?</bdi>','',s))
+assert [cue_text(re.sub(r'^<b>.*?</b>\s*','',x)) for x in re.findall(r'<li>(.*?)</li>',mem)]==[cue_text(x) for x in found['memory']]
 assert all(x.casefold() in plain(visible).casefold() for x in ('لا تستلزم نظرية داروين نفي الخالق','عصر ما بعد الخلية','التغيرات الطفيفة المتعاقبة النافعة','إن ثبت','٢٠–٢٥ مليون سنة','٥–١٠ ملايين سنة','٤ لكل ١٠٠٬٠٠٠','٦٥ مليون سنة','٨٠٠ جيل','مع بقاء الشك','خشية هياج الرأي العام','ثلاثة أيام','فإن صح ذلك'))
 print(f'PASS 3.4.3: {len(tables)} semantic tables; {len(cells)} bounded cells; {len(cues)} exact cues; {len(ids)} local Source Depth records; role limits and revision')

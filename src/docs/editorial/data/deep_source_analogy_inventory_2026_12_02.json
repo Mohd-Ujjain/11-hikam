@@ -1,0 +1,224 @@
+[
+  {
+    "id": "1-1-1",
+    "item": "Two books",
+    "marker": "Source thought experiment — Identity and Discrimination",
+    "source": "Moran, pp. 32–33"
+  },
+  {
+    "id": "1-1-2",
+    "item": "Yellow objects",
+    "marker": "Source Example — Yellow",
+    "source": "Stout, p. 854"
+  },
+  {
+    "id": "1-1-2",
+    "item": "Tree surgeon",
+    "marker": "Source Example — The tree surgeon",
+    "source": "Stout, p. 866"
+  },
+  {
+    "id": "1-1-3",
+    "item": "Heated sodium",
+    "marker": "Source Example — Sodium and Potassium",
+    "source": "Papineau, pp. 286–287"
+  },
+  {
+    "id": "1-1-3",
+    "item": "Müller–Lyer illusion",
+    "marker": "Source Illustration — Müller–Lyer",
+    "source": "Papineau, fig. 9.1, p. 296"
+  },
+  {
+    "id": "1-1-4",
+    "item": "Pierre's absence",
+    "marker": "Source Example — Sartre's Café without Pierre",
+    "source": "Gutting, pp. 861–862"
+  },
+  {
+    "id": "1-1-4",
+    "item": "Speech and writing",
+    "marker": "Source Illustration — Plato's Speech/Writing Distinction",
+    "source": "Gutting, p. 870"
+  },
+  {
+    "id": "1-1-5",
+    "item": "Appendix",
+    "marker": "Source Example — The Appendix",
+    "source": "Critchley, assigned PDF leaf 4"
+  },
+  {
+    "id": "2-1-1",
+    "item": "Strawberry ice cream",
+    "marker": "Source Example — Strawberry Ice Cream",
+    "source": "Bird, Introduction, justification discussion"
+  },
+  {
+    "id": "2-1-2",
+    "item": "Medical regimen",
+    "marker": "Source Analogy — Plato's Medical Comparison",
+    "source": "Bird, The Common Good, medical comparison"
+  },
+  {
+    "id": "2-2-3",
+    "item": "أقوى الأنوار",
+    "marker": "تشبيه الفارابي: أقوى الأنوار",
+    "source": "المصدر المقرر: مبحث الفارابي"
+  },
+  {
+    "id": "3-2-1",
+    "item": "رضيع يشرب اللبن",
+    "marker": "تمثيل ابن القيم: الملاءمة الفطرية",
+    "source": "عامري، المبحث الثاني؛ نقل ابن القيم"
+  },
+  {
+    "id": "3-2-1",
+    "item": "النور والظلمة",
+    "marker": "تمثيل سي. أس. لويس: الضوء والمعنى",
+    "source": "عامري، نقل لويس"
+  },
+  {
+    "id": "3-2-4",
+    "item": "عربات القطار",
+    "marker": "عربات القطار: مثال على الافتقار",
+    "source": "العجيري، الدلالة العقلية الأولى"
+  },
+  {
+    "id": "3-2-5",
+    "item": "الساعة الزنبركية",
+    "marker": "الساعة الزنبركية: مثال المصدر",
+    "source": "هشام عزمي، تعريف الربوبي"
+  },
+  {
+    "id": "3-2-6",
+    "item": "الطفل وألفة المشاهدات",
+    "marker": "مثال المصدر: الطفل والمألوف",
+    "source": "السيستاني، أفي الله شك؟، الاعتياد والوعي"
+  },
+  {
+    "id": "3-2-7",
+    "item": "نسبة الكلام إلى مؤلفه",
+    "marker": "مثال المصدر: نسبة التأليف",
+    "source": "المصدر المقرر، الرد على شبهة النظم"
+  },
+  {
+    "id": "3-2-8",
+    "item": "Musical score",
+    "marker": "Source analogy — the musical score",
+    "source": "Armstrong, Introduction, ritual and myth"
+  },
+  {
+    "id": "3-2-8",
+    "item": "Carpenter",
+    "marker": "Source example — carpenter Bian",
+    "source": "Armstrong, Introduction, Zhuangzi’s example"
+  },
+  {
+    "id": "3-3-2",
+    "item": "لحظة الغفلة في القيادة",
+    "marker": "أمثلة من المصدر: قِصر السبب وطول الأثر",
+    "source": "أحمد إبراهيم، مدة الجريمة والعقوبة"
+  },
+  {
+    "id": "3-3-3",
+    "item": "القبلة ورفع اليدين",
+    "marker": "مثال المصدر: القبلة وجهة الدعاء",
+    "source": "علي آل محسن، شبهة رفع الأكف"
+  },
+  {
+    "id": "3-3-4",
+    "item": "الطوب وصفات الجدار",
+    "marker": "مثال المصدر: الطوب الأحمر والصغير",
+    "source": "عامري، ص ١٣٢"
+  },
+  {
+    "id": "3-3-5",
+    "item": "الدواء والشفاء والدعاء",
+    "marker": "مثال المصدر: الدواء والدعاء",
+    "source": "أيمن المصري، ص ١٣٤–١٣٥"
+  },
+  {
+    "id": "3-3-8",
+    "item": "Self-winding watch and ratchet",
+    "marker": "Source analogy — the self-winding watch",
+    "source": "Lennox, pp. 168–169"
+  },
+  {
+    "id": "3-4-4",
+    "item": "Mousetrap",
+    "marker": "Source analogy — The incomplete mousetrap",
+    "source": "Behe, A Mousetrap for Darwin, irreducible complexity"
+  },
+  {
+    "id": "3-4-4",
+    "item": "Rube Goldberg machine",
+    "marker": "mosquito-bite scratcher",
+    "source": "Behe, blood clotting, Mosquito Bite Scratcher"
+  },
+  {
+    "id": "3-4-5",
+    "item": "King Arthur's computer",
+    "marker": "computer",
+    "source": "Behe, Liliputian Biology, King Arthur’s court"
+  },
+  {
+    "id": "3-4-5",
+    "item": "Ditch and canyon",
+    "marker": "Source analogy — The ditch and canyon",
+    "source": "Behe, Liliputian Biology, pp. 13–14"
+  },
+  {
+    "id": "3-4-5",
+    "item": "Calvin's box",
+    "marker": "Source analogy — Calvin’s cardboard box",
+    "source": "Behe, Liliputian Biology, pp. 23–24"
+  },
+  {
+    "id": "3-4-6",
+    "item": "Cake and icing",
+    "marker": "Source analogy — The cake and its icing",
+    "source": "Behe, Questions about Design, Paley"
+  },
+  {
+    "id": "3-4-6",
+    "item": "Combination lock",
+    "marker": "Source analogy — Sober’s disks and Behe’s lock",
+    "source": "Behe, pp. 220–221"
+  },
+  {
+    "id": "3-4-6",
+    "item": "Smeared photocopy",
+    "marker": "Source analogy — A smeared photocopy",
+    "source": "Behe, p. 227"
+  },
+  {
+    "id": "3-4-7",
+    "item": "Motor factory",
+    "marker": "Source analogy — Automated motor factories",
+    "source": "Behe, Ten Years Later"
+  },
+  {
+    "id": "3-4-7",
+    "item": "Pile of stones",
+    "marker": "Source analogy — The stone mound",
+    "source": "Behe, pp. 262–263"
+  },
+  {
+    "id": "3-4-7",
+    "item": "Mount Rushmore",
+    "marker": "Source analogy — Easter Island and Mount Rushmore",
+    "source": "Behe, pp. 265–266"
+  },
+  {
+    "id": "3-4-9",
+    "item": "Mousetrap",
+    "marker": "Source analogy — Behe’s mousetrap",
+    "source": "Lennox, The Origin of Life"
+  },
+  {
+    "id": "3-4-9",
+    "item": "Balbus and Ennius",
+    "marker": "Source analogy — Balbus’s",
+    "source": "Lennox, The Origin of Life, Cicero’s report"
+  }
+]

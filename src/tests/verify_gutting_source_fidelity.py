@@ -134,12 +134,12 @@ assert 40<=inventory["concept"][0]<=75
 assert mem==[(flat(a),flat(b)) for a,b in re.findall(r"<li><b>(.*?)</b><span>(.*?)</span></li>",revision)]
 for term,definition in re.findall(r'<div class="kd-term">(.*?)</div><div class="kd-def">(.*?)</div>',revision):
     assert words(term+" "+definition)<=20,term
-assert body.count('class="analogy"')==2
+assert body.count('class="analogy"')==3
 assert "Source Example — Sartre's Café without Pierre (pp. 861–862)" in body
 assert "Source Illustration — Plato's Speech/Writing Distinction (p. 870)" in body
 assert body.count('class="concept-rel"')==1
 assert body.count('class="golden-quote"')==3
-assert "EL10" not in body
+assert body.count("EL10 — ")==1
 for region,shapes in ((body,[(3,3),(3,4),(2,3),(2,3),(3,3)]),(revision,[(4,5)])):
     tables=re.findall(r'<table class="comparison">([\s\S]*?)</table>',region)
     assert len(tables)==len(shapes)

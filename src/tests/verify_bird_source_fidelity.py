@@ -4,6 +4,7 @@ from __future__ import annotations
 from html import unescape
 from html.parser import HTMLParser
 from pathlib import Path
+from regression_text import primary_text
 import json
 import re
 import hashlib
@@ -125,13 +126,13 @@ for kind,label,payload in re.findall(r'<div class="box (concept|definition|mista
     if kind=="definition":
         assert 1<=len(paras)<=2 and all(words(x)<=20 for x in paras)
     if kind=="memory":
-        mem.append((plain(label).removeprefix("MMemory — "),plain(paras[0])))
+        mem.append((primary_text(label).removeprefix("MMemory — "),primary_text(paras[0])))
 assert {k:len(v) for k,v in counts.items()}=={"concept":1,"definition":2,"mistake":2,"highyield":1,"memory":5},counts
 assert 40<=counts["concept"][0]<=75
-assert mem==[(plain(a),plain(b)) for a,b in re.findall(r"<li><b>(.*?)</b><span>(.*?)</span></li>",revision)]
+assert mem==[(primary_text(a),primary_text(b)) for a,b in re.findall(r"<li><b>(.*?)</b><span>(.*?)</span></li>",revision)]
 for term,definition in re.findall(r'<div class="kd-term">(.*?)</div><div class="kd-def">(.*?)</div>',revision):
     assert words(term+" "+definition)<=20,term
-assert body.count('class="analogy"')==1 and "Source Example — Strawberry Ice Cream" in body
+assert body.count('class="analogy"')==2 and "Source Example — Strawberry Ice Cream" in body
 assert body.count('class="concept-rel"')==1
 for region,shapes in ((body,[(3,2),(2,4),(3,2),(2,3)]),(revision,[(2,4)])):
     tables=re.findall(r'<table class="comparison">([\s\S]*?)</table>',region)

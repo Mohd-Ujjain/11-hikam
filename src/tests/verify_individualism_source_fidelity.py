@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """2.1.6 source, direct-exposition migration and bounded study-aid contract."""
 from pathlib import Path
+from regression_text import primary_text
 from html.parser import HTMLParser
 from html import unescape
 import hashlib
@@ -27,7 +28,8 @@ assert len(re.findall(r'<h2 class="endh">', revision)) == 6
 assert len(re.findall(r'class="examq-cat"', revision)) == 5
 assert [plain(x) for x in re.findall(r'<div class="examq-cat">(.*?)</div>', revision)] == ["Short Answer","Long Answer","Comparison","Conceptual","Application"]
 assert not re.search(r'class="(?:checkpoint|box tip)(?:[" ])', body)
-assert not re.search(r'class="analogy"', body)
+assert body.count('class="analogy"')==3 and body.count("EL10 — ")==2
+assert "Source analogy — Wolff on Bradley’s body politic" in body
 roadmap = re.findall(r'<li>(.*?)</li>', front, re.S)
 assert len(roadmap) == 6 and all(7 <= count(x) <= 15 and x.startswith("<strong>") for x in roadmap)
 boxes = list(re.finditer(r'<div class="box (concept|definition|memory|highyield|mistake)">[\s\S]*?</div>\s*((?:<p>[\s\S]*?</p>\s*)+)</div>', body))
@@ -64,7 +66,7 @@ for d in depths:
     assert ' open' not in d.group(0).split(">",1)[0]
     assert "hikam-source-depth-citation" in d.group(0)
 visible=re.sub(r'<details class="hikam-source-depth-inline"[\s\S]*?</details>',"",body)
-v=plain(visible)
+v=primary_text(visible)
 units = [
     ("political power", "right to rule another"),
     ("earlier inquiry", "justice in property distribution"),
@@ -89,7 +91,7 @@ units = [
     ("holist social constitution", "social, cultural and racial inheritance"),
     ("station", "My Station and its Duties"),
     ("organic state quotation", "The state is not put together, but it lives"),
-    ("heart example", "giving it the liberty to do whatever it wanted would be disastrous"),
+    ("heart example", "Giving the heart liberty to do whatever it wanted would be disastrous"),
     ("socially given duties", "given to them rather than created by their own actions"),
     ("middle range", "range of possibilities"),
     ("Locke non-harm", "duty not to harm others"),

@@ -1512,7 +1512,7 @@
     {
       "id": "h211-choice",
       "chapter": "ch2-1-1",
-      "passage": "For Aristotle, humans are political animals in a different sense from instinct-driven ants and bees. Their communities take incompatible forms: democracies, monarchies, theocracies, aristocracies and oligarchies, each with defenders and opponents. This variability makes our arrangements alterable objects of choice, even if we recognise that choice only retrospectively. Why continue organising ourselves this way when we could have done otherwise?",
+      "passage": "Human political communities take incompatible forms: democracies, monarchies, theocracies, aristocracies and oligarchies, each with defenders and opponents. This variability makes our arrangements alterable objects of choice, even if we recognise that choice only retrospectively. Why continue organising ourselves this way when we could have done otherwise?",
       "text": "alterable objects of choice",
       "kind": "Contextual explanation",
       "title": "How can inherited institutions be objects of choice?",
@@ -1553,7 +1553,7 @@
     {
       "id": "h211-wejustdo",
       "chapter": "ch2-1-1",
-      "passage": "The demand for justification seems misplaced when behaviour is determined by reflex or instinct: swarming bees or frightened wildebeest fleeing a predator do not demand reasons for what they do. Human political activity can also be habitual and unreflective, but it is not wholly mindless. “We just do” cannot adequately answer why we enslave people, tolerate enormous disparities in global wealth or sacrifice innocent lives in war. Such questions require well-reasoned answers. If proposed justifications do not convince us, we may conclude that the relevant practice should be changed or eliminated. The possibility of rational criticism and choice grounds the project of political philosophy.",
+      "passage": "Human political activity can also be habitual and unreflective, but it is not wholly mindless. “We just do” cannot adequately answer why we enslave people, tolerate enormous disparities in global wealth or sacrifice innocent lives in war. Such questions require well-reasoned answers. If proposed justifications do not convince us, we may conclude that the relevant practice should be changed or eliminated. The possibility of rational criticism and choice grounds the project of political philosophy.",
       "text": "“We just do”",
       "kind": "Contextual explanation",
       "title": "Why is “We just do” insufficient?",
@@ -1782,7 +1782,7 @@
     {
       "id": "h212-referee",
       "chapter": "ch2-1-2",
-      "passage": "Consider a soccer referee who sends a player off. If players riot, practical control may collapse, but the referee's rule-based right to dismiss the player need not disappear. Players and spectators can judge penalties, team performance, proposals to relax the offside rule or the disgrace of rioting because they recognise the same standards and know that others recognise them too. In accepting shared responsibility for the game's flourishing, the soccer community makes the game a common good.",
+      "passage": "The distinction between right and practical power is illustrated by a soccer referee who sends a player off.",
       "text": "sends a player off",
       "kind": "Contextual explanation",
       "title": "Why can the referee retain authority during disorder?",
@@ -1951,7 +1951,7 @@
     {
       "id": "h213-truce",
       "chapter": "ch2-1-3",
-      "passage": "In the spontaneous, sporadic 1914 Christmas Truce, enemies fraternised, reportedly played soccer, then resumed killing. Fellowship reveals common humanity; resumed killing shows institutional expectations overriding personal relations.",
+      "passage": "The 1914 Christmas Truce illustrates the institutional character of war.",
       "text": "1914 Christmas Truce",
       "kind": "Contextual explanation",
       "title": "Why is the return to fighting disturbing?",
@@ -2256,7 +2256,7 @@
     {
       "id": "h213-innocent",
       "chapter": "ch2-1-3",
-      "passage": "Pacifists ask whether combatants necessarily forfeit their right not to be killed. Conscripts and economically constrained volunteers may be innocent of aggression. Hobbes and Walzer extend individual self-defence (الدفاع عن النفس) to states; Hobbes's pre-emption is set aside here. Moellendorf's sleepwalking attacker and armed group with one restraining member test innocence: with identified victims, imminent danger and no nonlethal option, unjust attacking defeats the presumption against killing innocents in his account.",
+      "passage": "Pacifists ask whether combatants necessarily forfeit their right not to be killed. Conscripts and economically constrained volunteers may be innocent of aggression. Hobbes and Walzer extend individual self-defence (الدفاع عن النفس) to states; Hobbes's pre-emption is set aside here. Moellendorf's cases test innocence and the conditions of defensive necessity.",
       "text": "combatants necessarily forfeit their right not to be killed",
       "kind": "Contextual explanation",
       "title": "Why might soldiers remain innocent?",
@@ -2277,8 +2277,8 @@
     {
       "id": "h213-moellendorf",
       "chapter": "ch2-1-3",
-      "passage": "Pacifists ask whether combatants necessarily forfeit their right not to be killed. Conscripts and economically constrained volunteers may be innocent of aggression. Hobbes and Walzer extend individual self-defence (الدفاع عن النفس) to states; Hobbes's pre-emption is set aside here. Moellendorf's sleepwalking attacker and armed group with one restraining member test innocence: with identified victims, imminent danger and no nonlethal option, unjust attacking defeats the presumption against killing innocents in his account.",
-      "text": "sleepwalking attacker",
+      "passage": "Pacifists ask whether combatants necessarily forfeit their right not to be killed. Conscripts and economically constrained volunteers may be innocent of aggression. Hobbes and Walzer extend individual self-defence (الدفاع عن النفس) to states; Hobbes's pre-emption is set aside here. Moellendorf's cases test innocence and the conditions of defensive necessity.",
+      "text": "conditions of defensive necessity",
       "kind": "Contextual explanation",
       "title": "Why does Moellendorf choose an unknowing attacker?",
       "explanation": "The two examples stipulate that innocent persons are involved in imminent attacks and no alternative defence is available. For Moellendorf, the activity of unjust attacking can defeat the presumption against killing innocents even when personal blame is absent.",
@@ -2514,7 +2514,7 @@
     {
       "id": "h214-craft",
       "chapter": "ch2-1-4",
-      "passage": "In classical Greek demos can mean the people or the mob. Plato’s serious objection is the craft analogy: a sick person seeks a trained doctor, not a crowd’s vote. On the ship, ambitious sailors manipulate the powerful but impaired captain, while the true navigator is ignored. Similarly, Sophists and ambitious politicians can persuade people without the knowledge needed to govern.",
+      "passage": "In classical Greek demos can mean the people or the mob. Plato’s serious objection is the craft analogy. On the ship, ambitious sailors manipulate the powerful but impaired captain, while the true navigator is ignored. Similarly, Sophists and ambitious politicians can persuade people without the knowledge needed to govern.",
       "text": "craft analogy",
       "kind": "Contextual explanation",
       "title": "Why compare rule to medicine?",
@@ -2536,7 +2536,7 @@
     {
       "id": "h214-navigator",
       "chapter": "ch2-1-4",
-      "passage": "In classical Greek demos can mean the people or the mob. Plato’s serious objection is the craft analogy: a sick person seeks a trained doctor, not a crowd’s vote. On the ship, ambitious sailors manipulate the powerful but impaired captain, while the true navigator is ignored. Similarly, Sophists and ambitious politicians can persuade people without the knowledge needed to govern.",
+      "passage": "In classical Greek demos can mean the people or the mob. Plato’s serious objection is the craft analogy. On the ship, ambitious sailors manipulate the powerful but impaired captain, while the true navigator is ignored. Similarly, Sophists and ambitious politicians can persuade people without the knowledge needed to govern.",
       "text": "true navigator",
       "kind": "Contextual explanation",
       "title": "What does the overlooked navigator represent?",
@@ -2752,7 +2752,7 @@
     {
       "id": "h214-intrinsic",
       "chapter": "ch2-1-4",
-      "passage": "An instrumental defence values democracy as a means of achieving the common good. An intrinsic defence asks whether political activity is good in itself even when outcomes are less desirable. Making one's own table may exercise abilities and develop self-worth despite cheaper alternatives; on a training voyage, taking turns steering matters alongside efficient arrival.",
+      "passage": "An instrumental defence values democracy as a means of achieving the common good. An intrinsic defence asks whether political activity is good in itself even when outcomes are less desirable.",
       "text": "intrinsic",
       "kind": "Contextual explanation",
       "title": "What does intrinsic justification add?",
@@ -2773,8 +2773,8 @@
     {
       "id": "h214-voyage",
       "chapter": "ch2-1-4",
-      "passage": "An instrumental defence values democracy as a means of achieving the common good. An intrinsic defence asks whether political activity is good in itself even when outcomes are less desirable. Making one's own table may exercise abilities and develop self-worth despite cheaper alternatives; on a training voyage, taking turns steering matters alongside efficient arrival.",
-      "text": "training voyage",
+      "passage": "An instrumental defence values democracy as a means of achieving the common good. An intrinsic defence asks whether political activity is good in itself even when outcomes are less desirable.",
+      "text": "even when outcomes are less desirable",
       "kind": "Contextual explanation",
       "title": "Why might everyone take a turn steering?",
       "explanation": "On a training voyage efficient arrival is not the only aim; the experience of steering matters to the participants. The example reconsiders Plato’s navigation analogy by allowing a different purpose for the exercise of political skill.",
@@ -3094,7 +3094,7 @@
     {
       "id": "h215-dogma",
       "chapter": "ch2-1-5",
-      "passage": "Even known truth becomes dead dogma without frequent challenge: its meaning and influence on conduct fade, and its defenders may fail against plausible error. Mill likens this to guards neglecting their post when no enemy appears. In the United States, “according to some accounts”, defenders of evolutionary theory were unprepared for skilfully packaged creationist objections.",
+      "passage": "Even known truth becomes dead dogma without frequent challenge: its meaning and influence on conduct fade, and its defenders may fail against plausible error. In the United States, “according to some accounts”, defenders of evolutionary theory were unprepared for skilfully packaged creationist objections.",
       "text": "dead dogma",
       "kind": "Contextual explanation",
       "title": "How can a true belief become dead dogma?",
@@ -3576,7 +3576,7 @@
     {
       "id": "h218-oligarchy",
       "chapter": "ch2-1-8",
-      "passage": "وتزداد المصادرات حتى تتكدس الأموال في أيدي الحكام وتتغير قيم المجتمع؛ فلا يتولى الحكم إلا الأغنياء. وتلك الأوليجاركية التي يجعل أصحابها شرطاً مالياً لتولي الشأن السياسي، يزيد مقداره بقوة طبقتهم وينقص بضعفها. ويصور أفلاطون عيب هذا الشرط باختيار ربان السفينة لثروته دون خبرته بالملاحة. ومع تكدس المال وإسراف الأغنياء واشتداد الفقر والدين يثور الفقراء ويستولون على الحكم.",
+      "passage": "وتزداد المصادرات حتى تتكدس الأموال في أيدي الحكام وتتغير قيم المجتمع؛ فلا يتولى الحكم إلا الأغنياء. وتلك الأوليجاركية التي يجعل أصحابها شرطاً مالياً لتولي الشأن السياسي، يزيد مقداره بقوة طبقتهم وينقص بضعفها. فصار المال، لا الكفاءة، مؤهّل الحكم. ومع تكدس المال وإسراف الأغنياء واشتداد الفقر والدين يثور الفقراء ويستولون على الحكم.",
       "text": "شرطاً مالياً لتولي الشأن السياسي",
       "kind": "توضيح سياقي",
       "title": "لماذا لا يدل المال على أهلية الحكم؟",
@@ -3658,7 +3658,7 @@
     {
       "id": "h218-justice",
       "chapter": "ch2-1-8",
-      "passage": "أكبر واجبات الحكام الفلاسفة تحقيق العدالة. وتعني العدالة عند أفلاطون اللامساواة الوظيفية؛ فكل طبقة تتخصص في الوظيفة التي تؤهلها لها طبيعتها دون التعدي إلى وظيفة غيرها. ومبنى ذلك مماثلة تكوين الدولة لتكوين الفرد البشري؛ فللنفس ثلاث قوى: العقلية والغضبية والشهوانية، ويكون الإنسان عادلًا معتدلًا بتوازنها وعدم الإفراط في إحداها. وكذلك تتوقف حكمة الدولة وشجاعتها وعدالتها على تناسب طبقاتها.",
+      "passage": "أكبر واجبات الحكام الفلاسفة تحقيق العدالة. وتعني العدالة عند أفلاطون اللامساواة الوظيفية؛ فكل طبقة تتخصص في الوظيفة التي تؤهلها لها طبيعتها دون التعدي إلى وظيفة غيرها.",
       "text": "اللامساواة الوظيفية",
       "kind": "توضيح سياقي",
       "title": "كيف تتعلق العدالة بالتخصص لا بالتسوية؟",
@@ -4341,7 +4341,7 @@
     {
       "id": "h223-farabilight",
       "chapter": "ch2-2-3",
-      "passage": "لما كان البارئ أكمل الموجودات كان ينبغي أن تكون معرفتنا به أكمل معرفة، كما أن معرفة الرياضيات أكمل من معرفة الطبيعيات لكمال موضوعها. غير أن قصور إدراك البارئ يرجع إلى ضعفنا الناشئ عن ملابسة المادة المقيدة لمعارفنا، كضعف البصر أمام أقوى الأنوار.",
+      "passage": "لما كان البارئ أكمل الموجودات كان ينبغي أن تكون معرفتنا به أكمل معرفة، كما أن معرفة الرياضيات أكمل من معرفة الطبيعيات لكمال موضوعها. غير أن قصور إدراك البارئ يرجع إلى ضعفنا الناشئ عن ملابسة المادة المقيدة لمعارفنا.",
       "text": "قصور إدراك البارئ",
       "kind": "توضيح سياقي",
       "title": "أين يقع منشأ القصور؟",
@@ -5599,8 +5599,8 @@
     {
       "id": "h312-frog",
       "chapter": "ch3-1-2",
-      "passage": "Tim says there are frogs; Tom (توم) denies it. Tex (تكس) agrees with Tim (تيم) that frogs exist but insists a frogless world is logically impossible. The Tim–Tom dispute concerns fact; the Tex–Tim dispute concerns modality (الجهة المنطقية). Logical possibility (الإمكان المنطقي) means absence of self-contradiction, not uncertainty.",
-      "text": "Tim says there are frogs",
+      "passage": "Disagreement about existence differs from disagreement about modality. Logical possibility (الإمكان المنطقي) means absence of self-contradiction, not uncertainty.",
+      "text": "Disagreement about existence differs from disagreement about modality",
       "kind": "Contextual explanation",
       "title": "Which disagreement is modal?",
       "explanation": "Tim and Tom disagree over whether frogs actually exist; Tex and Tim agree that they do. The latter dispute concerns whether a frogless world is logically possible, not whether frogs are present.",
@@ -6806,7 +6806,7 @@
     {
       "id": "h326-awareness",
       "chapter": "ch3-2-6",
-      "passage": "الوعي التفات إلى دلالة ما يشاهد الإنسان واعتباره بها. فقد يتساوى شخصان في مشاهدة الحادثة ويختلفان في استنباط مسببها، أو يسمعان كلامًا واحدًا ويفهم النابه منه التورية التي تغيب عن الآخر. كذلك تتجلى دلالات الكون بالتأمل والمقارنة واستنطاق المشاهد.",
+      "passage": "الوعي التفات إلى دلالة ما يشاهد الإنسان واعتباره بها. كذلك تتجلى دلالات الكون بالتأمل والمقارنة واستنطاق المشاهد.",
       "text": "التفات إلى دلالة ما يشاهد",
       "kind": "إيضاح سياقي",
       "title": "الوعي والمشاهدة",
@@ -7101,7 +7101,7 @@
     {
       "id": "h328-practice",
       "chapter": "ch3-2-8",
-      "passage": "In Zhuangzi’s (جوانغ تسي) Daoist examples, the wheelwright Bian (بيان) learns the right touch and a cicada catcher perfects concentration through months of practice. Their trained self-forgetfulness permits action without explicit instructions. Ekstasis displaces the constraining ego and opens a sacred dimension identical with the deepest level of being, variously called God, Dao, Brahman or Nirvana.",
+      "passage": "In Zhuangzi’s (جوانغ تسي) Daoist examples, the wheelwright Bian (بيان) and a cicada catcher exemplify capacities acquired through sustained practice; the catcher perfects concentration over months. Their trained self-forgetfulness permits action without explicit instructions. Ekstasis displaces the constraining ego and opens a sacred dimension identical with the deepest level of being, variously called God, Dao, Brahman or Nirvana.",
       "text": "trained self-forgetfulness",
       "kind": "Context-first companion",
       "title": "The Daoist knack",
@@ -7528,7 +7528,7 @@
     {
       "id": "h334-composition",
       "chapter": "ch3-3-4",
-      "passage": "ليس كل استدلال من صفة الأجزاء إلى الكل مغالطة؛ فصغر الطوبة لا يوجب صغر الجدار، بخلاف حمرة الطوب. والأصل بقاء الصفة في المجموع ما لم تقم قرينة على زوالها. ولا قرينة على أن اجتماع الممكنات يجعلها واجبة الوجود، إذ يزول المجموع بزوال أجزائه. والوجوب تابع لحقيقة الجوهر، والمركب يحتاج إلى تفسير تركيبه.",
+      "passage": "ليس كل استدلال من صفة الأجزاء إلى الكل مغالطة؛ والأصل بقاء الصفة في المجموع ما لم تقم قرينة على زوالها. ولا قرينة على أن اجتماع الممكنات يجعلها واجبة الوجود، إذ يزول المجموع بزوال أجزائه. والوجوب تابع لحقيقة الجوهر، والمركب يحتاج إلى تفسير تركيبه.",
       "text": "لا قرينة على أن اجتماع الممكنات يجعلها واجبة الوجود",
       "kind": "Context first",
       "title": "هل يبدل الجمع الإمكان إلى الوجوب؟",
@@ -7730,7 +7730,7 @@
     {
       "id": "h335-prayer",
       "chapter": "ch3-3-5",
-      "passage": "ليس الدعاء علّة تامّة لتحقّق المطلوب، بل جعله الله تعالى سببًا من الأسباب كما جعل الدواء سببًا للشفاء. فلا يلزم من الدعاء حصول عين المطلوب دائمًا، وقد تكون الاستجابة بقضاء الحاجة أو تأخيرها أو دفع بلاء آخر أو رفع الدرجة في الآخرة. وفوق ذلك فإن الدعاء من أعظم مظاهر العبادة الروحية، وبه يلتجئ المؤمن إلى موجود عليم قدير في الشدائد. ولهذا الاتصال والمواساة أثر إيجابي في النفس وإن لم يحصل المطلوب مباشرة.",
+      "passage": "ليس الدعاء علّة تامّة لتحقّق المطلوب، بل جعله الله تعالى سببًا من الأسباب. فلا يلزم من الدعاء حصول عين المطلوب دائمًا، وقد تكون الاستجابة بقضاء الحاجة أو تأخيرها أو دفع بلاء آخر أو رفع الدرجة في الآخرة. وفوق ذلك فإن الدعاء من أعظم مظاهر العبادة الروحية، وبه يلتجئ المؤمن إلى موجود عليم قدير في الشدائد. ولهذا الاتصال والمواساة أثر إيجابي في النفس وإن لم يحصل المطلوب مباشرة.",
       "text": "ليس الدعاء علّة تامّة لتحقّق المطلوب",
       "kind": "Context first",
       "title": "ما الفرق بين السبب والعلة التامة؟",
@@ -8431,7 +8431,7 @@
     {
       "id": "h344-networks",
       "chapter": "ch3-4-4",
-      "passage": "Postwar discoveries reached the molecular foundation of life. The 1950s breakthroughs overturned the image of a primitive cell. Sophisticated genetic control networks coordinate the production of molecules at the right times and places; multiple levels of codes, programs and controls govern cellular activity. Darwinian selection acts on small random variations without foresight. No proposed mechanism accounts for the whole of this molecular sophistication. The dents and scratches of a fine automobile do not erase its functional arrangement, which is the primary explanatory problem.",
+      "passage": "Postwar discoveries reached the molecular foundation of life. The 1950s breakthroughs overturned the image of a primitive cell. Sophisticated genetic control networks coordinate the production of molecules at the right times and places; multiple levels of codes, programs and controls govern cellular activity. Darwinian selection acts on small random variations without foresight. No proposed mechanism accounts for the whole of this molecular sophistication.",
       "text": "genetic control networks",
       "kind": "Context",
       "title": "What makes a regulatory network a control system?",
@@ -8748,7 +8748,7 @@
     {
       "id": "h346-lock",
       "chapter": "ch3-4-6",
-      "passage": "Sober presents Dawkins’s cumulative-selection illustration as an explanation of how complexity could arise. Matching letters are frozen while others spin again, making the target phrase attainable in comparatively few iterations. A partly correct combination, however, does not open an actual lock. If opening it determines reproduction, partial matches provide no advantage. Moreover, the operator already knows the target and decides which letters to retain. Behe regards this as guided construction, not evidence of selectable biochemical intermediates.",
+      "passage": "Sober presents Dawkins’s cumulative-selection illustration as an explanation of how complexity could arise. A partly correct combination is not a functioning lock: the question is whether intermediate stages supply a presently selectable function. Behe regards the target-directed matching procedure as guided construction, not evidence of selectable biochemical intermediates.",
       "text": "partly correct combination",
       "kind": "Context first",
       "title": "Why does a partial match fail in Behe’s lock comparison?",

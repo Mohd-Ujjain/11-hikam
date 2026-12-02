@@ -7,6 +7,7 @@ import json
 import re
 from html.parser import HTMLParser
 from pathlib import Path
+from regression_text import primary_text
 
 ROOT = Path(__file__).resolve().parents[2]
 SRC = ROOT / "src"
@@ -131,5 +132,7 @@ archive = (SRC / "archive/pre-redevelopment-2026-11-21/dossier-2.2.6-before-2026
 assert hashlib.sha1(b"blob " + str(len(archive)).encode("ascii") + b"\0" + archive).hexdigest() == "98e931c9105aa49ebdee4ff2ec4d607351350427"
 memory = re.findall(r'<div class="box memory">[\s\S]*?</div><p>([\s\S]*?)</p></div>', visible)
 collected = re.search(r'<ul class="memlist">([\s\S]*?)</ul>', dossier).group(1)
-assert len(memory) == 4 and all(body in collected for body in memory)
+collected_entries = re.findall(r'<li><b>[\s\S]*?</b>([\s\S]*?)</li>', collected)
+assert len(memory) == len(collected_entries) == 4
+assert list(map(primary_text, memory)) == list(map(primary_text, collected_entries))
 print("PASS: 2.2.6 bounded aid roles, semantic table headers, roadmap, retained source and revision contracts")

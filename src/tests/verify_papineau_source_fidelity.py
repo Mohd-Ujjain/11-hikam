@@ -135,9 +135,10 @@ assert 40<=inventory["concept"][0]<=75
 assert mem==[(flat(a),flat(b)) for a,b in re.findall(r"<li><b>(.*?)</b><span>(.*?)</span></li>",revision)]
 for term,definition in re.findall(r'<div class="kd-term">(.*?)</div><div class="kd-def">(.*?)</div>',revision):
     assert words(term+" "+definition)<=20,term
-assert body.count('class="analogy"')==2
+assert body.count('class="analogy"')==4
 assert "Source Example — Sodium and Potassium (pp. 286–287)" in body
-assert "The Dutch Book argument motivates coherence" in visible
+assert "Source worked example — Papineau’s Dutch Book (p. 293)" in visible
+assert "Source example — Papineau’s barometer and rain (pp. 307–308)" in visible
 assert "Source Illustration — Müller–Lyer (Figure 9.1, p. 296)" in body
 assert body.count('class="concept-rel"')==1
 assert body.count('class="golden-quote"')==3

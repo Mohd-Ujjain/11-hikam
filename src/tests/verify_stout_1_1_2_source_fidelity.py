@@ -60,7 +60,7 @@ assert '<h1 class="chapter-title">Twentieth-Century Moral Philosophy</h1>' in ch
 assert "The faculty of intuition sounds like a fig leaf for mere opinion or prejudice." in body
 assert "Source Example — Yellow (p. 854)." in body
 assert "Source Example — The tree surgeon (p. 866)." in body
-assert "EL10" not in body
+assert body.count("EL10 — ")==1
 assert "a rights-capable holder’s interest grounds a right when sufficient" in body
 assert "well-being must supply sufficient reason" in body
 assert len(re.findall(r'<h2 class="sec">',body))==7
@@ -93,7 +93,7 @@ for kind,label,payload in re.findall(r'<div class="box (concept|definition|mista
 assert {k:len(v) for k,v in inventory.items()}=={"concept":1,"definition":11,"mistake":2,"highyield":1,"memory":3},inventory
 assert 40<=inventory["concept"][0]<=75
 assert memory==[(flat(a),flat(b)) for a,b in re.findall(r"<li><b>(.*?)</b><span>(.*?)</span></li>",revision)]
-assert body.count('class="analogy"')==2 and body.count('class="golden-quote"')==1
+assert body.count('class="analogy"')==3 and body.count('class="golden-quote"')==1
 assert body.count('class="concept-rel"')==0
 for term,definition in re.findall(r'<div class="kd-term">(.*?)</div><div class="kd-def">(.*?)</div>',revision):
     assert words(term+" "+definition)<=20,term

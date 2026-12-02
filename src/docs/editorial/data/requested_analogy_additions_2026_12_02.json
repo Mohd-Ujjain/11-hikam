@@ -1,0 +1,49 @@
+{
+  "baseline": "ea8e8678b1a760393b72b4fad8e6f03ba64926fe",
+  "old_total": 118,
+  "new_total": 121,
+  "changes": [
+    {
+      "id": "2-1-3",
+      "anchor": "Definitions — Resort and Conduct",
+      "label": "EL10 — Starting a fight and fighting fairly (Teaching analogy)",
+      "body": "In a fight, justification for starting it and restraint toward opponents and bystanders are separate questions: likewise, <em>jus ad bellum</em> and <em>jus in bello</em>.",
+      "words": 24,
+      "source": "Colin Bird, War, just-war criteria and independence of resort and conduct.",
+      "path": "src/chapters/subtopic-2-1.html",
+      "box": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">EL10 — Starting a fight and fighting fairly (Teaching analogy)</div><p>In a fight, justification for starting it and restraint toward opponents and bystanders are separate questions: likewise, <em>jus ad bellum</em> and <em>jus in bello</em>.</p></div></div>",
+      "before": "    <div class=\"box definition\"><div class=\"box-label\"><span class=\"ico\">D</span>Definitions — Resort and Conduct</div><p><em>Jus ad bellum</em>: requirements governing the justice of resort to war.</p><p><em>Jus in bello</em>: rules limiting how and against whom force may be used in war.</p></div>",
+      "after": "    <div class=\"box definition\"><div class=\"box-label\"><span class=\"ico\">D</span>Definitions — Resort and Conduct</div><p><em>Jus ad bellum</em>: requirements governing the justice of resort to war.</p><p><em>Jus in bello</em>: rules limiting how and against whom force may be used in war.</p></div>\n    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">EL10 — Starting a fight and fighting fairly (Teaching analogy)</div><p>In a fight, justification for starting it and restraint toward opponents and bystanders are separate questions: likewise, <em>jus ad bellum</em> and <em>jus in bello</em>.</p></div></div>",
+      "old_count": 2,
+      "new_count": 3
+    },
+    {
+      "id": "2-2-2",
+      "anchor": "تقريب تعليمي من صياغة الملاحظات: الخصائص المشتركة",
+      "label": "تقريب تعليمي من صياغة الملاحظات: ما الخصائص؟ وكيف نعرفها؟",
+      "body": "كما نميّز في الحجر بين صلابته وكيفية معرفتنا بها، نميّز في الوجود بين خصائصه العامة ومعرفتنا بتلك الخصائص؛ فالأولى جهة الأنطولوجيا والثانية جهة الإبستمولوجيا.",
+      "words": 24,
+      "source": "التقسيم التقليدي للميتافيزيقا، ص ١–٢، ارتباط الأنطولوجيا بالإبستمولوجيا.",
+      "path": "src/chapters/subtopic-2-2.html",
+      "box": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: ما الخصائص؟ وكيف نعرفها؟</div><p>كما نميّز في الحجر بين صلابته وكيفية معرفتنا بها، نميّز في الوجود بين خصائصه العامة ومعرفتنا بتلك الخصائص؛ فالأولى جهة الأنطولوجيا والثانية جهة الإبستمولوجيا.</p></div></div>",
+      "before": "    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: الخصائص المشتركة</div><p>كما يبحث الناظر في ألعاب مختلفة عما تشترك فيه من خصائص، تبحث الأنطولوجيا في الخصائص العامة للموجودات، لا في خصائص نوع واحد منها.</p></div></div>",
+      "after": "    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: الخصائص المشتركة</div><p>كما يبحث الناظر في ألعاب مختلفة عما تشترك فيه من خصائص، تبحث الأنطولوجيا في الخصائص العامة للموجودات، لا في خصائص نوع واحد منها.</p></div></div>\n    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: ما الخصائص؟ وكيف نعرفها؟</div><p>كما نميّز في الحجر بين صلابته وكيفية معرفتنا بها، نميّز في الوجود بين خصائصه العامة ومعرفتنا بتلك الخصائص؛ فالأولى جهة الأنطولوجيا والثانية جهة الإبستمولوجيا.</p></div></div>",
+      "old_count": 1,
+      "new_count": 2
+    },
+    {
+      "id": "3-2-7",
+      "anchor": "مثال المصدر: نسبة التأليف",
+      "label": "تقريب تعليمي من صياغة الملاحظات: الكتاب بلا مؤلف",
+      "body": "لو قرأت كتابًا محكم الترتيب، لسألت عمّن ألّفه؛ كذلك يُسأل عن الناظم عند مشاهدة النظم. وهذه المقارنة تؤيد الاستدلال، ولا تستقل بإثباته.",
+      "words": 22,
+      "source": "مركز المعارف، أجوبة الشبهات العقدية، الدرس الثاني، ص ٣٠–٣١، الشاهد على الاستدلال بالنظم.",
+      "path": "src/chapters/subtopic-3-2.html",
+      "box": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: الكتاب بلا مؤلف</div><p>لو قرأت كتابًا محكم الترتيب، لسألت عمّن ألّفه؛ كذلك يُسأل عن الناظم عند مشاهدة النظم. وهذه المقارنة تؤيد الاستدلال، ولا تستقل بإثباته.</p></div></div>",
+      "before": "    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مثال المصدر: نسبة التأليف</div><p>لو قيل للمستشكل إن ما طرحه ليس من تأليفه لاعترض وأثبت أنه ألّفه. فالسؤال عن فاعل الأثر المنتظم جارٍ في نظره أيضًا، وليس المقصود إقامة دليل مستقل على مماثلة الكون للمصنوع البشري.</p></div></div>",
+      "after": "    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مثال المصدر: نسبة التأليف</div><p>لو قيل للمستشكل إن ما طرحه ليس من تأليفه لاعترض وأثبت أنه ألّفه. فالسؤال عن فاعل الأثر المنتظم جارٍ في نظره أيضًا، وليس المقصود إقامة دليل مستقل على مماثلة الكون للمصنوع البشري.</p></div></div>\n    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: الكتاب بلا مؤلف</div><p>لو قرأت كتابًا محكم الترتيب، لسألت عمّن ألّفه؛ كذلك يُسأل عن الناظم عند مشاهدة النظم. وهذه المقارنة تؤيد الاستدلال، ولا تستقل بإثباته.</p></div></div>",
+      "old_count": 3,
+      "new_count": 4
+    }
+  ]
+}

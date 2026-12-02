@@ -102,7 +102,7 @@ assert visible.count('class="box tip"') == 0
 assert visible.count('class="checkpoint"') == 0
 assert visible.count('class="box concept"') == 1
 assert visible.count('class="concept-rel"') == 1
-assert visible.count('class="analogy"') == 1
+assert visible.count('class="analogy"') == 2
 
 for required in (
     'دليل العناية', 'الصيغة الرباعية', 'الضرورة المادية',

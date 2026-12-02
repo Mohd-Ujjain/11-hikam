@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Source-local and role-limit checks for the rebuilt 3.4.8."""
 from pathlib import Path
+from regression_text import exact_companion
 from html import unescape
 import re,json
 S=Path(__file__).resolve().parents[1]
@@ -16,7 +17,7 @@ assert not re.search(r'class="(?:box tip|checkpoint)\b',visible)
 assert sec.count('class="endh"')==6 and sec.count('class="examq-cat"')==5
 assert visible.count('class="section-objective"')==9
 assert visible.count('class="golden-quote"')==2
-assert visible.count('class="analogy"')==3 and visible.count('Source analogy —')==3
+assert visible.count('class="analogy"')==5 and visible.count('Source analogy —')==3 and visible.count('EL10 — ')==2
 caps={'concept':75,'definition':40,'memory':30,'mistake':35,'highyield':40}
 found={k:[] for k in caps}
 for k,c in re.findall(r'<div class="box (concept|definition|memory|mistake|highyield)"><div class="box-label">[\s\S]*?</div>([\s\S]*?)</div>',visible):
@@ -48,8 +49,8 @@ for c in cues:
  assert all(c.get(k) for k in ('simple','why_here','remember','sourceDepthId'))
  target=next(d for d in blocks if 'id="'+c['sourceDepthId']+'"' in d[0])
  preceding=re.search(r'<p(?:\s[^>]*)?>((?:(?!</p>)[\s\S])*)</p>\s*$',body[:target.start()])
- assert preceding and c['text'] in plain(preceding[1]) and c['passage']==plain(preceding[1])
-definitions=re.findall(r'<div class="kd-term">([^<]+)</div><div class="kd-def">([^<]+)</div>',rev)
+ assert preceding and exact_companion(preceding[1], c),c['id']
+definitions=re.findall(r'<div class="kd-term">([\s\S]*?)</div><div class="kd-def">([\s\S]*?)</div>',rev)
 assert len(definitions)==12 and all(words(x+' '+y)<=20 for x,y in definitions)
 mem=re.search(r'<ul class="memlist">([\s\S]*?)</ul>',rev)[1]
 assert [plain(x) for x in re.findall(r'<li>(.*?)</li>',mem)]==[plain(x) for x in found['memory']]

@@ -143,7 +143,11 @@ for typ in ("box concept","box definition","box mistake","box highyield",
             "box memory","tbl-wrap","comparison","concept-rel","golden-quote"):
     assert f'class="{typ}"' in body, typ
 
-for retired in ("box tip", "checkpoint", "analogy", "hierarchy"):
+assert body.count('class="analogy"')==3
+assert "EL10 — Starting a fight and fighting fairly (Teaching analogy)" in body
+assert "Source historical example — The 1914 Christmas Truce" in body
+assert "Source thought experiments — Moellendorf’s tests of innocence" in body
+for retired in ("box tip", "checkpoint", "hierarchy"):
     assert f'class="{retired}"' not in body, retired
 
 def words(fragment):

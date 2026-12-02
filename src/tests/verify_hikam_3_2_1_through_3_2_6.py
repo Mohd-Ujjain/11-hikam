@@ -6,6 +6,7 @@ import json
 import re
 import argparse
 from pathlib import Path
+from regression_text import author_credit_matches
 
 SRC = Path(__file__).resolve().parents[1]
 MODULE = (SRC / "chapters/subtopic-3-2.html").read_text()
@@ -13,8 +14,8 @@ TOC = (SRC / "main.html").read_text()
 CUES = json.loads((SRC / "reading_companions.json").read_text())["companions"]
 ARCHIVE = SRC / "archive/pre-redevelopment-2026-11-21"
 SPEC = {
-    1: (328, "سامي عامري", set(range(165, 186)), "a26bbc4b7bea93e810f1cc43875bf64087a9feb3", ("أداء الواجبات", "المقتطف هناك", "علم حصولي")),
-    2: (348, "سامي عامري", set(range(221, 263)), "05249cfd2c67cac97204d426a82f719a69ba20b7", ("الاعتراض البيولوجي", "آخر صفحة", "فرانك تورك")),
+    1: (328, "سامي عامري", set(range(165, 186)), "a26bbc4b7bea93e810f1cc43875bf64087a9feb3", ("أداء الواجبات", "وإلى هاتين المقدمتين تقتصر القراءة المقررة", "علم حصولي")),
+    2: (348, "سامي عامري", set(range(221, 263)), "05249cfd2c67cac97204d426a82f719a69ba20b7", ("الاعتراض البيولوجي", "ص 262", "فرانك تورك")),
     3: (8, "سامي عامري", {441, *range(443, 462)}, "fcedc9256c33f26c8034fc27fe3799063dec84d7", ("الضرورة المادية أو الصدفة أو الحكمة", "بنروز", "دينتون")),
     4: (28, "عبد الله بن صالح العجيري", set(range(95, 120)), "d278e05012c13fe7d59a40896af1ba431fe77646", ("أولية كوننا", "ابن حزم", "التعادل الحراري")),
     5: (48, "هشام عزمي", {*range(14, 36), *range(91, 98)}, "2b03c83ef8fa35078655c1dee6bec9708c1a37f3", ("مواقف نهائية من القضية", "القابلية والتأزم", "مرجّحات خارجية")),
@@ -54,7 +55,7 @@ for n, (hue, author, pages, pinned, anchors) in SPEC.items():
     chap = MODULE[MODULE.index(opening):].split("\n</section>", 1)[0]
     old = (ARCHIVE / f"dossier-3.2.{n}.html").read_bytes()
     assert sha1(f"blob {len(old)}\0".encode() + old).hexdigest() == pinned
-    assert author in chap and re.search(r'<strong>' + author + r'</strong>', chap)
+    assert author_credit_matches(chap, author)
     assert author in next(line for line in TOC.splitlines() if f'href="#{key}"' in line)
     assert chap.count('class="endh"') == 6 and chap.count('class="examq-cat"') == 5
     assert f'href="#ch3-2-{n+1}"' in chap

@@ -5,6 +5,7 @@ from __future__ import annotations
 from html import unescape
 from html.parser import HTMLParser
 from pathlib import Path
+from regression_text import primary_text
 import json
 import re
 import hashlib
@@ -123,13 +124,13 @@ for kind, label, payload in re.findall(r'<div class="box (concept|definition|mis
     if kind=="definition":
         assert 1<=len(paras)<=2 and all(words(p)<=20 for p in paras)
     if kind=="memory":
-        mem.append((plain(label).removeprefix("MMemory — "),plain(paras[0])))
+        mem.append((primary_text(label).removeprefix("MMemory — "),primary_text(paras[0])))
 assert len(counts["concept"])==1 and counts["concept"][0]>=40
 assert {k:len(v) for k,v in counts.items()}=={"concept":1,"definition":2,"mistake":1,"highyield":2,"memory":5},counts
-assert mem==[(plain(a),plain(b)) for a,b in re.findall(r"<li><b>(.*?)</b><span>(.*?)</span></li>",revision)]
+assert mem==[(primary_text(a),primary_text(b)) for a,b in re.findall(r"<li><b>(.*?)</b><span>(.*?)</span></li>",revision)]
 for term,definition in re.findall(r'<div class="kd-term">(.*?)</div><div class="kd-def">(.*?)</div>',revision):
     assert words(term+" "+definition)<=20,term
-assert body.count('class="analogy"')==1 and "Source Analogy — Plato's Medical Comparison" in body
+assert body.count('class="analogy"')==2 and "Source Analogy — Plato's Medical Comparison" in body
 for region,shapes in ((body,[(3,3),(3,3),(3,2),(3,3),(3,3)]),(revision,[(2,5)])):
     tables=re.findall(r'<table class="comparison">([\s\S]*?)</table>',region)
     assert len(tables)==len(shapes)

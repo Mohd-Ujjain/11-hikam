@@ -6,6 +6,7 @@ from hashlib import sha1
 from html.parser import HTMLParser
 import json
 from pathlib import Path
+from regression_text import exact_companion
 import re
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -67,7 +68,7 @@ assert visible.count('class="box memory"') == 2
 assert visible.count('class="box definition"') == 1
 assert visible.count('class="checkpoint"') == 0
 assert visible.count('class="concept-rel"') == 1
-assert visible.count('class="analogy"') == 3
+assert visible.count('class="analogy"') == 4
 assert 'مقارنة الأساس المعرفي: العلم الحضوري والحصولي' in visible
 assert 'ما الفطرة وما الذي لا تعنيه؟' in visible
 assert 'صياغة برهان الفطرة في سبع حلقات' in visible
@@ -79,7 +80,7 @@ for phrase in ('الشاهد التاريخي', 'التفسير المنافس',
 assert visible.count('class="h-node ') >= 12
 assert 'الخير الأعظم هو اجتماع السعادة مع أداء الواجبات' in visible
 assert 'يجب على الناس أن يسعوا' in visible
-assert 'هنا ينتهي المصدر المقرر' in visible
+assert 'وإلى هاتين المقدمتين تقتصر القراءة المقررة، دون تتمة القياس في بقية الكتاب' in visible
 
 cues = [x for x in json.loads((ROOT / 'reading_companions.json').read_text(encoding='utf-8'))['companions'] if x['chapter'] == key]
 assert len(cues) == 5
@@ -88,7 +89,8 @@ assert 'عُرضت فيها صور بسرعات متفاوتة' in evidence['pas
 assert 'عرض الصور' in evidence['why_here']
 assert 'جوابه السريع' not in evidence['explanation']
 for cue in cues:
-    assert cue['passage'] in body, cue['id']
+    paragraphs = re.findall(r'<p(?:\s[^>]*)?>([\s\S]*?)</p>', visible)
+    assert sum(exact_companion(p, cue) for p in paragraphs) == 1, cue['id']
     assert cue['text'] in cue['passage']
     source = cue['source']
     assert source['author'] == 'سامي عامري'
@@ -120,7 +122,7 @@ for cell in re.findall(r'<t[dh](?: [^>]*)?>(.*?)</t[dh]>',chapter,re.S):
     assert words(cell)<=20, (words(cell),cell)
 for body_text in re.findall(r'تقريب تعليمي من صياغة الملاحظات:[^<]*</div><p>(.*?)</p>',visible,re.S):
     assert 20<=words(body_text)<=30
-assert len(re.findall(r'تقريب تعليمي من صياغة الملاحظات:',visible))==1
-assert 'تمثيل ابن القيم الذي أورده عامري' in visible and 'تمثيل سي. أس. لويس الذي أورده عامري' in visible
+assert len(re.findall(r'تقريب تعليمي من صياغة الملاحظات:',visible))==2
+assert 'تمثيل ابن القيم: الملاءمة الفطرية' in visible and 'تمثيل سي. أس. لويس: الضوء والمعنى' in visible
 assert len(re.findall(r'class="h-node l[23]"',visible))==0
 assert 'العدمية الفكرية والقيمية' in visible and 'ملاحدة فنلندا' in visible

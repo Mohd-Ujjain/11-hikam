@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Source-local and role-limit checks for the rebuilt 3.4.5."""
 from pathlib import Path
+from regression_text import exact_companion, primary_text
 from html import unescape
 import re,json
 S=Path(__file__).resolve().parents[1]
@@ -50,10 +51,10 @@ for c in cues:
  assert not re.search(r'\bBehe\b', ' '.join(c[k] for k in ('title','simple','why_here','remember','explanation','added_value')))
  target=next(d for d in blocks if 'id="'+c['sourceDepthId']+'"' in d[0])
  preceding=re.search(r'<p(?:\s[^>]*)?>((?:(?!</p>)[\s\S])*)</p>\s*$',body[:target.start()])
- assert preceding and c['text'] in plain(preceding[1]) and c['passage']==plain(preceding[1])
-definitions=re.findall(r'<div class="kd-term">([^<]+)</div><div class="kd-def">([^<]+)</div>',rev)
+ assert preceding and exact_companion(preceding[1], c),c['id']
+definitions=re.findall(r'<div class="kd-term">([\s\S]*?)</div><div class="kd-def">([\s\S]*?)</div>',rev)
 assert len(definitions)==17 and all(words(x+' '+y)<=20 for x,y in definitions)
 mem=re.search(r'<ul class="memlist">([\s\S]*?)</ul>',rev)[1]
-assert [plain(re.sub(r'^<b>.*?</b>\s*','',x)) for x in re.findall(r'<li>(.*?)</li>',mem)]==[plain(x) for x in found['memory']]
-assert all(x.casefold() in plain(visible).casefold() for x in ('impenetrable barrier','common descent is fairly convincing','half the illuminating wavelength','540 pounds','origin of light sensitivity','11-cis-retinal','Guanylate cyclase','Arrestin','fossil gaps or continuity','does not account for life’s molecular structure'))
+assert [primary_text(re.sub(r'^<b>.*?</b>\s*','',x)) for x in re.findall(r'<li>(.*?)</li>',mem)]==[primary_text(x) for x in found['memory']]
+assert all(x.casefold() in primary_text(visible).casefold() for x in ('impenetrable barrier','common descent is fairly convincing','half the illuminating wavelength','540 pounds','origin of light sensitivity','11-cis-retinal','Guanylate cyclase','Arrestin','fossil gaps or continuity','does not account for life’s molecular structure'))
 print(f'PASS 3.4.5: {len(tables)} semantic tables; {len(cells)} bounded cells; {len(cues)} exact cues; {len(ids)} local Source Depth records; role limits and revision')

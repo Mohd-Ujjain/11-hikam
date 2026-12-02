@@ -1,0 +1,63 @@
+{
+  "baseline": "e93e6a48555424c8122e1e61607fe1145acffb08",
+  "folder": "src/archive/pre-source-analogy-restoration-2026-12-02",
+  "records": [
+    {
+      "id": "1-1-3",
+      "label": "Source worked example — Papineau’s Dutch Book (p. 293)",
+      "source": "Papineau, Philosophy of Science, p. 293, Bayesianism: The Dutch Book Argument",
+      "mode": "reclassify and restore source inference",
+      "body_words": 49
+    },
+    {
+      "id": "1-1-3",
+      "label": "Source example — Papineau’s barometer and rain (pp. 307–308)",
+      "source": "Papineau, pp. 307–308, spurious probabilistic association and common cause",
+      "mode": "separate source example from general mistake; retain relation diagram",
+      "body_words": 25
+    },
+    {
+      "id": "2-2-6",
+      "label": "Source metaphor — Lawson-Tancred’s pig’s ear and silk purse (PDF pp. 3–4)",
+      "source": "Hugh Lawson-Tancred, Introduction §1, supplied PDF pp. 3–4",
+      "mode": "restore omitted source metaphor; attribute to Lawson-Tancred, not Aristotle",
+      "body_words": 36
+    },
+    {
+      "id": "3-1-2",
+      "label": "Source thought experiment — Yandell’s Tim, Tom and Tex (pp. 91–92)",
+      "source": "Keith E. Yandell, assigned Philosophy of Religion reading, pp. 91–92, modality of existence",
+      "mode": "move original example; preserve direct explanation of logical possibility",
+      "body_words": 38
+    }
+  ],
+  "changes": [
+    {
+      "id": "1-1-3",
+      "old": 2,
+      "new": 4,
+      "sameRevision": true
+    },
+    {
+      "id": "2-2-6",
+      "old": 0,
+      "new": 1,
+      "sameRevision": true
+    },
+    {
+      "id": "3-1-2",
+      "old": 2,
+      "new": 3,
+      "sameRevision": true
+    }
+  ],
+  "cueUpdates": [
+    {
+      "id": "h312-frog",
+      "prevPassage": "Tim says there are frogs; Tom (توم) denies it. Tex (تكس) agrees with Tim (تيم) that frogs exist but insists a frogless world is logically impossible. The Tim–Tom dispute concerns fact; the Tex–Tim dispute concerns modality (الجهة المنطقية). Logical possibility (الإمكان المنطقي) means absence of self-contradiction, not uncertainty.",
+      "newPassage": "Disagreement about existence differs from disagreement about modality. Logical possibility (الإمكان المنطقي) means absence of self-contradiction, not uncertainty.",
+      "prevText": "Tim says there are frogs",
+      "newText": "Disagreement about existence differs from disagreement about modality"
+    }
+  ]
+}

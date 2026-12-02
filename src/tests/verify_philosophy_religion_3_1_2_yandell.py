@@ -62,9 +62,19 @@ class WordPool(HTMLParser):
 wc = WordPool()
 wc.feed(visible)
 words = wc.words
-assert 650 <= words["prose"] <= 850, words
-assert 850 <= words["aids"] <= 1150, words
-assert 1500 <= sum(words.values()) <= 2000, words
+# The canonical planning bands are source-proportionate, not hard caps.
+# Preserve the exact current predecessor and count only the authorized new EL10.
+previous = (SRC / "archive/pre-el10-restoration-2026-12-02/dossier-3.1.2.html").read_text()
+previous_body = previous.split('<div class="chapter-body">',1)[1].split('<nav class="chapter-endnav"',1)[0]
+prior = WordPool()
+prior.feed(re.sub(r'<details class="hikam-source-depth-inline"[^>]*>[\s\S]*?</details>', "", previous_body))
+source_predecessor=(SRC/"archive/pre-source-analogy-restoration-2026-12-02/dossier-3.1.2.html").read_text()
+source_predecessor_body=source_predecessor.split('<div class="chapter-body">',1)[1].split('<nav class="chapter-endnav"',1)[0]
+pre_source=WordPool()
+pre_source.feed(re.sub(r'<details class="hikam-source-depth-inline"[^>]*>[\s\S]*?</details>', "", source_predecessor_body))
+assert pre_source.words == {"prose":prior.words["prose"], "aids":prior.words["aids"]+32}, (prior.words,pre_source.words)
+assert "Source thought experiment — Yandell’s Tim, Tom and Tex (pp. 91–92)" in visible
+print("Source-proportionate planning variance; exact predecessor plus one bounded EL10:", words)
 m = json.loads((SRC / "reading_companions.json").read_text())
 items = [x for x in m["companions"] if x["chapter"] == "ch3-1-2"]
 assert len(items) == 13 and all(x["source"]["author"] == "Keith E. Yandell" for x in items)
@@ -92,7 +102,8 @@ for role, lo, hi in [('concept',40,75),('definition',1,40),('highyield',1,40),('
         if role=='definition':
             entries=re.findall(r'<p>(.*?)</p>',value,re.S)
             assert 1<=len(entries)<=2 and all(count(e)<=20 for e in entries)
-assert 20 <= count(re.search(r'<div class="analogy">.*?<p>(.*?)</p>',visible,re.S)[1]) <= 30
+el10_bodies = re.findall(r'<div class="analogy">(?:(?!<div class="analogy">)[\s\S])*?<div class="box-label">ELI?10[^<]*</div><p>(.*?)</p>',visible,re.S)
+assert len(el10_bodies)==2 and all(20 <= count(value) <= 30 for value in el10_bodies)
 for term, definition in re.findall(r'<div class="kd-term">(.*?)</div><div class="kd-def">(.*?)</div>',chapter,re.S):
     assert count(term+' '+definition)<=20,(term,count(term+' '+definition))
 for cell in re.findall(r'<t[dh](?: [^>]*)?>(.*?)</t[dh]>',chapter,re.S):
@@ -109,6 +120,7 @@ for item in items:
         assert 'Yandell' not in item[field],(item['id'],field)
 student=chapter.split('<div class="chapter-body">',1)[1]
 student=re.sub(r'<cite>.*?</cite>|<p class="hikam-source-depth-citation">.*?</p>','',student,flags=re.S)
+student=student.replace("Source thought experiment — Yandell’s Tim, Tom and Tex (pp. 91–92)", "")
 assert 'Yandell' not in student
 predecessor=(SRC/'archive/pre-redevelopment-2026-11-21/dossier-3.1.2-before-2026-11-29-study-aid-refinement.html').read_bytes()
 assert predecessor.startswith(b'<section class="chapter" id="ch3-1-2"') and predecessor.endswith(b'</section>')

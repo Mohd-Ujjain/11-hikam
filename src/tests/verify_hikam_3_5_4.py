@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Scoped source-local and role-limit checks for 3.5.4."""
 from pathlib import Path
+from regression_text import author_credit_matches, exact_companion
 from html import unescape
 from html.parser import HTMLParser
 import re,json,hashlib
@@ -19,7 +20,7 @@ for tag in re.finditer(r'</?section\b[^>]*>',src[start:]):
   break
 assert '--hue:128;' in sec.split('>',1)[0] and 'lang="ar"' in sec.split('>',1)[0]
 assert '@page '+key in css and '@page rev'+key[2:] in css
-assert 'محمد محمد رضائي وحسين رهنمائي' in re.search(r'<div class="chapter-source"[^>]*>(.*?)</div>',sec,re.S)[1]
+assert author_credit_matches(sec, 'محمد محمد رضائي وحسين رهنمائي')
 assert all(x in re.search(r'<div class="chapter-source"[^>]*>(.*?)</div>',sec,re.S)[1] for x in ('١٢٧–١٤٤','محمد فراس الحلباوي'))
 assert 'href="#ch3-5-3"' in sec and 'href="#ch3-6-1"' in sec
 assert sec.count('class="endh"')==6 and sec.count('class="examq-cat"')==5
@@ -40,9 +41,17 @@ class Count(HTMLParser):
    if self.stack[i][0]==t:del self.stack[i:];break
  def handle_data(self,x):self.n[any(v for _,v in self.stack)]+=sum(any(c.isalnum() for c in w) for w in x.split())
 wc=Count();wc.feed(visible);a,b=wc.n
-assert (a,b)==(833,953),(a,b)
+pre=(S/'archive/pre-source-analogy-restoration-2026-12-02/dossier-3.5.4.html').read_text()
+pre_body=pre.split('<div class="chapter-body">',1)[1].split('<nav class="chapter-endnav"',1)[0]
+prior=Count();prior.feed(DEPTH.sub('',pre_body))
+# Pin the actual archived bilingual predecessor, not the earlier pre-gloss
+# November 30 word snapshot. The current chapter's original caps stay intact.
+pre_raw=(S/'archive/pre-source-analogy-restoration-2026-12-02/dossier-3.5.4.html').read_bytes()
+assert hashlib.sha1(b'blob '+str(len(pre_raw)).encode()+b'\0'+pre_raw).hexdigest()=='895bd7b28d193a819eec37266a1f630d3e2e710a'
+assert tuple(prior.n)==(859,972),prior.n
 assert 650<=a<=850 and 850<=b<=1150 and 1500<=a+b<=2000
-assert not re.search(r'class="(?:box tip|checkpoint|hierarchy|analogy)\b',visible)
+assert not re.search(r'class="(?:box tip|checkpoint|hierarchy)\b',visible)
+assert visible.count('class="analogy"')==1 and 'مثال المصدر: نور الشمس والظل (ص ١٤١)' in visible
 tables=re.findall(r'<table class="comparison">[\s\S]*?</table>',visible)
 assert len(tables)==12
 for table,rows in zip(tables,[3,3,4,2,2,3,5,3,3,3,3,3]):
@@ -85,8 +94,8 @@ for i,c in enumerate(cues):
  assert all(c.get(x) for x in ('simple','why_here','remember','sourceDepthId'))
  target=next(d for d in blocks if 'id="'+c['sourceDepthId']+'"' in d[0])
  preceding=re.search(r'<p(?:\s[^>]*)?>((?:(?!</p>)[\s\S])*)</p>\s*$',body[:target.start()])
- assert preceding and c['text'] in plain(preceding[1]) and c['passage']==plain(preceding[1])
-definitions=re.findall(r'<div class="kd-term">([^<]+)</div><div class="kd-def">([^<]+)</div>',rev)
+ assert preceding and exact_companion(preceding[1], c),c['id']
+definitions=re.findall(r'<div class="kd-term">([\s\S]*?)</div><div class="kd-def">([\s\S]*?)</div>',rev)
 assert len(definitions)==11 and all(words(x+' '+y)<=20 for x,y in definitions)
 mem=re.search(r'<ul class="memlist">([\s\S]*?)</ul>',rev)[1]
 assert [plain(x) for x in re.findall(r'<li>(.*?)</li>',mem)]==[plain(x) for x in found['memory']]

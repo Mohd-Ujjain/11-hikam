@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Verify the first two source-led dossiers in the 3.3 catalog."""
 from pathlib import Path
+from regression_text import author_credit_matches, exact_companion
 from html.parser import HTMLParser
 import json, re, html
 R=Path(__file__).resolve().parents[2]
@@ -30,7 +31,7 @@ for key,hue,author,prev,nxt in zip(ids,(268,288),('أحمد إبراهيم','ع�
     sec=chapter(index,key)
     assert sec.startswith(f'<section class="chapter rtl" id="{key}" lang="ar" style="--hue:{hue};">')
     assert sec.count('class="endh"')==6 and sec.count('class="examq-cat"')==5
-    assert f'<strong>{author}</strong>' in sec
+    assert author_credit_matches(sec, author)
     assert f'@page {key}' in css and f'@page rev{key[2:]}' in css
     assert author in [line for line in main.splitlines() if f'href="#{key}"' in line][0]
     nav=sec.split('<nav class="chapter-endnav"',1)[1].split('</nav>',1)[0]
@@ -51,7 +52,7 @@ for key,hue,author,prev,nxt in zip(ids,(268,288),('أحمد إبراهيم','ع�
         assert ' open' not in d[0].split('>',1)[0]
         if key=='ch3-3-3':
             anchor=re.search(r'<p id="'+re.escape(c['id'])+r'-p">(.*?)</p>\s*\Z',body[:d.start()],re.S)
-            assert anchor and html.unescape(re.sub(r'<[^>]+>','',anchor[1]))==c['passage'] and anchor[1].count(c['text'])==1,c['id']
+            assert anchor and exact_companion(anchor[1], c),c['id']
         else:
             i=body.rfind('<p>',0,d.start())
             assert c['text'] in body[i:d.start()] and body[:d.start()].rstrip().endswith('</p>')
