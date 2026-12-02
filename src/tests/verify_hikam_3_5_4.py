@@ -44,7 +44,11 @@ wc=Count();wc.feed(visible);a,b=wc.n
 pre=(S/'archive/pre-source-analogy-restoration-2026-12-02/dossier-3.5.4.html').read_text()
 pre_body=pre.split('<div class="chapter-body">',1)[1].split('<nav class="chapter-endnav"',1)[0]
 prior=Count();prior.feed(DEPTH.sub('',pre_body))
-assert tuple(prior.n)==(833,953),prior.n
+# Pin the actual archived bilingual predecessor, not the earlier pre-gloss
+# November 30 word snapshot. The current chapter's original caps stay intact.
+pre_raw=(S/'archive/pre-source-analogy-restoration-2026-12-02/dossier-3.5.4.html').read_bytes()
+assert hashlib.sha1(b'blob '+str(len(pre_raw)).encode()+b'\0'+pre_raw).hexdigest()=='895bd7b28d193a819eec37266a1f630d3e2e710a'
+assert tuple(prior.n)==(859,972),prior.n
 assert 650<=a<=850 and 850<=b<=1150 and 1500<=a+b<=2000
 assert not re.search(r'class="(?:box tip|checkpoint|hierarchy)\b',visible)
 assert visible.count('class="analogy"')==1 and 'مثال المصدر: نور الشمس والظل (ص ١٤١)' in visible

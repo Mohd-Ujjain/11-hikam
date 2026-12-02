@@ -7,6 +7,7 @@ The supplied source's last sentence is incomplete. No completion is invented.
 """
 from html.parser import HTMLParser
 from pathlib import Path
+from regression_text import primary_text, exact_companion
 import json
 import re
 
@@ -149,7 +150,7 @@ units = {
     "primary excerpt cut off": "ينتهي المصدر المرفق في أثناء الحديث عن مراهقته",
 }
 for label, phrase in units.items():
-    assert phrase in visible, f"Missing visible source unit: {label} ({phrase})"
+    assert phrase in primary_text(visible), f"Missing visible source unit: {label} ({phrase})"
 # The verbatim OCR/proofreading issue is not silently normalized.
 assert "حرثات الأجرام السماوية" in body
 assert "حركات الأجرام السماوية" in body
@@ -193,7 +194,7 @@ for x in re.findall(r'<div class="box definition">[\s\S]*?</p></div>',visible):
     assert 1 <= len(definitions) <= 2
     assert all(words(d)<=20 for d in definitions) and sum(map(words,definitions))<=40
 for item in items:
-    assert visible.count("<p>"+item["passage"]+"</p>")==1,item["id"]
+    assert sum(exact_companion(p, item) for p in re.findall(r'<p(?:\s[^>]*)?>([\s\S]*?)</p>', visible)) == 1, item["id"]
     assert item["passage"].count(item["text"])==1
     if item.get("sourceDepthId"):
         assert body.count('id="'+item["sourceDepthId"]+'"')==1,item["id"]

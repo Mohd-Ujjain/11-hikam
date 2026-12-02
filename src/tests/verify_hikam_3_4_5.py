@@ -56,5 +56,5 @@ definitions=re.findall(r'<div class="kd-term">([\s\S]*?)</div><div class="kd-def
 assert len(definitions)==17 and all(words(x+' '+y)<=20 for x,y in definitions)
 mem=re.search(r'<ul class="memlist">([\s\S]*?)</ul>',rev)[1]
 assert [primary_text(re.sub(r'^<b>.*?</b>\s*','',x)) for x in re.findall(r'<li>(.*?)</li>',mem)]==[primary_text(x) for x in found['memory']]
-assert all(x.casefold() in plain(visible).casefold() for x in ('impenetrable barrier','common descent is fairly convincing','half the illuminating wavelength','540 pounds','origin of light sensitivity','11-cis-retinal','Guanylate cyclase','Arrestin','fossil gaps or continuity','does not account for life’s molecular structure'))
+assert all(x.casefold() in primary_text(visible).casefold() for x in ('impenetrable barrier','common descent is fairly convincing','half the illuminating wavelength','540 pounds','origin of light sensitivity','11-cis-retinal','Guanylate cyclase','Arrestin','fossil gaps or continuity','does not account for life’s molecular structure'))
 print(f'PASS 3.4.5: {len(tables)} semantic tables; {len(cells)} bounded cells; {len(cues)} exact cues; {len(ids)} local Source Depth records; role limits and revision')

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Verify source boundaries and established structure for dossiers 3.3.4–3.3.6."""
 from pathlib import Path
-from regression_text import exact_companion
+from regression_text import exact_companion, primary_text
 from html.parser import HTMLParser
 import html, json, re
 R=Path(__file__).resolve().parents[2]
@@ -41,7 +41,7 @@ for key,hue,prev,nxt in zip(ids,(308,328,348),('ch3-3-3','ch3-3-4','ch3-3-5'),('
     assert f'@page {key}' in css and f'@page rev{key[2:]}' in css
     assert sec.count('class="endh"')==6 and sec.count('class="examq-cat"')==5
     credit=re.search(r'<div class="chapter-source"[^>]*>(.*?)</div>',sec,re.S)[1]
-    assert author in html.unescape(re.sub(r'<[^>]*>','',credit)),(key,credit,author)
+    assert author in primary_text(credit),(key,credit,author)
     assert author in [line for line in main.splitlines() if f'href="#{key}"' in line][0]
     nav=sec.split('<nav class="chapter-endnav"',1)[1].split('</nav>',1)[0]
     assert f'href="#{nxt}"' in nav and f'href="#{prev}"' in nav
