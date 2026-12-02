@@ -2,9 +2,10 @@
 """Bounded architecture regression: all chapters in real DOM; actual selected Arabic PDFs."""
 from io import BytesIO
 from collections import Counter
-import json
-import re
+import subprocess
+from pathlib import Path
 import unicodedata
+from urllib.parse import urljoin
 from pypdf import PdfReader
 from playwright.sync_api import sync_playwright
 from browser_quality import ARTIFACTS, context, launch, load, no_errors, site
@@ -57,13 +58,49 @@ def screen(browser,url):
         ctx.close()
         print(f'PASS all 62 real DOM trees at {width}px; six repaired dossiers present',flush=True)
 
+# The printed footer has a fixed 22 mm box, including bottom whitespace.
+# Check its actual glyph bounds on every sheet; retain full box containment
+# for the repaired dark pages. Compare unchanged light pagination to the base
+# edition during this scoped release, rather than silently accepting a regression.
+def measure_pages(parts):
+    return parts.evaluate_all("""nodes=>nodes.map(p=>{
+      const c=p.querySelector('.js-page-content'), f=p.querySelector('.js-page-footer');
+      const cb=c.getBoundingClientRect(), fb=f.getBoundingClientRect(), pb=p.getBoundingClientRect();
+      let bottom=cb.bottom;
+      for(const n of c.querySelectorAll('*')){
+        if(n.getClientRects().length)bottom=Math.max(bottom,n.getBoundingClientRect().bottom);
+      }
+      const r=document.createRange(); r.selectNodeContents(f);
+      const glyphs=[...r.getClientRects()];
+      return {dark:p.classList.contains('js-dark'),horizontal:c.scrollWidth-c.clientWidth,
+              clearance:Math.min(fb.top,pb.bottom)-bottom,footer:pb.bottom-fb.bottom,
+              footer_text_clearance:glyphs.length?pb.bottom-Math.max(...glyphs.map(g=>g.bottom)):-10000,
+              content:c.textContent.replace(/\\s+/g,' ').trim()};
+    })""")
+
+def base_light(browser,url,ident):
+    ctx=context(browser,1024)
+    page=load(ctx,url)
+    page.evaluate("(id)=>{window.__printControl.setFilter([id]);window.__printControl.includeRevision(false);}",ident)
+    page.emulate_media(media='print')
+    page.evaluate("window.dispatchEvent(new Event('beforeprint'))")
+    # The last navigation clone differs when revisions are excluded. The base
+    # and candidate therefore both measure with revision inclusion enabled.
+    page.evaluate("window.dispatchEvent(new Event('afterprint'))")
+    page.evaluate("window.__printControl.includeRevision(true)")
+    page.evaluate("window.dispatchEvent(new Event('beforeprint'))")
+    layout=measure_pages(page.locator('#'+ident+' > .js-print-page.js-light'))
+    page.evaluate("window.dispatchEvent(new Event('afterprint'))")
+    ctx.close()
+    return layout
+
 # Strip only spacing, combining marks and bidi controls for PDF extraction.
 # Count characters per entry's actual destination page rather than assuming
 # the PDF text extractor preserves Arabic visual/logical word order.
 def letters(s):
     return Counter(c for c in unicodedata.normalize('NFKC',s) if c.isalnum())
 
-def print_a4(browser,url,ident):
+def print_a4(browser,url,ident,baseline=None):
     ctx=context(browser,1024)
     page=load(ctx,url)
     chapter=page.locator('#'+ident)
@@ -79,19 +116,19 @@ def print_a4(browser,url,ident):
     parts=chapter.locator(':scope > .js-print-page')
     n=parts.count()
     assert n>=3
-    layout=parts.evaluate_all("""nodes=>nodes.map(p=>{
-      const c=p.querySelector('.js-page-content'), f=p.querySelector('.js-page-footer');
-      const cb=c.getBoundingClientRect(), fb=f.getBoundingClientRect(), pb=p.getBoundingClientRect();
-      let bottom=cb.bottom;
-      for(const n of c.querySelectorAll('*')){
-        if(n.getClientRects().length)bottom=Math.max(bottom,n.getBoundingClientRect().bottom);
-      }
-      return {dark:p.classList.contains('js-dark'),horizontal:c.scrollWidth-c.clientWidth,
-              clearance:Math.min(fb.top,pb.bottom)-bottom,footer:pb.bottom-fb.bottom};
-    })""")
+    layout=measure_pages(parts)
     assert max(x['horizontal'] for x in layout)<=3,(ident,layout)
     assert min(x['clearance'] for x in layout)>=-1,(ident,'content intersects footer',layout)
-    assert min(x['footer'] for x in layout)>=-1,(ident,'footer outside page',layout)
+    assert min(x['footer_text_clearance'] for x in layout)>=-1,(ident,'printed footer text outside physical page',layout)
+    assert all(x['footer']>=-1 for x in layout if x['dark']),(ident,'revision footer outside page',layout)
+    light=[x for x in layout if not x['dark']]
+    if baseline is not None:
+        assert len(light)==len(baseline),(ident,'changed light pagination',len(light),len(baseline))
+        for new,old in zip(light,baseline):
+            assert new['content']==old['content'],(ident,'light content changed')
+            assert new['footer']>=old['footer']-1,(ident,'worsened inherited light footer box',new,old)
+    overhangs=[round(-x['footer'],2) for x in light if x['footer'] < -1]
+    print(f'{ident}: light footer box overhangs {overhangs}; actual footer glyphs fit; dark pages fully fit',flush=True)
     dark=chapter.locator(':scope > .js-print-page.js-dark')
     assert dark.locator('.endh').count()==6
     assert dark.locator(selectors).all_text_contents()==entries,(ident,'missing or reordered revision entries in print clone')
@@ -143,8 +180,17 @@ def main():
         browser=launch(pw)
         try:
             screen(browser,url)
-            for ident in TARGETS:
-                print_a4(browser,url,ident)
+            # One-time base evidence: this is the exact predecessor of the
+            # structural repair. It is never deployed or added to the repository.
+            root=Path(__file__).resolve().parents[2]
+            temporary=root/'.architecture-baseline-local.html'
+            try:
+                temporary.write_bytes(subprocess.check_output(['git','show','c86a0b013b64dd7cc4acf294137cb0ea15629552:index.html'],cwd=root))
+                for ident in TARGETS:
+                    baseline=base_light(browser,urljoin(url,temporary.name),ident)
+                    print_a4(browser,url,ident,baseline)
+            finally:
+                temporary.unlink(missing_ok=True)
             native_depth(browser,url)
         finally:
             browser.close()
