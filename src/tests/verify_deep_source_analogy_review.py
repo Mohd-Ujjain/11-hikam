@@ -5,6 +5,7 @@ from html import unescape
 import json
 import re
 import subprocess
+from verify_borderline_source_review import reconstruct_before_borderline
 ROOT=Path(__file__).resolve().parents[2]
 LEDGER=json.loads((ROOT/"src/docs/editorial/data/deep_source_analogy_review_2026_12_02.json").read_text(encoding="utf-8"))
 INVENTORY=json.loads((ROOT/"src/docs/editorial/data/deep_source_analogy_inventory_2026_12_02.json").read_text(encoding="utf-8"))
@@ -34,7 +35,7 @@ def boxes(s):
 def compiler(s):
     return [b for b in boxes(DEPTH.sub("",body(s))) if re.search(r'ELI?10|تقريب تعليمي من صياغة الملاحظات|مثال للتقريب — سؤالان في ملفين',b,re.I)]
 def reconstruct_before_deep(path):
-    raw=(ROOT/path).read_text(encoding="utf-8")
+    raw=reconstruct_before_borderline(path)
     prior=before(path)
     if path.startswith("src/chapters/"):
         for e in LEDGER["changes"]:

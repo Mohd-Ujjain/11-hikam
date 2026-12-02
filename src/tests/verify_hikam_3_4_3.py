@@ -16,8 +16,10 @@ assert not re.search(r'class="(?:box tip|checkpoint)\b',visible)
 assert sec.count('class="endh"')==6 and sec.count('class="examq-cat"')==5
 assert visible.count('class="section-objective"')==8
 assert visible.count('class="golden-quote"')==4
-assert visible.count('class="analogy"')==1 and visible.count('مثال للتقريب —')==1
-for item in re.findall(r'<div class="analogy">[\s\S]*?<p>([\s\S]*?)</p></div></div>',visible):assert 20<=words(item)<=30
+assert visible.count('class="analogy"')==2 and visible.count('مثال للتقريب —')==1
+assert visible.count("تصوير المصدر: حروف الشفرة وتآزر التغيّرات (ص ٢٨٧)")==1
+# The compiler's existing EL10 remains bounded; source illustrations are a distinct role.
+for item in re.findall(r'<div class="box-label">مثال للتقريب —[^<]*</div><p>([\s\S]*?)</p></div></div>',visible):assert 20<=words(item)<=30
 caps={'concept':75,'definition':40,'memory':30,'mistake':35,'highyield':40}
 found={k:[] for k in caps}
 for k,c in re.findall(r'<div class="box (concept|definition|memory|mistake|highyield)"><div class="box-label">[\s\S]*?</div>([\s\S]*?)</div>',visible):
