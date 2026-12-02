@@ -1,0 +1,54 @@
+name: Build verified War and scoped repair composition
+on:
+  push:
+    branches: ['editorial/war-and-scoped-components-release-2026-12-02']
+permissions:
+  contents: write
+jobs:
+  compose:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Exact composition of independently tested candidate source blobs
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import subprocess
+          war='8d57d304d7c93959a8048adef7b18b48d6eda608'
+          scope='f10debda5fbf1ef5094aaa383086ee1df52c230d'
+          scoped=["src/chapters/subtopic-3-2.html","src/chapters/subtopic-3-6.html","src/docs/editorial/SCOPED_COMPONENT_REPAIR_2026_12_02.md","src/tests/browser_scoped_component_repairs.py","src/tests/verify_scoped_component_repairs.py"]
+          def blob(ref,p):
+              return subprocess.check_output(['git','show',ref+':'+str(p)])
+          for p in Path('src/chapters').glob('subtopic-*.html'):
+              assert p.read_bytes()==blob(scope if str(p) in scoped else war,p),p
+          for name in scoped:
+              # The exact same source/test/audit content is carried into this composition.
+              assert Path(name).read_bytes()==blob(scope,name),name
+          for name in ['src/reading_companions.json','src/philosophy_notes.css','src/philosophy_notes.js','src/reading_companions.js','src/tests/verify_war_source_fidelity.py','src/tests/browser_war_2_1_3_aids.py']:
+              assert Path(name).read_bytes()==blob(war,name),name
+          print('PASS exact War and scoped repair source composition; no shared layout changes')
+          PY
+      - name: Build and scoped contracts
+        run: |
+          python src/build.py
+          python src/build.py --check
+          python src/tests/verify_war_source_fidelity.py
+          python src/tests/verify_scoped_component_repairs.py
+          python src/tests/verify_reading_companions.py
+          python src/tests/verify_dossier_archive.py
+          python src/tests/verify_publication.py
+          python src/tests/validate_structure.py
+      - name: Record exact composition outputs
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html service-worker.js src/philosophy_study_notes.html
+          git diff --cached --quiet || git commit -m 'Generate verified combined release reader [skip ci]'
+          python src/build.py --check
+          git push origin HEAD:editorial/war-and-scoped-components-release-2026-12-02
