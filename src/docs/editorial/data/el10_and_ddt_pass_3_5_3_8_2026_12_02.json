@@ -1,0 +1,836 @@
+{
+  "baseline": "da8ceb87f9f2a472a9ee50e97671dd9725f83211",
+  "main_baseline": "49b88838b8a6022e2700126173b4a30212c0cba2",
+  "branch": "editorial/source-analogies-3-5-through-3-8",
+  "scope": "42 provisional EL10 families from Phase II (3.5–3.8); user specifically authorized DDT source-example promotion; no motion-sickness/Einstein edits; same continued branch.",
+  "decisions": {
+    "el10_added": 17,
+    "el10_held": 24,
+    "existing_source_reclassified": 1,
+    "ddt_added": 1
+  },
+  "source_ddt": {
+    "dossier": "3.5.3",
+    "label": "مثال قراملكي: مبيد D.D.T وانتقال الضرر (ص 65)",
+    "body": "يقضي مبيد D.D.T على الآفات الزراعية، لكن بقاياه تترسّب في النباتات وتصل إلى الإنسان مباشرةً بتناولها، أو بواسطة تناول لحوم المواشي التي تتغذّى عليها، فتتسبّب في أمراض. فجهة الضرر في هذا المثال عدم مراعاة الإنسان للقواعد الصحية، لا الخلق الإلهي.",
+    "source": "أجوبة الشبهات العقدية، الدرس الخامس، ص 65؛ قراملكي، أجوبة الشبهات الكلامية، ج 2، ص 189",
+    "anchor": "source-depth-h353-ddt",
+    "concept": "منفعة التقدم العلمي والضرر الناشئ عن عدم مراعاة القواعد الصحية",
+    "treatment": "shortened unlinked main paragraph to retain scholar attribution and thesis; transferred concrete DDT pathway to source-example box; preserved both original optional records and citations",
+    "supersedes": "previous source-pass retained decision only"
+  },
+  "added": [
+    {
+      "dossier": "3.5.1",
+      "candidate": "E1",
+      "anchor": "source-depth-h351-defense",
+      "label": "تقريب تعليمي من صياغة الملاحظات: الطبيب وفائدة الألم — EL10",
+      "body": "قد يبيّن الطبيب أن ألم العلاج قد يكون نافعًا، أو يشرح فائدته المعينة؛ كذلك الدفاع يدفع التناقض بحكمة ممكنة، والثيوديسيا تطلب بيان الحكمة الفعلية.",
+      "body_words": 24,
+      "source": "مشكلة الشر ووجود الله، ص 21–23",
+      "recall": "R2 L77–80; R3 L86",
+      "concept": "التمييز بين إمكان اجتماع الشر والحكمة وبيان الحكمة الفعلية؛ مسلكا الجواب عند بلنتنجا، §1",
+      "placement": "after original local Source Depth and any source-analogy box already placed there",
+      "prose_depth_treatment": "unchanged"
+    },
+    {
+      "dossier": "3.5.1",
+      "candidate": "E5",
+      "anchor": "source-depth-h351-alternative",
+      "label": "تقريب تعليمي من صياغة الملاحظات: الفوز المضمون في اللعبة — EL10",
+      "body": "لو ضمن لاعبٌ الفوز في كل جولة قبل أن يبدأ اللعب، لفقد لذة الانتصار على احتمال الخسارة؛ كذلك يفقد النجاح مع ضمانه لذة الإنجاز.",
+      "body_words": 24,
+      "source": "مشكلة الشر ووجود الله، ص 208، L489",
+      "recall": "R3 L301",
+      "concept": "ضمان النجاح يسلب لذة الإنجاز؛ مستقل عن تمثيل هكسلي للحرية الآلية، §8",
+      "placement": "after original local Source Depth and any source-analogy box already placed there",
+      "prose_depth_treatment": "unchanged"
+    },
+    {
+      "dossier": "3.5.2",
+      "candidate": "E1",
+      "anchor": "source-depth-h352-material",
+      "label": "تقريب تعليمي من صياغة الملاحظات: لعبة جمع النقاط — EL10",
+      "body": "في لعبة لا يُحتسب فيها إلا رصيد اللاعب، تُقاس خسارة خصمه بأثرها في مكسبه؛ كذلك يتجه منطق المصلحة الشخصية إلى النفع الذاتي.",
+      "body_words": 22,
+      "source": "اختراق عقل، ص 277–278، L65–73",
+      "recall": "R1 L100–101",
+      "concept": "تقريب معيار المصلحة الذاتية في احتجاج المؤلف على المادية؛ لا دليل جديد على السادية ولا تعميم مستقل، §5",
+      "placement": "after original local Source Depth and any source-analogy box already placed there",
+      "prose_depth_treatment": "unchanged"
+    },
+    {
+      "dossier": "3.5.2",
+      "candidate": "E2",
+      "anchor": "source-depth-h352-test",
+      "label": "تقريب تعليمي من صياغة الملاحظات: المعلّم والامتحان — EL10",
+      "body": "لو علم معلّم يقينًا ما سيكتبه الطالب، بقي للامتحان دور إظهار عمله؛ كذلك الابتلاء لإظهار أفعال العباد وإقامة الحجة، لا لاكتساب علم جديد.",
+      "body_words": 23,
+      "source": "اختراق عقل، ص 274، L42",
+      "recall": "R2 L62–63",
+      "concept": "إظهار العمل لا تحصيل العلم السابق؛ الفرض تعليمي لا دعوى علم المعلم بالغيب، §2",
+      "placement": "after original local Source Depth and any source-analogy box already placed there",
+      "prose_depth_treatment": "unchanged"
+    },
+    {
+      "dossier": "3.5.2",
+      "candidate": "E3",
+      "anchor": "source-depth-h352-possible",
+      "label": "تقريب تعليمي من صياغة الملاحظات: المربع المستدير — EL10",
+      "body": "طلب رسم مربع مستدير يجمع وصفين متناقضين، فلا يدل امتناعه على عجز الرسّام؛ كذلك طلب حرية اختيار الشر مع نفي تلك الحرية تناقض.",
+      "body_words": 23,
+      "source": "اختراق عقل، ص 275، L57",
+      "recall": "R3 L75–76",
+      "concept": "المحال الذاتي في صيغة السؤال الثامن، لا نفي إمكان كون بلا شر في السؤال السادس، §3",
+      "placement": "after original local Source Depth and any source-analogy box already placed there",
+      "prose_depth_treatment": "unchanged"
+    },
+    {
+      "dossier": "3.5.3",
+      "candidate": "E2",
+      "anchor": "source-depth-h353-ghina",
+      "label": "تقريب تعليمي من صياغة الملاحظات: نور الشمس وانتفاع النبات — EL10",
+      "body": "ينتفع النبات بضوء الشمس، وليس إشراقها لأجل أن يردّ إليها النبات ضوءًا؛ كذلك الغاية تكميل المخلوقات، لا استكمال الله بشيء من أفعاله.",
+      "body_words": 22,
+      "source": "أجوبة الشبهات العقدية، الدرس الخامس، ص 59، L16; L62",
+      "recall": "R2 L49–50",
+      "concept": "الغنى بالذات ونفع المخلوق، وليس تشبيه الفيض والظل، §1",
+      "placement": "after original local Source Depth and any source-analogy box already placed there",
+      "prose_depth_treatment": "unchanged"
+    },
+    {
+      "dossier": "3.5.3",
+      "candidate": "E3",
+      "anchor": "source-depth-h353-choice",
+      "label": "تقريب تعليمي من صياغة الملاحظات: البوصلة والاختيار — EL10",
+      "body": "تدل البوصلة المسافر على الاتجاه، لكنه يستطيع أن يخالفها في سيره؛ كذلك تدعو الفطرة إلى الخير وتنفر من الشر، ولا تسلب الإنسان اختياره.",
+      "body_words": 23,
+      "source": "أجوبة الشبهات العقدية، الدرس السادس، ص 70–71، L100 وما بعدها",
+      "recall": "R3 L137",
+      "concept": "دلالة الفطرة والإعراض الاختياري، §5",
+      "placement": "after original local Source Depth and any source-analogy box already placed there",
+      "prose_depth_treatment": "unchanged"
+    },
+    {
+      "dossier": "3.6.1",
+      "candidate": "E5",
+      "anchor": "h361-depth-spinoza-context",
+      "label": "تقريب تعليمي من صياغة الملاحظات: صانع الساعة وعقربها — EL10",
+      "body": "قد يحرّك صانع الساعة عقربها عمدًا ليُظهر قدرته على ضبطها، لا لإصلاح عطل؛ كذلك المعجزة تُظهر سلطان الخالق على قوانين الكون، لا خللًا في صنعه.",
+      "body_words": 25,
+      "source": "براهين النبوة، ص 48–50، L93",
+      "recall": "R4 L145",
+      "concept": "رد اعتراض سبينوزا على الخارق باعتباره إصلاحًا لخلل المادة، §4",
+      "placement": "after original local Source Depth and any source-analogy box already placed there",
+      "prose_depth_treatment": "unchanged"
+    },
+    {
+      "dossier": "3.6.2",
+      "candidate": "E1",
+      "anchor": "source-depth-h362-p1",
+      "label": "تقريب تعليمي من صياغة الملاحظات: صنع الساعة وتدبيرها — EL10",
+      "body": "من صنع ساعة ثم انقطع عن تدبيرها كان صانعها، لا متولّي تدبيرها؛ كذلك تدل الربوبية على دوام تدبير الخلق، لا مجرد إيجادهم.",
+      "body_words": 22,
+      "source": "عالم دون أنبياء!، ص 13–14، L21",
+      "recall": "R1 L7–8; R2 L13–16; R3 L40–45",
+      "concept": "دلالة لفظ الرب لا مجرد ضرورة دليل التشغيل؛ §1",
+      "placement": "after original local Source Depth and any source-analogy box already placed there",
+      "prose_depth_treatment": "unchanged"
+    },
+    {
+      "dossier": "3.6.4",
+      "candidate": "E2",
+      "anchor": "source-depth-h364-p1",
+      "label": "تقريب تعليمي من صياغة الملاحظات: المصباح وحدود إضاءته — EL10",
+      "body": "لا يدل عدم إضاءة المصباح لما وراء الجدار على عدم وجوده؛ كذلك سكوت العقل عن حكمٍ لا يعني حكمه بمخالفة ما جاء به الوحي.",
+      "body_words": 24,
+      "source": "الكلام الإسلامي المعاصر، ج 2، ص 109، L7–8",
+      "recall": "R3 L40",
+      "concept": "المسكوت عنه غير المناقض للعقل؛ جواب قسمة البراهمة، §1",
+      "placement": "after original local Source Depth and any source-analogy box already placed there",
+      "prose_depth_treatment": "unchanged"
+    },
+    {
+      "dossier": "3.6.4",
+      "candidate": "E1",
+      "anchor": "source-depth-h364-p3",
+      "label": "تقريب تعليمي من صياغة الملاحظات: شاشة الجهاز وحدود المعلومات — EL10",
+      "body": "قد تُظهر شاشة الجهاز بعض المعلومات دون أن تُظهر كل ما يلزم لتشغيله؛ كذلك لا تكفي وسائل المعرفة الاعتيادية لمعرفة طريق السعادة الأخروية.",
+      "body_words": 23,
+      "source": "الكلام الإسلامي المعاصر، ج 2، ص 115–118، L41,L52",
+      "recall": "R2 L23",
+      "concept": "عدم كفاية وسائل المعرفة لبلوغ الغاية، مستقل عن تمييز السكوت والمخالفة وعن احتمال محدودية القابل في مثال الكأس، §4",
+      "placement": "after original local Source Depth and any source-analogy box already placed there",
+      "prose_depth_treatment": "unchanged"
+    },
+    {
+      "dossier": "3.6.5",
+      "candidate": "E1",
+      "anchor": "source-depth-h365-p1",
+      "label": "تقريب تعليمي من صياغة الملاحظات: أساس البناء — EL10",
+      "body": "كما يحتاج البناء إلى أساس ثابت ليستقر ما فوقه، تحتاج المعارف النظرية إلى أصول يقينية تستند إليها؛ والإيمان بالله أساس استقرار النظام المعرفي.",
+      "body_words": 23,
+      "source": "ظاهرة نقد الدين في الفكر الغربي الحديث، L25,L33",
+      "recall": "R1 L14; R2 L10",
+      "concept": "ضرورة الأصول المطلقة واستقرار النظام المعرفي، لا الاستدلال المستقل على الفطرة، §1",
+      "placement": "after original local Source Depth and any source-analogy box already placed there",
+      "prose_depth_treatment": "unchanged"
+    },
+    {
+      "dossier": "3.7.1",
+      "candidate": "E1",
+      "anchor": "source-depth-h371-divine",
+      "label": "تقريب تعليمي من صياغة الملاحظات: البيت والأساس الثابت — EL10",
+      "body": "كما يحتاج البيت إلى أساس صخري ثابت ليستقر بناؤه، يحتاج الحكم الأخلاقي المطلق إلى أصل لا يتغير بالأهواء؛ وهذا الأصل هو الإيمان بالله.",
+      "body_words": 23,
+      "source": "ظاهرة نقد الدين في الفكر الغربي الحديث، ص 614–615",
+      "recall": "R1 L24–26",
+      "concept": "المصدر المطلق للمعيار الأخلاقي، §2",
+      "placement": "after original local Source Depth and any source-analogy box already placed there",
+      "prose_depth_treatment": "unchanged"
+    },
+    {
+      "dossier": "3.7.1",
+      "candidate": "E2",
+      "anchor": "source-depth-h371-p2",
+      "label": "تقريب تعليمي من صياغة الملاحظات: الحجر والفاعل المختار — EL10",
+      "body": "لا يُحاسَب حجر سقط على إنسان كما يُحاسَب من ألقى حجرًا عمدًا؛ فالمسؤولية الأخلاقية والجزاء يقتضيان قدرة الفاعل على الاختيار، لا مجرد وقوع الفعل.",
+      "body_words": 24,
+      "source": "ظاهرة نقد الدين في الفكر الغربي الحديث، ص 620–621، L69–70",
+      "recall": "R2 L155",
+      "concept": "محذور إلغاء المحاسبة على فرض الجبر، §4",
+      "placement": "after original local Source Depth and any source-analogy box already placed there",
+      "prose_depth_treatment": "unchanged"
+    },
+    {
+      "dossier": "3.7.2",
+      "candidate": "E3",
+      "anchor": "source-depth-h372-p4",
+      "label": "تقريب تعليمي من صياغة الملاحظات: الفصل الأخير من الكتاب — EL10",
+      "body": "ككتاب لم يكتمل فصله الأخير، لا تكتمل صورة العدل في الدنيا وحدها؛ وفي الآخرة ينال العادل جزاءه، والمظلوم تدارك ظلامته، والظالم تبعة ظلمه.",
+      "body_words": 23,
+      "source": "اتجاه الدين في مناحي الحياة، ص 97–98، L70",
+      "recall": "R2 L120",
+      "concept": "الآخرة متمم أخلاقي للدنيا، §5",
+      "placement": "after original local Source Depth and any source-analogy box already placed there",
+      "prose_depth_treatment": "unchanged"
+    },
+    {
+      "dossier": "3.7.2",
+      "candidate": "E4",
+      "anchor": "source-depth-h372-p7",
+      "label": "تقريب تعليمي من صياغة الملاحظات: الباب الضيق والمفتاح المخصوص — EL10",
+      "body": "كباب لا يُفتح إلا بمفتاح مخصوص، لا تُثبت بعض المخالفات للمجازاة الدنيوية إلا بالشهادة المشترطة فيها، ولا تقوم مقامها الأمارات المقبولة في غيرها.",
+      "body_words": 23,
+      "source": "اتجاه الدين في مناحي الحياة، ص 103–104، L117–124",
+      "recall": "R2 L194",
+      "concept": "خصوص الشهادة حيث اشتُرطت؛ ليس حكمًا عامًا على كل عقوبة، ولا إضافة لشروط غير مذكورة، §9",
+      "placement": "after original local Source Depth and any source-analogy box already placed there",
+      "prose_depth_treatment": "unchanged"
+    },
+    {
+      "dossier": "3.8.2",
+      "candidate": "E2",
+      "anchor": "source-depth-h382-p1",
+      "label": "تقريب تعليمي من صياغة الملاحظات: كرة القدم والشطرنج — EL10",
+      "body": "لا يتنافس لاعب كرة القدم ولاعب الشطرنج على نتيجة مباراة واحدة؛ كذلك لا يقع التعارض بين القضايا العلمية والدينية لمجرد اختلاف الموضوع والغاية والمنهج.",
+      "body_words": 24,
+      "source": "العلم والدين، ص 35–36، L24–28",
+      "recall": "R2 L57",
+      "concept": "شرط الاشتراك، مستقل عن مثال المصدر لتنافي الحكمين في خلق الإنسان، §2",
+      "placement": "after original local Source Depth and any source-analogy box already placed there",
+      "prose_depth_treatment": "unchanged"
+    }
+  ],
+  "held": [
+    {
+      "dossier": "3.5.1",
+      "candidate": "E2",
+      "title": "السيارة المخدوشة وتصميمها",
+      "concept": "المعيار والنقيض",
+      "reason": "يتداخل مع مثال الخط المستقيم والمعوجّ من المصدر، الموجود في الشرح والمعلّق في المرحلة السابقة.",
+      "status": "hold"
+    },
+    {
+      "dossier": "3.5.1",
+      "candidate": "E3",
+      "title": "طالب يطالب بإلغاء أسئلة الامتحان",
+      "concept": "سقف الألم وتكرار طلب الحذف",
+      "reason": "نفس تسلسل حجة بروس لتل المحفوظة في الشرح والتفصيل والمعلّقة للمقارنة.",
+      "status": "hold"
+    },
+    {
+      "dossier": "3.5.1",
+      "candidate": "E4",
+      "title": "جرس الإنذار وصفارة الإنقاذ",
+      "concept": "وظيفة الألم الوقائية",
+      "reason": "المقارنة المصدرية للقفاز وإصبع الوليد تؤدي هذا العمل، وفرضية داء الحركة محفوظة.",
+      "status": "hold"
+    },
+    {
+      "dossier": "3.5.3",
+      "candidate": "E1",
+      "title": "النور والظلمة",
+      "concept": "عدم الملكة والأمر العدمي",
+      "reason": "منافس لـ E4؛ يؤجلان معًا.",
+      "status": "hold"
+    },
+    {
+      "dossier": "3.5.3",
+      "candidate": "E4",
+      "title": "العمى في العين والجدار",
+      "concept": "عدم الملكة والأمر العدمي",
+      "reason": "منافس لـ E1؛ يؤجلان معًا.",
+      "status": "hold"
+    },
+    {
+      "dossier": "3.5.4",
+      "candidate": "E1",
+      "title": "الشمس والظل",
+      "concept": "الفيض ونقص القابل",
+      "reason": "المصدر نفسه ص 141 يضرب هذا المثال، والصندوق موجود بالفعل. لا يعد EL10 مستقلًا.",
+      "status": "existing-source"
+    },
+    {
+      "dossier": "3.6.1",
+      "candidate": "E1",
+      "title": "المدرسة والمهندس والمعلمون",
+      "concept": "الحاجة إلى الهداية والوحي",
+      "reason": "مجموعة متداخلة مع E2–E4؛ لا تختار صورة منها قبل الموازنة.",
+      "status": "hold"
+    },
+    {
+      "dossier": "3.6.1",
+      "candidate": "E2",
+      "title": "العين والنور أو الكشاف",
+      "concept": "الحاجة إلى الهداية والوحي",
+      "reason": "مجموعة E1–E4؛ حدود العقل ودور الوحي.",
+      "status": "hold"
+    },
+    {
+      "dossier": "3.6.1",
+      "candidate": "E3",
+      "title": "الآلة والكتالوج",
+      "concept": "الحاجة إلى الهداية والوحي",
+      "reason": "مجموعة E1–E4؛ دور الوحي في إدراك الغاية والطريق.",
+      "status": "hold"
+    },
+    {
+      "dossier": "3.6.1",
+      "candidate": "E4",
+      "title": "المستشفى والطبيب والدليل",
+      "concept": "الحاجة إلى الهداية والوحي",
+      "reason": "بديل E1–E3؛ لا يزاد فوقها.",
+      "status": "hold"
+    },
+    {
+      "dossier": "3.6.2",
+      "candidate": "E2",
+      "title": "المدرب في بيئة معدومة الجاذبية",
+      "concept": "بشرية الرسول والقدوة",
+      "reason": "يتداخل مع تمثيل ساعي البريد والطائرات المضاف من الأصل، ووجه الحاجة إلى قدوة من الجنس نفسه.",
+      "status": "hold"
+    },
+    {
+      "dossier": "3.6.3",
+      "candidate": "E1",
+      "title": "لعبة الفيديو ودليل التعليمات",
+      "concept": "كفاية الوسائل المادية مقابل شمول التشريع",
+      "reason": "مجموعة E1–E3؛ تؤجل الصور الثلاث.",
+      "status": "hold"
+    },
+    {
+      "dossier": "3.6.3",
+      "candidate": "E2",
+      "title": "كرة القدم وقواعد المباراة",
+      "concept": "كفاية الوسائل المادية مقابل شمول التشريع",
+      "reason": "مجموعة E1–E3؛ تؤجل الصور الثلاث.",
+      "status": "hold"
+    },
+    {
+      "dossier": "3.6.3",
+      "candidate": "E3",
+      "title": "لعبة المكعبات وبناء المدينة",
+      "concept": "كفاية الوسائل المادية مقابل شمول التشريع",
+      "reason": "مجموعة E1–E3؛ تؤجل الصور الثلاث.",
+      "status": "hold"
+    },
+    {
+      "dossier": "3.6.5",
+      "candidate": "E2",
+      "title": "نظام التشغيل المسبق",
+      "concept": "الأصول الفطرية ومعرفة الخالق",
+      "reason": "منافس لـ E3 على شرح الفطرية؛ يختلف عن E1 المختص بالضرورة المعرفية.",
+      "status": "hold"
+    },
+    {
+      "dossier": "3.6.5",
+      "candidate": "E3",
+      "title": "اللعبة الإلكترونية في الصحراء",
+      "concept": "الأصول الفطرية ومعرفة الخالق",
+      "reason": "منافس لـ E2؛ تتطلب الصورة أيضًا منع تحويلها إلى دليل تصميم جديد.",
+      "status": "hold"
+    },
+    {
+      "dossier": "3.6.6",
+      "candidate": "E1",
+      "title": "المسطرة ودرجة الحرارة",
+      "concept": "حدود المنهج التجريبي",
+      "reason": "مجموعة E1–E3 لنفس التمييز بين قصور الأداة ونفي المدلول.",
+      "status": "hold"
+    },
+    {
+      "dossier": "3.6.6",
+      "candidate": "E2",
+      "title": "شرطي المرور",
+      "concept": "حدود المنهج التجريبي",
+      "reason": "مجموعة E1–E3 لنفس التمييز.",
+      "status": "hold"
+    },
+    {
+      "dossier": "3.6.6",
+      "candidate": "E3",
+      "title": "جهاز كشف المعادن والأشجار",
+      "concept": "حدود المنهج التجريبي",
+      "reason": "مجموعة E1–E3 لنفس التمييز.",
+      "status": "hold"
+    },
+    {
+      "dossier": "3.7.2",
+      "candidate": "E1",
+      "title": "نظام التشغيل وتحديثه",
+      "concept": "الدين ظهير للأخلاق الفطرية",
+      "reason": "مجموعة E1/E2/E5؛ بدائل تقوية الفطرة.",
+      "status": "hold"
+    },
+    {
+      "dossier": "3.7.2",
+      "candidate": "E2",
+      "title": "المصباح والكهرباء",
+      "concept": "الدين ظهير للأخلاق الفطرية",
+      "reason": "مجموعة E1/E2/E5؛ بدائل تقوية الفطرة.",
+      "status": "hold"
+    },
+    {
+      "dossier": "3.7.2",
+      "candidate": "E5",
+      "title": "النبتة والشمس والماء والسياج",
+      "concept": "الدين ظهير للأخلاق الفطرية",
+      "reason": "مجموعة E1/E2/E5؛ بدائل تقوية الفطرة.",
+      "status": "hold"
+    },
+    {
+      "dossier": "3.8.2",
+      "candidate": "E1",
+      "title": "الصندوق الفارغ أو المشتمل على كرة",
+      "concept": "تنافي الحكمين",
+      "reason": "يكرر مثال المصدر للخلق الدفعي والتدريجي في §2.",
+      "status": "hold"
+    },
+    {
+      "dossier": "3.8.3",
+      "candidate": "E1",
+      "title": "العدسة المكبرة ودليل الصانع",
+      "concept": "تكامل العلم والدين ووجها الكيف والغاية",
+      "reason": "يتداخل مع E2 ومع الاستشهاد الظاهر عن أينشتاين؛ يؤجلان.",
+      "status": "hold"
+    },
+    {
+      "dossier": "3.8.3",
+      "candidate": "E2",
+      "title": "الرؤية بعين واحدة وبالعينين",
+      "concept": "تكامل العلم والدين ووجها الكيف والغاية",
+      "reason": "يتداخل مع E1 ومع الاستشهاد الظاهر عن أينشتاين؛ يؤجلان.",
+      "status": "hold"
+    }
+  ],
+  "patches": [
+    {
+      "path": "src/chapters/subtopic-3-5.html",
+      "id": "3-5-1",
+      "e": "E1",
+      "anchor": "source-depth-h351-defense",
+      "before": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"5\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">السياق الاصطلاحي وموضع الاعتراض</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\"><section class=\"hikam-source-depth-item\" id=\"source-depth-h351-defense\"><h4>الشبهة في المناظرات</h4><p>صرّح أنطوني فلو بأن الشر كان سبب إلحاده؛ وتركزت مناظرتا ستيفن لاو ومايكل تولي مع وليام لين كريغ <bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\" data-person-name=\"PN-418\">(William&nbsp;Lane&nbsp;Craig)</bdi> على هذه الشبهة. وفي مناظرة مايكل روس لفزلا رنا صرح روس بأن مشكلة الشر سبب رفضه الإيمان. ووصف جورج بوخنر <bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\" data-person-name=\"PN-149\">(Georg&nbsp;Büchner)</bdi> المشكلة بصخرة الإلحاد.</p><p class=\"hikam-source-depth-citation\">سامي عامري، مشكلة الشر ووجود الله، ص 17–19.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h351-defense-2\"><h4>الاعتراض الفلسفي والشعبي</h4><p>اقتصر الجزء الإيجابي من كتاب مايكل مارتن <bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\" data-person-name=\"PN-291\">(Michael&nbsp;Martin)</bdi> الإلحاد: تبرير فلسفي (1990) على الشر. وفي السبر الذي نقله لي ستروبل <bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\" data-person-name=\"PN-262\">(Lee&nbsp;Strobel)</bdi> جاء سؤال الألم والمعاناة أولًا بنسبة 17%. وتذكر الدراسة الببليوغرافية لباري وتني 4200 دراسة بين 1960 و1990؛ وهذه أرقام نقلها المصدر عن سياقه، لا إحصاءات راهنة.</p><p class=\"hikam-source-depth-citation\">سامي عامري، مشكلة الشر ووجود الله، ص 19–20.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h351-defense-3\"><h4>اسم الثيوديسيا</h4><p>Theodicy مركب من لفظين يونانيين بمعنى الإله والعدل. ظهر الاصطلاح في كتاب ليبنتس <bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\" data-person-name=\"PN-162\">(G.&nbsp;W.&nbsp;Leibniz)</bdi> سنة 1710، ويدخل المبحث في الكلام الإسلامي ضمن الصفات والإرادة وخلق أفعال العباد وباب القبح عند المعتزلة.</p><p class=\"hikam-source-depth-citation\">سامي عامري، مشكلة الشر ووجود الله، ص 20–21.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h351-defense-4\"><h4>اعتراض دوكنز وجواب لايمن</h4><p>يسخر ريتشارد دوكنز <bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\" data-person-name=\"PN-345\">(Richard&nbsp;Dawkins)</bdi> في وهم الإله من صور الحلول اللاهوتية، ومنها حرية الإرادة في كون خاضع للنواميس، ويختار إثبات الشر ورد الإله. أما س. ستيفن لايمن <bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\" data-person-name=\"PN-084\">(C.&nbsp;Stephen&nbsp;Layman)</bdi> فيصف التفسير المادي بضعف القدرة التفسيرية مقارنة بالتفسير الإلهي.</p><p class=\"hikam-source-depth-citation\">سامي عامري، مشكلة الشر ووجود الله، ص 22–23.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h351-defense-5\"><h4>الدفاع والثيوديسيا</h4><p>ميّز ألفن بلنتنجا المسلكين في الله والحرية والشر (1974). وينقل تيموثي كلر <bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\" data-person-name=\"PN-406\">(Timothy&nbsp;Keller)</bdi> تراجع معظم المفكرين النصارى والفلاسفة عن البحث الثيوديسي إلى الاكتفاء بالدفاع؛ والغاية هنا ثيوديسيا كاشفة للحكم، لا مجرد دفع تهمة التناقض.</p><p class=\"hikam-source-depth-citation\">سامي عامري، مشكلة الشر ووجود الله، ص 23–24.</p></section></div></details>",
+      "after": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"5\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">السياق الاصطلاحي وموضع الاعتراض</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\"><section class=\"hikam-source-depth-item\" id=\"source-depth-h351-defense\"><h4>الشبهة في المناظرات</h4><p>صرّح أنطوني فلو بأن الشر كان سبب إلحاده؛ وتركزت مناظرتا ستيفن لاو ومايكل تولي مع وليام لين كريغ <bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\" data-person-name=\"PN-418\">(William&nbsp;Lane&nbsp;Craig)</bdi> على هذه الشبهة. وفي مناظرة مايكل روس لفزلا رنا صرح روس بأن مشكلة الشر سبب رفضه الإيمان. ووصف جورج بوخنر <bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\" data-person-name=\"PN-149\">(Georg&nbsp;Büchner)</bdi> المشكلة بصخرة الإلحاد.</p><p class=\"hikam-source-depth-citation\">سامي عامري، مشكلة الشر ووجود الله، ص 17–19.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h351-defense-2\"><h4>الاعتراض الفلسفي والشعبي</h4><p>اقتصر الجزء الإيجابي من كتاب مايكل مارتن <bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\" data-person-name=\"PN-291\">(Michael&nbsp;Martin)</bdi> الإلحاد: تبرير فلسفي (1990) على الشر. وفي السبر الذي نقله لي ستروبل <bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\" data-person-name=\"PN-262\">(Lee&nbsp;Strobel)</bdi> جاء سؤال الألم والمعاناة أولًا بنسبة 17%. وتذكر الدراسة الببليوغرافية لباري وتني 4200 دراسة بين 1960 و1990؛ وهذه أرقام نقلها المصدر عن سياقه، لا إحصاءات راهنة.</p><p class=\"hikam-source-depth-citation\">سامي عامري، مشكلة الشر ووجود الله، ص 19–20.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h351-defense-3\"><h4>اسم الثيوديسيا</h4><p>Theodicy مركب من لفظين يونانيين بمعنى الإله والعدل. ظهر الاصطلاح في كتاب ليبنتس <bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\" data-person-name=\"PN-162\">(G.&nbsp;W.&nbsp;Leibniz)</bdi> سنة 1710، ويدخل المبحث في الكلام الإسلامي ضمن الصفات والإرادة وخلق أفعال العباد وباب القبح عند المعتزلة.</p><p class=\"hikam-source-depth-citation\">سامي عامري، مشكلة الشر ووجود الله، ص 20–21.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h351-defense-4\"><h4>اعتراض دوكنز وجواب لايمن</h4><p>يسخر ريتشارد دوكنز <bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\" data-person-name=\"PN-345\">(Richard&nbsp;Dawkins)</bdi> في وهم الإله من صور الحلول اللاهوتية، ومنها حرية الإرادة في كون خاضع للنواميس، ويختار إثبات الشر ورد الإله. أما س. ستيفن لايمن <bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\" data-person-name=\"PN-084\">(C.&nbsp;Stephen&nbsp;Layman)</bdi> فيصف التفسير المادي بضعف القدرة التفسيرية مقارنة بالتفسير الإلهي.</p><p class=\"hikam-source-depth-citation\">سامي عامري، مشكلة الشر ووجود الله، ص 22–23.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h351-defense-5\"><h4>الدفاع والثيوديسيا</h4><p>ميّز ألفن بلنتنجا المسلكين في الله والحرية والشر (1974). وينقل تيموثي كلر <bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\" data-person-name=\"PN-406\">(Timothy&nbsp;Keller)</bdi> تراجع معظم المفكرين النصارى والفلاسفة عن البحث الثيوديسي إلى الاكتفاء بالدفاع؛ والغاية هنا ثيوديسيا كاشفة للحكم، لا مجرد دفع تهمة التناقض.</p><p class=\"hikam-source-depth-citation\">سامي عامري، مشكلة الشر ووجود الله، ص 23–24.</p></section></div></details>\n    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: الطبيب وفائدة الألم — EL10</div><p>قد يبيّن الطبيب أن ألم العلاج قد يكون نافعًا، أو يشرح فائدته المعينة؛ كذلك الدفاع يدفع التناقض بحكمة ممكنة، والثيوديسيا تطلب بيان الحكمة الفعلية.</p></div></div>"
+    },
+    {
+      "path": "src/chapters/subtopic-3-5.html",
+      "id": "3-5-1",
+      "e": "E5",
+      "anchor": "source-depth-h351-alternative",
+      "before": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"6\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">مقارنة العالمين عند هكسلي وويل والعقاد</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\"><section class=\"hikam-source-depth-item\" id=\"source-depth-h351-alternative\"><h4>هكسلي والساعة</h4><p>قبل هكسلي افتراض قوة تضمن له ألا يفعل إلا الصواب بشرط أن يصير كالساعة، ورأى أن الحرية ذات القيمة هي فعل الحق. ويرد ج. أس. ويل بأن الكائن غير القادر على الخطأ لا يكون فاعلًا للصواب اختيارًا، بل آلة ميكانيكية.</p><p class=\"hikam-source-depth-citation\">سامي عامري، مشكلة الشر ووجود الله، ص 207–208؛ J. S. Whale، The Problem of Evil، ص 33–34.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h351-alternative-2\"><h4>ضمان النجاح وغياب الضد</h4><p>في العالم الذي يعلم الإنسان فيه أنه فائز لا محالة تزول لذة الانتصار على فرصة الفشل؛ وفي عالم لا مرض فيه لا يعرف قدر العافية. ويتصل هذا بانتفاء الطموح والشوق والرجاء في العالم المتخيل.</p><p class=\"hikam-source-depth-citation\">سامي عامري، مشكلة الشر ووجود الله، ص 208.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h351-alternative-3\"><h4>العقاد: النقص والنمو والتعدد</h4><p>نفي النقص يمنع النمو وتفاوت السن والتهيؤ والاستعداد، وينفي الحاجة إلى الغذاء والدواء. ولو نفي كل حد واختلاف بين الأفراد انتهى الفرض إلى إنسان واحد كامل بلا بداية أو نهاية، أي إلى تصور إله آخر.</p><p class=\"hikam-source-depth-citation\">سامي عامري، مشكلة الشر ووجود الله، ص 209؛ العقاد، الله، ص 225–227.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h351-alternative-4\"><h4>العقاد: التغير والعلاقات</h4><p>بغير تغير وتركيب وحركة لا يكون توالي الأيام والأعوام، وبغير نقص لا يحتاج المخلوق إلى اتصال بغيره للتكملة. وفي غياب الحرمان تزول معاني الاشتياق والأمل والمجاهدة.</p><p class=\"hikam-source-depth-citation\">سامي عامري، مشكلة الشر ووجود الله، ص 209–210.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h351-alternative-5\"><h4>العقاد: الفضيلة والجزاء</h4><p>الفضيلة في اختيار الخير ولو مع المشقة واجتناب الشر ولو وافق الشهوة. فإذا ضمن الجزاء عاجلًا لكل عمل زال وجه المفاضلة، ولا يصح تحميل كل لحظة عابرة حكمة الآباد، لأن المخلوق المحدود يعيش بالانتظار.</p><p class=\"hikam-source-depth-citation\">سامي عامري، مشكلة الشر ووجود الله، ص 210.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h351-alternative-6\"><h4>الجواب الإلحادي</h4><p>في التقويم الختامي للمقارنة لا يحقق نفي الإله مطلب العدل؛ إذ يترك الظالم بلا عاقبة أخروية والمظلوم بلا انتصاف والمحسن بلا جزاء. فبتر الدنيا عن خاتمتها يسلب المأساة تمام معناها.</p><p class=\"hikam-source-depth-citation\">سامي عامري، مشكلة الشر ووجود الله، ص 210.</p></section></div></details>\n    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تمثيل هكسلي وردّ ج. أس. ويل: الساعة (ص 208)</div><p>قَبِل هكسلي أن يصير كالساعة إن ضمنت له قوة عليا ألّا يفعل إلا الصواب. وردّ ج. أس. ويل بأن «حرية» الساعة ضرورة ميكانيكية؛ فمن لا يقدر على الخطأ لا يفعل الصواب اختيارًا، بل يغدو آلة كالإشارة الضوئية عند مفترق الطرق.</p></div></div>",
+      "after": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"6\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">مقارنة العالمين عند هكسلي وويل والعقاد</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\"><section class=\"hikam-source-depth-item\" id=\"source-depth-h351-alternative\"><h4>هكسلي والساعة</h4><p>قبل هكسلي افتراض قوة تضمن له ألا يفعل إلا الصواب بشرط أن يصير كالساعة، ورأى أن الحرية ذات القيمة هي فعل الحق. ويرد ج. أس. ويل بأن الكائن غير القادر على الخطأ لا يكون فاعلًا للصواب اختيارًا، بل آلة ميكانيكية.</p><p class=\"hikam-source-depth-citation\">سامي عامري، مشكلة الشر ووجود الله، ص 207–208؛ J. S. Whale، The Problem of Evil، ص 33–34.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h351-alternative-2\"><h4>ضمان النجاح وغياب الضد</h4><p>في العالم الذي يعلم الإنسان فيه أنه فائز لا محالة تزول لذة الانتصار على فرصة الفشل؛ وفي عالم لا مرض فيه لا يعرف قدر العافية. ويتصل هذا بانتفاء الطموح والشوق والرجاء في العالم المتخيل.</p><p class=\"hikam-source-depth-citation\">سامي عامري، مشكلة الشر ووجود الله، ص 208.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h351-alternative-3\"><h4>العقاد: النقص والنمو والتعدد</h4><p>نفي النقص يمنع النمو وتفاوت السن والتهيؤ والاستعداد، وينفي الحاجة إلى الغذاء والدواء. ولو نفي كل حد واختلاف بين الأفراد انتهى الفرض إلى إنسان واحد كامل بلا بداية أو نهاية، أي إلى تصور إله آخر.</p><p class=\"hikam-source-depth-citation\">سامي عامري، مشكلة الشر ووجود الله، ص 209؛ العقاد، الله، ص 225–227.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h351-alternative-4\"><h4>العقاد: التغير والعلاقات</h4><p>بغير تغير وتركيب وحركة لا يكون توالي الأيام والأعوام، وبغير نقص لا يحتاج المخلوق إلى اتصال بغيره للتكملة. وفي غياب الحرمان تزول معاني الاشتياق والأمل والمجاهدة.</p><p class=\"hikam-source-depth-citation\">سامي عامري، مشكلة الشر ووجود الله، ص 209–210.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h351-alternative-5\"><h4>العقاد: الفضيلة والجزاء</h4><p>الفضيلة في اختيار الخير ولو مع المشقة واجتناب الشر ولو وافق الشهوة. فإذا ضمن الجزاء عاجلًا لكل عمل زال وجه المفاضلة، ولا يصح تحميل كل لحظة عابرة حكمة الآباد، لأن المخلوق المحدود يعيش بالانتظار.</p><p class=\"hikam-source-depth-citation\">سامي عامري، مشكلة الشر ووجود الله، ص 210.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h351-alternative-6\"><h4>الجواب الإلحادي</h4><p>في التقويم الختامي للمقارنة لا يحقق نفي الإله مطلب العدل؛ إذ يترك الظالم بلا عاقبة أخروية والمظلوم بلا انتصاف والمحسن بلا جزاء. فبتر الدنيا عن خاتمتها يسلب المأساة تمام معناها.</p><p class=\"hikam-source-depth-citation\">سامي عامري، مشكلة الشر ووجود الله، ص 210.</p></section></div></details>\n    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تمثيل هكسلي وردّ ج. أس. ويل: الساعة (ص 208)</div><p>قَبِل هكسلي أن يصير كالساعة إن ضمنت له قوة عليا ألّا يفعل إلا الصواب. وردّ ج. أس. ويل بأن «حرية» الساعة ضرورة ميكانيكية؛ فمن لا يقدر على الخطأ لا يفعل الصواب اختيارًا، بل يغدو آلة كالإشارة الضوئية عند مفترق الطرق.</p></div></div>\n    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: الفوز المضمون في اللعبة — EL10</div><p>لو ضمن لاعبٌ الفوز في كل جولة قبل أن يبدأ اللعب، لفقد لذة الانتصار على احتمال الخسارة؛ كذلك يفقد النجاح مع ضمانه لذة الإنجاز.</p></div></div>"
+    },
+    {
+      "path": "src/chapters/subtopic-3-5.html",
+      "id": "3-5-2",
+      "e": "E1",
+      "anchor": "source-depth-h352-material",
+      "before": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"3\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">حدود الاحتجاج على المادية</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\"><section class=\"hikam-source-depth-item\" id=\"source-depth-h352-material\"><h4>المنطلق</h4><p>المقصود في الاعتراض من يلحد بسبب مشكلة الشر ولا يقبل الحلول الإسلامية لها، ثم لا يؤمن إلا بالمادية. فالسؤال عن اتساق استقباحه الشر مع المرجعية التي اختارها.</p><p class=\"hikam-source-depth-citation\">أحمد إبراهيم، اختراق عقل، ص 276–277.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h352-material-2\"><h4>المصلحة والضرر</h4><p>على فرض الصراع من أجل المصلحة الشخصية أساسًا للحياة، يكون لإحراز المصلحة آثار سلبية على الغير، ويغدو التألم لآلامهم في هذه الحجة عائقًا أمام الفاعل.</p><p class=\"hikam-source-depth-citation\">أحمد إبراهيم، اختراق عقل، ص 277.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h352-material-3\"><h4>وجه السادية في الحجة</h4><p>ليس الضرر في السادية مجرد تبعة سلبية للصراع؛ بل يصبح ضرر الغير نفسه مصلحة شخصية من حيث التلذذ به. وبهذا يقرر الاحتجاج أنها أكثر انسجامًا مع تلك النظرة المادية.</p><p class=\"hikam-source-depth-citation\">أحمد إبراهيم، اختراق عقل، ص 277.</p></section></div></details>",
+      "after": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"3\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">حدود الاحتجاج على المادية</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\"><section class=\"hikam-source-depth-item\" id=\"source-depth-h352-material\"><h4>المنطلق</h4><p>المقصود في الاعتراض من يلحد بسبب مشكلة الشر ولا يقبل الحلول الإسلامية لها، ثم لا يؤمن إلا بالمادية. فالسؤال عن اتساق استقباحه الشر مع المرجعية التي اختارها.</p><p class=\"hikam-source-depth-citation\">أحمد إبراهيم، اختراق عقل، ص 276–277.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h352-material-2\"><h4>المصلحة والضرر</h4><p>على فرض الصراع من أجل المصلحة الشخصية أساسًا للحياة، يكون لإحراز المصلحة آثار سلبية على الغير، ويغدو التألم لآلامهم في هذه الحجة عائقًا أمام الفاعل.</p><p class=\"hikam-source-depth-citation\">أحمد إبراهيم، اختراق عقل، ص 277.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h352-material-3\"><h4>وجه السادية في الحجة</h4><p>ليس الضرر في السادية مجرد تبعة سلبية للصراع؛ بل يصبح ضرر الغير نفسه مصلحة شخصية من حيث التلذذ به. وبهذا يقرر الاحتجاج أنها أكثر انسجامًا مع تلك النظرة المادية.</p><p class=\"hikam-source-depth-citation\">أحمد إبراهيم، اختراق عقل، ص 277.</p></section></div></details>\n    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: لعبة جمع النقاط — EL10</div><p>في لعبة لا يُحتسب فيها إلا رصيد اللاعب، تُقاس خسارة خصمه بأثرها في مكسبه؛ كذلك يتجه منطق المصلحة الشخصية إلى النفع الذاتي.</p></div></div>"
+    },
+    {
+      "path": "src/chapters/subtopic-3-5.html",
+      "id": "3-5-2",
+      "e": "E2",
+      "anchor": "source-depth-h352-test",
+      "before": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"3\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">اعتراض العلم السابق وفرع الشيطان</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\"><section class=\"hikam-source-depth-item\" id=\"source-depth-h352-test\"><h4>اعتراض الاختبار</h4><p>مبنى الاعتراض أن الاختبار لا حاجة إليه إذا كانت نتيجته معلومة؛ لكن متعلق الاختبار إظهار الأعمال لإقامة الحجة، لا اكتساب علم لم يكن حاصلًا.</p><p class=\"hikam-source-depth-citation\">أحمد إبراهيم، اختراق عقل، ص 274.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h352-test-2\"><h4>فرع الشيطان</h4><p>في السؤال الخامس يرد تعليل آخر للشر بالشيطان، ويعترض المخطط بأن الله إن كان كلي القدرة استطاع القضاء عليه. ولا يتوقف الجواب على دعوى العجز عن المنع، بل على الاختبار والحكم المتقدمة.</p><p class=\"hikam-source-depth-citation\">أحمد إبراهيم، اختراق عقل، ص 274.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h352-test-3\"><h4>قيام الحجة</h4><p>تقوم الحجة بما علم الإنسان أنه عمله بإرادته الحرة الحقيقية، لا بمجرد العلم الأزلي لله بما سيقع منه.</p><p class=\"hikam-source-depth-citation\">أحمد إبراهيم، اختراق عقل، ص 274.</p></section></div></details>",
+      "after": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"3\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">اعتراض العلم السابق وفرع الشيطان</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\"><section class=\"hikam-source-depth-item\" id=\"source-depth-h352-test\"><h4>اعتراض الاختبار</h4><p>مبنى الاعتراض أن الاختبار لا حاجة إليه إذا كانت نتيجته معلومة؛ لكن متعلق الاختبار إظهار الأعمال لإقامة الحجة، لا اكتساب علم لم يكن حاصلًا.</p><p class=\"hikam-source-depth-citation\">أحمد إبراهيم، اختراق عقل، ص 274.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h352-test-2\"><h4>فرع الشيطان</h4><p>في السؤال الخامس يرد تعليل آخر للشر بالشيطان، ويعترض المخطط بأن الله إن كان كلي القدرة استطاع القضاء عليه. ولا يتوقف الجواب على دعوى العجز عن المنع، بل على الاختبار والحكم المتقدمة.</p><p class=\"hikam-source-depth-citation\">أحمد إبراهيم، اختراق عقل، ص 274.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h352-test-3\"><h4>قيام الحجة</h4><p>تقوم الحجة بما علم الإنسان أنه عمله بإرادته الحرة الحقيقية، لا بمجرد العلم الأزلي لله بما سيقع منه.</p><p class=\"hikam-source-depth-citation\">أحمد إبراهيم، اختراق عقل، ص 274.</p></section></div></details>\n    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: المعلّم والامتحان — EL10</div><p>لو علم معلّم يقينًا ما سيكتبه الطالب، بقي للامتحان دور إظهار عمله؛ كذلك الابتلاء لإظهار أفعال العباد وإقامة الحجة، لا لاكتساب علم جديد.</p></div></div>"
+    },
+    {
+      "path": "src/chapters/subtopic-3-5.html",
+      "id": "3-5-2",
+      "e": "E3",
+      "anchor": "source-depth-h352-possible",
+      "before": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"3\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">المسار الأخير من الشكل ٤١</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\"><section class=\"hikam-source-depth-item\" id=\"source-depth-h352-possible\"><h4>السؤال السادس</h4><p>هل يستطيع الله خلق كون بدون شر؟ الجواب نعم دون قيد الحرية الوارد في السؤال الثامن.</p><p class=\"hikam-source-depth-citation\">أحمد إبراهيم، اختراق عقل، ص 274.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h352-possible-2\"><h4>السؤال السابع</h4><p>عدم خلقه خاليًا من الشر متعلق بالاختبار وبحرية الاختيار، وغيرهما أيضًا من الحكم. واعتراض العلم السابق مردود بالفرق بين العلم وظهور العمل.</p><p class=\"hikam-source-depth-citation\">أحمد إبراهيم، اختراق عقل، ص 275.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h352-possible-3\"><h4>السؤال الثامن</h4><p>يوصل المخطط جواب نعم إلى إعادة السؤال عن سبب عدم خلق كون بلا شر، والنفي إلى نفي كمال القدرة. أما المطلوب بمعناه المحلّل فإثبات حرية اختيار الشر وسلبها، فلا يصح الحصر في هذين الجوابين.</p><p class=\"hikam-source-depth-citation\">أحمد إبراهيم، اختراق عقل، ص 275.</p></section></div></details>",
+      "after": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"3\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">المسار الأخير من الشكل ٤١</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\"><section class=\"hikam-source-depth-item\" id=\"source-depth-h352-possible\"><h4>السؤال السادس</h4><p>هل يستطيع الله خلق كون بدون شر؟ الجواب نعم دون قيد الحرية الوارد في السؤال الثامن.</p><p class=\"hikam-source-depth-citation\">أحمد إبراهيم، اختراق عقل، ص 274.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h352-possible-2\"><h4>السؤال السابع</h4><p>عدم خلقه خاليًا من الشر متعلق بالاختبار وبحرية الاختيار، وغيرهما أيضًا من الحكم. واعتراض العلم السابق مردود بالفرق بين العلم وظهور العمل.</p><p class=\"hikam-source-depth-citation\">أحمد إبراهيم، اختراق عقل، ص 275.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h352-possible-3\"><h4>السؤال الثامن</h4><p>يوصل المخطط جواب نعم إلى إعادة السؤال عن سبب عدم خلق كون بلا شر، والنفي إلى نفي كمال القدرة. أما المطلوب بمعناه المحلّل فإثبات حرية اختيار الشر وسلبها، فلا يصح الحصر في هذين الجوابين.</p><p class=\"hikam-source-depth-citation\">أحمد إبراهيم، اختراق عقل، ص 275.</p></section></div></details>\n    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: المربع المستدير — EL10</div><p>طلب رسم مربع مستدير يجمع وصفين متناقضين، فلا يدل امتناعه على عجز الرسّام؛ كذلك طلب حرية اختيار الشر مع نفي تلك الحرية تناقض.</p></div></div>"
+    },
+    {
+      "path": "src/chapters/subtopic-3-5.html",
+      "id": "3-5-3",
+      "e": "E2",
+      "anchor": "source-depth-h353-ghina",
+      "before": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"3\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">شواهد الكمال والغنى</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\"><section class=\"hikam-source-depth-item\" id=\"source-depth-h353-ghina\"><h4>الملك والغنى</h4><p>ملك السماوات والأرض لله؛ وهو الغني الحميد. وتفتقر إليه الخلائق، ولا يفتقر هو إلى شيء منها.</p><p class=\"hikam-source-depth-citation\">مركز المعارف للمناهج والمتون التعليمية، أجوبة الشبهات العقدية، الجزء الثالث، الدرس الخامس، ص 59؛ لقمان 26، فاطر 15.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h353-ghina-2\"><h4>كمال الذات والتنزيه</h4><p>له الأسماء الحسنى، وهو منزّه عن اتخاذ الولد وعن كل نقص واحتياج. وليس فعل الخلق سبيلًا إلى تحصيل كمال لم يكن له.</p><p class=\"hikam-source-depth-citation\">مركز المعارف للمناهج والمتون التعليمية، أجوبة الشبهات العقدية، الجزء الثالث، الدرس الخامس، ص 59؛ طه 8، يونس 68.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h353-ghina-3\"><h4>التقدير والهداية</h4><p>غاية المخلوق مرتبطة بتقديره وهدايته، لا باستكمال الفاعل الإلهي بفعله. ومعنى نفي العبث يتصل أيضًا برجوع الخلق إلى الله.</p><p class=\"hikam-source-depth-citation\">مركز المعارف للمناهج والمتون التعليمية، أجوبة الشبهات العقدية، الجزء الثالث، الدرس الخامس، ص 59؛ المؤمنون 115، الأعلى 3.</p></section></div></details>",
+      "after": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"3\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">شواهد الكمال والغنى</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\"><section class=\"hikam-source-depth-item\" id=\"source-depth-h353-ghina\"><h4>الملك والغنى</h4><p>ملك السماوات والأرض لله؛ وهو الغني الحميد. وتفتقر إليه الخلائق، ولا يفتقر هو إلى شيء منها.</p><p class=\"hikam-source-depth-citation\">مركز المعارف للمناهج والمتون التعليمية، أجوبة الشبهات العقدية، الجزء الثالث، الدرس الخامس، ص 59؛ لقمان 26، فاطر 15.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h353-ghina-2\"><h4>كمال الذات والتنزيه</h4><p>له الأسماء الحسنى، وهو منزّه عن اتخاذ الولد وعن كل نقص واحتياج. وليس فعل الخلق سبيلًا إلى تحصيل كمال لم يكن له.</p><p class=\"hikam-source-depth-citation\">مركز المعارف للمناهج والمتون التعليمية، أجوبة الشبهات العقدية، الجزء الثالث، الدرس الخامس، ص 59؛ طه 8، يونس 68.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h353-ghina-3\"><h4>التقدير والهداية</h4><p>غاية المخلوق مرتبطة بتقديره وهدايته، لا باستكمال الفاعل الإلهي بفعله. ومعنى نفي العبث يتصل أيضًا برجوع الخلق إلى الله.</p><p class=\"hikam-source-depth-citation\">مركز المعارف للمناهج والمتون التعليمية، أجوبة الشبهات العقدية، الجزء الثالث، الدرس الخامس، ص 59؛ المؤمنون 115، الأعلى 3.</p></section></div></details>\n    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: نور الشمس وانتفاع النبات — EL10</div><p>ينتفع النبات بضوء الشمس، وليس إشراقها لأجل أن يردّ إليها النبات ضوءًا؛ كذلك الغاية تكميل المخلوقات، لا استكمال الله بشيء من أفعاله.</p></div></div>"
+    },
+    {
+      "path": "src/chapters/subtopic-3-5.html",
+      "id": "3-5-3",
+      "e": "E3",
+      "anchor": "source-depth-h353-choice",
+      "before": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"3\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">الفطرة والهداية وبيئة الاختبار</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\"><section class=\"hikam-source-depth-item\" id=\"source-depth-h353-choice\"><h4>تمييز الحق من الباطل</h4><p>الفطرة دافع ذاتي كامن في أصل الخلقة، به يميز الإنسان الخير والشر والحق والباطل، ويميل إلى الخير وينفر من الشر. وشاهد ذلك آية الفطرة وإلهام النفس فجورها وتقواها.</p><p class=\"hikam-source-depth-citation\">مركز المعارف للمناهج والمتون التعليمية، أجوبة الشبهات العقدية، الجزء الثالث، الدرس السادس، ص 70؛ الروم 30، الشمس 7–10.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h353-choice-2\"><h4>إقبال الإنسان وإعراضه</h4><p>حبب الله إلى الناس الإيمان وزينه في قلوبهم وكره إليهم الكفر والفسوق والعصيان. ومع وصول الهداية قد يختار الإنسان الإعراض؛ فلا يرد تسافله إلى أصل خلقته.</p><p class=\"hikam-source-depth-citation\">مركز المعارف للمناهج والمتون التعليمية، أجوبة الشبهات العقدية، الجزء الثالث، الدرس السادس، ص 70–71؛ الحجرات 7، الفرقان 43–44.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h353-choice-3\"><h4>القوة والفعل</h4><p>لا يتهيأ اختبار الاختيار إلا في بيئة تتزاحم فيها المنافع. وهذه صفة النشأة الدنيوية التي يتحرك فيها الموجود من القوة إلى الفعل وبين الوجدان والفقدان.</p><p class=\"hikam-source-depth-citation\">مركز المعارف للمناهج والمتون التعليمية، أجوبة الشبهات العقدية، الجزء الثالث، الدرس السادس، ص 70.</p></section></div></details>",
+      "after": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"3\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">الفطرة والهداية وبيئة الاختبار</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\"><section class=\"hikam-source-depth-item\" id=\"source-depth-h353-choice\"><h4>تمييز الحق من الباطل</h4><p>الفطرة دافع ذاتي كامن في أصل الخلقة، به يميز الإنسان الخير والشر والحق والباطل، ويميل إلى الخير وينفر من الشر. وشاهد ذلك آية الفطرة وإلهام النفس فجورها وتقواها.</p><p class=\"hikam-source-depth-citation\">مركز المعارف للمناهج والمتون التعليمية، أجوبة الشبهات العقدية، الجزء الثالث، الدرس السادس، ص 70؛ الروم 30، الشمس 7–10.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h353-choice-2\"><h4>إقبال الإنسان وإعراضه</h4><p>حبب الله إلى الناس الإيمان وزينه في قلوبهم وكره إليهم الكفر والفسوق والعصيان. ومع وصول الهداية قد يختار الإنسان الإعراض؛ فلا يرد تسافله إلى أصل خلقته.</p><p class=\"hikam-source-depth-citation\">مركز المعارف للمناهج والمتون التعليمية، أجوبة الشبهات العقدية، الجزء الثالث، الدرس السادس، ص 70–71؛ الحجرات 7، الفرقان 43–44.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h353-choice-3\"><h4>القوة والفعل</h4><p>لا يتهيأ اختبار الاختيار إلا في بيئة تتزاحم فيها المنافع. وهذه صفة النشأة الدنيوية التي يتحرك فيها الموجود من القوة إلى الفعل وبين الوجدان والفقدان.</p><p class=\"hikam-source-depth-citation\">مركز المعارف للمناهج والمتون التعليمية، أجوبة الشبهات العقدية، الجزء الثالث، الدرس السادس، ص 70.</p></section></div></details>\n    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: البوصلة والاختيار — EL10</div><p>تدل البوصلة المسافر على الاتجاه، لكنه يستطيع أن يخالفها في سيره؛ كذلك تدعو الفطرة إلى الخير وتنفر من الشر، ولا تسلب الإنسان اختياره.</p></div></div>"
+    },
+    {
+      "path": "src/chapters/subtopic-3-5.html",
+      "id": "3-5-3",
+      "e": "DDT",
+      "anchor": "source-depth-h353-ddt",
+      "before": "<p>في القراءة الملحقة يربط محمد حسن قدران قراملكي <bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\" data-person-name=\"PN-022\">(Ahad&nbsp;Faramarz&nbsp;Qaramaleki)</bdi> شيوع بعض الأمراض بالتقدم العلمي مع إهمال القواعد الصحية: فمبيد D.D.T يقضي على الآفات الزراعية، لكن بقاياه تصل إلى الإنسان عبر النبات أو لحوم المواشي. وينسب قراملكي هذا الضرر إلى عدم مراعاة الإنسان للقواعد الصحية، لا إلى الخلق الإلهي.</p>\n<details class=\"hikam-source-depth-inline\" data-depth-count=\"2\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">القراءة الملحقة: منشأ الضرر</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\"><section class=\"hikam-source-depth-item\" id=\"source-depth-h353-ddt\"><h4>طريق الانتقال في مثال قراملكي</h4><p>في المثال المذكور تتراكم المادة في النباتات؛ وقد تصل إلى الإنسان مباشرة عبر تناول النبات أو بواسطة تناول لحوم المواشي المتغذية عليه. ويذكر قراملكي السرطان ضمن ما ينسبه إلى هذا الضرر.</p><p class=\"hikam-source-depth-citation\">مركز المعارف للمناهج والمتون التعليمية، أجوبة الشبهات العقدية، الجزء الثالث، الدرس الخامس، ص 65؛ محمد حسن قدران قراملكي، أجوبة الشبهات الكلامية، ج 2، ص 189.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h353-ddt-2\"><h4>التقدم واستعمال الوسائل</h4><p>لا ينفي ما يستحدثه التقدم العلمي من أضرار ما تهيئه وسائله من منافع؛ وفي هذا المثال تعود جهة الضرر إلى عدم مراعاة الإنسان للقواعد الصحية.</p><p class=\"hikam-source-depth-citation\">مركز المعارف للمناهج والمتون التعليمية، أجوبة الشبهات العقدية، الجزء الثالث، الدرس الخامس، ص 65؛ قراملكي، أجوبة الشبهات الكلامية، ج 2، ص 189.</p></section></div></details>",
+      "after": "<p>يربط محمد حسن قدران قراملكي <bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\" data-person-name=\"PN-022\">(Ahad&nbsp;Faramarz&nbsp;Qaramaleki)</bdi> شيوع بعض الأمراض بالتقدم العلمي مع إهمال القواعد الصحية.</p>\n<details class=\"hikam-source-depth-inline\" data-depth-count=\"2\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">القراءة الملحقة: منشأ الضرر</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\"><section class=\"hikam-source-depth-item\" id=\"source-depth-h353-ddt\"><h4>طريق الانتقال في مثال قراملكي</h4><p>في المثال المذكور تتراكم المادة في النباتات؛ وقد تصل إلى الإنسان مباشرة عبر تناول النبات أو بواسطة تناول لحوم المواشي المتغذية عليه. ويذكر قراملكي السرطان ضمن ما ينسبه إلى هذا الضرر.</p><p class=\"hikam-source-depth-citation\">مركز المعارف للمناهج والمتون التعليمية، أجوبة الشبهات العقدية، الجزء الثالث، الدرس الخامس، ص 65؛ محمد حسن قدران قراملكي، أجوبة الشبهات الكلامية، ج 2، ص 189.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h353-ddt-2\"><h4>التقدم واستعمال الوسائل</h4><p>لا ينفي ما يستحدثه التقدم العلمي من أضرار ما تهيئه وسائله من منافع؛ وفي هذا المثال تعود جهة الضرر إلى عدم مراعاة الإنسان للقواعد الصحية.</p><p class=\"hikam-source-depth-citation\">مركز المعارف للمناهج والمتون التعليمية، أجوبة الشبهات العقدية، الجزء الثالث، الدرس الخامس، ص 65؛ قراملكي، أجوبة الشبهات الكلامية، ج 2، ص 189.</p></section></div></details>\n    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مثال قراملكي: مبيد D.D.T وانتقال الضرر (ص 65)</div><p>يقضي مبيد D.D.T على الآفات الزراعية، لكن بقاياه تترسّب في النباتات وتصل إلى الإنسان مباشرةً بتناولها، أو بواسطة تناول لحوم المواشي التي تتغذّى عليها، فتتسبّب في أمراض. فجهة الضرر في هذا المثال عدم مراعاة الإنسان للقواعد الصحية، لا الخلق الإلهي.</p></div></div>"
+    },
+    {
+      "path": "src/chapters/subtopic-3-6.html",
+      "id": "3-6-1",
+      "e": "E5",
+      "anchor": "h361-depth-spinoza-context",
+      "before": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"2\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">تاريخ الاعتراضات وأمثلة الخوارق</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\">\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h361-p4\"><h4>دلالة العناية الخاصة</h4><p>قد يدل الخارق على إجابة طلب أو نصرة نبي أو المؤمنين في محنة، أو إكرامهم بعطاء أو تأييدهم ببرهان. ودلالة القانون على العناية بوجه عام أوسع من هذه الدلالة الخاصة.</p><p class=\"hikam-source-depth-citation\">سامي عامري، براهين النبوة، ص 48–49.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"h361-depth-spinoza-context\"><h4>من نقد الكتاب المقدس إلى بحث الإمكان</h4><p>أثار كتاب سبينوزا في القرن السابع عشر حركة نقد النص الكتابي، ولكن ضعف أصول اعتراضاته واستنباطاته في مسألة الخوارق جعل الجدل الجاد فيها يتأخر إلى كتاب هيوم «بحث في المعرفة الإنسانية». ومن أمثلة الخوارق التي لا يحملها فرض الجهل بالعلل الطبيعية: قلب العصا حيّة، وإبراء الأكمه الذي ولد أعمى، وانشقاق القمر. والحجة على منكر خارقيتها.</p><p class=\"hikam-source-depth-citation\">سامي عامري، براهين النبوة، ص 48–50.</p></section>\n</div></details>",
+      "after": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"2\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">تاريخ الاعتراضات وأمثلة الخوارق</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\">\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h361-p4\"><h4>دلالة العناية الخاصة</h4><p>قد يدل الخارق على إجابة طلب أو نصرة نبي أو المؤمنين في محنة، أو إكرامهم بعطاء أو تأييدهم ببرهان. ودلالة القانون على العناية بوجه عام أوسع من هذه الدلالة الخاصة.</p><p class=\"hikam-source-depth-citation\">سامي عامري، براهين النبوة، ص 48–49.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"h361-depth-spinoza-context\"><h4>من نقد الكتاب المقدس إلى بحث الإمكان</h4><p>أثار كتاب سبينوزا في القرن السابع عشر حركة نقد النص الكتابي، ولكن ضعف أصول اعتراضاته واستنباطاته في مسألة الخوارق جعل الجدل الجاد فيها يتأخر إلى كتاب هيوم «بحث في المعرفة الإنسانية». ومن أمثلة الخوارق التي لا يحملها فرض الجهل بالعلل الطبيعية: قلب العصا حيّة، وإبراء الأكمه الذي ولد أعمى، وانشقاق القمر. والحجة على منكر خارقيتها.</p><p class=\"hikam-source-depth-citation\">سامي عامري، براهين النبوة، ص 48–50.</p></section>\n</div></details>\n    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: صانع الساعة وعقربها — EL10</div><p>قد يحرّك صانع الساعة عقربها عمدًا ليُظهر قدرته على ضبطها، لا لإصلاح عطل؛ كذلك المعجزة تُظهر سلطان الخالق على قوانين الكون، لا خللًا في صنعه.</p></div></div>"
+    },
+    {
+      "path": "src/chapters/subtopic-3-6.html",
+      "id": "3-6-2",
+      "e": "E1",
+      "anchor": "source-depth-h362-p1",
+      "before": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"3\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">تعريف المذهب وخصوصية مصطلحاته</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\">\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h362-p1\"><h4>دلالة الرب في اللغة والقرآن</h4><p>يطلق ابن الأثير <bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\" data-person-name=\"PN-183\">(Ibn&nbsp;al-Athir)</bdi> في النهاية لفظ الرب على المالك والسيد والمدبر والمربي والقيّم والمنعم. والإقرار بخالق يعتزل تدبير الخلق لا يستوفي هذه الدلالة. وقد اقترنت الهداية بالخلق في قوله تعالى: ﴿رَبُّنَا الَّذِي أَعْطَى كُلَّ شَيْءٍ خَلْقَهُ ثُمَّ هَدَى﴾ [طه: 50]، وفي سورة الأعلى (1–5).</p><p class=\"hikam-source-depth-citation\">حسين أحمد الخشن، عالم دون أنبياء!، ص 13–14.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"h362-depth-solomon\"><h4>تعريف سولومون ونطاق إنكار الوحي</h4><p>يقبل روبرت س. سولومون في تعريف الربوبية عادة صورة من الدليل الكوني، وينفي تبرير الاعتقاد بالعناية الخاصة، ويرفض الصفات التشبيهية والقصص التوراتية. وفي تعريفات أخرى يميل معظم الربوبيين إلى رفض الخوارق كالنبوات والمعجزات، ويجعلون خطة الخلق ثابتة؛ ويعدون ما ينسبه أهل الأديان إلى الوحي تفسيرات بشرية. ونقل سولومون شيوع الربوبية بين العلماء المتدينين في القرن الثامن عشر.</p><p class=\"hikam-source-depth-citation\">حسين أحمد الخشن، عالم دون أنبياء!، ص 11–12.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"h362-depth-din\"><h4>وحدة الدين وتعدد الشرائع</h4><p>في القرآن لفظ الدين مفردًا، وروح الرسالات وأهدافها واحدة؛ وفي سورة الشورى (13) وصية بإقامة الدين وعدم التفرق فيه. أما اختلاف الشرائع فله شاهد في قوله تعالى: ﴿لِكُلٍّ جَعَلْنَا مِنْكُمْ شِرْعَةً وَمِنْهَاجًا﴾ [المائدة: 48]. واستعمال جمع «الأديان» قد يجري على الاصطلاح الشائع مع بقاء هذا التمييز.</p><p class=\"hikam-source-depth-citation\">حسين أحمد الخشن، عالم دون أنبياء!، ص 15–16.</p></section>\n</div></details>",
+      "after": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"3\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">تعريف المذهب وخصوصية مصطلحاته</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\">\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h362-p1\"><h4>دلالة الرب في اللغة والقرآن</h4><p>يطلق ابن الأثير <bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\" data-person-name=\"PN-183\">(Ibn&nbsp;al-Athir)</bdi> في النهاية لفظ الرب على المالك والسيد والمدبر والمربي والقيّم والمنعم. والإقرار بخالق يعتزل تدبير الخلق لا يستوفي هذه الدلالة. وقد اقترنت الهداية بالخلق في قوله تعالى: ﴿رَبُّنَا الَّذِي أَعْطَى كُلَّ شَيْءٍ خَلْقَهُ ثُمَّ هَدَى﴾ [طه: 50]، وفي سورة الأعلى (1–5).</p><p class=\"hikam-source-depth-citation\">حسين أحمد الخشن، عالم دون أنبياء!، ص 13–14.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"h362-depth-solomon\"><h4>تعريف سولومون ونطاق إنكار الوحي</h4><p>يقبل روبرت س. سولومون في تعريف الربوبية عادة صورة من الدليل الكوني، وينفي تبرير الاعتقاد بالعناية الخاصة، ويرفض الصفات التشبيهية والقصص التوراتية. وفي تعريفات أخرى يميل معظم الربوبيين إلى رفض الخوارق كالنبوات والمعجزات، ويجعلون خطة الخلق ثابتة؛ ويعدون ما ينسبه أهل الأديان إلى الوحي تفسيرات بشرية. ونقل سولومون شيوع الربوبية بين العلماء المتدينين في القرن الثامن عشر.</p><p class=\"hikam-source-depth-citation\">حسين أحمد الخشن، عالم دون أنبياء!، ص 11–12.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"h362-depth-din\"><h4>وحدة الدين وتعدد الشرائع</h4><p>في القرآن لفظ الدين مفردًا، وروح الرسالات وأهدافها واحدة؛ وفي سورة الشورى (13) وصية بإقامة الدين وعدم التفرق فيه. أما اختلاف الشرائع فله شاهد في قوله تعالى: ﴿لِكُلٍّ جَعَلْنَا مِنْكُمْ شِرْعَةً وَمِنْهَاجًا﴾ [المائدة: 48]. واستعمال جمع «الأديان» قد يجري على الاصطلاح الشائع مع بقاء هذا التمييز.</p><p class=\"hikam-source-depth-citation\">حسين أحمد الخشن، عالم دون أنبياء!، ص 15–16.</p></section>\n</div></details>\n    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: صنع الساعة وتدبيرها — EL10</div><p>من صنع ساعة ثم انقطع عن تدبيرها كان صانعها، لا متولّي تدبيرها؛ كذلك تدل الربوبية على دوام تدبير الخلق، لا مجرد إيجادهم.</p></div></div>"
+    },
+    {
+      "path": "src/chapters/subtopic-3-6.html",
+      "id": "3-6-4",
+      "e": "E2",
+      "anchor": "source-depth-h364-p1",
+      "before": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"1\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">قسمة البراهمة ومدلول تعليم الكتاب والحكمة</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\">\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h364-p1\"><h4>موضع الاستدلال</h4><p>الاعتراض إما إنكار إمكانية ابتعاث الأنبياء وإما نفي الطائل منه. ويثبت تعليم ما لم يكن الناس يعلمونه أن قسطًا من التعاليم خارج دائرة العلم الاعتيادي عند البشر.</p><p class=\"hikam-source-depth-citation\">عبد الحسين خسروپناه، الكلام الإسلامي المعاصر، ج ٢، ص 109.</p></section>\n</div></details>",
+      "after": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"1\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">قسمة البراهمة ومدلول تعليم الكتاب والحكمة</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\">\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h364-p1\"><h4>موضع الاستدلال</h4><p>الاعتراض إما إنكار إمكانية ابتعاث الأنبياء وإما نفي الطائل منه. ويثبت تعليم ما لم يكن الناس يعلمونه أن قسطًا من التعاليم خارج دائرة العلم الاعتيادي عند البشر.</p><p class=\"hikam-source-depth-citation\">عبد الحسين خسروپناه، الكلام الإسلامي المعاصر، ج ٢، ص 109.</p></section>\n</div></details>\n    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: المصباح وحدود إضاءته — EL10</div><p>لا يدل عدم إضاءة المصباح لما وراء الجدار على عدم وجوده؛ كذلك سكوت العقل عن حكمٍ لا يعني حكمه بمخالفة ما جاء به الوحي.</p></div></div>"
+    },
+    {
+      "path": "src/chapters/subtopic-3-6.html",
+      "id": "3-6-4",
+      "e": "E1",
+      "anchor": "source-depth-h364-p3",
+      "before": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"2\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">حدود الوسائل ووجه الملازمة</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\">\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h364-p3\"><h4>واجب الوجود والحكمة</h4><p>استفاد نصير الدين الطوسي من وجوب الوجود في استنباط صفات الكمال الإلهي. والكامل المحض فيّاض بالكمال، لا بالنقص؛ فإرادة نقص المخلوق تعني رجوع النقص إلى الفاعل. ومن ثم تلزم غاية رفع نقص الفعل مع كون غاية الفاعل ذاته.</p><p class=\"hikam-source-depth-citation\">عبد الحسين خسروپناه، الكلام الإسلامي المعاصر، ج ٢، ص 115–116.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h364-p3-2\"><h4>احتمال وسائل أخرى</h4><p>الحس والعقل والضمير وسائل عامة معينة، وليست كافية لتحقيق الكمال. ولعلّ عشرات الطرق الأخرى لم تُمنح للإنسان؛ وقد يكون سبب ذلك عدم قابليته لأكثر مما أُعطي، مثل الكأس المحدودة السعة التي لا تتقبل ماءً يزيد على سعتها. هذا احتمال لسبب عدم منح الوسائل الأخرى، لا دعوى استقصاء جميع الطرق.</p><p class=\"hikam-source-depth-citation\">عبد الحسين خسروپناه، الكلام الإسلامي المعاصر، ج ٢، ص 117–118.</p></section>\n</div></details>\n    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مثال المصدر: الكأس المحدودة السعة (ص 117)</div><p>الكأس المحدودة السعة لا تتقبل ماءً يزيد على سعتها. فلعل عدم منح البشر وسائل أخرى للهداية ناشئ عن عدم قابليتهم لأكثر مما أُعطوا؛ لا عن حصر جميع الوسائل الممكنة فيما نملكه.</p></div></div>",
+      "after": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"2\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">حدود الوسائل ووجه الملازمة</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\">\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h364-p3\"><h4>واجب الوجود والحكمة</h4><p>استفاد نصير الدين الطوسي من وجوب الوجود في استنباط صفات الكمال الإلهي. والكامل المحض فيّاض بالكمال، لا بالنقص؛ فإرادة نقص المخلوق تعني رجوع النقص إلى الفاعل. ومن ثم تلزم غاية رفع نقص الفعل مع كون غاية الفاعل ذاته.</p><p class=\"hikam-source-depth-citation\">عبد الحسين خسروپناه، الكلام الإسلامي المعاصر، ج ٢، ص 115–116.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h364-p3-2\"><h4>احتمال وسائل أخرى</h4><p>الحس والعقل والضمير وسائل عامة معينة، وليست كافية لتحقيق الكمال. ولعلّ عشرات الطرق الأخرى لم تُمنح للإنسان؛ وقد يكون سبب ذلك عدم قابليته لأكثر مما أُعطي، مثل الكأس المحدودة السعة التي لا تتقبل ماءً يزيد على سعتها. هذا احتمال لسبب عدم منح الوسائل الأخرى، لا دعوى استقصاء جميع الطرق.</p><p class=\"hikam-source-depth-citation\">عبد الحسين خسروپناه، الكلام الإسلامي المعاصر، ج ٢، ص 117–118.</p></section>\n</div></details>\n    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مثال المصدر: الكأس المحدودة السعة (ص 117)</div><p>الكأس المحدودة السعة لا تتقبل ماءً يزيد على سعتها. فلعل عدم منح البشر وسائل أخرى للهداية ناشئ عن عدم قابليتهم لأكثر مما أُعطوا؛ لا عن حصر جميع الوسائل الممكنة فيما نملكه.</p></div></div>\n    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: شاشة الجهاز وحدود المعلومات — EL10</div><p>قد تُظهر شاشة الجهاز بعض المعلومات دون أن تُظهر كل ما يلزم لتشغيله؛ كذلك لا تكفي وسائل المعرفة الاعتيادية لمعرفة طريق السعادة الأخروية.</p></div></div>"
+    },
+    {
+      "path": "src/chapters/subtopic-3-6.html",
+      "id": "3-6-5",
+      "e": "E1",
+      "anchor": "source-depth-h365-p1",
+      "before": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"3\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">أصل الفطرة والبرهان على الضرورات</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\">\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h365-p1\"><h4>الضرورة العقلية والفطرية</h4><p>الإيمان ليس انفعالًا عاطفيًا ولا تجربة عرفانية مجردة؛ بل تصديق يقيني ينبع من الغريزة ويقوم على البرهان. ومن القوى الفطرية التمييز بين الحق والباطل والحسن والقبيح، وإدراك أن لكل حادث سببًا وأن الكل أعظم من الجزء. فكما تستقر هذه الضرورات في النفس تستقر معرفة الخالق في سليم الفطرة الذي لم يتعرض للمؤثرات الخارجية.</p><p class=\"hikam-source-depth-citation\">سلطان بن عبد الرحمن العميري، ظاهرة نقد الدين في الفكر الغربي الحديث، ص 15–16.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h365-p1-2\"><h4>امتناع كون المعارف كلها نظرية</h4><p>المستند إما نفس القضية، فيلزم الدور، أو قضية غيرها؛ فإن كانت تلك القضية نظرية احتاجت إلى مستند آخر، وهكذا بلا نهاية. والمعارف ليست كلها ضرورية أيضًا، لكون ذلك مخالفًا لواقع الاكتساب. وفي تقرير ابن تيمية <bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\" data-person-name=\"PN-196\">(Ibn&nbsp;Taymiyya)</bdi>: الإنسان حادث وعلمه حادث، فلو لم يحصل له علم إلا بعد علم سابق لما حصل له علم ابتداء.</p><p class=\"hikam-source-depth-citation\">سلطان بن عبد الرحمن العميري، ظاهرة نقد الدين في الفكر الغربي الحديث، ص 17–18.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h365-p1-3\"><h4>الإطلاق المعرفي</h4><p>المعرفة النظرية المستفادة من الخبرة والتجربة والتأمل لا تنضبط إن اضطربت مبادئها الأولى. وفاقد الشيء لا يعطيه؛ فالمعارف الحسية والعقلية القاصرة لا تُنشئ الإطلاق. الضرورات التي يدركها العقل من خلق الله وفطرته، وبها تُبنى التصورات الكلية ويُتوصل إلى اليقين.</p><p class=\"hikam-source-depth-citation\">سلطان بن عبد الرحمن العميري، ظاهرة نقد الدين في الفكر الغربي الحديث، ص 18.</p></section>\n</div></details>",
+      "after": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"3\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">أصل الفطرة والبرهان على الضرورات</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\">\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h365-p1\"><h4>الضرورة العقلية والفطرية</h4><p>الإيمان ليس انفعالًا عاطفيًا ولا تجربة عرفانية مجردة؛ بل تصديق يقيني ينبع من الغريزة ويقوم على البرهان. ومن القوى الفطرية التمييز بين الحق والباطل والحسن والقبيح، وإدراك أن لكل حادث سببًا وأن الكل أعظم من الجزء. فكما تستقر هذه الضرورات في النفس تستقر معرفة الخالق في سليم الفطرة الذي لم يتعرض للمؤثرات الخارجية.</p><p class=\"hikam-source-depth-citation\">سلطان بن عبد الرحمن العميري، ظاهرة نقد الدين في الفكر الغربي الحديث، ص 15–16.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h365-p1-2\"><h4>امتناع كون المعارف كلها نظرية</h4><p>المستند إما نفس القضية، فيلزم الدور، أو قضية غيرها؛ فإن كانت تلك القضية نظرية احتاجت إلى مستند آخر، وهكذا بلا نهاية. والمعارف ليست كلها ضرورية أيضًا، لكون ذلك مخالفًا لواقع الاكتساب. وفي تقرير ابن تيمية <bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\" data-person-name=\"PN-196\">(Ibn&nbsp;Taymiyya)</bdi>: الإنسان حادث وعلمه حادث، فلو لم يحصل له علم إلا بعد علم سابق لما حصل له علم ابتداء.</p><p class=\"hikam-source-depth-citation\">سلطان بن عبد الرحمن العميري، ظاهرة نقد الدين في الفكر الغربي الحديث، ص 17–18.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h365-p1-3\"><h4>الإطلاق المعرفي</h4><p>المعرفة النظرية المستفادة من الخبرة والتجربة والتأمل لا تنضبط إن اضطربت مبادئها الأولى. وفاقد الشيء لا يعطيه؛ فالمعارف الحسية والعقلية القاصرة لا تُنشئ الإطلاق. الضرورات التي يدركها العقل من خلق الله وفطرته، وبها تُبنى التصورات الكلية ويُتوصل إلى اليقين.</p><p class=\"hikam-source-depth-citation\">سلطان بن عبد الرحمن العميري، ظاهرة نقد الدين في الفكر الغربي الحديث، ص 18.</p></section>\n</div></details>\n    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: أساس البناء — EL10</div><p>كما يحتاج البناء إلى أساس ثابت ليستقر ما فوقه، تحتاج المعارف النظرية إلى أصول يقينية تستند إليها؛ والإيمان بالله أساس استقرار النظام المعرفي.</p></div></div>"
+    },
+    {
+      "path": "src/chapters/subtopic-3-7.html",
+      "id": "3-7-1",
+      "e": "E1",
+      "anchor": "source-depth-h371-divine",
+      "before": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"4\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">مقتضيات الإيمان وكمال المصدر</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\">\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h371-divine\"><h4>المصدر المطلق</h4><p>خلق الله الكون بقدرته وعلمه وحكمته وإرادته. ويستلزم الحكم العادل المطلق انكشاف الحقائق كلها، مع انتفاء الرغبات الشخصية والأهواء والمحاباة. ويرى جاك ماريتان <bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\" data-person-name=\"PN-210\">(Jacques&nbsp;Maritain)</bdi> أن المجتمع يحتاج إلى قيم ذات مصدر إلهي يعلو على الإنسان حتى لا يكون الإنسان طرفًا وقاضيًا في آن واحد، وتستقر السلطة السياسية على حقائق مطلقة.</p><p class=\"hikam-source-depth-citation\">سلطان بن عبد الرحمن العميري، ظاهرة نقد الدين في الفكر الغربي الحديث، ص 614–615.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h371-divine-2\"><h4>المقتضيات الثلاثة الأولى</h4><p>خلق الله في الإنسان الفطرة التي تستحسن الصفات الحميدة وتجذبه إلى الكمال وتنفره من القبيح. وفيه عنصر غير مادي، فلا تختزل تصرفاته في آثار قوة مادية عمياء. وتخصيص بعض الأفعال بالحسن وبعضها بالقبح يفتقر إلى إرادة وحكمة وعلم وإدراك وتجرد، وهي من صفات الله.</p><p class=\"hikam-source-depth-citation\">سلطان بن عبد الرحمن العميري، ظاهرة نقد الدين في الفكر الغربي الحديث، ص 615.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h371-divine-3\"><h4>جواب شبهة القدرة</h4><p>نفي الأمر بالفحشاء في الأعراف 28، وتحريم الظلم في الحديث القدسي، دليلان على أن كمال العلم والحكمة يقتضي ألا يأمر الله بالشر ولا ينهى عن البر. فلا يدل الإيمان بقدرته المطلقة على انتفاء الأصول الثابتة للأخلاق.</p><p class=\"hikam-source-depth-citation\">سلطان بن عبد الرحمن العميري، ظاهرة نقد الدين في الفكر الغربي الحديث، ص 615–616.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h371-divine-4\"><h4>ثبات المبادئ والصفة الذاتية</h4><p>يفرق زكي نجيب <bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\" data-person-name=\"PN-424\">(Zaki&nbsp;Naguib&nbsp;Mahmoud)</bdi>، بعد تراجعه عن الوضعية المنطقية، بين نفع المبدأ وبين مصدر ثباته؛ فالمبدأ عند المسلمين يتأيد بالوحي ولا يقوم صوابه على المنفعة وحدها، بخلاف من يبدله إذا تبدلت المنفعة. ومن المقتضيات كذلك جعل الله صفات داخلة في ماهيات الأشياء؛ فكثير من الأفعال حسن أو قبيح في ذاته، وهو قول كثير من أهل السنة والمعتزلة وغيرهم.</p><p class=\"hikam-source-depth-citation\">سلطان بن عبد الرحمن العميري، ظاهرة نقد الدين في الفكر الغربي الحديث، ص 616–617.</p></section>\n</div></details>",
+      "after": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"4\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">مقتضيات الإيمان وكمال المصدر</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\">\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h371-divine\"><h4>المصدر المطلق</h4><p>خلق الله الكون بقدرته وعلمه وحكمته وإرادته. ويستلزم الحكم العادل المطلق انكشاف الحقائق كلها، مع انتفاء الرغبات الشخصية والأهواء والمحاباة. ويرى جاك ماريتان <bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\" data-person-name=\"PN-210\">(Jacques&nbsp;Maritain)</bdi> أن المجتمع يحتاج إلى قيم ذات مصدر إلهي يعلو على الإنسان حتى لا يكون الإنسان طرفًا وقاضيًا في آن واحد، وتستقر السلطة السياسية على حقائق مطلقة.</p><p class=\"hikam-source-depth-citation\">سلطان بن عبد الرحمن العميري، ظاهرة نقد الدين في الفكر الغربي الحديث، ص 614–615.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h371-divine-2\"><h4>المقتضيات الثلاثة الأولى</h4><p>خلق الله في الإنسان الفطرة التي تستحسن الصفات الحميدة وتجذبه إلى الكمال وتنفره من القبيح. وفيه عنصر غير مادي، فلا تختزل تصرفاته في آثار قوة مادية عمياء. وتخصيص بعض الأفعال بالحسن وبعضها بالقبح يفتقر إلى إرادة وحكمة وعلم وإدراك وتجرد، وهي من صفات الله.</p><p class=\"hikam-source-depth-citation\">سلطان بن عبد الرحمن العميري، ظاهرة نقد الدين في الفكر الغربي الحديث، ص 615.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h371-divine-3\"><h4>جواب شبهة القدرة</h4><p>نفي الأمر بالفحشاء في الأعراف 28، وتحريم الظلم في الحديث القدسي، دليلان على أن كمال العلم والحكمة يقتضي ألا يأمر الله بالشر ولا ينهى عن البر. فلا يدل الإيمان بقدرته المطلقة على انتفاء الأصول الثابتة للأخلاق.</p><p class=\"hikam-source-depth-citation\">سلطان بن عبد الرحمن العميري، ظاهرة نقد الدين في الفكر الغربي الحديث، ص 615–616.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h371-divine-4\"><h4>ثبات المبادئ والصفة الذاتية</h4><p>يفرق زكي نجيب <bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\" data-person-name=\"PN-424\">(Zaki&nbsp;Naguib&nbsp;Mahmoud)</bdi>، بعد تراجعه عن الوضعية المنطقية، بين نفع المبدأ وبين مصدر ثباته؛ فالمبدأ عند المسلمين يتأيد بالوحي ولا يقوم صوابه على المنفعة وحدها، بخلاف من يبدله إذا تبدلت المنفعة. ومن المقتضيات كذلك جعل الله صفات داخلة في ماهيات الأشياء؛ فكثير من الأفعال حسن أو قبيح في ذاته، وهو قول كثير من أهل السنة والمعتزلة وغيرهم.</p><p class=\"hikam-source-depth-citation\">سلطان بن عبد الرحمن العميري، ظاهرة نقد الدين في الفكر الغربي الحديث، ص 616–617.</p></section>\n</div></details>\n    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: البيت والأساس الثابت — EL10</div><p>كما يحتاج البيت إلى أساس صخري ثابت ليستقر بناؤه، يحتاج الحكم الأخلاقي المطلق إلى أصل لا يتغير بالأهواء؛ وهذا الأصل هو الإيمان بالله.</p></div></div>"
+    },
+    {
+      "path": "src/chapters/subtopic-3-7.html",
+      "id": "3-7-1",
+      "e": "E2",
+      "anchor": "source-depth-h371-p2",
+      "before": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"3\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">الاختيار ومحذورا الجبر</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\">\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h371-p2\"><h4>محذور المحاسبة</h4><p>يؤدي الاطراد مع الجبرية إلى إلغاء الجزاء والعقاب؛ فإذا جُبر الصادق على الصدق والسارق على السرقة والقاتل على القتل، لم يبق في هذا التصور مسوغ للشكر أو الثواب أو العقاب والقصاص. ويستند هوكينج إلى الحتمية الشاملة للإنسان في وصفه حرية الإرادة بالوهم.</p><p class=\"hikam-source-depth-citation\">سلطان بن عبد الرحمن العميري، ظاهرة نقد الدين في الفكر الغربي الحديث، ص 620–621.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h371-p2-2\"><h4>الأثر الإيماني</h4><p>لو لم يملك الإنسان إرادة يميز بها بين الأفعال ويختار من أصنافها، لما صح التكليف الإلهي. وبالاختيار تتعزز المسؤولية الفردية، ويصير تكميل الأخلاق وإصلاح الخلل فيها واجبًا لا بد من المبادرة إليه.</p><p class=\"hikam-source-depth-citation\">سلطان بن عبد الرحمن العميري، ظاهرة نقد الدين في الفكر الغربي الحديث، ص 620.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h371-p2-3\"><h4>محذور التمييز</h4><p>إذا كانت الأفعال الإنسانية كلها نتائج تفاعلات كيميائية في الجسد، فلا تحمل المادة المتحركة بلا غاية أو قصد قيمة أخلاقية تميز بها السرقة من الصدق، أو الاعتداء من مساعدة المحتاجين.</p><p class=\"hikam-source-depth-citation\">سلطان بن عبد الرحمن العميري، ظاهرة نقد الدين في الفكر الغربي الحديث، ص 621.</p></section>\n</div></details>",
+      "after": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"3\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">الاختيار ومحذورا الجبر</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\">\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h371-p2\"><h4>محذور المحاسبة</h4><p>يؤدي الاطراد مع الجبرية إلى إلغاء الجزاء والعقاب؛ فإذا جُبر الصادق على الصدق والسارق على السرقة والقاتل على القتل، لم يبق في هذا التصور مسوغ للشكر أو الثواب أو العقاب والقصاص. ويستند هوكينج إلى الحتمية الشاملة للإنسان في وصفه حرية الإرادة بالوهم.</p><p class=\"hikam-source-depth-citation\">سلطان بن عبد الرحمن العميري، ظاهرة نقد الدين في الفكر الغربي الحديث، ص 620–621.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h371-p2-2\"><h4>الأثر الإيماني</h4><p>لو لم يملك الإنسان إرادة يميز بها بين الأفعال ويختار من أصنافها، لما صح التكليف الإلهي. وبالاختيار تتعزز المسؤولية الفردية، ويصير تكميل الأخلاق وإصلاح الخلل فيها واجبًا لا بد من المبادرة إليه.</p><p class=\"hikam-source-depth-citation\">سلطان بن عبد الرحمن العميري، ظاهرة نقد الدين في الفكر الغربي الحديث، ص 620.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h371-p2-3\"><h4>محذور التمييز</h4><p>إذا كانت الأفعال الإنسانية كلها نتائج تفاعلات كيميائية في الجسد، فلا تحمل المادة المتحركة بلا غاية أو قصد قيمة أخلاقية تميز بها السرقة من الصدق، أو الاعتداء من مساعدة المحتاجين.</p><p class=\"hikam-source-depth-citation\">سلطان بن عبد الرحمن العميري، ظاهرة نقد الدين في الفكر الغربي الحديث، ص 621.</p></section>\n</div></details>\n    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: الحجر والفاعل المختار — EL10</div><p>لا يُحاسَب حجر سقط على إنسان كما يُحاسَب من ألقى حجرًا عمدًا؛ فالمسؤولية الأخلاقية والجزاء يقتضيان قدرة الفاعل على الاختيار، لا مجرد وقوع الفعل.</p></div></div>"
+    },
+    {
+      "path": "src/chapters/subtopic-3-7.html",
+      "id": "3-7-2",
+      "e": "E3",
+      "anchor": "source-depth-h372-p4",
+      "before": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"3\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">الدلالات الثلاث ومقتضى تمام العدل</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\">\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h372-p4\"><h4>إمكان البقاء وتتميم العدل</h4><p>يمكن أن يبقى الإنسان بعد الموت لوجود كيان روحاني وراء المادة. وفي النشأة الأخرى تكتمل صورة العدل: من عدل رأى حلاوة العدل، ومن ظَلَم رأى مرارة الظلم، ومن ظُلِم وجد تدارك ظلامته. ومن الشواهد القرآنية جزاء المسيء بعمله والمحسن بالحسنى، وموازين القسط التي لا تظلم نفسًا شيئًا.</p><p class=\"hikam-source-depth-citation\">محمد باقر السيستاني، اتجاه الدين في مناحي الحياة، ص 97–98.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h372-p4-2\"><h4>معنوية القيم</h4><p>الإنسان مؤلف من جانب روحاني ومادي؛ فالقيم ليست ظاهرة كيميائية أو فيزيائية، ولا تصلح التغيرات المادية في الدماغ تفسيرًا للمشاعر الأخلاقية. لذلك لا يعقل تفسير نشأة الإنسان بنشأة مادية غير محفوفة بعناية روحانية أصلًا، كما بنى عليه بعض القائلين بنظرية التطور الطبيعي.</p><p class=\"hikam-source-depth-citation\">محمد باقر السيستاني، اتجاه الدين في مناحي الحياة، ص 97.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h372-p4-3\"><h4>الخالق والكمال</h4><p>بعد انتفاء إمكان تفسير نشأة الإنسان بالمادة المحضة، تدل الظاهرة الأخلاقية على وجود خالق روحاني للحياة. ويذهب بعض أهل العلم أيضًا إلى أن إيجاد الكمال في المخلوقات يشير إلى اتصاف الخالق بالكمال الذي يوجده؛ وهذه الإشارة منسوبة إلى بعض أهل العلم.</p><p class=\"hikam-source-depth-citation\">محمد باقر السيستاني، اتجاه الدين في مناحي الحياة، ص 97.</p></section>\n</div></details>",
+      "after": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"3\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">الدلالات الثلاث ومقتضى تمام العدل</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\">\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h372-p4\"><h4>إمكان البقاء وتتميم العدل</h4><p>يمكن أن يبقى الإنسان بعد الموت لوجود كيان روحاني وراء المادة. وفي النشأة الأخرى تكتمل صورة العدل: من عدل رأى حلاوة العدل، ومن ظَلَم رأى مرارة الظلم، ومن ظُلِم وجد تدارك ظلامته. ومن الشواهد القرآنية جزاء المسيء بعمله والمحسن بالحسنى، وموازين القسط التي لا تظلم نفسًا شيئًا.</p><p class=\"hikam-source-depth-citation\">محمد باقر السيستاني، اتجاه الدين في مناحي الحياة، ص 97–98.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h372-p4-2\"><h4>معنوية القيم</h4><p>الإنسان مؤلف من جانب روحاني ومادي؛ فالقيم ليست ظاهرة كيميائية أو فيزيائية، ولا تصلح التغيرات المادية في الدماغ تفسيرًا للمشاعر الأخلاقية. لذلك لا يعقل تفسير نشأة الإنسان بنشأة مادية غير محفوفة بعناية روحانية أصلًا، كما بنى عليه بعض القائلين بنظرية التطور الطبيعي.</p><p class=\"hikam-source-depth-citation\">محمد باقر السيستاني، اتجاه الدين في مناحي الحياة، ص 97.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h372-p4-3\"><h4>الخالق والكمال</h4><p>بعد انتفاء إمكان تفسير نشأة الإنسان بالمادة المحضة، تدل الظاهرة الأخلاقية على وجود خالق روحاني للحياة. ويذهب بعض أهل العلم أيضًا إلى أن إيجاد الكمال في المخلوقات يشير إلى اتصاف الخالق بالكمال الذي يوجده؛ وهذه الإشارة منسوبة إلى بعض أهل العلم.</p><p class=\"hikam-source-depth-citation\">محمد باقر السيستاني، اتجاه الدين في مناحي الحياة، ص 97.</p></section>\n</div></details>\n    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: الفصل الأخير من الكتاب — EL10</div><p>ككتاب لم يكتمل فصله الأخير، لا تكتمل صورة العدل في الدنيا وحدها؛ وفي الآخرة ينال العادل جزاءه، والمظلوم تدارك ظلامته، والظالم تبعة ظلمه.</p></div></div>"
+    },
+    {
+      "path": "src/chapters/subtopic-3-7.html",
+      "id": "3-7-2",
+      "e": "E4",
+      "anchor": "source-depth-h372-p7",
+      "before": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"4\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">وجها الاعتراض وحدود الحكم الجزائي</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\">\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h372-p7\"><h4>الجزاء الدنيوي</h4><p>يعيب المعترض على الدين الصد العملي وجعل الحكم الجزائي الدنيوي فيما لا يوجب ضررًا اجتماعيًا. لكن مجرد الكذب والغيبة والسخرية وكتمان الشهادة والسب لا تترتب عليه عقوبة دنيوية، وكذلك ترك بعض الفرائض عمدًا كالصلاة والصوم والحج. وإنما العقوبة في الهتك الاجتماعي كالإفطار المعلن في رمضان أو الإضرار والإيذاء العملي للغير مما يقتضي الردع.</p><p class=\"hikam-source-depth-citation\">محمد باقر السيستاني، اتجاه الدين في مناحي الحياة، ص 103–104.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h372-p7-2\"><h4>جعل غير الملزم ملزمًا</h4><p>يدعي المعترض أن الدين يلزم بقيم غير ملزمة ويرتب استحقاق العقوبة، ومثاله تحريم الكذب غير الضار وبعض القيود لأجل العفاف. والجواب أن مقدار العناية يناسب أهمية القيم في الفطرة واستتباعاتها الأخروية ومقتضيات التربية النفسية والاجتماعية.</p><p class=\"hikam-source-depth-citation\">محمد باقر السيستاني، اتجاه الدين في مناحي الحياة، ص 103.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h372-p7-3\"><h4>الشهادة الخاصة</h4><p>من القيم ما لا يعاقب على نقضه مطلقًا، بل عند نقضه بضرب من الإعلان حتى يقوم عليه شهود عدول. وفي كل مورد اشترطت فيه الشهادة الخاصة للمجازاة الدنيوية لا يقوم مقامها إحراز القاضي وقوع المخالفة بالأمارات العقلائية المقبولة في غيره؛ ويدخل في هذا القسم كثير من الكبائر.</p><p class=\"hikam-source-depth-citation\">محمد باقر السيستاني، اتجاه الدين في مناحي الحياة، ص 104.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h372-p7-4\"><h4>منع التجسس والاعتدال</h4><p>نهى الشارع عن التجسس على أحوال الآخرين لتبين مخالفاتهم الشرعية، وفي ذلك تقليص لطرق إثبات وقوع المخالفة. وباجتماع هذه القيود تظهر محدودية الحكم الجزائي وملامح الحكمة والتسهيل والأناة، ولا يثبت توجه الشرع إلى المثالية المفرطة.</p><p class=\"hikam-source-depth-citation\">محمد باقر السيستاني، اتجاه الدين في مناحي الحياة، ص 104.</p></section>\n</div></details>",
+      "after": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"4\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">وجها الاعتراض وحدود الحكم الجزائي</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\">\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h372-p7\"><h4>الجزاء الدنيوي</h4><p>يعيب المعترض على الدين الصد العملي وجعل الحكم الجزائي الدنيوي فيما لا يوجب ضررًا اجتماعيًا. لكن مجرد الكذب والغيبة والسخرية وكتمان الشهادة والسب لا تترتب عليه عقوبة دنيوية، وكذلك ترك بعض الفرائض عمدًا كالصلاة والصوم والحج. وإنما العقوبة في الهتك الاجتماعي كالإفطار المعلن في رمضان أو الإضرار والإيذاء العملي للغير مما يقتضي الردع.</p><p class=\"hikam-source-depth-citation\">محمد باقر السيستاني، اتجاه الدين في مناحي الحياة، ص 103–104.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h372-p7-2\"><h4>جعل غير الملزم ملزمًا</h4><p>يدعي المعترض أن الدين يلزم بقيم غير ملزمة ويرتب استحقاق العقوبة، ومثاله تحريم الكذب غير الضار وبعض القيود لأجل العفاف. والجواب أن مقدار العناية يناسب أهمية القيم في الفطرة واستتباعاتها الأخروية ومقتضيات التربية النفسية والاجتماعية.</p><p class=\"hikam-source-depth-citation\">محمد باقر السيستاني، اتجاه الدين في مناحي الحياة، ص 103.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h372-p7-3\"><h4>الشهادة الخاصة</h4><p>من القيم ما لا يعاقب على نقضه مطلقًا، بل عند نقضه بضرب من الإعلان حتى يقوم عليه شهود عدول. وفي كل مورد اشترطت فيه الشهادة الخاصة للمجازاة الدنيوية لا يقوم مقامها إحراز القاضي وقوع المخالفة بالأمارات العقلائية المقبولة في غيره؛ ويدخل في هذا القسم كثير من الكبائر.</p><p class=\"hikam-source-depth-citation\">محمد باقر السيستاني، اتجاه الدين في مناحي الحياة، ص 104.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h372-p7-4\"><h4>منع التجسس والاعتدال</h4><p>نهى الشارع عن التجسس على أحوال الآخرين لتبين مخالفاتهم الشرعية، وفي ذلك تقليص لطرق إثبات وقوع المخالفة. وباجتماع هذه القيود تظهر محدودية الحكم الجزائي وملامح الحكمة والتسهيل والأناة، ولا يثبت توجه الشرع إلى المثالية المفرطة.</p><p class=\"hikam-source-depth-citation\">محمد باقر السيستاني، اتجاه الدين في مناحي الحياة، ص 104.</p></section>\n</div></details>\n    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: الباب الضيق والمفتاح المخصوص — EL10</div><p>كباب لا يُفتح إلا بمفتاح مخصوص، لا تُثبت بعض المخالفات للمجازاة الدنيوية إلا بالشهادة المشترطة فيها، ولا تقوم مقامها الأمارات المقبولة في غيرها.</p></div></div>"
+    },
+    {
+      "path": "src/chapters/subtopic-3-8.html",
+      "id": "3-8-2",
+      "e": "E2",
+      "anchor": "source-depth-h382-p1",
+      "before": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"3\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">الاشتراك والتنافي</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\">\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h382-p1\"><h4>التنافي في الحكم</h4><p>إذا أخبر أحد الطرفين بخلق الإنسان دفعة واحدة والآخر بخلقه تدريجيًا في مراحل طويلة، فالحكمان كما فُرضا لا يجتمعان. المثال لبيان شرط التنافي، قبل تحقيق ثبوت كل من الحكمين أو دلالته.</p><p class=\"hikam-source-depth-citation\">مصطفى عزيزي، العلم والدين، ص 37.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h382-p1-2\"><h4>الموضوع والغاية والمنهج</h4><p>يمكن أن يتساوى نطاق الموضوعين أو يتقاطع بعضهما دون بعض، كخلقة الإنسان وحركة الأرض ومراحل الجنين. وتقوم دعوى المنافسة على اشتراك الغاية في بيان الظواهر والمنهج في اعتماد الحس والتجربة لكشفها.</p><p class=\"hikam-source-depth-citation\">مصطفى عزيزي، العلم والدين، ص 35–36.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h382-p1-3\"><h4>اللغة المشتركة</h4><p>يميز ويتغنشتاين، في العرض الفلسفي الوارد هنا، القضايا العلمية الحاكية للواقع العيني من القضايا الدينية التي لا تمنح في مذهبه معنى عينيًا. والفصل بين اللغتين طريق اتخذه بعض الفلاسفة لرفع التعارض.</p><p class=\"hikam-source-depth-citation\">مصطفى عزيزي، العلم والدين، ص 36–37.</p></section>\n</div></details>\n    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مثال المصدر: الخلق الدفعي والتدريجي (ص 37)</div><p>لو أخبرت القضايا الدينية بأن الإنسان خُلق دفعة واحدة، وأخبرت القضايا العلمية بأن خلقه تدريجي ضمن مراحل طويلة وطبيعية، لم يجتمع الحكمان بهذا الفرض. فهذا هو شرط التنافي بين الحكمين.</p></div></div>",
+      "after": "<details class=\"hikam-source-depth-inline\" data-depth-count=\"3\"><summary><span class=\"hikam-source-depth-mini\">تفصيل من المصدر</span><span class=\"hikam-source-depth-label\">الاشتراك والتنافي</span><span class=\"hikam-source-depth-hint\">تفصيل اختياري</span></summary><div class=\"hikam-source-depth-inline-content\">\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h382-p1\"><h4>التنافي في الحكم</h4><p>إذا أخبر أحد الطرفين بخلق الإنسان دفعة واحدة والآخر بخلقه تدريجيًا في مراحل طويلة، فالحكمان كما فُرضا لا يجتمعان. المثال لبيان شرط التنافي، قبل تحقيق ثبوت كل من الحكمين أو دلالته.</p><p class=\"hikam-source-depth-citation\">مصطفى عزيزي، العلم والدين، ص 37.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h382-p1-2\"><h4>الموضوع والغاية والمنهج</h4><p>يمكن أن يتساوى نطاق الموضوعين أو يتقاطع بعضهما دون بعض، كخلقة الإنسان وحركة الأرض ومراحل الجنين. وتقوم دعوى المنافسة على اشتراك الغاية في بيان الظواهر والمنهج في اعتماد الحس والتجربة لكشفها.</p><p class=\"hikam-source-depth-citation\">مصطفى عزيزي، العلم والدين، ص 35–36.</p></section>\n<section class=\"hikam-source-depth-item\" id=\"source-depth-h382-p1-3\"><h4>اللغة المشتركة</h4><p>يميز ويتغنشتاين، في العرض الفلسفي الوارد هنا، القضايا العلمية الحاكية للواقع العيني من القضايا الدينية التي لا تمنح في مذهبه معنى عينيًا. والفصل بين اللغتين طريق اتخذه بعض الفلاسفة لرفع التعارض.</p><p class=\"hikam-source-depth-citation\">مصطفى عزيزي، العلم والدين، ص 36–37.</p></section>\n</div></details>\n    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مثال المصدر: الخلق الدفعي والتدريجي (ص 37)</div><p>لو أخبرت القضايا الدينية بأن الإنسان خُلق دفعة واحدة، وأخبرت القضايا العلمية بأن خلقه تدريجي ضمن مراحل طويلة وطبيعية، لم يجتمع الحكمان بهذا الفرض. فهذا هو شرط التنافي بين الحكمين.</p></div></div>\n    <div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: كرة القدم والشطرنج — EL10</div><p>لا يتنافس لاعب كرة القدم ولاعب الشطرنج على نتيجة مباراة واحدة؛ كذلك لا يقع التعارض بين القضايا العلمية والدينية لمجرد اختلاف الموضوع والغاية والمنهج.</p></div></div>"
+    }
+  ],
+  "budgets": [
+    {
+      "dossier": "3.5.1",
+      "before": {
+        "split": [
+          806,
+          1369
+        ],
+        "semantic": [
+          801,
+          1358
+        ]
+      },
+      "after": {
+        "split": [
+          806,
+          1440
+        ],
+        "semantic": [
+          801,
+          1425
+        ]
+      },
+      "note": "diagnostic JS approximation of existing visible text accounting; legacy exact tests/build/browser remain unrun"
+    },
+    {
+      "dossier": "3.5.2",
+      "before": {
+        "split": [
+          794,
+          1130
+        ],
+        "semantic": [
+          787,
+          1125
+        ]
+      },
+      "after": {
+        "split": [
+          794,
+          1229
+        ],
+        "semantic": [
+          787,
+          1218
+        ]
+      },
+      "note": "diagnostic JS approximation of existing visible text accounting; legacy exact tests/build/browser remain unrun"
+    },
+    {
+      "dossier": "3.5.3",
+      "before": {
+        "split": [
+          713,
+          1183
+        ],
+        "semantic": [
+          710,
+          1174
+        ]
+      },
+      "after": {
+        "split": [
+          680,
+          1299
+        ],
+        "semantic": [
+          677,
+          1285
+        ]
+      },
+      "note": "diagnostic JS approximation of existing visible text accounting; legacy exact tests/build/browser remain unrun"
+    },
+    {
+      "dossier": "3.6.1",
+      "before": {
+        "split": [
+          804,
+          1284
+        ],
+        "semantic": [
+          802,
+          1237
+        ]
+      },
+      "after": {
+        "split": [
+          804,
+          1320
+        ],
+        "semantic": [
+          802,
+          1271
+        ]
+      },
+      "note": "diagnostic JS approximation of existing visible text accounting; legacy exact tests/build/browser remain unrun"
+    },
+    {
+      "dossier": "3.6.2",
+      "before": {
+        "split": [
+          822,
+          1263
+        ],
+        "semantic": [
+          818,
+          1246
+        ]
+      },
+      "after": {
+        "split": [
+          822,
+          1296
+        ],
+        "semantic": [
+          818,
+          1277
+        ]
+      },
+      "note": "diagnostic JS approximation of existing visible text accounting; legacy exact tests/build/browser remain unrun"
+    },
+    {
+      "dossier": "3.6.4",
+      "before": {
+        "split": [
+          853,
+          1119
+        ],
+        "semantic": [
+          847,
+          1101
+        ]
+      },
+      "after": {
+        "split": [
+          853,
+          1189
+        ],
+        "semantic": [
+          847,
+          1167
+        ]
+      },
+      "note": "diagnostic JS approximation of existing visible text accounting; legacy exact tests/build/browser remain unrun"
+    },
+    {
+      "dossier": "3.6.5",
+      "before": {
+        "split": [
+          915,
+          1165
+        ],
+        "semantic": [
+          909,
+          1149
+        ]
+      },
+      "after": {
+        "split": [
+          915,
+          1198
+        ],
+        "semantic": [
+          909,
+          1180
+        ]
+      },
+      "note": "diagnostic JS approximation of existing visible text accounting; legacy exact tests/build/browser remain unrun"
+    },
+    {
+      "dossier": "3.7.1",
+      "before": {
+        "split": [
+          823,
+          1223
+        ],
+        "semantic": [
+          820,
+          1205
+        ]
+      },
+      "after": {
+        "split": [
+          823,
+          1292
+        ],
+        "semantic": [
+          820,
+          1270
+        ]
+      },
+      "note": "diagnostic JS approximation of existing visible text accounting; legacy exact tests/build/browser remain unrun"
+    },
+    {
+      "dossier": "3.7.2",
+      "before": {
+        "split": [
+          857,
+          1131
+        ],
+        "semantic": [
+          856,
+          1114
+        ]
+      },
+      "after": {
+        "split": [
+          857,
+          1201
+        ],
+        "semantic": [
+          856,
+          1180
+        ]
+      },
+      "note": "diagnostic JS approximation of existing visible text accounting; legacy exact tests/build/browser remain unrun"
+    },
+    {
+      "dossier": "3.8.2",
+      "before": {
+        "split": [
+          880,
+          1220
+        ],
+        "semantic": [
+          880,
+          1206
+        ]
+      },
+      "after": {
+        "split": [
+          880,
+          1255
+        ],
+        "semantic": [
+          880,
+          1239
+        ]
+      },
+      "note": "diagnostic JS approximation of existing visible text accounting; legacy exact tests/build/browser remain unrun"
+    }
+  ],
+  "checks": "Readback exact original source excerpts and recall-register excerpts; reversible module changes; chapter order and revision identity; all new EL10 bodies 20–30 semantic words; all linked Source Depth IDs preserved; count fields valid. Diagnostic counts reveal unresolved visible budget overruns; branch is a review candidate only, not release-ready. Historical tests, canonical build and browser/PDF not run. No changes to unrelated aids or shared design, generated outputs, or historical ledgers."
+}
