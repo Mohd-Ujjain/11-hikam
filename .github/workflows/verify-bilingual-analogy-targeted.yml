@@ -1,4 +1,4 @@
-name: Targeted bilingual analogy follow-up
+name: Targeted bilingual analogy follow-up (compact pairs)
 on:
   push:
     branches: ['editorial/bilingual-analogies-2026-12-02']
