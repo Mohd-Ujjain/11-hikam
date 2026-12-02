@@ -1,0 +1,724 @@
+{
+  "baseline": "01347f6aeb703510d988c79f7c61a195df7534d0",
+  "pre_today": "ec5190d",
+  "scope": "New/revised analogy text only; Part A sections 1–3.4. No quotation, source-title, shared-reader or Companion edits.",
+  "changes": [
+    {
+      "path": "src/chapters/subtopic-1-1.html",
+      "dossier": "1-1-1",
+      "label": "EL10 — Describing a flower (Teaching analogy)",
+      "role": "EL10",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">EL10 — Describing a flower (Teaching analogy)</div><p>Describe a flower as it appears before proposing a theory about it: similarly, phenomenology begins with what is given in intuition, not with speculation.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">EL10 — Describing a flower (Teaching analogy)</div><p>Describe a flower as it appears before proposing a theory about it: similarly, phenomenology&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(الظاهراتية)</bdi> begins with what is given in intuition, not with speculation.</p></div></div>",
+      "body_words_before": 24,
+      "body_words_after": 25,
+      "annotations": [
+        {
+          "surface": "phenomenology",
+          "equiv": "الظاهراتية",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(الظاهراتية)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-1-1.html",
+      "dossier": "1-1-1",
+      "label": "EL10 — One question, different tools (Teaching analogy)",
+      "role": "EL10",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">EL10 — One question, different tools (Teaching analogy)</div><p>Two readers start with one map but examine different features. Analytic philosophy and phenomenology likewise have common philosophical origins yet developed distinct methods.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">EL10 — One question, different tools (Teaching analogy)</div><p>Two readers start with one map but examine different features. Analytic philosophy&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(الفلسفة&nbsp;التحليلية)</bdi> and phenomenology likewise have common philosophical origins yet developed distinct methods.</p></div></div>",
+      "body_words_before": 23,
+      "body_words_after": 25,
+      "annotations": [
+        {
+          "surface": "Analytic philosophy",
+          "equiv": "الفلسفة التحليلية",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(الفلسفة&nbsp;التحليلية)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-1-1.html",
+      "dossier": "1-1-1",
+      "label": "EL10 — Taking a toy apart (Teaching analogy)",
+      "role": "EL10",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">EL10 — Taking a toy apart (Teaching analogy)</div><p>Taking apart a toy reveals the pieces that constitute it. Russell’s decompositional analysis similarly seeks simple elements presupposed by complex entities, not vice versa.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">EL10 — Taking a toy apart (Teaching analogy)</div><p>Taking apart a toy reveals the pieces that constitute it. Russell’s decompositional analysis&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(التحليل&nbsp;إلى&nbsp;العناصر)</bdi> similarly seeks simple elements presupposed by complex entities, not vice versa.</p></div></div>",
+      "body_words_before": 24,
+      "body_words_after": 27,
+      "annotations": [
+        {
+          "surface": "decompositional analysis",
+          "equiv": "التحليل إلى العناصر",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(التحليل&nbsp;إلى&nbsp;العناصر)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-1-1.html",
+      "dossier": "1-1-1",
+      "label": "EL10 — Two names for Venus (Frege’s separate 1892 essay)",
+      "role": "EL10",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">EL10 — Two names for Venus (Frege’s separate 1892 essay)</div><p>“Morning Star” and “Evening Star” name Venus in different ways. Their identity is informative; repeating one name is not. This distinguishes sense from reference.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">EL10 — Two names for Venus (Frege’s separate 1892 essay)</div><p>“Morning Star” and “Evening Star” name Venus in different ways. Their identity is informative; repeating one name is not. This distinguishes sense&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(المعنى)</bdi> from reference&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(المرجع)</bdi>.</p></div></div>",
+      "body_words_before": 24,
+      "body_words_after": 26,
+      "annotations": [
+        {
+          "surface": "sense",
+          "equiv": "المعنى",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(المعنى)</bdi>",
+          "placement": "body"
+        },
+        {
+          "surface": "reference",
+          "equiv": "المرجع",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(المرجع)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-1-1.html",
+      "dossier": "1-1-2",
+      "label": "EL10 — Choosing rules without knowing your role (Teaching analogy)",
+      "role": "EL10",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">EL10 — Choosing rules without knowing your role (Teaching analogy)</div><p>Choose rules for a board game before knowing which piece you will play. Rawls likewise asks which institutional rules people would accept without knowing their position.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">EL10 — Choosing rules without knowing your role (Teaching analogy)</div><p>Choose rules for a board game before knowing which piece you will play. Rawls <bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(جون&nbsp;رولز)</bdi> likewise asks which institutional rules people would accept without knowing their position.</p></div></div>",
+      "body_words_before": 26,
+      "body_words_after": 28,
+      "annotations": [
+        {
+          "surface": "Rawls",
+          "equiv": "جون رولز",
+          "kind": "name",
+          "gloss": " <bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(جون&nbsp;رولز)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-1-1.html",
+      "dossier": "1-1-2",
+      "label": "Source Example — The tree surgeon (p. 866).",
+      "role": "source",
+      "before": "<div class=\"analogy\"><div class=\"aico\">🌳</div><div class=\"atext\"><strong>Source Example — The tree surgeon (p. 866).</strong> A trained tree surgeon can recognize an unhealthy tree without inferring the judgment from a universal rule. Refined recognitional skill, rather than a special faculty, can account for such non-inferential judgment.</div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\">🌳</div><div class=\"atext\"><strong>Source Example — The tree surgeon (p. 866).</strong> A trained tree surgeon can recognize an unhealthy tree without inferring the judgment from a universal rule. Refined recognitional skill, rather than a special faculty, can account for such non-inferential judgment&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(الحكم&nbsp;غير&nbsp;الاستدلالي)</bdi>.</div></div>",
+      "body_words_before": 31,
+      "body_words_after": 34,
+      "annotations": [
+        {
+          "surface": "non-inferential judgment",
+          "equiv": "الحكم غير الاستدلالي",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(الحكم&nbsp;غير&nbsp;الاستدلالي)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-1-1.html",
+      "dossier": "1-1-3",
+      "label": "Source worked example — Papineau’s Dutch Book (p. 293)",
+      "role": "source",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">Source worked example — Papineau’s Dutch Book (p. 293)</div><p>Suppose a person believes P to degree y but believes not-P to a degree other than 1 − y. Bets on P and not-P can then be arranged to guarantee a loss whatever happens. This Dutch Book motivates the Bayesian requirement that degrees of belief conform to the probability calculus.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">Source worked example — Papineau’s Dutch Book (p. 293)</div><p>Suppose a person believes P to degree y but believes not-P to a degree other than 1 − y. Bets on P and not-P can then be arranged to guarantee a loss whatever happens. This Dutch Book&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(كتاب&nbsp;الرهان&nbsp;الهولندي)</bdi> motivates the Bayesian requirement that degrees of belief&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(درجات&nbsp;الاعتقاد)</bdi> conform to the probability calculus&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(حساب&nbsp;الاحتمالات)</bdi>.</p></div></div>",
+      "body_words_before": 49,
+      "body_words_after": 56,
+      "annotations": [
+        {
+          "surface": "Dutch Book",
+          "equiv": "كتاب الرهان الهولندي",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(كتاب&nbsp;الرهان&nbsp;الهولندي)</bdi>",
+          "placement": "body"
+        },
+        {
+          "surface": "degrees of belief",
+          "equiv": "درجات الاعتقاد",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(درجات&nbsp;الاعتقاد)</bdi>",
+          "placement": "body"
+        },
+        {
+          "surface": "probability calculus",
+          "equiv": "حساب الاحتمالات",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(حساب&nbsp;الاحتمالات)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-1-1.html",
+      "dossier": "1-1-3",
+      "label": "Source example — Papineau’s barometer and rain (pp. 307–308)",
+      "role": "source",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">Source example — Papineau’s barometer and rain (pp. 307–308)</div><p>Falling barometers do not cause rain: atmospheric pressure causes both. Once the common cause or its absence is fixed, the barometer–rain association is screened off.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">Source example — Papineau’s barometer and rain (pp. 307–308)</div><p>Falling barometers do not cause rain: atmospheric pressure causes both. Once the common cause&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(العلة&nbsp;المشتركة)</bdi> or its absence is fixed, the barometer–rain association is screened off.</p></div></div>",
+      "body_words_before": 25,
+      "body_words_after": 27,
+      "annotations": [
+        {
+          "surface": "common cause",
+          "equiv": "العلة المشتركة",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(العلة&nbsp;المشتركة)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-2-1.html",
+      "dossier": "2-1-1",
+      "label": "Source comparison — Bird on ants, bees and human political choice (PDF pp. 4–5)",
+      "role": "source",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">Source comparison — Bird on ants, bees and human political choice (PDF pp. 4–5)</div><p>For Aristotle, humans are political animals in a different sense from instinct-driven ants and bees. The demand for justification seems misplaced when behaviour is determined by reflex or instinct: swarming bees or frightened wildebeest fleeing a predator do not demand reasons for what they do.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">Source comparison — Bird on ants, bees and human political choice (PDF pp. 4–5)</div><p>For Aristotle <bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(أرسطو)</bdi>, humans are political animals&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(حيوانات&nbsp;سياسية)</bdi> in a different sense from instinct-driven ants and bees. The demand for justification seems misplaced when behaviour is determined by reflex or instinct: swarming bees or frightened wildebeest fleeing a predator do not demand reasons for what they do.</p></div></div>",
+      "body_words_before": 45,
+      "body_words_after": 48,
+      "annotations": [
+        {
+          "surface": "Aristotle",
+          "equiv": "أرسطو",
+          "kind": "name",
+          "gloss": " <bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(أرسطو)</bdi>",
+          "placement": "body"
+        },
+        {
+          "surface": "political animals",
+          "equiv": "حيوانات سياسية",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(حيوانات&nbsp;سياسية)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-2-1.html",
+      "dossier": "2-1-2",
+      "label": "Source analogy — Bird’s football referee (PDF pp. 4–5)",
+      "role": "source",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">Source analogy — Bird’s football referee (PDF pp. 4–5)</div><p>If players riot, practical control may collapse, but the referee's rule-based right to dismiss the player need not disappear. Players and spectators can judge penalties, team performance, proposals to relax the offside rule or the disgrace of rioting because they recognise the same standards and know that others recognise them too. In accepting <strong>shared responsibility for the game's flourishing</strong>, the soccer community makes the game a common good.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">Source analogy — Bird’s football referee (PDF pp. 4–5)</div><p>If players riot, practical control may collapse, but the referee's rule-based right to dismiss the player need not disappear. Players and spectators can judge penalties, team performance, proposals to relax the offside rule or the disgrace of rioting because they recognise the same standards and know that others recognise them too. In accepting <strong>shared responsibility for the game's flourishing</strong>, the soccer community makes the game a common good&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(الصالح&nbsp;العام)</bdi>.</p></div></div>",
+      "body_words_before": 68,
+      "body_words_after": 70,
+      "annotations": [
+        {
+          "surface": "common good",
+          "equiv": "الصالح العام",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(الصالح&nbsp;العام)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-2-1.html",
+      "dossier": "2-1-2",
+      "label": "Source Analogy — Plato's Medical Comparison",
+      "role": "source",
+      "before": "<div class=\"analogy\"><div class=\"aico\">💊</div><div><div class=\"box-label\">Source Analogy — Plato's Medical Comparison</div><p>A patient internalises prescribed rules, such as taking pills twice daily or avoiding coffee after 4 p.m., believing them beneficial. The regimen may nevertheless be effective, less effective or toxic. Likewise, a positive morality may be sincerely accepted yet actually harm its adherents. Demonstrating that harm falsifies its claim to be a genuine common good.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\">💊</div><div><div class=\"box-label\">Source Analogy — Plato's Medical Comparison</div><p>A patient internalises prescribed rules, such as taking pills twice daily or avoiding coffee after 4 p.m., believing them beneficial. The regimen may nevertheless be effective, less effective or toxic. Likewise, a positive morality&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(الأخلاق&nbsp;الوضعية)</bdi> may be sincerely accepted yet actually harm its adherents. Demonstrating that harm falsifies its claim to be a genuine common good.</p></div></div>",
+      "body_words_before": 55,
+      "body_words_after": 57,
+      "annotations": [
+        {
+          "surface": "positive morality",
+          "equiv": "الأخلاق الوضعية",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(الأخلاق&nbsp;الوضعية)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-2-1.html",
+      "dossier": "2-1-4",
+      "label": "Source analogy — Plato’s craft and the doctor (Wolff, pp. 66–67)",
+      "role": "source",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">Source analogy — Plato’s craft and the doctor (Wolff, pp. 66–67)</div><p>A sick person seeks a trained doctor, not a crowd’s vote on the correct remedy. Plato likewise treats political judgement in the interests of the state as a skill requiring expertise.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">Source analogy — Plato’s craft and the doctor (Wolff, pp. 66–67)</div><p>A sick person seeks a trained doctor, not a crowd’s vote on the correct remedy. Plato likewise treats political judgement in the interests of the state as a skill requiring expertise&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(الخبرة&nbsp;المتخصصة)</bdi>.</p></div></div>",
+      "body_words_before": 31,
+      "body_words_after": 33,
+      "annotations": [
+        {
+          "surface": "expertise",
+          "equiv": "الخبرة المتخصصة",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(الخبرة&nbsp;المتخصصة)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-2-1.html",
+      "dossier": "2-1-6",
+      "label": "EL10 — The partnership (Teaching analogy)",
+      "role": "EL10",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">EL10 — The partnership (Teaching analogy)</div><p>Partners acquire obligations through agreements they make. Similarly, the contract approach models political obligation through individuals’ voluntary commitments, rather than treating duties as antecedently fixed.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">EL10 — The partnership (Teaching analogy)</div><p>Partners acquire obligations through agreements they make. Similarly, the contract approach models political obligation&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(الالتزام&nbsp;السياسي)</bdi> through individuals’ voluntary commitments, rather than treating duties as antecedently fixed.</p></div></div>",
+      "body_words_before": 25,
+      "body_words_after": 27,
+      "annotations": [
+        {
+          "surface": "political obligation",
+          "equiv": "الالتزام السياسي",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(الالتزام&nbsp;السياسي)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-2-1.html",
+      "dossier": "2-1-6",
+      "label": "EL10 — Players and the team (Teaching analogy)",
+      "role": "EL10",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">EL10 — Players and the team (Teaching analogy)</div><p>A team can be understood through players’ agreements, or their roles through the team. Similarly, extreme individualism grounds duties in individual actions; Bradley grounds them socially.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">EL10 — Players and the team (Teaching analogy)</div><p>A team can be understood through players’ agreements, or their roles through the team. Similarly, extreme individualism&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(الفردانية&nbsp;المتطرفة)</bdi> grounds duties in individual actions; Bradley grounds them socially.</p></div></div>",
+      "body_words_before": 26,
+      "body_words_after": 28,
+      "annotations": [
+        {
+          "surface": "extreme individualism",
+          "equiv": "الفردانية المتطرفة",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(الفردانية&nbsp;المتطرفة)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-2-1.html",
+      "dossier": "2-1-8",
+      "label": "تمثيل أفلاطون من المصدر: ربابنة السفن (ص ٢)",
+      "role": "source",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تمثيل أفلاطون من المصدر: ربابنة السفن (ص ٢)</div><p>لو اختير ربابنة السفن لقيادتها على أساس ثروتهم، لاستُبعد الفقراء ولو كانوا أقدر على الملاحة. وكذلك في الأوليجاركية يصبح مقدار المال مؤهّلًا لتولي السلطة بدلًا من الكفاءة في الحكم.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تمثيل أفلاطون من المصدر: ربابنة السفن (ص ٢)</div><p>لو اختير ربابنة السفن لقيادتها على أساس ثروتهم، لاستُبعد الفقراء ولو كانوا أقدر على الملاحة. وكذلك في الأوليجاركية&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(oligarchy)</bdi> يصبح مقدار المال مؤهّلًا لتولي السلطة بدلًا من الكفاءة في الحكم.</p></div></div>",
+      "body_words_before": 29,
+      "body_words_after": 30,
+      "annotations": [
+        {
+          "surface": "الأوليجاركية",
+          "equiv": "oligarchy",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(oligarchy)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-2-1.html",
+      "dossier": "2-1-8",
+      "label": "تمثيل أفلاطون من المصدر: النفس والدولة (ص ٦–٧)",
+      "role": "source",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تمثيل أفلاطون من المصدر: النفس والدولة (ص ٦–٧)</div><p>ومبنى ذلك مماثلة تكوين الدولة لتكوين الفرد البشري؛ فللنفس ثلاث قوى: العقلية والغضبية والشهوانية، ويكون الإنسان عادلًا معتدلًا بتوازنها وعدم الإفراط في إحداها. وكذلك تتوقف حكمة الدولة وشجاعتها وعدالتها على تناسب طبقاتها.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تمثيل أفلاطون من المصدر: النفس والدولة (ص ٦–٧)</div><p>ومبنى ذلك مماثلة تكوين الدولة لتكوين الفرد البشري؛ فللنفس ثلاث قوى: العقلية والغضبية والشهوانية&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(rational,&nbsp;spirited&nbsp;and&nbsp;appetitive&nbsp;faculties)</bdi>، ويكون الإنسان عادلًا معتدلًا بتوازنها وعدم الإفراط في إحداها. وكذلك تتوقف حكمة الدولة وشجاعتها وعدالتها على تناسب طبقاتها.</p></div></div>",
+      "body_words_before": 32,
+      "body_words_after": 37,
+      "annotations": [
+        {
+          "surface": "العقلية والغضبية والشهوانية",
+          "equiv": "rational, spirited and appetitive faculties",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(rational,&nbsp;spirited&nbsp;and&nbsp;appetitive&nbsp;faculties)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-2-2.html",
+      "dossier": "2-2-1",
+      "label": "تقريب تعليمي من صياغة الملاحظات: الملعب والمبحث العام",
+      "role": "EL10",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: الملعب والمبحث العام</div><p>قد يتخصص كل لاعب في جانب من اللعب، لكن بحث ما يشترك فيه الجميع مستقل؛ كذلك تبحث الميتافيزيقا في المسألة العامة للظاهر والحقيقة.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: الملعب والمبحث العام</div><p>قد يتخصص كل لاعب في جانب من اللعب، لكن بحث ما يشترك فيه الجميع مستقل؛ كذلك تبحث الميتافيزيقا&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(metaphysics)</bdi> في المسألة العامة للظاهر والحقيقة.</p></div></div>",
+      "body_words_before": 23,
+      "body_words_after": 24,
+      "annotations": [
+        {
+          "surface": "الميتافيزيقا",
+          "equiv": "metaphysics",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(metaphysics)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-2-2.html",
+      "dossier": "2-2-2",
+      "label": "تقريب تعليمي من صياغة الملاحظات: ما الخصائص؟ وكيف نعرفها؟",
+      "role": "EL10",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: ما الخصائص؟ وكيف نعرفها؟</div><p>كما نميّز في الحجر بين صلابته وكيفية معرفتنا بها، نميّز في الوجود بين خصائصه العامة ومعرفتنا بتلك الخصائص؛ فالأولى جهة الأنطولوجيا والثانية جهة الإبستمولوجيا.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: ما الخصائص؟ وكيف نعرفها؟</div><p>كما نميّز في الحجر بين صلابته وكيفية معرفتنا بها، نميّز في الوجود بين خصائصه العامة ومعرفتنا بتلك الخصائص؛ فالأولى جهة الأنطولوجيا&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(ontology)</bdi> والثانية جهة الإبستمولوجيا&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(epistemology)</bdi>.</p></div></div>",
+      "body_words_before": 24,
+      "body_words_after": 26,
+      "annotations": [
+        {
+          "surface": "الأنطولوجيا",
+          "equiv": "ontology",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(ontology)</bdi>",
+          "placement": "body"
+        },
+        {
+          "surface": "الإبستمولوجيا",
+          "equiv": "epistemology",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(epistemology)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-3-1.html",
+      "dossier": "3-1-1",
+      "label": "EL10 — The mountain and team spirit (Teaching analogy)",
+      "role": "EL10",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">EL10 — The mountain and team spirit (Teaching analogy)</div><p>A mountain exists independently of climbers; team spirit has meaning within shared activity. Likewise, religious realism requires a transcendent referent; nonrealism does not.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">EL10 — The mountain and team spirit (Teaching analogy)</div><p>A mountain exists independently of climbers; team spirit has meaning within shared activity. Likewise, religious realism&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(الواقعية&nbsp;الدينية)</bdi> requires a transcendent referent; nonrealism&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(اللاواقعية&nbsp;الدينية)</bdi> does not.</p></div></div>",
+      "body_words_before": 23,
+      "body_words_after": 27,
+      "annotations": [
+        {
+          "surface": "religious realism",
+          "equiv": "الواقعية الدينية",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(الواقعية&nbsp;الدينية)</bdi>",
+          "placement": "body"
+        },
+        {
+          "surface": "nonrealism",
+          "equiv": "اللاواقعية الدينية",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(اللاواقعية&nbsp;الدينية)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-3-1.html",
+      "dossier": "3-1-2",
+      "label": "EL10 — The exemplar and the teacher (Teaching analogy)",
+      "role": "EL10",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">EL10 — The exemplar and the teacher (Teaching analogy)</div><p>A student may imitate an exemplar who never intervenes, unlike a teacher who actively guides. Greek monotheism excludes divine action; Semitic monotheism includes it.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">EL10 — The exemplar and the teacher (Teaching analogy)</div><p>A student may imitate an exemplar who never intervenes, unlike a teacher who actively guides. Greek monotheism&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(التوحيد&nbsp;اليوناني)</bdi> excludes divine action; Semitic monotheism&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(التوحيد&nbsp;السامي)</bdi> includes it.</p></div></div>",
+      "body_words_before": 24,
+      "body_words_after": 28,
+      "annotations": [
+        {
+          "surface": "Greek monotheism",
+          "equiv": "التوحيد اليوناني",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(التوحيد&nbsp;اليوناني)</bdi>",
+          "placement": "body"
+        },
+        {
+          "surface": "Semitic monotheism",
+          "equiv": "التوحيد السامي",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(التوحيد&nbsp;السامي)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-3-1.html",
+      "dossier": "3-1-3",
+      "label": "EL10 — The drawing and its attributed source (Teaching analogy)",
+      "role": "EL10",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">EL10 — The drawing and its attributed source (Teaching analogy)</div><p>Imagine a skilled artist attributing their own drawing ability to a spirit. Feuerbach’s alienation likewise treats human powers as attributes of an independent being.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">EL10 — The drawing and its attributed source (Teaching analogy)</div><p>Imagine a skilled artist attributing their own drawing ability to a spirit. Feuerbach’s alienation&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(الاغتراب)</bdi> likewise treats human powers as attributes of an independent being.</p></div></div>",
+      "body_words_before": 24,
+      "body_words_after": 25,
+      "annotations": [
+        {
+          "surface": "alienation",
+          "equiv": "الاغتراب",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(الاغتراب)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-3-2.html",
+      "dossier": "3-2-2",
+      "label": "استعارة عامري من المصدر: الوجود غابة بلا حَكَم",
+      "role": "source",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">استعارة عامري من المصدر: الوجود غابة بلا حَكَم</div><p>في غياب الأخلاق الموضوعية يغدو الوجود غابة بلا حَكَم ولا ضمير ولا تأنيب ولا زجر ولا ندم. ولا تستلزم قسوة هذا العالم وحدها إقرار من ينكر النقش الأخلاقي في نفسه بوجود الله، لكنها تدفع كل إنسان إلى أخذ البرهان الأخلاقي محمل الجد؛ فقبوله ورفضه ينتهيان إلى عالمين متباينين.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">استعارة عامري من المصدر: الوجود غابة بلا حَكَم</div><p>في غياب الأخلاق الموضوعية&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(objective&nbsp;morality)</bdi> يغدو الوجود غابة بلا حَكَم ولا ضمير ولا تأنيب ولا زجر ولا ندم. ولا تستلزم قسوة هذا العالم وحدها إقرار من ينكر النقش الأخلاقي في نفسه بوجود الله، لكنها تدفع كل إنسان إلى أخذ البرهان الأخلاقي&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(moral&nbsp;argument)</bdi> محمل الجد؛ فقبوله ورفضه ينتهيان إلى عالمين متباينين.</p></div></div>",
+      "body_words_before": 48,
+      "body_words_after": 52,
+      "annotations": [
+        {
+          "surface": "الأخلاق الموضوعية",
+          "equiv": "objective morality",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(objective&nbsp;morality)</bdi>",
+          "placement": "body"
+        },
+        {
+          "surface": "البرهان الأخلاقي",
+          "equiv": "moral argument",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(moral&nbsp;argument)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-3-2.html",
+      "dossier": "3-2-5",
+      "label": "الساعة الزنبركية: مثال المصدر",
+      "role": "source",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">الساعة الزنبركية: مثال المصدر</div><p>يُثبت الربوبي الخالق، ثم ينفي تدبيره للكون بعد الخلق؛ كالساعة الزنبركية التي أُدير مفتاحها ثم تُركت تعمل وحدها من غير توجيه ولا تدبير.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">الساعة الزنبركية: مثال المصدر</div><p>يُثبت الربوبي&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(deist)</bdi> الخالق، ثم ينفي تدبيره للكون بعد الخلق؛ كالساعة الزنبركية التي أُدير مفتاحها ثم تُركت تعمل وحدها من غير توجيه ولا تدبير.</p></div></div>",
+      "body_words_before": 23,
+      "body_words_after": 24,
+      "annotations": [
+        {
+          "surface": "الربوبي",
+          "equiv": "deist",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(deist)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-3-2.html",
+      "dossier": "3-2-6",
+      "label": "مثال المصدر: الطفل والمألوف",
+      "role": "source",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مثال المصدر: الطفل والمألوف</div><p>يسأل الطفل عمّن جاء بثوبه أو لعبته الجديدة، ومن أين أتى أخوه الوليد؛ ولا يسأل في بادئ وعيه عن منشأ وجوده هو، ولا عن ثيابه وغرفته وأبويه الذين عهدهم. وليس بين هذه الموارد فرق من جهة الافتقار إلى العلة، وإنما يَحجب الاعتياد شعوره بدلالة الحدوث.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مثال المصدر: الطفل والمألوف</div><p>يسأل الطفل عمّن جاء بثوبه أو لعبته الجديدة، ومن أين أتى أخوه الوليد؛ ولا يسأل في بادئ وعيه عن منشأ وجوده هو، ولا عن ثيابه وغرفته وأبويه الذين عهدهم. وليس بين هذه الموارد فرق من جهة الافتقار إلى العلة، وإنما يَحجب الاعتياد&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(habituation)</bdi> شعوره بدلالة الحدوث&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(coming&nbsp;into&nbsp;existence)</bdi>.</p></div></div>",
+      "body_words_before": 45,
+      "body_words_after": 49,
+      "annotations": [
+        {
+          "surface": "الاعتياد",
+          "equiv": "habituation",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(habituation)</bdi>",
+          "placement": "body"
+        },
+        {
+          "surface": "الحدوث",
+          "equiv": "coming into existence",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(coming&nbsp;into&nbsp;existence)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-3-2.html",
+      "dossier": "3-2-7",
+      "label": "تقريب تعليمي من صياغة الملاحظات: المفتاح المفقود",
+      "role": "EL10",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: المفتاح المفقود</div><p>عدم العثور على المفتاح في موضع البحث لا يثبت عدم وجوده؛ وكذلك عدم وجدان الدليل على شيء لا يستلزم عدم وجود ذلك الشيء.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: المفتاح المفقود</div><p>عدم العثور على المفتاح في موضع البحث لا يثبت عدم وجوده؛ وكذلك عدم وجدان الدليل&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(absence&nbsp;of&nbsp;evidence)</bdi> على شيء لا يستلزم عدم وجود ذلك الشيء.</p></div></div>",
+      "body_words_before": 23,
+      "body_words_after": 26,
+      "annotations": [
+        {
+          "surface": "عدم وجدان الدليل",
+          "equiv": "absence of evidence",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(absence&nbsp;of&nbsp;evidence)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-3-2.html",
+      "dossier": "3-2-8",
+      "label": "EL10 — The model and the meaningful story (Teaching analogy)",
+      "role": "EL10",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">EL10 — The model and the meaningful story (Teaching analogy)</div><p>Like instructions for building a model, logos guides practical action; like a story illuminating grief, mythos addresses human predicaments that practical knowledge cannot resolve.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">EL10 — The model and the meaningful story (Teaching analogy)</div><p>Like instructions for building a model, logos&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(اللوغوس)</bdi> guides practical action; like a story illuminating grief, mythos&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(الميثوس)</bdi> addresses human predicaments that practical knowledge cannot resolve.</p></div></div>",
+      "body_words_before": 24,
+      "body_words_after": 26,
+      "annotations": [
+        {
+          "surface": "logos",
+          "equiv": "اللوغوس",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(اللوغوس)</bdi>",
+          "placement": "body"
+        },
+        {
+          "surface": "mythos",
+          "equiv": "الميثوس",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(الميثوس)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-3-4.html",
+      "dossier": "3-4-3",
+      "label": "تصوير المصدر: حروف الشفرة وتآزر التغيّرات (ص ٢٨٧)",
+      "role": "source",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تصوير المصدر: حروف الشفرة وتآزر التغيّرات (ص ٢٨٧)</div><p>الطفرات العشوائية عند عمرو شريف ليست إلا أخطاءً في تتابع حروف الشفرة الوراثية؛ وتعديل أي وظيفة يحتاج إلى تغيّرات عديدة تعمل في تآزر وتوافق. فهل تكفي النسبة الضئيلة من الطفرات النافعة لتوجيه تطور الأحياء؟</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تصوير المصدر: حروف الشفرة وتآزر التغيّرات (ص ٢٨٧)</div><p>الطفرات العشوائية&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(random&nbsp;mutations)</bdi> عند عمرو شريف ليست إلا أخطاءً في تتابع حروف الشفرة الوراثية&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(genetic&nbsp;code)</bdi>؛ وتعديل أي وظيفة يحتاج إلى تغيّرات عديدة تعمل في تآزر وتوافق. فهل تكفي النسبة الضئيلة من الطفرات النافعة لتوجيه تطور الأحياء؟</p></div></div>",
+      "body_words_before": 34,
+      "body_words_after": 38,
+      "annotations": [
+        {
+          "surface": "الطفرات العشوائية",
+          "equiv": "random mutations",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(random&nbsp;mutations)</bdi>",
+          "placement": "body"
+        },
+        {
+          "surface": "الشفرة الوراثية",
+          "equiv": "genetic code",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(genetic&nbsp;code)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-3-4.html",
+      "dossier": "3-4-4",
+      "label": "Source analogy — Rube Goldberg’s (روب غولدبرغ) mosquito-bite scratcher",
+      "role": "source",
+      "before": "<div class=\"analogy\"><div class=\"aico\">⚙️</div><div><div class=\"box-label\">Source analogy — Rube Goldberg’s <bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\" data-person-name=\"PN-362\">(روب&nbsp;غولدبرغ)</bdi> mosquito-bite scratcher</div><p>Water raises a cork whose needle punctures a cup of beer. The beer intoxicates a bird, which bounces on a spring and pulls a string that triggers a cannon. A frightened dog’s breathing drives the scratcher. Like blood clotting, this coordinated chain fails if a necessary link is removed.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\">⚙️</div><div><div class=\"box-label\">Source analogy — Rube Goldberg’s <bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\" data-person-name=\"PN-362\">(روب&nbsp;غولدبرغ)</bdi> mosquito-bite scratcher</div><p>Water raises a cork whose needle punctures a cup of beer. The beer intoxicates a bird, which bounces on a spring and pulls a string that triggers a cannon. A frightened dog’s breathing drives the scratcher. Like blood clotting&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(تخثر&nbsp;الدم)</bdi>, this coordinated chain fails if a necessary link is removed.</p></div></div>",
+      "body_words_before": 49,
+      "body_words_after": 51,
+      "annotations": [
+        {
+          "surface": "blood clotting",
+          "equiv": "تخثر الدم",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(تخثر&nbsp;الدم)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-3-4.html",
+      "dossier": "3-4-5",
+      "label": "Source analogy — Calvin’s cardboard box (Calvin and Hobbes)",
+      "role": "source",
+      "before": "<div class=\"analogy\"><div class=\"aico\">📦</div><div><div class=\"box-label\">Source analogy — Calvin’s cardboard box (Calvin and Hobbes)</div><p>In the comic strip, the boy Calvin jumps into a box with his stuffed tiger Hobbes and imagines flying, travelling through time or making copies of himself. Such feats seem easy because he does not know the mechanisms. Similarly, the supposed simplicity of the cell made spontaneous generation&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(التولد&nbsp;التلقائي)</bdi> appear easy. Opening the box changes what must be explained.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\">📦</div><div><div class=\"box-label\">Source analogy — Calvin’s cardboard box (Calvin and Hobbes)</div><p>In the comic strip, the boy Calvin <bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(كالفن)</bdi> jumps into a box with his stuffed tiger Hobbes <bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(هوبز)</bdi> and imagines flying, travelling through time or making copies of himself. Such feats seem easy because he does not know the mechanisms. Similarly, the supposed simplicity of the cell made spontaneous generation&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(التولد&nbsp;التلقائي)</bdi> appear easy. Opening the box changes what must be explained.</p></div></div>",
+      "body_words_before": 60,
+      "body_words_after": 62,
+      "annotations": [
+        {
+          "surface": "Calvin",
+          "equiv": "كالفن",
+          "kind": "name",
+          "gloss": " <bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(كالفن)</bdi>",
+          "placement": "body"
+        },
+        {
+          "surface": "Hobbes",
+          "equiv": "هوبز",
+          "kind": "name",
+          "gloss": " <bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(هوبز)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-3-4.html",
+      "dossier": "3-4-6",
+      "label": "Source analogy — A smeared photocopy",
+      "role": "source",
+      "before": "<div class=\"analogy\"><div class=\"aico\">🖨️</div><div><div class=\"box-label\">Source analogy — A smeared photocopy</div><p>A photocopier makes twelve good copies of a letter and one copy with two large smears. The defective copy does not establish that the copier arose by chance. Likewise, an account of a pseudogene’s production does not explain the origin of the working copying machinery.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\">🖨️</div><div><div class=\"box-label\">Source analogy — A smeared photocopy</div><p>A photocopier makes twelve good copies of a letter and one copy with two large smears. The defective copy does not establish that the copier arose by chance. Likewise, an account of a pseudogene’s production&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(إنتاج&nbsp;الجين&nbsp;الكاذب)</bdi> does not explain the origin of the working copying machinery.</p></div></div>",
+      "body_words_before": 45,
+      "body_words_after": 48,
+      "annotations": [
+        {
+          "surface": "pseudogene’s production",
+          "equiv": "إنتاج الجين الكاذب",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(إنتاج&nbsp;الجين&nbsp;الكاذب)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-3-4.html",
+      "dossier": "3-4-8",
+      "label": "EL10 — Ordering frames and establishing a sequence (Teaching analogy)",
+      "role": "EL10",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">EL10 — Ordering frames and establishing a sequence (Teaching analogy)</div><p>Still frames of a door can be ordered by how far it opens. Such ordering, like classifying intermediate forms, does not establish a historical sequence.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">EL10 — Ordering frames and establishing a sequence (Teaching analogy)</div><p>Still frames of a door can be ordered by how far it opens. Such ordering, like classifying intermediate forms&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(الأشكال&nbsp;الوسيطة)</bdi>, does not establish a historical sequence.</p></div></div>",
+      "body_words_before": 25,
+      "body_words_after": 27,
+      "annotations": [
+        {
+          "surface": "intermediate forms",
+          "equiv": "الأشكال الوسيطة",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(الأشكال&nbsp;الوسيطة)</bdi>",
+          "placement": "body"
+        }
+      ]
+    }
+  ],
+  "holds": [
+    {
+      "dossier": "1-1-3",
+      "label": "Papineau’s barometer and rain",
+      "surface": "screened off",
+      "equiv": "محجوبة الارتباط",
+      "reason": "Held: exact source sense or expression does not justify a new standalone gloss; avoid lexical overannotation."
+    },
+    {
+      "dossier": "2-1-1",
+      "label": "Strawberry Ice Cream",
+      "surface": "reasoned justification",
+      "equiv": "التبرير العقلي",
+      "reason": "Held: exact source sense or expression does not justify a new standalone gloss; avoid lexical overannotation."
+    },
+    {
+      "dossier": "2-1-3",
+      "label": "Starting a fight and fighting fairly",
+      "surface": "jus ad bellum",
+      "equiv": "عدالة اللجوء إلى الحرب",
+      "reason": "Both Latin labels already defined in dossier; paired body would be 32 words (>30)"
+    },
+    {
+      "dossier": "2-1-3",
+      "label": "Starting a fight and fighting fairly",
+      "surface": "jus in bello",
+      "equiv": "العدالة في إدارة الحرب",
+      "reason": "Both Latin labels already defined in dossier; paired body would be 32 words (>30)"
+    },
+    {
+      "dossier": "3-4-3",
+      "label": "حروف الشفرة وتآزر التغيّرات",
+      "surface": "تآزر وتوافق",
+      "equiv": "synergy and coordination",
+      "reason": "Held: exact source sense or expression does not justify a new standalone gloss; avoid lexical overannotation."
+    },
+    {
+      "dossier": "3-4-9",
+      "label": "Balbus’s",
+      "surface": "amino-acid positions",
+      "equiv": "مواضع الأحماض الأمينية",
+      "reason": "Held: exact source sense or expression does not justify a new standalone gloss; avoid lexical overannotation."
+    }
+  ]
+}

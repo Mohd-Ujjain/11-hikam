@@ -1,0 +1,445 @@
+{
+  "baseline": "01347f6aeb703510d988c79f7c61a195df7534d0",
+  "pre_today": "ec5190d",
+  "scope": "New/revised analogy text only; Part B 3.5–3.8. No quotation, source-title, shared-reader or Companion edits.",
+  "changes": [
+    {
+      "path": "src/chapters/subtopic-3-5.html",
+      "dossier": "3-5-1",
+      "label": "تقريب تعليمي من صياغة الملاحظات: الطبيب وفائدة الألم — EL10",
+      "role": "EL10",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: الطبيب وفائدة الألم — EL10</div><p>لردّ دعوى تناقض ألم العلاج مع قصد الشفاء يكفي بيان فائدة ممكنة؛ أما بيان فائدته الفعلية فمطلب آخر. الأول كالدفاع، والثاني كالثيوديسيا.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: الطبيب وفائدة الألم — EL10</div><p>لردّ دعوى تناقض ألم العلاج مع قصد الشفاء يكفي بيان فائدة ممكنة؛ أما بيان فائدته الفعلية فمطلب آخر. الأول كالدفاع&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(defence)</bdi>، والثاني كالثيوديسيا&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(theodicy)</bdi>.</p></div></div>",
+      "body_words_before": 22,
+      "body_words_after": 24,
+      "annotations": [
+        {
+          "surface": "الدفاع",
+          "equiv": "defence",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(defence)</bdi>",
+          "placement": "body"
+        },
+        {
+          "surface": "الثيوديسيا",
+          "equiv": "theodicy",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(theodicy)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-3-5.html",
+      "dossier": "3-5-1",
+      "label": "مقارنة بول براند وفيليب يانسي: القفاز وإصبع الوليد (ص 68)",
+      "role": "source",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مقارنة بول براند وفيليب يانسي: القفاز وإصبع الوليد (ص 68)</div><p>اخترع العلماء قفازًا لتنبيه فاقدي الإحساس إلى الخطر، وبُذلت في تطويره الأموال والأوقات والتجارب، ولم تتجاوز منبهاته عشرين منبهًا؛ وفي طرف إصبع الوليد ألف منبه عصبي. فتعقيد الجهاز العصبي المنبّه للأخطار شاهد على حكمة الخالق وقدرته.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مقارنة بول براند وفيليب يانسي <bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(Philip&nbsp;Yancey)</bdi>: القفاز وإصبع الوليد (ص 68)</div><p>اخترع العلماء قفازًا لتنبيه فاقدي الإحساس إلى الخطر، وبُذلت في تطويره الأموال والأوقات والتجارب، ولم تتجاوز منبهاته عشرين منبهًا؛ وفي طرف إصبع الوليد ألف منبه عصبي. فتعقيد الجهاز العصبي المنبّه للأخطار شاهد على حكمة الخالق وقدرته.</p></div></div>",
+      "body_words_before": 36,
+      "body_words_after": 36,
+      "annotations": [
+        {
+          "surface": "فيليب يانسي",
+          "equiv": "Philip Yancey",
+          "kind": "name",
+          "gloss": " <bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(Philip&nbsp;Yancey)</bdi>",
+          "placement": "label"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-3-5.html",
+      "dossier": "3-5-2",
+      "label": "تقريب تعليمي من صياغة الملاحظات: المربع المستدير — EL10",
+      "role": "EL10",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: المربع المستدير — EL10</div><p>طلب رسم مربع مستدير يجمع وصفين متناقضين، فلا يدل امتناعه على عجز الرسّام؛ كذلك طلب حرية اختيار الشر مع نفي تلك الحرية تناقض.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: المربع المستدير — EL10</div><p>طلب رسم مربع مستدير يجمع وصفين متناقضين، فلا يدل امتناعه على عجز الرسّام؛ كذلك طلب حرية اختيار الشر&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(freedom&nbsp;to&nbsp;choose&nbsp;evil)</bdi> مع نفي تلك الحرية تناقض.</p></div></div>",
+      "body_words_before": 23,
+      "body_words_after": 27,
+      "annotations": [
+        {
+          "surface": "حرية اختيار الشر",
+          "equiv": "freedom to choose evil",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(freedom&nbsp;to&nbsp;choose&nbsp;evil)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-3-5.html",
+      "dossier": "3-5-2",
+      "label": "تقريب تعليمي من صياغة الملاحظات: لعبة جمع النقاط — EL10",
+      "role": "EL10",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: لعبة جمع النقاط — EL10</div><p>في لعبة يُحتسب فيها فقدان الخصم نقطةً زيادةً في رصيد اللاعب، تكون خسارة الخصم نفسها مكسبًا له؛ وكذلك تجعل السادية ضرر الغير مصلحةً شخصية.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: لعبة جمع النقاط — EL10</div><p>في لعبة يُحتسب فيها فقدان الخصم نقطةً زيادةً في رصيد اللاعب، تكون خسارة الخصم نفسها مكسبًا له؛ وكذلك تجعل السادية&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(Sadism)</bdi> ضرر الغير مصلحةً شخصية.</p></div></div>",
+      "body_words_before": 24,
+      "body_words_after": 25,
+      "annotations": [
+        {
+          "surface": "السادية",
+          "equiv": "Sadism",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(Sadism)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-3-5.html",
+      "dossier": "3-5-3",
+      "label": "تقريب تعليمي من صياغة الملاحظات: البوصلة والاختيار — EL10",
+      "role": "EL10",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: البوصلة والاختيار — EL10</div><p>تدل البوصلة المسافر على الاتجاه، لكنه يستطيع أن يخالفها في سيره؛ كذلك تدعو الفطرة إلى الخير وتنفر من الشر، ولا تسلب الإنسان اختياره.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: البوصلة والاختيار — EL10</div><p>تدل البوصلة المسافر على الاتجاه، لكنه يستطيع أن يخالفها في سيره؛ كذلك تدعو الفطرة&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(innate&nbsp;nature)</bdi> إلى الخير وتنفر من الشر، ولا تسلب الإنسان اختياره.</p></div></div>",
+      "body_words_before": 23,
+      "body_words_after": 25,
+      "annotations": [
+        {
+          "surface": "الفطرة",
+          "equiv": "innate nature",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(innate&nbsp;nature)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-3-5.html",
+      "dossier": "3-5-4",
+      "label": "مثال المصدر: العمى والحرارة (ص 133)",
+      "role": "source",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مثال المصدر: العمى والحرارة (ص 133)</div><p>العمى شر بالذات من حيث هو فقد الإبصار من العين التي شأنها أن تبصر. وأما الحرارة المرتفعة فقد تضر يد الإنسان وتنفع في الطبخ؛ فالشر بالعرض موجود يمنع كمال غيره.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مثال المصدر: العمى والحرارة (ص 133)</div><p>العمى شر بالذات&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(evil&nbsp;in&nbsp;itself)</bdi> من حيث هو فقد الإبصار من العين التي شأنها أن تبصر. وأما الحرارة المرتفعة فقد تضر يد الإنسان وتنفع في الطبخ؛ فالشر بالعرض&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(incidental&nbsp;evil)</bdi> موجود يمنع كمال غيره.</p></div></div>",
+      "body_words_before": 30,
+      "body_words_after": 35,
+      "annotations": [
+        {
+          "surface": "شر بالذات",
+          "equiv": "evil in itself",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(evil&nbsp;in&nbsp;itself)</bdi>",
+          "placement": "body"
+        },
+        {
+          "surface": "الشر بالعرض",
+          "equiv": "incidental evil",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(incidental&nbsp;evil)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-3-5.html",
+      "dossier": "3-5-4",
+      "label": "تمثيل ابن سينا: النار والماء وانقلاب الذات (ص 137–138)",
+      "role": "source",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تمثيل ابن سينا: النار والماء وانقلاب الذات (ص 137–138)</div><p>إذا أحرقت النار ثياب إنسان نبيل أو أغرق الماء إنسانًا صالحًا كان ذلك شرًّا له. ولكن نارًا لا تحرق ليست نارًا، وماءً لا يمكن الغرق فيه على هذا الفرض ليس سائلًا. وخلقهما على هذا الوجه انقلاب للذات، وهو مستحيل عقلًا؛ وترك إيجادهما يفوّت خيرهما الكثير، وهو شرّ أكبر لا يليق بجود الفيض الإلهي.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تمثيل ابن سينا: النار والماء وانقلاب الذات (ص 137–138)</div><p>إذا أحرقت النار ثياب إنسان نبيل أو أغرق الماء إنسانًا صالحًا كان ذلك شرًّا له. ولكن نارًا لا تحرق ليست نارًا، وماءً لا يمكن الغرق فيه على هذا الفرض ليس سائلًا. وخلقهما على هذا الوجه انقلاب للذات&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(transformation&nbsp;of&nbsp;essence)</bdi>، وهو مستحيل عقلًا؛ وترك إيجادهما يفوّت خيرهما الكثير، وهو شرّ أكبر لا يليق بجود الفيض الإلهي.</p></div></div>",
+      "body_words_before": 53,
+      "body_words_after": 56,
+      "annotations": [
+        {
+          "surface": "انقلاب للذات",
+          "equiv": "transformation of essence",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(transformation&nbsp;of&nbsp;essence)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-3-5.html",
+      "dossier": "3-5-4",
+      "label": "مثال المصدر: قطع العضو الفاسد (ص 140)",
+      "role": "source",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مثال المصدر: قطع العضو الفاسد (ص 140)</div><p>يُقطع العضو الفاسد لمصلحة الجسم كله. وعلى فرض المعاد الجسماني، فالوفاء بالوعيد لازم لجدية التخويف وتأثيره؛ إذ يحفّز الناس على فعل الخير فينجون من العذاب. ومعاقبة عدد قليل بالقياس إلى عموم العباد لا تجعل رعاية مصلحة العدد الكثير مذمومة.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مثال المصدر: قطع العضو الفاسد (ص 140)</div><p>يُقطع العضو الفاسد لمصلحة الجسم كله. وعلى فرض المعاد الجسماني&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(bodily&nbsp;resurrection)</bdi>، فالوفاء بالوعيد لازم لجدية التخويف وتأثيره؛ إذ يحفّز الناس على فعل الخير فينجون من العذاب. ومعاقبة عدد قليل بالقياس إلى عموم العباد لا تجعل رعاية مصلحة العدد الكثير مذمومة.</p></div></div>",
+      "body_words_before": 39,
+      "body_words_after": 41,
+      "annotations": [
+        {
+          "surface": "المعاد الجسماني",
+          "equiv": "bodily resurrection",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(bodily&nbsp;resurrection)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-3-5.html",
+      "dossier": "3-5-4",
+      "label": "مثال المصدر: نور الشمس والظل (ص ١٤١)",
+      "role": "source",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مثال المصدر: نور الشمس والظل (ص ١٤١)</div><p>ينشأ الظل عند إشعاع نور الشمس على الأشياء؛ وكذلك الفيض الإلهي عام بلا بخل، ويظهر الشر والنقص بسبب حدود القابل.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مثال المصدر: نور الشمس والظل (ص ١٤١)</div><p>ينشأ الظل عند إشعاع نور الشمس على الأشياء؛ وكذلك الفيض الإلهي&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(divine&nbsp;emanation)</bdi> عام بلا بخل، ويظهر الشر والنقص بسبب حدود القابل.</p></div></div>",
+      "body_words_before": 20,
+      "body_words_after": 22,
+      "annotations": [
+        {
+          "surface": "الفيض الإلهي",
+          "equiv": "divine emanation",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(divine&nbsp;emanation)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-3-6.html",
+      "dossier": "3-6-1",
+      "label": "تقريب تعليمي من صياغة الملاحظات: صانع الساعة وعقربها — EL10",
+      "role": "EL10",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: صانع الساعة وعقربها — EL10</div><p>قد يحرّك صانع الساعة عقربها عمدًا ليُظهر سلطانه عليها، لا لإصلاح عطل؛ كذلك المعجزة لإظهار أن مُرسل الأنبياء هو خالق الكون وقوانينه.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: صانع الساعة وعقربها — EL10</div><p>قد يحرّك صانع الساعة عقربها عمدًا ليُظهر سلطانه عليها، لا لإصلاح عطل؛ كذلك المعجزة&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(miracle)</bdi> لإظهار أن مُرسل الأنبياء هو خالق الكون وقوانينه.</p></div></div>",
+      "body_words_before": 22,
+      "body_words_after": 23,
+      "annotations": [
+        {
+          "surface": "المعجزة",
+          "equiv": "miracle",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(miracle)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-3-6.html",
+      "dossier": "3-6-2",
+      "label": "تقريب تعليمي من صياغة الملاحظات: صنع الساعة وتدبيرها — EL10",
+      "role": "EL10",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: صنع الساعة وتدبيرها — EL10</div><p>من صنع ساعةً ثم انقطع عنها فهو صانعها، لا مدبّرها؛ كذلك لا يكفي مجرد إيجاد العالم ثم الانقطاع عن تدبيره لاستحقاق اسم الربّ.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: صنع الساعة وتدبيرها — EL10</div><p>من صنع ساعةً ثم انقطع عنها فهو صانعها، لا مدبّرها؛ كذلك لا يكفي مجرد إيجاد العالم ثم الانقطاع عن تدبيره لاستحقاق اسم الربّ&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(Lord)</bdi>.</p></div></div>",
+      "body_words_before": 23,
+      "body_words_after": 24,
+      "annotations": [
+        {
+          "surface": "الربّ",
+          "equiv": "Lord",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(Lord)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-3-6.html",
+      "dossier": "3-6-2",
+      "label": "مثال المصدر: رسالة الملك إلى أهل مملكته (ص 96)",
+      "role": "source",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مثال المصدر: رسالة الملك إلى أهل مملكته (ص 96)</div><p>إذا جاء رجل معروف بالحكمة والصدق يدّعي أنه يحمل رسالة من ملك إلى أهل مملكته، فيها التزامات وتحذير من عاقبة مخالفتها، وجب على الإنسان أن يتحرّى صدق الرسالة وصدق حاملها. وكذلك النظر في دعاوى الرسل دفعًا للضرر المحتمل.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مثال المصدر: رسالة الملك إلى أهل مملكته (ص 96)</div><p>إذا جاء رجل معروف بالحكمة والصدق يدّعي أنه يحمل رسالة من ملك إلى أهل مملكته، فيها التزامات وتحذير من عاقبة مخالفتها، وجب على الإنسان أن يتحرّى صدق الرسالة وصدق حاملها. وكذلك النظر في دعاوى الرسل دفعًا للضرر المحتمل&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(avoidance&nbsp;of&nbsp;possible&nbsp;harm)</bdi>.</p></div></div>",
+      "body_words_before": 38,
+      "body_words_after": 42,
+      "annotations": [
+        {
+          "surface": "دفعًا للضرر المحتمل",
+          "equiv": "avoidance of possible harm",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(avoidance&nbsp;of&nbsp;possible&nbsp;harm)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-3-6.html",
+      "dossier": "3-6-4",
+      "label": "تقريب تعليمي من صياغة الملاحظات: شاشة الجهاز وحدود المعلومات — EL10",
+      "role": "EL10",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: شاشة الجهاز وحدود المعلومات — EL10</div><p>قد تعرض شاشة جهاز بعض وظائفه دون بيان طريقة تشغيله كاملة؛ كذلك لا تكفي وسائل المعرفة الاعتيادية لمعرفة طريق السعادة الأخروية، فيلزم الوحي.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: شاشة الجهاز وحدود المعلومات — EL10</div><p>قد تعرض شاشة جهاز بعض وظائفه دون بيان طريقة تشغيله كاملة؛ كذلك لا تكفي وسائل المعرفة الاعتيادية لمعرفة طريق السعادة الأخروية، فيلزم الوحي&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(revelation)</bdi>.</p></div></div>",
+      "body_words_before": 23,
+      "body_words_after": 24,
+      "annotations": [
+        {
+          "surface": "الوحي",
+          "equiv": "revelation",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(revelation)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-3-6.html",
+      "dossier": "3-6-4",
+      "label": "مثال المصدر: الإنسان والحيوان الناطق (ص 120–121)",
+      "role": "source",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مثال المصدر: الإنسان والحيوان الناطق (ص 120–121)</div><p>لو قام البرهان على أن كل إنسان حيوان ناطق، ثم وُجد كائن يشبه الإنسان وليس حيوانًا ناطقًا، فقد لا يكون إنسانًا أصلًا. فلا ينقض البرهان العقلي إلا بنقض كبراه أو صغراه؛ وكذلك لا ينقض وجوب البعثة عدم العلم بنبي في بعض البلاد.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مثال المصدر: الإنسان والحيوان الناطق (ص 120–121)</div><p>لو قام البرهان على أن كل إنسان حيوان ناطق&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(rational&nbsp;animal)</bdi>، ثم وُجد كائن يشبه الإنسان وليس حيوانًا ناطقًا، فقد لا يكون إنسانًا أصلًا. فلا ينقض البرهان العقلي إلا بنقض كبراه أو صغراه&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(its&nbsp;major&nbsp;or&nbsp;minor&nbsp;premise)</bdi>؛ وكذلك لا ينقض وجوب البعثة&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(necessity&nbsp;of&nbsp;prophetic&nbsp;mission)</bdi> عدم العلم بنبي في بعض البلاد.</p></div></div>",
+      "body_words_before": 42,
+      "body_words_after": 53,
+      "annotations": [
+        {
+          "surface": "حيوان ناطق",
+          "equiv": "rational animal",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(rational&nbsp;animal)</bdi>",
+          "placement": "body"
+        },
+        {
+          "surface": "كبراه أو صغراه",
+          "equiv": "its major or minor premise",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(its&nbsp;major&nbsp;or&nbsp;minor&nbsp;premise)</bdi>",
+          "placement": "body"
+        },
+        {
+          "surface": "وجوب البعثة",
+          "equiv": "necessity of prophetic mission",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(necessity&nbsp;of&nbsp;prophetic&nbsp;mission)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-3-6.html",
+      "dossier": "3-6-5",
+      "label": "تقريب تعليمي من صياغة الملاحظات: أساس البناء — EL10",
+      "role": "EL10",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: أساس البناء — EL10</div><p>كما يحتاج البناء إلى أساس ثابت، تحتاج المعارف النظرية إلى مقدمات ضرورية؛ ووجود الله والإيمان بخلقه للكون أساس استقرار النظام المعرفي.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: أساس البناء — EL10</div><p>كما يحتاج البناء إلى أساس ثابت، تحتاج المعارف النظرية إلى مقدمات ضرورية&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(necessary&nbsp;premises)</bdi>؛ ووجود الله والإيمان بخلقه للكون أساس استقرار النظام المعرفي.</p></div></div>",
+      "body_words_before": 21,
+      "body_words_after": 23,
+      "annotations": [
+        {
+          "surface": "مقدمات ضرورية",
+          "equiv": "necessary premises",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(necessary&nbsp;premises)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-3-7.html",
+      "dossier": "3-7-1",
+      "label": "تقريب تعليمي من صياغة الملاحظات: البيت والأساس الثابت — EL10",
+      "role": "EL10",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: البيت والأساس الثابت — EL10</div><p>كما يحتاج البيت إلى أساس ثابت، تحتاج الأحكام الأخلاقية المطلقة إلى مصدر محيط بالحقائق، كامل الحكمة، منزّه عن الهوى والمحاباة؛ وهو الله.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: البيت والأساس الثابت — EL10</div><p>كما يحتاج البيت إلى أساس ثابت، تحتاج الأحكام الأخلاقية المطلقة&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(absolute&nbsp;moral&nbsp;judgments)</bdi> إلى مصدر محيط بالحقائق، كامل الحكمة، منزّه عن الهوى والمحاباة؛ وهو الله.</p></div></div>",
+      "body_words_before": 22,
+      "body_words_after": 25,
+      "annotations": [
+        {
+          "surface": "الأحكام الأخلاقية المطلقة",
+          "equiv": "absolute moral judgments",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(absolute&nbsp;moral&nbsp;judgments)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-3-7.html",
+      "dossier": "3-7-1",
+      "label": "تقريب تعليمي من صياغة الملاحظات: الحجر والفاعل المختار — EL10",
+      "role": "EL10",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: الحجر والفاعل المختار — EL10</div><p>لا يُحاسَب حجر سقط فأصاب إنسانًا كما يُحاسَب من ألقاه عليه عمدًا؛ فالمسؤولية الأخلاقية والجزاء يقتضيان الاختيار، لا مجرد وقوع الفعل.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تقريب تعليمي من صياغة الملاحظات: الحجر والفاعل المختار — EL10</div><p>لا يُحاسَب حجر سقط فأصاب إنسانًا كما يُحاسَب من ألقاه عليه عمدًا؛ فالمسؤولية الأخلاقية&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(moral&nbsp;responsibility)</bdi> والجزاء يقتضيان الاختيار، لا مجرد وقوع الفعل.</p></div></div>",
+      "body_words_before": 21,
+      "body_words_after": 23,
+      "annotations": [
+        {
+          "surface": "المسؤولية الأخلاقية",
+          "equiv": "moral responsibility",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(moral&nbsp;responsibility)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-3-7.html",
+      "dossier": "3-7-3",
+      "label": "مثال المصدر: الشركة المصممة وبرنامج الصيانة (ص 205)",
+      "role": "source",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مثال المصدر: الشركة المصممة وبرنامج الصيانة (ص 205)</div><p>صانع الشيء أعلم بما ينفعه أو يضرّه؛ فالشركات المصممة للأجهزة هي وحدها التي تملك صلاحية وضع برنامج صيانتها الحافظ لها. وكذلك الخالق أعلم بما خلق، وله وحده صلاحية التشريع الحقوقي التفصيلي.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مثال المصدر: الشركة المصممة وبرنامج الصيانة (ص 205)</div><p>صانع الشيء أعلم بما ينفعه أو يضرّه؛ فالشركات المصممة للأجهزة هي وحدها التي تملك صلاحية وضع برنامج صيانتها الحافظ لها. وكذلك الخالق أعلم بما خلق، وله وحده صلاحية التشريع الحقوقي التفصيلي&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(detailed&nbsp;legislation&nbsp;on&nbsp;rights&nbsp;and&nbsp;duties)</bdi>.</p></div></div>",
+      "body_words_before": 31,
+      "body_words_after": 37,
+      "annotations": [
+        {
+          "surface": "التشريع الحقوقي التفصيلي",
+          "equiv": "detailed legislation on rights and duties",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(detailed&nbsp;legislation&nbsp;on&nbsp;rights&nbsp;and&nbsp;duties)</bdi>",
+          "placement": "body"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-3-8.html",
+      "dossier": "3-8-2",
+      "label": "مثال المصدر: الخلق الدفعي والتدريجي (ص 37)",
+      "role": "source",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مثال المصدر: الخلق الدفعي والتدريجي (ص 37)</div><p>لو أخبرت القضايا الدينية بأن الإنسان خُلق دفعة واحدة، وأخبرت القضايا العلمية بأن خلقه تدريجي ضمن مراحل طويلة وطبيعية، لوقع التعارض بين الحكمين لامتناع اجتماعهما، فلا يبقى إلا اختيار أحدهما.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مثال المصدر: الخلق الدفعي والتدريجي&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(instantaneous&nbsp;and&nbsp;gradual&nbsp;creation)</bdi> (ص 37)</div><p>لو أخبرت القضايا الدينية بأن الإنسان خُلق دفعة واحدة، وأخبرت القضايا العلمية بأن خلقه تدريجي ضمن مراحل طويلة وطبيعية، لوقع التعارض بين الحكمين لامتناع اجتماعهما، فلا يبقى إلا اختيار أحدهما.</p></div></div>",
+      "body_words_before": 30,
+      "body_words_after": 30,
+      "annotations": [
+        {
+          "surface": "الخلق الدفعي والتدريجي",
+          "equiv": "instantaneous and gradual creation",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(instantaneous&nbsp;and&nbsp;gradual&nbsp;creation)</bdi>",
+          "placement": "label"
+        }
+      ]
+    },
+    {
+      "path": "src/chapters/subtopic-3-8.html",
+      "dossier": "3-8-2",
+      "label": "تمثيل المصدر: كتاب التشريع وكتاب التكوين (ص 44–45)",
+      "role": "source",
+      "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تمثيل المصدر: كتاب التشريع وكتاب التكوين (ص 44–45)</div><p>الدين كتاب التشريع والطبيعة كتاب التكوين، وكلاهما لكاتب ومؤلف واحد هو الله تعالى، وغايتهما التقرب والسير إليه: ﴿أَلَا إِلَى اللَّهِ تَصِيرُ الْأُمُورُ﴾. فلا تتعارض حقائقهما القطعية، وإنما ينشأ التعارض الظاهري من قصور معرفتنا بالكتابين.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">تمثيل المصدر: كتاب التشريع وكتاب التكوين (ص 44–45)</div><p>الدين كتاب التشريع&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(book&nbsp;of&nbsp;legislation)</bdi> والطبيعة كتاب التكوين&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(book&nbsp;of&nbsp;creation)</bdi>، وكلاهما لكاتب ومؤلف واحد هو الله تعالى، وغايتهما التقرب والسير إليه: ﴿أَلَا إِلَى اللَّهِ تَصِيرُ الْأُمُورُ﴾. فلا تتعارض حقائقهما القطعية، وإنما ينشأ التعارض الظاهري&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(apparent&nbsp;conflict)</bdi> من قصور معرفتنا بالكتابين.</p></div></div>",
+      "body_words_before": 34,
+      "body_words_after": 42,
+      "annotations": [
+        {
+          "surface": "كتاب التشريع",
+          "equiv": "book of legislation",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(book&nbsp;of&nbsp;legislation)</bdi>",
+          "placement": "body"
+        },
+        {
+          "surface": "كتاب التكوين",
+          "equiv": "book of creation",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(book&nbsp;of&nbsp;creation)</bdi>",
+          "placement": "body"
+        },
+        {
+          "surface": "التعارض الظاهري",
+          "equiv": "apparent conflict",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(apparent&nbsp;conflict)</bdi>",
+          "placement": "body"
+        }
+      ]
+    }
+  ],
+  "holds": [
+    {
+      "dossier": "3-5-4",
+      "label": "الغيم والنبات",
+      "surface": "شرّ مباين / الشرّ المتصل",
+      "reason": "Source-specific ontological relation; no registered reliable English pair, so preserve original classification rather than guess."
+    },
+    {
+      "dossier": "3-6-3",
+      "reason": "Both new aids contain protected verbatim hadith/Quran quotations; no new technical term requiring a gloss in adjoining unquoted application."
+    },
+    {
+      "dossier": "3-7-2",
+      "reason": "Existing relevant technical vocabulary is paired in the dossier; source quotation and ordinary explanatory terms are not re-glossed."
+    }
+  ]
+}

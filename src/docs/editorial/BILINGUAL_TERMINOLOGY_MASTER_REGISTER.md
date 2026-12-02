@@ -1177,3 +1177,40 @@ The following are contextual placements, not claims of universally interchangeab
 | worldly livelihood | المعاش | 3-6-3 |
 | worthiness of worship | استحقاق العبادة | 3-3-3 |
 | X-ray crystallography | علم البلورات بالأشعة السينية | 3-4-5 |
+
+## 2 December 2026 — source-analogy and EL10 contextual extension
+
+The [post-restoration audit](BILINGUAL_ANALOGY_PASS_2026_12_02.md) reuses the established pairs throughout the changed analogy material. The table below records additional source-local expressions, inflected surfaces and resolved contextual placements; it is not a second glossary and does not license global replacement. The original-language surface is in the merged source-faithful teaching text. The opposite-language parenthesis is a compact editorial equivalent, not a claim that the primary source supplied a bilingual translation. The earlier H entries remain holds outside the explicitly identified context.
+
+| Exact surface | Contextual opposite-language form | Dossier | Evidence / boundary |
+| --- | --- | --- | --- |
+| non-inferential judgment | الحكم غير الاستدلالي | 1.1.2 | Contextually translated exact expression from the already accepted source-faithful analogy; approved only for this placement. |
+| Dutch Book | كتاب الرهان الهولندي | 1.1.3 | Contextual rendering of the source's named betting construction; external Arabic usage of كتاب الرهان الهولندي (Falsafapedia, decision-theory discussion); not a claim of one universally adopted Arabic translation. |
+| degrees of belief | درجات الاعتقاد | 1.1.3 | Contextually translated exact expression from the already accepted source-faithful analogy; approved only for this placement. |
+| probability calculus | حساب الاحتمالات | 1.1.3 | Contextual mathematical expression in Papineau's own example; حساب الاحتمالات also attested in Arabic discussions of Bayesian epistemology. |
+| political animals | حيوانات سياسية | 2.1.1 | Contextually translated exact expression from the already accepted source-faithful analogy; approved only for this placement. |
+| extreme individualism | الفردانية المتطرفة | 2.1.6 | Contextually translated exact expression from the already accepted source-faithful analogy; approved only for this placement. |
+| العقلية والغضبية والشهوانية | rational, spirited and appetitive faculties | 2.1.8 | Contextually translated exact expression from the already accepted source-faithful analogy; approved only for this placement. |
+| Greek monotheism | التوحيد اليوناني | 3.1.2 | Yandell's source-local category, not a claim about every Greek religious tradition. |
+| Semitic monotheism | التوحيد السامي | 3.1.2 | Yandell's source-local category, paired with Greek monotheism. |
+| الأخلاق الموضوعية | objective morality | 3.2.2 | Source-local substantive distinction, not automatically equivalent to every version of moral realism. |
+| عدم وجدان الدليل | absence of evidence | 3.2.7 | Longer exact surface of the existing absence-of-evidence distinction. |
+| logos | اللوغوس | 3.2.8 | Armstrong's contrast with mythos, explicitly contextual; REL-038 hold remains binding for automatic replacement elsewhere. |
+| mythos | الميثوس | 3.2.8 | Armstrong's technical contrast with logos; not a synonym of falsehood. |
+| pseudogene’s production | إنتاج الجين الكاذب | 3.4.6 | Contextually translated exact expression from the already accepted source-faithful analogy; approved only for this placement. |
+| intermediate forms | الأشكال الوسيطة | 3.4.8 | Plural of local الشكل الوسيط; do not conflate with transitional forms. |
+| حرية اختيار الشر | freedom to choose evil | 3.5.2 | Contextually translated exact expression from the already accepted source-faithful analogy; approved only for this placement. |
+| السادية | Sadism | 3.5.2 | Existing local 3.5.2 gloss; retain capitalisation of the established display form. |
+| انقلاب للذات | transformation of essence | 3.5.4 | Inflected source surface of انقلاب الذات; existing transformation of essence pair. |
+| دفعًا للضرر المحتمل | avoidance of possible harm | 3.6.2 | Inflected source surface of دفع الضرر المحتمل; registered source-specific reasoning. |
+| حيوان ناطق | rational animal | 3.6.4 | Classical logical definition; rational, not merely speaking. |
+| كبراه أو صغراه | its major or minor premise | 3.6.4 | Contextually translated exact expression from the already accepted source-faithful analogy; approved only for this placement. |
+| وجوب البعثة | necessity of prophetic mission | 3.6.4 | Contextually translated exact expression from the already accepted source-faithful analogy; approved only for this placement. |
+| مقدمات ضرورية | necessary premises | 3.6.5 | Contextually translated exact expression from the already accepted source-faithful analogy; approved only for this placement. |
+| الأحكام الأخلاقية المطلقة | absolute moral judgments | 3.7.1 | Contextually translated exact expression from the already accepted source-faithful analogy; approved only for this placement. |
+| التشريع الحقوقي التفصيلي | detailed legislation on rights and duties | 3.7.3 | Source-local phrase about legislation of the detailed rights/duties system; not an automatic replacement for النظام الحقوقي التفصيلي. |
+| الخلق الدفعي والتدريجي | instantaneous and gradual creation | 3.8.2 | Contextually translated exact expression from the already accepted source-faithful analogy; approved only for this placement. |
+| كتاب التشريع | book of legislation | 3.8.2 | Source-local two-books analogy; not the title of a work. |
+| كتاب التكوين | book of creation | 3.8.2 | Source-local two-books analogy; creation, not a claim that nature is literally a book. |
+
+For the named Dutch Book construction only, compare the Arabic usage [كتاب الرهان الهولندي](https://falsafapedia.org/%D8%AD%D8%AC%D8%AC/%D9%85%D8%B4%D9%83%D9%84%D8%A9-%D8%A7%D9%84%D8%AC%D9%85%D9%8A%D9%84%D8%A9-%D8%A7%D9%84%D9%86%D8%A7%D8%A6%D9%85%D8%A9) and the [Arabic discussion of Bayesian epistemology](https://kalamfalsfa.wordpress.com/2019/11/04/ep54-bayesian-epistemic-revolution/). These are terminology cross-checks only, not additional authorities for the assigned reading or new philosophical content.
