@@ -1,0 +1,113 @@
+name: Targeted bilingual analogy follow-up
+on:
+  push:
+    branches: ['editorial/bilingual-analogies-2026-12-02']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Exact annotation and scope ledger
+        run: python src/tests/verify_bilingual_analogy_pass_2026_12_02.py
+      - name: Canonical build and targeted static regressions
+        run: |
+          python src/build.py
+          python src/build.py --check
+          python src/tests/verify_publication.py
+          python src/tests/verify_reading_companions.py
+          python src/tests/verify_dossier_archive.py
+          python src/tests/validate_structure.py
+          python src/tests/verify_revision_visibility.py
+      - name: Commit exact reproducible generated assets
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html src/philosophy_study_notes.html service-worker.js
+          git diff --cached --quiet || git commit -m 'Regenerate bilingual analogy reader [skip ci]'
+          python src/build.py --check
+          git push origin HEAD:editorial/bilingual-analogies-2026-12-02
+      - name: Bounded desktop mobile direction and real A4
+        run: |
+          python -m pip install playwright==1.57.0 pypdf==5.9.0
+          python -m playwright install chromium
+          sudo apt-get -o Acquire::Retries=2 -o Acquire::http::Timeout=20 update -qq
+          sudo apt-get -o Acquire::Retries=2 -o Acquire::http::Timeout=20 install -y fonts-hosny-amiri fonts-noto-core
+          PYTHONPATH=src/tests python - <<'PY'
+          from io import BytesIO
+          from pypdf import PdfReader
+          from playwright.sync_api import sync_playwright
+          from browser_quality import ARTIFACTS, context, launch, load, no_errors, site
+          from verify_bilingual_analogy_pass_2026_12_02 import CHANGES
+          entries=[dict(id='ch'+c['dossier'],label=c['label'],annotations=[dict(equiv=e['equiv'],lang='en' if 'lang="en"' in e['gloss'] else 'ar',direction='ltr' if 'dir="ltr"' in e['gloss'] else 'rtl') for e in c['annotations']]) for c in CHANGES]
+          code="""(arg)=>{
+            const norm=s=>s.replace(/\\s+/g,' ').trim();
+            const primary=e=>{const n=e.cloneNode(true);n.querySelectorAll('bdi[lang="ar"],bdi[lang="en"]').forEach(b=>{if(b.textContent.trim().startsWith('('))b.remove()});return norm(n.textContent);};
+            const all=document.querySelectorAll('#'+arg.id+(arg.print?' .js-print-page .analogy':' > .chapter-body .analogy'));
+            const found=[...all].filter(a=>{const label=a.querySelector('.box-label,.an-title,.atext strong');if(!label)return false;return norm(label.textContent)===norm(arg.label)||primary(label)===norm(arg.label)||norm(label.textContent).includes(norm(arg.label));});
+            // Existing bilingual labels are part of the ledger; only strip newly inserted label annotations as needed.
+            const exact=[...all].filter(a=>{const label=a.querySelector('.box-label,.an-title,.atext strong');if(!label)return false;const c=label.cloneNode(true);for(const b of c.querySelectorAll('bdi[lang][dir]')){if(arg.annotations.some(x=>norm(b.textContent)==='('+x.equiv+')'))b.remove();}return norm(c.textContent)===norm(arg.label);});
+            const matches=exact.length?exact:found;
+            if(matches.length!==1)return {count:matches.length,label:arg.label,near:[...all].map(a=>norm(a.querySelector('.box-label,.an-title,.atext strong')?.textContent||''))};
+            const aid=matches[0], rect=aid.getBoundingClientRect();
+            return {count:1,overflow:aid.scrollWidth-aid.clientWidth,width:rect.width,glosses:arg.annotations.map(x=>{const bs=[...aid.querySelectorAll('bdi[lang][dir]')].filter(b=>norm(b.textContent)==='('+x.equiv+')');return {equiv:x.equiv,count:bs.length,lang:bs[0]?.lang,dir:bs[0]?.dir,nowrap:bs[0]?getComputedStyle(bs[0]).whiteSpace:null,within:bs[0]?bs[0].getBoundingClientRect().left>=rect.left-2&&bs[0].getBoundingClientRect().right<=rect.right+2:false};})};
+          }"""
+          def check(page,e,printing=False):
+              q=page.evaluate(code,{**e,'print':printing})
+              assert q['count']==1,(e['id'],e['label'],q)
+              assert q['width']>0 and q['overflow']<=3,(e['id'],e['label'],q)
+              for i,g in enumerate(q['glosses']):
+                  x=e['annotations'][i]
+                  assert g['count']==1 and g['lang']==x['lang'] and g['dir']==x['direction'] and g['nowrap']=='nowrap' and g['within'],(e['id'],e['label'],g)
+          samples=['ch1-1-3','ch2-1-8','ch3-5-1','ch3-6-4','ch3-7-3','ch3-8-2']
+          with site() as url,sync_playwright() as pw:
+              browser=launch(pw)
+              for width in (390,1366):
+                  ctx=context(browser,width)
+                  page=load(ctx,url)
+                  assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+2'),width
+                  for e in entries: check(page,e)
+                  no_errors(page,f'bilingual {width}')
+                  print(f'PASS {len(entries)} edited boxes at viewport {width}',flush=True)
+                  ctx.close()
+              for key in samples:
+                  ctx=context(browser,1024)
+                  page=load(ctx,url)
+                  page.evaluate("(key)=>{window.__printControl.setFilter([key]);window.__printControl.includeRevision(true);window.dispatchEvent(new Event('beforeprint'));}",key)
+                  page.emulate_media(media='print')
+                  root=page.locator('#'+key)
+                  parts=root.locator(':scope > .js-print-page')
+                  n=parts.count()
+                  assert n>=3,key
+                  assert root.locator('.js-print-page .endh').count()==6,key
+                  assert root.locator('.js-print-page .hikam-source-depth-inline').count()==0,key
+                  for e in entries:
+                      if e['id']==key: check(page,e,True)
+                  assert max(root.locator(':scope > .js-print-page .js-page-content').evaluate_all('(es)=>es.map(e=>e.scrollWidth-e.clientWidth)'))<=3,key
+                  pdf=page.pdf(print_background=True,prefer_css_page_size=True)
+                  pages=PdfReader(BytesIO(pdf)).pages
+                  assert len(pages)==n+1,(key,len(pages),n)
+                  assert all(abs(float(p.mediabox.width)-595.28)<2 and abs(float(p.mediabox.height)-841.89)<2 for p in pages),key
+                  (ARTIFACTS/f'bilingual-analogy-{key}-a4.pdf').write_bytes(pdf)
+                  page.evaluate("window.dispatchEvent(new Event('afterprint'))")
+                  no_errors(page,key)
+                  ctx.close()
+                  print(f'PASS {key} real A4 ({len(pages)} pages)',flush=True)
+              browser.close()
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bilingual-analogy-evidence
+          path: test-artifacts/
+          if-no-files-found: warn
+          retention-days: 7
