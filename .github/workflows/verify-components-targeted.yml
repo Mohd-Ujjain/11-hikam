@@ -1,0 +1,89 @@
+name: Targeted component repairs
+on:
+  push:
+    branches: ['editorial/component-repair-364-325-2026-12-02']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Exact scope and bilingual preservation
+        run: |
+          python - <<'PY'
+          import sys,subprocess,re
+          from pathlib import Path
+          sys.path.insert(0,'src/tests')
+          from verify_scoped_component_repairs import chapters
+          base='d0b61729b932db628abf46b44b09a9926b791bf6'
+          changed=set()
+          expected={'ch3-2-2','ch3-2-3','ch3-2-5','ch3-6-4'}
+          def annotations(s):return sorted(re.findall(r'<bdi[^>]*>[\s\S]*?</bdi>',s))
+          for p in sorted(Path('src/chapters').glob('subtopic-*.html')):
+              before=chapters(subprocess.check_output(['git','show',base+':'+str(p)]).decode())
+              after=chapters(p.read_text())
+              assert before.keys()==after.keys()
+              for ident,a in before.items():
+                  b=after[ident]
+                  if a==b:continue
+                  changed.add(ident)
+                  assert ident in expected
+                  assert annotations(a)==annotations(b),(ident,'bilingual annotations changed')
+                  if ident in {'ch3-2-2','ch3-2-3'}:
+                      pat=r'(<div class="chapter-body">\s*)(<div class="golden-quote">[\s\S]*?</div>)(\s*)(<div class="box concept">[\s\S]*?</p></div>)'
+                      assert re.sub(pat,lambda m:m[1]+m[4]+m[3]+m[2],a,count=1)==b,ident
+                  elif ident=='ch3-2-5':
+                      pat=r'(<div class="kd-term">(?:القابلية والتأزم|المحكم والمتشابه الكوني)[\s\S]*?</div><div class="kd-def">)[\s\S]*?(</div>)'
+                      assert re.sub(pat,r'\1__BODY__\2',a)==re.sub(pat,r'\1__BODY__\2',b),ident
+                  else:
+                      pats=[r'(<div class="in-this-chapter"><h3>مسار القراءة</h3><ol>)[\s\S]*?(</ol>)',r'(<p id="h364-(?:social|geography|cause|lahiji)">)[\s\S]*?(</p>)',r'(<p>اعتراض مصباح اليزدي على البرهان)[\s\S]*?(</p>)']
+                      for pat in pats:
+                          a=re.sub(pat,r'\1__BODY__\2',a)
+                          b=re.sub(pat,r'\1__BODY__\2',b)
+                      assert a==b,ident
+          assert changed==expected,changed
+          for p in ['src/reading_companions.json','src/philosophy_notes.css','src/philosophy_notes.js']:
+              assert Path(p).read_bytes()==subprocess.check_output(['git','show',base+':'+p]),p
+          print('PASS exact four-dossier scope and all existing bilingual markup')
+          PY
+      - name: Build and targeted contracts
+        run: |
+          python src/build.py
+          python src/build.py --check
+          python src/tests/validate_structure.py
+          python src/tests/verify_scoped_component_repairs.py
+          python src/tests/verify_reading_companions.py
+          python src/tests/verify_dossier_archive.py
+          python src/tests/verify_publication.py
+      - name: Targeted Chromium and selected A4
+        run: |
+          python -m pip install playwright==1.57.0 pypdf==5.9.0
+          python -m playwright install chromium
+          sudo apt-get update -qq
+          sudo apt-get install -y fonts-hosny-amiri fonts-noto-core
+          python src/tests/browser_scoped_component_repairs.py
+      - name: Save verified generated reader
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html src/philosophy_study_notes.html service-worker.js
+          git diff --cached --quiet || git commit -m 'Regenerate verified component repair reader [skip ci]'
+          python src/build.py --check
+          git push origin HEAD:editorial/component-repair-364-325-2026-12-02
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: scoped-component-evidence
+          path: test-artifacts/
+          if-no-files-found: warn
+          retention-days: 7
