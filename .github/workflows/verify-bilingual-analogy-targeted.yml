@@ -55,7 +55,7 @@ jobs:
             const all=document.querySelectorAll('#'+arg.id+(arg.print?' .js-print-page .analogy':' > .chapter-body .analogy'));
             const found=[...all].filter(a=>{const label=a.querySelector('.box-label,.an-title,.atext strong');if(!label)return false;return norm(label.textContent)===norm(arg.label)||primary(label)===norm(arg.label)||norm(label.textContent).includes(norm(arg.label));});
             // Existing bilingual labels are part of the ledger; only strip newly inserted label annotations as needed.
-            const exact=[...all].filter(a=>{const label=a.querySelector('.box-label,.an-title,.atext strong');if(!label)return false;const c=label.cloneNode(true);for(const b of c.querySelectorAll('bdi[lang][dir]')){if(arg.annotations.some(x=>norm(b.textContent)==='('+x.equiv+')'))b.remove();}return norm(c.textContent)===norm(arg.label);});
+            const exact=[...all].filter(a=>{const label=a.querySelector('.box-label,.an-title,.atext strong');if(!label)return false;const c=label.cloneNode(true);for(const b of c.querySelectorAll('bdi[lang][dir]')){if(arg.annotations.some(x=>norm(b.textContent)==='('+x.equiv+')'))b.remove();}return norm(c.textContent).replace(/ +:/g,':')===norm(arg.label).replace(/ +:/g,':');});
             const matches=exact.length?exact:found;
             if(matches.length!==1)return {count:matches.length,label:arg.label,near:[...all].map(a=>norm(a.querySelector('.box-label,.an-title,.atext strong')?.textContent||''))};
             const aid=matches[0], rect=aid.getBoundingClientRect();
