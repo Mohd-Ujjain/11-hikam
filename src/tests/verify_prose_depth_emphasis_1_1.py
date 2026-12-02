@@ -37,7 +37,7 @@ class Paragraphs(HTMLParser):
         self.active=None
         self.feed(text)
         self.close()
-    def offset(self):
+    def absolute_position(self):
         l,c=self.getpos()
         return self.line_offsets[l-1]+c
     def handle_starttag(self, tag, attrs):
@@ -51,7 +51,7 @@ class Paragraphs(HTMLParser):
                 record=next((x for x in parents if "hikam-source-depth-item" in x[1]),None)
                 if not parents or (record and parents[-1]==record and "hikam-source-depth-citation" not in c):
                     assert not self.active
-                    self.active=(chapter,"depth" if record else "main",record[2] if record else None,self.offset(),len(self.stack))
+                    self.active=(chapter,"depth" if record else "main",record[2] if record else None,self.absolute_position(),len(self.stack))
         if tag not in ("area","base","br","col","embed","hr","img","input","link","meta","param","source","track","wbr"):
             self.stack.append(node)
     def handle_startendtag(self,tag,attrs):
@@ -64,7 +64,7 @@ class Paragraphs(HTMLParser):
             return
         if tag=="p" and self.active and self.active[4]==index:
             ch,layer,record,start,_=self.active
-            end=self.text.index(">",self.offset())+1
+            end=self.text.index(">",self.absolute_position())+1
             self.rows.append((ch,layer,record,start,end,self.text[start:end]))
             self.active=None
         self.stack=self.stack[:index]
