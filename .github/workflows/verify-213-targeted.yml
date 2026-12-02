@@ -11,13 +11,39 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: python src/build.py
       - run: python src/build.py --check
       - run: python src/tests/verify_war_source_fidelity.py
-      - run: python src/tests/verify_liberty_source_fidelity.py
+      - name: Verify exact scope against current-main predecessor
+        run: |
+          python - <<'PY'
+          import subprocess,json,re
+          from pathlib import Path
+          base='d0b61729b932db628abf46b44b09a9926b791bf6'
+          def previous(p): return subprocess.check_output(['git','show',base+':'+str(p)])
+          def without_war(raw):
+              start=raw.index(b'<section class="chapter" id="ch2-1-3"')
+              end=raw.index(b'<section class="chapter" id="ch2-1-4"',start)
+              return raw[:start]+raw[end:]
+          for p in Path('src/chapters').glob('subtopic-*.html'):
+              before,after=previous(p),p.read_bytes()
+              if p.name=='subtopic-2-1.html':
+                  assert without_war(before)==without_war(after),p
+              else: assert before==after,p
+          p=Path('src/reading_companions.json')
+          before,after=json.loads(previous(p)),json.loads(p.read_bytes())
+          for value in (before,after):
+              value['companions']=[c for c in value['companions'] if c['chapter']!='ch2-1-3']
+          assert before==after,'unrelated Companion changes'
+          for p in ['src/philosophy_notes.css','src/philosophy_notes.js','src/reading_companions.js']:
+              assert Path(p).read_bytes()==previous(p),p
+          print('PASS exact preservation of all unrelated chapter HTML, Companion records and shared CSS/JS')
+          PY
       - run: python src/tests/verify_reading_companions.py
       - run: python src/tests/verify_dossier_archive.py
       - run: python src/tests/verify_publication.py
