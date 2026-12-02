@@ -270,9 +270,9 @@
       "label": "مثال المصدر: الإنسان والحيوان الناطق (ص 120–121)",
       "role": "source",
       "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مثال المصدر: الإنسان والحيوان الناطق (ص 120–121)</div><p>لو قام البرهان على أن كل إنسان حيوان ناطق، ثم وُجد كائن يشبه الإنسان وليس حيوانًا ناطقًا، فقد لا يكون إنسانًا أصلًا. فلا ينقض البرهان العقلي إلا بنقض كبراه أو صغراه؛ وكذلك لا ينقض وجوب البعثة عدم العلم بنبي في بعض البلاد.</p></div></div>",
-      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مثال المصدر: الإنسان والحيوان الناطق (ص 120–121)</div><p>لو قام البرهان على أن كل إنسان حيوان ناطق&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(rational&nbsp;animal)</bdi>، ثم وُجد كائن يشبه الإنسان وليس حيوانًا ناطقًا، فقد لا يكون إنسانًا أصلًا. فلا ينقض البرهان العقلي إلا بنقض كبراه أو صغراه&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(its&nbsp;major&nbsp;or&nbsp;minor&nbsp;premise)</bdi>؛ وكذلك لا ينقض وجوب البعثة&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(necessity&nbsp;of&nbsp;prophetic&nbsp;mission)</bdi> عدم العلم بنبي في بعض البلاد.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مثال المصدر: الإنسان والحيوان الناطق (ص 120–121)</div><p>لو قام البرهان على أن كل إنسان حيوان ناطق&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(rational&nbsp;animal)</bdi>، ثم وُجد كائن يشبه الإنسان وليس حيوانًا ناطقًا، فقد لا يكون إنسانًا أصلًا. فلا ينقض البرهان العقلي إلا بنقض كبراه&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(major&nbsp;premise)</bdi> أو صغراه&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(minor&nbsp;premise)</bdi>؛ وكذلك لا ينقض وجوب البعثة&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(necessity&nbsp;of&nbsp;prophetic&nbsp;mission)</bdi> عدم العلم بنبي في بعض البلاد.</p></div></div>",
       "body_words_before": 42,
-      "body_words_after": 53,
+      "body_words_after": 52,
       "annotations": [
         {
           "surface": "حيوان ناطق",
@@ -282,10 +282,17 @@
           "placement": "body"
         },
         {
-          "surface": "كبراه أو صغراه",
-          "equiv": "its major or minor premise",
+          "surface": "كبراه",
+          "equiv": "major premise",
           "kind": "term",
-          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(its&nbsp;major&nbsp;or&nbsp;minor&nbsp;premise)</bdi>",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(major&nbsp;premise)</bdi>",
+          "placement": "body"
+        },
+        {
+          "surface": "صغراه",
+          "equiv": "minor premise",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(minor&nbsp;premise)</bdi>",
           "placement": "body"
         },
         {
@@ -360,15 +367,15 @@
       "label": "مثال المصدر: الشركة المصممة وبرنامج الصيانة (ص 205)",
       "role": "source",
       "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مثال المصدر: الشركة المصممة وبرنامج الصيانة (ص 205)</div><p>صانع الشيء أعلم بما ينفعه أو يضرّه؛ فالشركات المصممة للأجهزة هي وحدها التي تملك صلاحية وضع برنامج صيانتها الحافظ لها. وكذلك الخالق أعلم بما خلق، وله وحده صلاحية التشريع الحقوقي التفصيلي.</p></div></div>",
-      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مثال المصدر: الشركة المصممة وبرنامج الصيانة (ص 205)</div><p>صانع الشيء أعلم بما ينفعه أو يضرّه؛ فالشركات المصممة للأجهزة هي وحدها التي تملك صلاحية وضع برنامج صيانتها الحافظ لها. وكذلك الخالق أعلم بما خلق، وله وحده صلاحية التشريع الحقوقي التفصيلي&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(detailed&nbsp;legislation&nbsp;on&nbsp;rights&nbsp;and&nbsp;duties)</bdi>.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مثال المصدر: الشركة المصممة وبرنامج الصيانة (ص 205)</div><p>صانع الشيء أعلم بما ينفعه أو يضرّه؛ فالشركات المصممة للأجهزة هي وحدها التي تملك صلاحية وضع برنامج صيانتها الحافظ لها. وكذلك الخالق أعلم بما خلق، وله وحده صلاحية التشريع الحقوقي التفصيلي&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(detailed&nbsp;rights&nbsp;legislation)</bdi>.</p></div></div>",
       "body_words_before": 31,
-      "body_words_after": 37,
+      "body_words_after": 34,
       "annotations": [
         {
           "surface": "التشريع الحقوقي التفصيلي",
-          "equiv": "detailed legislation on rights and duties",
+          "equiv": "detailed rights legislation",
           "kind": "term",
-          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(detailed&nbsp;legislation&nbsp;on&nbsp;rights&nbsp;and&nbsp;duties)</bdi>",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(detailed&nbsp;rights&nbsp;legislation)</bdi>",
           "placement": "body"
         }
       ]
@@ -379,15 +386,22 @@
       "label": "مثال المصدر: الخلق الدفعي والتدريجي (ص 37)",
       "role": "source",
       "before": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مثال المصدر: الخلق الدفعي والتدريجي (ص 37)</div><p>لو أخبرت القضايا الدينية بأن الإنسان خُلق دفعة واحدة، وأخبرت القضايا العلمية بأن خلقه تدريجي ضمن مراحل طويلة وطبيعية، لوقع التعارض بين الحكمين لامتناع اجتماعهما، فلا يبقى إلا اختيار أحدهما.</p></div></div>",
-      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مثال المصدر: الخلق الدفعي والتدريجي&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(instantaneous&nbsp;and&nbsp;gradual&nbsp;creation)</bdi> (ص 37)</div><p>لو أخبرت القضايا الدينية بأن الإنسان خُلق دفعة واحدة، وأخبرت القضايا العلمية بأن خلقه تدريجي ضمن مراحل طويلة وطبيعية، لوقع التعارض بين الحكمين لامتناع اجتماعهما، فلا يبقى إلا اختيار أحدهما.</p></div></div>",
+      "after": "<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">مثال المصدر: الخلق الدفعي&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(instantaneous&nbsp;creation)</bdi> والتدريجي&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(gradual&nbsp;creation)</bdi> (ص 37)</div><p>لو أخبرت القضايا الدينية بأن الإنسان خُلق دفعة واحدة، وأخبرت القضايا العلمية بأن خلقه تدريجي ضمن مراحل طويلة وطبيعية، لوقع التعارض بين الحكمين لامتناع اجتماعهما، فلا يبقى إلا اختيار أحدهما.</p></div></div>",
       "body_words_before": 30,
       "body_words_after": 30,
       "annotations": [
         {
-          "surface": "الخلق الدفعي والتدريجي",
-          "equiv": "instantaneous and gradual creation",
+          "surface": "الخلق الدفعي",
+          "equiv": "instantaneous creation",
           "kind": "term",
-          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(instantaneous&nbsp;and&nbsp;gradual&nbsp;creation)</bdi>",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(instantaneous&nbsp;creation)</bdi>",
+          "placement": "label"
+        },
+        {
+          "surface": "التدريجي",
+          "equiv": "gradual creation",
+          "kind": "term",
+          "gloss": "&nbsp;<bdi lang=\"en\" dir=\"ltr\" style=\"white-space:nowrap\">(gradual&nbsp;creation)</bdi>",
           "placement": "label"
         }
       ]
@@ -441,5 +455,6 @@
       "dossier": "3-7-2",
       "reason": "Existing relevant technical vocabulary is paired in the dossier; source quotation and ordinary explanatory terms are not re-glossed."
     }
-  ]
+  ],
+  "rendering_note": "Initial mobile inspection found a long nonbreaking English group in Plato's soul analogy; distinct faculties, premises and creation types are paired separately; the rights-legislation phrase is compacted without changing the Arabic. No CSS change."
 }

@@ -1190,7 +1190,9 @@ The [post-restoration audit](BILINGUAL_ANALOGY_PASS_2026_12_02.md) reuses the es
 | probability calculus | حساب الاحتمالات | 1.1.3 | Contextual mathematical expression in Papineau's own example; حساب الاحتمالات also attested in Arabic discussions of Bayesian epistemology. |
 | political animals | حيوانات سياسية | 2.1.1 | Contextually translated exact expression from the already accepted source-faithful analogy; approved only for this placement. |
 | extreme individualism | الفردانية المتطرفة | 2.1.6 | Contextually translated exact expression from the already accepted source-faithful analogy; approved only for this placement. |
-| العقلية والغضبية والشهوانية | rational, spirited and appetitive faculties | 2.1.8 | Contextually translated exact expression from the already accepted source-faithful analogy; approved only for this placement. |
+| العقلية | rational faculty | 2.1.8 | Plato's three distinct faculties, separately isolated to preserve narrow-screen wrapping. |
+| الغضبية | spirited faculty | 2.1.8 | Same distinction. |
+| الشهوانية | appetitive faculty | 2.1.8 | Same distinction. |
 | Greek monotheism | التوحيد اليوناني | 3.1.2 | Yandell's source-local category, not a claim about every Greek religious tradition. |
 | Semitic monotheism | التوحيد السامي | 3.1.2 | Yandell's source-local category, paired with Greek monotheism. |
 | الأخلاق الموضوعية | objective morality | 3.2.2 | Source-local substantive distinction, not automatically equivalent to every version of moral realism. |
@@ -1204,12 +1206,14 @@ The [post-restoration audit](BILINGUAL_ANALOGY_PASS_2026_12_02.md) reuses the es
 | انقلاب للذات | transformation of essence | 3.5.4 | Inflected source surface of انقلاب الذات; existing transformation of essence pair. |
 | دفعًا للضرر المحتمل | avoidance of possible harm | 3.6.2 | Inflected source surface of دفع الضرر المحتمل; registered source-specific reasoning. |
 | حيوان ناطق | rational animal | 3.6.4 | Classical logical definition; rational, not merely speaking. |
-| كبراه أو صغراه | its major or minor premise | 3.6.4 | Contextually translated exact expression from the already accepted source-faithful analogy; approved only for this placement. |
+| كبراه | major premise | 3.6.4 | Inflected source surface; preserve the possessive Arabic ending. |
+| صغراه | minor premise | 3.6.4 | Inflected source surface; preserve the possessive Arabic ending. |
 | وجوب البعثة | necessity of prophetic mission | 3.6.4 | Contextually translated exact expression from the already accepted source-faithful analogy; approved only for this placement. |
 | مقدمات ضرورية | necessary premises | 3.6.5 | Contextually translated exact expression from the already accepted source-faithful analogy; approved only for this placement. |
 | الأحكام الأخلاقية المطلقة | absolute moral judgments | 3.7.1 | Contextually translated exact expression from the already accepted source-faithful analogy; approved only for this placement. |
-| التشريع الحقوقي التفصيلي | detailed legislation on rights and duties | 3.7.3 | Source-local phrase about legislation of the detailed rights/duties system; not an automatic replacement for النظام الحقوقي التفصيلي. |
-| الخلق الدفعي والتدريجي | instantaneous and gradual creation | 3.8.2 | Contextually translated exact expression from the already accepted source-faithful analogy; approved only for this placement. |
+| التشريع الحقوقي التفصيلي | detailed rights legislation | 3.7.3 | Source-local phrase about legislation of the detailed rights/duties system; not an automatic replacement for النظام الحقوقي التفصيلي. |
+| الخلق الدفعي | instantaneous creation | 3.8.2 | First half of the source-local contrast. |
+| التدريجي | gradual creation | 3.8.2 | Second half of the same contrast; the noun الخلق is understood in the Arabic. |
 | كتاب التشريع | book of legislation | 3.8.2 | Source-local two-books analogy; not the title of a work. |
 | كتاب التكوين | book of creation | 3.8.2 | Source-local two-books analogy; creation, not a claim that nature is literally a book. |
 
