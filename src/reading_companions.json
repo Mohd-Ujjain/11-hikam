@@ -5599,8 +5599,8 @@
     {
       "id": "h312-frog",
       "chapter": "ch3-1-2",
-      "passage": "Tim says there are frogs; Tom (توم) denies it. Tex (تكس) agrees with Tim (تيم) that frogs exist but insists a frogless world is logically impossible. The Tim–Tom dispute concerns fact; the Tex–Tim dispute concerns modality (الجهة المنطقية). Logical possibility (الإمكان المنطقي) means absence of self-contradiction, not uncertainty.",
-      "text": "Tim says there are frogs",
+      "passage": "Disagreement about existence differs from disagreement about modality. Logical possibility (الإمكان المنطقي) means absence of self-contradiction, not uncertainty.",
+      "text": "Disagreement about existence differs from disagreement about modality",
       "kind": "Contextual explanation",
       "title": "Which disagreement is modal?",
       "explanation": "Tim and Tom disagree over whether frogs actually exist; Tex and Tim agree that they do. The latter dispute concerns whether a frogless world is logically possible, not whether frogs are present.",
