@@ -7,6 +7,7 @@ import re
 from pathlib import Path
 from regression_text import author_credit_matches
 from verify_requested_analogy_additions import LEDGER as REQUESTED, reconstruct_before_requested_additions
+from verify_analogy_fidelity_pass import LEDGER as FIDELITY, reconstruct_before_analogy_fidelity
 
 SRC = Path(__file__).resolve().parents[1]
 MODULE = (SRC / "chapters/subtopic-3-2.html").read_text()
@@ -84,8 +85,20 @@ for n, (hue, author, pages, pinned, anchors) in SPEC.items():
         new = next(e for e in REQUESTED["changes"] if e["id"]=="3-2-7")
         added = Words()
         added.feed(new["box"])
-        assert (p,a) == (prior_words.count[0],prior_words.count[1]+added.count[1]), (key,prior_words.count,w.count)
-        assert visible.count(new["box"]) == 1
+        pre_fidelity = reconstruct_before_analogy_fidelity("src/chapters/subtopic-3-2.html")
+        pre_chap = pre_fidelity[pre_fidelity.index(opening):].split("\n</section>",1)[0]
+        pre_vis = DEPTH.sub("",pre_chap.split('<div class="chapter-body">',1)[1].split('<nav class="chapter-endnav"',1)[0])
+        pre_words=Words()
+        pre_words.feed(pre_vis)
+        assert tuple(pre_words.count)==(prior_words.count[0],prior_words.count[1]+added.count[1]), (key,prior_words.count,pre_words.count)
+        assert pre_vis.count(new["box"])==1
+        delta=0
+        for edit in next(e["edits"] for e in FIDELITY["changes"] if e["id"]=="3-2-7"):
+            oldw,neww=Words(),Words()
+            oldw.feed(edit["before"]); neww.feed(edit["after"])
+            delta+=neww.count[1]-oldw.count[1]
+            assert visible.count(edit["after"])==1
+        assert (p,a)==(pre_words.count[0],pre_words.count[1]+delta),(key,pre_words.count,w.count,delta)
         assert 650 <= p <= 850 and a <= 1150 and p+a <= 2000
         assert (SRC / "docs/editorial/READING_3_2_7_STUDY_AID_REFINEMENT_AUDIT.md").is_file()
     else:

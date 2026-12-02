@@ -5,6 +5,7 @@ from html import unescape
 import json
 import re
 import subprocess
+from verify_analogy_fidelity_pass import reconstruct_before_analogy_fidelity
 
 ROOT = Path(__file__).resolve().parents[2]
 LEDGER = json.loads((ROOT / "src/docs/editorial/data/requested_analogy_additions_2026_12_02.json").read_text(encoding="utf-8"))
@@ -19,7 +20,7 @@ def chapter(raw,key):
     return m[0]
 
 def reconstruct_before_requested_additions(path):
-    raw=(ROOT/path).read_text(encoding="utf-8")
+    raw=reconstruct_before_analogy_fidelity(path)
     prior=before(path)
     for e in LEDGER["changes"]:
         if e["path"]!=path: continue
@@ -53,7 +54,7 @@ def main():
     for e in LEDGER["changes"]:
         key=e["id"]
         prior=chapter(before(e["path"]),key)
-        live=chapter((ROOT/e["path"]).read_text(encoding="utf-8"),key)
+        live=chapter(reconstruct_before_analogy_fidelity(e["path"]),key)
         assert live.count(e["box"])==1 and e["box"] not in prior,key
         assert live.replace("\n    "+e["box"],"",1)==prior,key
         assert 20<=words(e["body"])==e["words"]<=30,key

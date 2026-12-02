@@ -6,6 +6,7 @@ from html.parser import HTMLParser
 import json
 import re
 import subprocess
+from verify_analogy_fidelity_pass import reconstruct_before_analogy_fidelity
 from verify_borderline_el10_followup import reconstruct_before_followup
 ROOT=Path(__file__).resolve().parents[2]
 LEDGER=json.loads((ROOT/"src/docs/editorial/data/borderline_source_review_2026_12_02.json").read_text(encoding="utf-8"))
@@ -89,7 +90,7 @@ def main():
     total=0
     for e in LEDGER["changes"]:
         key=e["id"];path=f"src/chapters/subtopic-{key.rsplit('-',1)[0]}.html"
-        old=chapter(before(path),key);live=chapter((ROOT/path).read_text(encoding="utf-8"),key)
+        old=chapter(before(path),key);live=chapter(reconstruct_before_analogy_fidelity(path),key)
         assert old.split('<div class="chapter-body">')[0]==live.split('<div class="chapter-body">')[0],key
         assert old.split('<nav class="chapter-endnav"')[1]==live.split('<nav class="chapter-endnav"')[1],key
         for pat in (r'<h[234]\b[^>]*>[\s\S]*?</h[234]>',r'<section class="hikam-source-depth-item" id="[^"]+"',r'<p class="hikam-source-depth-citation">[\s\S]*?</p>',r'<details class="hikam-source-depth-inline"[^>]*>',r'<p id="[^"]+"'):
