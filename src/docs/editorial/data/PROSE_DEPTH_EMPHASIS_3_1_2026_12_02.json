@@ -1,0 +1,2332 @@
+{
+  "base": "f393c959378ec97a2c1f06e4f42955c09db3d247",
+  "predecessorBlob": "27f278adef511577c9a87c946a7079e020e1b70e",
+  "scope": "ordinary main prose and Source Depth explanatory paragraphs only; exact text and non-emphasis markup preserved",
+  "sources": [
+    "Kellenberger Introduction, supplied PDF pp. 2–6",
+    "Yandell Introduction, ch. 2 and ch. 7, supplied PDF 23 pages",
+    "Kenny God, supplied PDF 26 pages, printed 291–318 excluding 294 and 300",
+    "Ajami نظريات حول نشوء الدين assigned Word, printed 19–46",
+    "Umayri الاعتراضات الإجمالية على الأديان assigned Word, printed 412–442"
+  ],
+  "supplementary": "Twelve available Total Recall guides for 3.1.2–3.1.5 reopened; original readings govern. No 3.1.1 guides in designated folder.",
+  "statistics": [
+    {
+      "chapter": "ch3-1-1",
+      "main": {
+        "paragraphs": 16,
+        "words": 706,
+        "boldWords": 341,
+        "runs": 50
+      },
+      "depth": {
+        "paragraphs": 11,
+        "words": 527,
+        "boldWords": 235,
+        "runs": 31
+      }
+    },
+    {
+      "chapter": "ch3-1-2",
+      "main": {
+        "paragraphs": 18,
+        "words": 810,
+        "boldWords": 432,
+        "runs": 69
+      },
+      "depth": {
+        "paragraphs": 12,
+        "words": 694,
+        "boldWords": 280,
+        "runs": 45
+      }
+    },
+    {
+      "chapter": "ch3-1-3",
+      "main": {
+        "paragraphs": 20,
+        "words": 834,
+        "boldWords": 401,
+        "runs": 69
+      },
+      "depth": {
+        "paragraphs": 13,
+        "words": 627,
+        "boldWords": 257,
+        "runs": 37
+      }
+    },
+    {
+      "chapter": "ch3-1-4",
+      "main": {
+        "paragraphs": 17,
+        "words": 785,
+        "boldWords": 348,
+        "runs": 53
+      },
+      "depth": {
+        "paragraphs": 5,
+        "words": 211,
+        "boldWords": 107,
+        "runs": 13
+      }
+    },
+    {
+      "chapter": "ch3-1-5",
+      "main": {
+        "paragraphs": 12,
+        "words": 591,
+        "boldWords": 279,
+        "runs": 48
+      },
+      "depth": {
+        "paragraphs": 6,
+        "words": 185,
+        "boldWords": 85,
+        "runs": 14
+      }
+    }
+  ],
+  "before": [
+    {
+      "chapter": "ch3-1-1",
+      "main": {
+        "paragraphs": 16,
+        "withBold": 0,
+        "words": 706,
+        "boldWords": 0
+      },
+      "depth": {
+        "paragraphs": 11,
+        "withBold": 0,
+        "words": 527,
+        "boldWords": 0
+      }
+    },
+    {
+      "chapter": "ch3-1-2",
+      "main": {
+        "paragraphs": 18,
+        "withBold": 0,
+        "words": 810,
+        "boldWords": 0
+      },
+      "depth": {
+        "paragraphs": 12,
+        "withBold": 0,
+        "words": 694,
+        "boldWords": 0
+      }
+    },
+    {
+      "chapter": "ch3-1-3",
+      "main": {
+        "paragraphs": 20,
+        "withBold": 0,
+        "words": 834,
+        "boldWords": 0
+      },
+      "depth": {
+        "paragraphs": 13,
+        "withBold": 0,
+        "words": 627,
+        "boldWords": 0
+      }
+    },
+    {
+      "chapter": "ch3-1-4",
+      "main": {
+        "paragraphs": 17,
+        "withBold": 0,
+        "words": 785,
+        "boldWords": 0
+      },
+      "depth": {
+        "paragraphs": 5,
+        "withBold": 0,
+        "words": 211,
+        "boldWords": 0
+      }
+    },
+    {
+      "chapter": "ch3-1-5",
+      "main": {
+        "paragraphs": 12,
+        "withBold": 0,
+        "words": 591,
+        "boldWords": 0
+      },
+      "depth": {
+        "paragraphs": 6,
+        "withBold": 0,
+        "words": 185,
+        "boldWords": 0
+      }
+    }
+  ],
+  "paragraphs": [
+    {
+      "chapter": "ch3-1-1",
+      "main": [
+        {
+          "paragraph": 1,
+          "words": 52,
+          "boldWords": 34,
+          "selected": [
+            "judgment about knowledge with suspension of belief",
+            "do not or cannot know whether God exists",
+            "withholds belief that God exists and belief that God does not",
+            "an atheist unequivocally believes there is no God"
+          ],
+          "markupSpans": [
+            "judgment about knowledge with suspension of belief",
+            "do not or cannot know whether God exists",
+            "withholds belief that God exists and belief that God does not",
+            "an atheist unequivocally believes there is no God"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "words": 59,
+          "boldWords": 25,
+          "selected": [
+            "examines commonplace realities",
+            "Awe, discovering mistaken knowledge and bereavement",
+            "scientific laws that seem to determine our actions in advance",
+            "our inward sense of free choice"
+          ],
+          "markupSpans": [
+            "examines commonplace realities",
+            "Awe, discovering mistaken knowledge and bereavement",
+            "scientific laws that seem to determine our actions in advance",
+            "our inward sense of free choice"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "words": 52,
+          "boldWords": 19,
+          "selected": [
+            "matters to both sides",
+            "arbitrary separation of faith from ordinary rational standards",
+            "must be confident in that judgment"
+          ],
+          "markupSpans": [
+            "matters to both sides",
+            "an arbitrary separation of faith from ordinary rational standards",
+            "must be confident in that judgment"
+          ]
+        },
+        {
+          "paragraph": 4,
+          "words": 30,
+          "boldWords": 15,
+          "selected": [
+            "Do they prove God exists?",
+            "even if they succeed, are they relevant to religious belief?"
+          ],
+          "markupSpans": [
+            "Do they prove God exists?",
+            "even if they succeed, are they relevant to religious belief?"
+          ]
+        },
+        {
+          "paragraph": 5,
+          "words": 24,
+          "boldWords": 16,
+          "selected": [
+            "not the only possible ground of reasonable religion",
+            "a kind of experience"
+          ],
+          "markupSpans": [
+            "not the only possible ground of reasonable religion",
+            "a kind of experience available to human beings"
+          ]
+        },
+        {
+          "paragraph": 6,
+          "words": 62,
+          "boldWords": 20,
+          "selected": [
+            "all-good, all-powerful God",
+            "natural and moral evil",
+            "must examine proposed explanations",
+            "no sufficient divine reason for allowing evil could exist"
+          ],
+          "markupSpans": [
+            "all-good, all-powerful God",
+            "natural and moral evil",
+            "must examine proposed explanations",
+            "no sufficient divine reason for allowing evil could exist"
+          ]
+        },
+        {
+          "paragraph": 7,
+          "words": 58,
+          "boldWords": 26,
+          "selected": [
+            "an act of God in the world",
+            "a true miracle entails God’s existence",
+            "independent grounds for accepting miracle reports and possibility",
+            "justify impossibility beyond prior disbelief"
+          ],
+          "markupSpans": [
+            "an act of God in the world",
+            "a true miracle entails God’s existence",
+            "independent grounds for accepting miracle reports and possibility",
+            "justify impossibility beyond prior disbelief"
+          ]
+        },
+        {
+          "paragraph": 8,
+          "words": 36,
+          "boldWords": 18,
+          "selected": [
+            "Everyone operates in the sphere of morality",
+            "their relation to moral rules",
+            "whether morality could exist without religion"
+          ],
+          "markupSpans": [
+            "Everyone operates in the sphere of morality",
+            "their relation to moral rules",
+            "whether morality could exist without religion"
+          ]
+        },
+        {
+          "paragraph": 9,
+          "words": 46,
+          "boldWords": 20,
+          "selected": [
+            "ability to think or say something about God",
+            "literally true, or only metaphorical",
+            "imply maleness or masculinity"
+          ],
+          "markupSpans": [
+            "ability to think or say something about God",
+            "can this be literally true, or only metaphorical",
+            "imply maleness or masculinity"
+          ]
+        },
+        {
+          "paragraph": 10,
+          "words": 45,
+          "boldWords": 25,
+          "selected": [
+            "a transcendent being independent of human religious practice and belief",
+            "without reference to an independently existing transcendent being",
+            "retain spirituality rather than discard religious language"
+          ],
+          "markupSpans": [
+            "a transcendent being independent of human religious practice and belief",
+            "without reference to an independently existing transcendent being",
+            "retain spirituality rather than discard religious language"
+          ]
+        },
+        {
+          "paragraph": 11,
+          "words": 44,
+          "boldWords": 28,
+          "selected": [
+            "If nonrealists are right, religion does not require belief in a transcendent God",
+            "based solely on belief in such a God",
+            "Whether spiritual practice remains coherent without realism"
+          ],
+          "markupSpans": [
+            "If nonrealists are right, religion does not require belief in a transcendent God",
+            "based solely on belief in such a God",
+            "Whether spiritual practice remains coherent without realism"
+          ]
+        },
+        {
+          "paragraph": 12,
+          "words": 31,
+          "boldWords": 15,
+          "selected": [
+            "everyone can ask how religions relate to one another",
+            "understanding commitments we may not share"
+          ],
+          "markupSpans": [
+            "everyone can ask how religions relate to one another",
+            "understanding commitments we may not share"
+          ]
+        },
+        {
+          "paragraph": 13,
+          "words": 59,
+          "boldWords": 27,
+          "selected": [
+            "monotheistic despite different conceptions of God",
+            "polytheistic, others non-theistic",
+            "seek enlightenment without belief in God",
+            "If one is true, must others be false?"
+          ],
+          "markupSpans": [
+            "monotheistic",
+            " despite different conceptions of God",
+            "Some Hindu traditions are polytheistic, others non-theistic",
+            "seek enlightenment without belief in God",
+            "If one is true, must others be false?"
+          ]
+        },
+        {
+          "paragraph": 14,
+          "words": 24,
+          "boldWords": 8,
+          "selected": [
+            "shared background on five religious traditions",
+            "especially plurality"
+          ],
+          "markupSpans": [
+            "shared background on five religious traditions",
+            "especially plurality"
+          ]
+        },
+        {
+          "paragraph": 15,
+          "words": 54,
+          "boldWords": 27,
+          "selected": [
+            "problems and proposed solutions with clarity and balance",
+            "senses of religious appropriateness formed within traditions or currents within them",
+            "anchor questions in religious life",
+            "reveal overlooked questions"
+          ],
+          "markupSpans": [
+            "problems and proposed solutions with clarity and balance",
+            "senses of religious appropriateness formed within traditions or currents within them",
+            "anchor questions in religious life",
+            "reveal overlooked questions"
+          ]
+        },
+        {
+          "paragraph": 16,
+          "words": 30,
+          "boldWords": 18,
+          "selected": [
+            "not used to settle disputes; they illuminate them",
+            "Religion speaks to philosophy, just as philosophy speaks to religion"
+          ],
+          "markupSpans": [
+            "not used to settle disputes; they illuminate them",
+            "Religion speaks to philosophy, just as philosophy speaks to religion"
+          ]
+        }
+      ],
+      "depth": [
+        {
+          "paragraph": 1,
+          "record": "h311-depth-positions",
+          "words": 41,
+          "boldWords": 14,
+          "selected": [
+            "Conscious rejection",
+            "gradually lose religious involvement until religion seems to have nothing to say"
+          ],
+          "markupSpans": [
+            "Conscious rejection",
+            "gradually lose religious involvement until religion seems to have nothing to say"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "record": "h311-depth-human",
+          "words": 56,
+          "boldWords": 26,
+          "selected": [
+            "what knowledge consists in",
+            "possible life after bodily death",
+            "determination of our actions by unyielding scientific laws conflicts with our sense of being free to choose"
+          ],
+          "markupSpans": [
+            "what knowledge consists in",
+            "possible life after bodily death",
+            "determination of our actions by unyielding scientific laws conflicts with our sense of being free to choose"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "record": "h311-depth-arguments",
+          "words": 51,
+          "boldWords": 19,
+          "selected": [
+            "Whether they actually prove that God exists",
+            "their relevance even if successful",
+            "whether human experience can provide a basis"
+          ],
+          "markupSpans": [
+            "Whether they actually prove that God exists",
+            "their relevance even if successful",
+            "whether human experience can provide a basis"
+          ]
+        },
+        {
+          "paragraph": 4,
+          "record": "h311-depth-evil",
+          "words": 42,
+          "boldWords": 18,
+          "selected": [
+            "natural suffering",
+            "moral evil inflicted by human beings on one another",
+            "God who is both all-good and all-powerful"
+          ],
+          "markupSpans": [
+            "natural suffering",
+            "moral evil inflicted by human beings on one another",
+            "God who is both all-good and all-powerful"
+          ]
+        },
+        {
+          "paragraph": 5,
+          "record": "h311-depth-miracles",
+          "words": 63,
+          "boldWords": 37,
+          "selected": [
+            "true miracle in the religious sense would concede that God exists",
+            "grounds apart from accepting the Bible's authority or prior belief in God",
+            "grounds for denying the possibility apart from prior belief that God does not exist"
+          ],
+          "markupSpans": [
+            "true miracle in the religious sense would concede that God exists",
+            "grounds apart from accepting the Bible's authority or prior belief in God",
+            "grounds for denying the possibility apart from prior belief that God does not exist"
+          ]
+        },
+        {
+          "paragraph": 6,
+          "record": "h311-depth-language",
+          "words": 51,
+          "boldWords": 21,
+          "selected": [
+            "presupposes the possibility of thinking or saying something about God",
+            "literal and metaphorical descriptions",
+            "whether these descriptions imply maleness or masculinity"
+          ],
+          "markupSpans": [
+            "presupposes the possibility of thinking or saying something about God",
+            "literal and metaphorical descriptions",
+            "whether these descriptions imply maleness or masculinity"
+          ]
+        },
+        {
+          "paragraph": 7,
+          "record": "h311-depth-realism",
+          "words": 38,
+          "boldWords": 23,
+          "selected": [
+            "extends beyond everyday experience, including the beliefs and practices of religious people",
+            "proofs of a transcendent God and the traditional problem of evil"
+          ],
+          "markupSpans": [
+            "extends beyond everyday experience, including the beliefs and practices of religious people",
+            "proofs of a transcendent God and the traditional problem of evil"
+          ]
+        },
+        {
+          "paragraph": 8,
+          "record": "h311-depth-nonrealism",
+          "words": 47,
+          "boldWords": 27,
+          "selected": [
+            "a new meaning or a return to the original meaning of God",
+            "reject the requirement of a transcendent referent",
+            "Whether this preserves the coherence of spiritual practice"
+          ],
+          "markupSpans": [
+            "a new meaning or a return to the original meaning of God",
+            "reject the requirement of a transcendent referent",
+            "Whether this preserves the coherence of spiritual practice"
+          ]
+        },
+        {
+          "paragraph": 9,
+          "record": "h311-depth-traditions",
+          "words": 54,
+          "boldWords": 13,
+          "selected": [
+            "supplies a common background for the investigations in Chapters 2–12",
+            "especially religious plurality"
+          ],
+          "markupSpans": [
+            "supplies a common background for the investigations in Chapters 2–12",
+            "especially religious plurality"
+          ]
+        },
+        {
+          "paragraph": 10,
+          "record": "h311-depth-method",
+          "words": 48,
+          "boldWords": 24,
+          "selected": [
+            "critical scrutiny of questions and proposed solutions",
+            "clarity and balance",
+            "open neglected lines of inquiry",
+            "illumination of a question differs from deciding its answer"
+          ],
+          "markupSpans": [
+            "critical scrutiny of questions and proposed solutions",
+            "clarity and balance",
+            "open neglected lines of inquiry",
+            "illumination of a question differs from deciding its answer"
+          ]
+        },
+        {
+          "paragraph": 11,
+          "record": "h311-depth-reaction",
+          "words": 36,
+          "boldWords": 13,
+          "selected": [
+            "contains different sensibilities",
+            "arise in reaction against religion",
+            "contribute to a greater understanding"
+          ],
+          "markupSpans": [
+            "contains different sensibilities",
+            "arise in reaction against religion",
+            "contribute to a greater understanding"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": "ch3-1-2",
+      "main": [
+        {
+          "paragraph": 1,
+          "words": 45,
+          "boldWords": 27,
+          "selected": [
+            "construction and assessment of categorial systems",
+            "what exists, what can be known and what is good",
+            "makes these commitments explicit",
+            "no noncontroversial definition of philosophy is possible"
+          ],
+          "markupSpans": [
+            "construction and assessment of categorial systems",
+            "what exists, what can be known and what is good",
+            "makes these commitments explicit",
+            "no noncontroversial definition of philosophy is possible"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "words": 38,
+          "boldWords": 19,
+          "selected": [
+            "integrated account of reality, knowledge and ethics",
+            "answers commit it to wider claims that must be consistent",
+            "implicitly general"
+          ],
+          "markupSpans": [
+            "integrated account of reality, knowledge and ethics",
+            "answers commit it to wider claims that must be consistent",
+            "implicitly general"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "words": 42,
+          "boldWords": 21,
+          "selected": [
+            "one does not understand a philosophical position without understanding the arguments for it",
+            "grasping the reasons offered, not merely repeating conclusions"
+          ],
+          "markupSpans": [
+            "one does not understand a philosophical position without understanding the arguments for it",
+            "grasping the reasons offered, not merely repeating conclusions"
+          ]
+        },
+        {
+          "paragraph": 4,
+          "words": 24,
+          "boldWords": 13,
+          "selected": [
+            "express the key doctrines of religious traditions clearly and literally",
+            "assess them rationally"
+          ],
+          "markupSpans": [
+            "express the key doctrines of religious traditions clearly and literally",
+            "assess them rationally"
+          ]
+        },
+        {
+          "paragraph": 5,
+          "words": 47,
+          "boldWords": 32,
+          "selected": [
+            "basic shared predicament",
+            "permanent, desirable cure",
+            "commits the tradition to a worldview",
+            "When different cures presuppose contradictory accounts of human nature",
+            "correctness of one entails the incorrectness of the others"
+          ],
+          "markupSpans": [
+            "basic shared predicament",
+            "proposes a permanent, desirable cure",
+            "commits the tradition to a worldview",
+            "When different cures presuppose contradictory accounts of human nature",
+            "correctness of one entails the incorrectness of the others"
+          ]
+        },
+        {
+          "paragraph": 6,
+          "words": 53,
+          "boldWords": 32,
+          "selected": [
+            "substantial definition identifies religion by doctrines",
+            "functional definition identifies what religion does",
+            "must not presuppose the truth or falsity of a tradition",
+            "conceptual system interpreting the world and humanity’s place in it"
+          ],
+          "markupSpans": [
+            "substantial definition identifies religion by doctrines",
+            "functional definition identifies what religion does",
+            "must not presuppose the truth or falsity of a tradition",
+            "conceptual system interpreting the world and humanity’s place in it"
+          ]
+        },
+        {
+          "paragraph": 7,
+          "words": 24,
+          "boldWords": 13,
+          "selected": [
+            "Doctrine without ritual is empty; ritual without doctrine is blind",
+            "inquiry are complementary"
+          ],
+          "markupSpans": [
+            "Doctrine without ritual is empty; ritual without doctrine is blind",
+            "inquiry are complementary"
+          ]
+        },
+        {
+          "paragraph": 8,
+          "words": 51,
+          "boldWords": 27,
+          "selected": [
+            "Jainism affirms an enduring self",
+            "a succession of collections",
+            "Change requires an enduring subject gaining or losing properties",
+            "without endurance there is replacement"
+          ],
+          "markupSpans": [
+            "Jainism affirms an enduring self that continues into enlightenment",
+            "a succession of collections",
+            "Change requires an enduring subject gaining or losing properties",
+            "without endurance there is replacement"
+          ]
+        },
+        {
+          "paragraph": 9,
+          "words": 49,
+          "boldWords": 29,
+          "selected": [
+            "on the basis of reasons for and against its truth",
+            "neither more nor less open to rational assessment than other claims",
+            "difference concerns difficulty, not possibility",
+            "claim by claim"
+          ],
+          "markupSpans": [
+            "on the basis of reasons for and against its truth",
+            "neither more nor less open to rational assessment than other claims",
+            "difference concerns difficulty, not possibility",
+            "claim by claim"
+          ]
+        },
+        {
+          "paragraph": 10,
+          "words": 57,
+          "boldWords": 28,
+          "selected": [
+            "Reducing religion to private feelings is false",
+            "Respect for diversity requires serious examination of religious claims",
+            "specific form that treats doctrines as false or meaningless",
+            "self-refuting and self-contradictory"
+          ],
+          "markupSpans": [
+            "Reducing religion to private feelings is false",
+            "Respect for diversity requires serious examination of religious claims",
+            "specific form that treats doctrines as false or meaningless",
+            "self-refuting and self-contradictory"
+          ]
+        },
+        {
+          "paragraph": 11,
+          "words": 56,
+          "boldWords": 22,
+          "selected": [
+            "God as ultimate reality",
+            "God cannot depend on anything if God exists",
+            "distinct from logical necessity of existence",
+            "these are not exhaustive"
+          ],
+          "markupSpans": [
+            "God as ultimate reality",
+            "God cannot depend on anything if God exists",
+            "distinct from logical necessity",
+            " of existence",
+            "these are not exhaustive"
+          ]
+        },
+        {
+          "paragraph": 12,
+          "words": 49,
+          "boldWords": 28,
+          "selected": [
+            "immutable perfection",
+            "without divine choice",
+            "necessary truths but no contingent particulars",
+            "no worship or prayer has a point",
+            "status as a religion is therefore highly questionable",
+            "excludes change"
+          ],
+          "markupSpans": [
+            "immutable perfection",
+            "without divine choice",
+            "necessary truths but no contingent particulars",
+            "no worship or prayer has a point",
+            "status as a religion is therefore highly questionable",
+            "excludes change"
+          ]
+        },
+        {
+          "paragraph": 13,
+          "words": 57,
+          "boldWords": 20,
+          "selected": [
+            "particular historical events religious significance",
+            "reject incarnation as beyond divine power and dignity",
+            "supreme expression of divine wisdom and love"
+          ],
+          "markupSpans": [
+            "particular historical events religious significance",
+            "reject incarnation",
+            " as beyond divine power and dignity",
+            "supreme expression of divine wisdom and love"
+          ]
+        },
+        {
+          "paragraph": 14,
+          "words": 46,
+          "boldWords": 28,
+          "selected": [
+            "sustains the world at every moment and could cease doing so",
+            "Beginninglessness does not entail necessary existence",
+            "God can remit negative karma",
+            "release from reincarnation comes through grace"
+          ],
+          "markupSpans": [
+            "sustains the world at every moment and could cease doing so",
+            "Beginninglessness does not entail necessary existence",
+            "God can remit negative karma",
+            "release from reincarnation comes through grace"
+          ]
+        },
+        {
+          "paragraph": 15,
+          "words": 18,
+          "boldWords": 13,
+          "selected": [
+            "disagreement about modality",
+            "absence of self-contradiction, not uncertainty"
+          ],
+          "markupSpans": [
+            "Disagreement about existence differs from disagreement about modality",
+            "absence of self-contradiction, not uncertainty"
+          ]
+        },
+        {
+          "paragraph": 16,
+          "words": 50,
+          "boldWords": 29,
+          "selected": [
+            "including higher-order modal propositions",
+            "Every true modal proposition is necessarily true",
+            "every false modal proposition is necessarily false",
+            "does not decide which modal account of God is true"
+          ],
+          "markupSpans": [
+            "including higher-order modal propositions",
+            "Every true modal proposition is necessarily true",
+            "every false modal proposition is necessarily false",
+            "This does not decide which modal account of God is true"
+          ]
+        },
+        {
+          "paragraph": 17,
+          "words": 55,
+          "boldWords": 22,
+          "selected": [
+            "distinct from ultimate reality",
+            "self-conscious agents",
+            "most resemble God among created things",
+            "different accounts of nature",
+            "implications for determinism, freedom and responsibility"
+          ],
+          "markupSpans": [
+            "distinct from ultimate reality",
+            "self-conscious agents",
+            "most resemble God among created things",
+            "different accounts of nature",
+            "implications for determinism",
+            ", freedom and responsibility"
+          ]
+        },
+        {
+          "paragraph": 18,
+          "words": 49,
+          "boldWords": 29,
+          "selected": [
+            "choose whether the conditions or the compatible kinds of things exist",
+            "without choosing whether necessary truths are true",
+            "may have no deeper explanation",
+            "some basic laws are genuinely probabilistic"
+          ],
+          "markupSpans": [
+            "choose whether the conditions or the compatible kinds of things exist",
+            "without choosing whether necessary truths are true",
+            "may have no deeper explanation",
+            "some basic laws are genuinely probabilistic"
+          ]
+        }
+      ],
+      "depth": [
+        {
+          "paragraph": 1,
+          "record": "h312-depth-01",
+          "words": 39,
+          "boldWords": 12,
+          "selected": [
+            "not analysable into more basic concepts",
+            "categories of entities, thoughts and values"
+          ],
+          "markupSpans": [
+            "not analysable into more basic concepts",
+            "categories of entities, thoughts and values"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "record": "h312-depth-11",
+          "words": 34,
+          "boldWords": 17,
+          "selected": [
+            "necessity of a proposition is itself necessary",
+            "compatibility of evil with God’s existence",
+            "Teaching philosophy without arguments"
+          ],
+          "markupSpans": [
+            "necessity of a proposition is itself necessary",
+            "compatibility of evil with God’s existence",
+            "Teaching philosophy without arguments"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "record": "h312-depth-02",
+          "words": 37,
+          "boldWords": 18,
+          "selected": [
+            "seeing things as a whole",
+            "constraints on what can consistently be accepted elsewhere",
+            "contrast is between starting points"
+          ],
+          "markupSpans": [
+            "seeing things as a whole",
+            "constraints on what can consistently be accepted elsewhere",
+            "contrast is between starting points"
+          ]
+        },
+        {
+          "paragraph": 4,
+          "record": "h312-depth-03",
+          "words": 54,
+          "boldWords": 22,
+          "selected": [
+            "esoteric experience",
+            "arguments, everyday experience and enlightenment",
+            "status of persons in salvation or enlightenment",
+            "acceptance of propositions accompanied by trust in God"
+          ],
+          "markupSpans": [
+            "esoteric experience",
+            "arguments, everyday experience and enlightenment",
+            "status of persons in salvation or enlightenment",
+            "acceptance of propositions accompanied by trust in God"
+          ]
+        },
+        {
+          "paragraph": 5,
+          "record": "h312-depth-04",
+          "words": 60,
+          "boldWords": 17,
+          "selected": [
+            "functional but non-neutral",
+            "non-neutral substantial definition",
+            "mixes the two",
+            "not only highly liturgical services",
+            "supplement one another"
+          ],
+          "markupSpans": [
+            "functional but non-neutral",
+            "non-neutral substantial definition",
+            "mixes the two",
+            "not only highly liturgical services",
+            "supplement one another"
+          ]
+        },
+        {
+          "paragraph": 6,
+          "record": "h312-depth-12",
+          "words": 45,
+          "boldWords": 23,
+          "selected": [
+            "evaluates religions by adherence to the Pluralist’s moral ideal",
+            "both self-refuting and self-contradictory",
+            "this specified doctrine, not simply the coexistence of religious traditions"
+          ],
+          "markupSpans": [
+            "evaluates religions by adherence to the Pluralist’s moral ideal",
+            "both self-refuting and self-contradictory",
+            "this specified doctrine, not simply the coexistence of religious traditions"
+          ]
+        },
+        {
+          "paragraph": 7,
+          "record": "h312-depth-05",
+          "words": 78,
+          "boldWords": 34,
+          "selected": [
+            "personal identity persists through enlightenment",
+            "an enduring bearer of properties is absent",
+            "only if persons have great worth",
+            "perhaps some of the apparent force of the problem of evil rests on monotheism being true"
+          ],
+          "markupSpans": [
+            "personal identity persists through enlightenment",
+            "an enduring bearer of properties is absent",
+            "only if persons have great worth",
+            "perhaps some of the apparent force of the problem of evil rests on monotheism being true"
+          ]
+        },
+        {
+          "paragraph": 8,
+          "record": "h312-depth-06",
+          "words": 47,
+          "boldWords": 23,
+          "selected": [
+            "both include public and private events",
+            "whether divine causation of public events always works by way of private events",
+            "not an exhaustive taxonomy"
+          ],
+          "markupSpans": [
+            "both include public and private events",
+            "whether divine causation of public events always works by way of private events",
+            "not an exhaustive taxonomy"
+          ]
+        },
+        {
+          "paragraph": 9,
+          "record": "h312-depth-07",
+          "words": 99,
+          "boldWords": 31,
+          "selected": [
+            "essence defining its natural kind and potential for better or worse realization",
+            "no unrealized potential",
+            "standard of positive worth",
+            "Theophanies do not amount to the unique definitive redemptive incarnation of Christianity"
+          ],
+          "markupSpans": [
+            "essence defining its natural kind and potential for better or worse realization",
+            "no unrealized potential",
+            "standard of positive worth",
+            "Theophanies do not amount to the unique definitive redemptive incarnation of Christianity"
+          ]
+        },
+        {
+          "paragraph": 10,
+          "record": "h312-depth-08",
+          "words": 47,
+          "boldWords": 23,
+          "selected": [
+            "frogs necessarily exist makes their extermination logically impossible",
+            "accepts the fact of frogs without accepting this consequence",
+            "denies the fact itself",
+            "different objects"
+          ],
+          "markupSpans": [
+            "frogs necessarily exist makes their extermination logically impossible",
+            "accepts the fact of frogs without accepting this consequence",
+            "denies the fact itself",
+            "different objects"
+          ]
+        },
+        {
+          "paragraph": 11,
+          "record": "h312-depth-09",
+          "words": 59,
+          "boldWords": 23,
+          "selected": [
+            "no possible world without God",
+            "asserts actual existence and permits a world without God",
+            "same modal structure",
+            "supplies no selection between the alternatives"
+          ],
+          "markupSpans": [
+            "no possible world without God",
+            "asserts actual existence and permits a world without God",
+            "same modal structure",
+            "supplies no selection between the alternatives"
+          ]
+        },
+        {
+          "paragraph": 12,
+          "record": "h312-depth-10",
+          "words": 95,
+          "boldWords": 37,
+          "selected": [
+            "Suppose, for convenience",
+            "necessary truth of laws is independent of which antecedents God actualizes",
+            "essential disposition fixes the relevant behavior",
+            "logically compatible essence descriptions allow different orderly worlds",
+            "Approximate generalizations may be strictly false",
+            "Genuine probabilistic laws"
+          ],
+          "markupSpans": [
+            "Suppose, for convenience",
+            "necessary truth of laws is independent of which antecedents God actualizes",
+            "essential disposition fixes the relevant behavior",
+            "logically compatible essence descriptions allow different orderly worlds",
+            "Approximate generalizations may be strictly false",
+            "Genuine probabilistic laws"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": "ch3-1-3",
+      "main": [
+        {
+          "paragraph": 1,
+          "words": 46,
+          "boldWords": 23,
+          "selected": [
+            "become strangers to their own nature",
+            "attributes of an independent being",
+            "deification of natural objects",
+            "self-consciousness then gives rise to the personal God"
+          ],
+          "markupSpans": [
+            "become strangers to their own nature",
+            "attributes of an independent being",
+            "deification of natural objects",
+            "self-consciousness then gives rise to the personal God"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "words": 55,
+          "boldWords": 26,
+          "selected": [
+            "mythical expression of philosophical truth",
+            "idealism another form of alienation",
+            "religious suffering expresses actual suffering and protests against it",
+            "faith above philosophy, science, politics and ethics"
+          ],
+          "markupSpans": [
+            "mythical expression of philosophical truth",
+            "idealism",
+            " another form of alienation",
+            "religious suffering expresses actual suffering and protests against it",
+            "faith above philosophy, science, politics and ethics"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "words": 47,
+          "boldWords": 20,
+          "selected": [
+            "makes actions good by commanding them or commands what is already good",
+            "natural law admitting no dispensation",
+            "allows divine dispensation"
+          ],
+          "markupSpans": [
+            "makes actions good by commanding them or commands what is already good",
+            "natural law admitting no dispensation",
+            "allows divine dispensation"
+          ]
+        },
+        {
+          "paragraph": 4,
+          "words": 49,
+          "boldWords": 23,
+          "selected": [
+            "no distinct duty to God himself",
+            "distinguish a genuine divine command from delusion",
+            "No criterion is supplied",
+            "objective history cannot ground Christian faith"
+          ],
+          "markupSpans": [
+            "no distinct duty to God himself",
+            "distinguish a genuine divine command from delusion",
+            "No criterion is supplied",
+            "objective history cannot ground Christian faith"
+          ]
+        },
+        {
+          "paragraph": 5,
+          "words": 32,
+          "boldWords": 18,
+          "selected": [
+            "Infinite personal passion requires an infinitely improbable object",
+            "trusts the promise of posterity",
+            "Few Christians accept such improbability"
+          ],
+          "markupSpans": [
+            "Infinite personal passion requires an infinitely improbable object",
+            "trusts the promise of posterity",
+            "Few Christians accept such improbability"
+          ]
+        },
+        {
+          "paragraph": 6,
+          "words": 47,
+          "boldWords": 25,
+          "selected": [
+            "rejects ontological and causal proofs",
+            "creation by intelligence substantially probable",
+            "would not need adaptation of means to ends",
+            "amount of evil rules out omnipotent goodness"
+          ],
+          "markupSpans": [
+            "rejects ontological and causal proofs",
+            "creation by intelligence substantially probable",
+            "would not need adaptation of means to ends",
+            "amount of evil rules out omnipotent goodness"
+          ]
+        },
+        {
+          "paragraph": 7,
+          "words": 37,
+          "boldWords": 22,
+          "selected": [
+            "Goodness cannot be wholly detached from human morality",
+            "expectation of immortality encourages virtue but rests on tenuous grounds",
+            "burdensome rather than consoling"
+          ],
+          "markupSpans": [
+            "Goodness cannot be wholly detached from human morality",
+            "expectation of immortality encourages virtue but rests on tenuous grounds",
+            "burdensome rather than consoling"
+          ]
+        },
+        {
+          "paragraph": 8,
+          "words": 45,
+          "boldWords": 17,
+          "selected": [
+            "opposition to special creation does not entail opposition to creation itself",
+            "through secondary causes",
+            "death preceded humanity"
+          ],
+          "markupSpans": [
+            "opposition to special creation does not entail opposition to creation itself",
+            "through secondary causes",
+            "death preceded humanity"
+          ]
+        },
+        {
+          "paragraph": 9,
+          "words": 43,
+          "boldWords": 22,
+          "selected": [
+            "‘There is nothing’ has no coherent sense",
+            "If the universe began",
+            "extra-cosmic cause would not establish the God of a monotheistic religion"
+          ],
+          "markupSpans": [
+            "‘There is nothing’ has no coherent sense",
+            "If the universe began",
+            "extra-cosmic cause would not establish the God of a monotheistic religion"
+          ]
+        },
+        {
+          "paragraph": 10,
+          "words": 37,
+          "boldWords": 21,
+          "selected": [
+            "philosophy rather than science teaching",
+            "An eternal universe needs no cause of its origin",
+            "unless reason is limited in Kant’s manner"
+          ],
+          "markupSpans": [
+            "philosophy rather than science teaching",
+            "An eternal universe needs no cause of its origin",
+            "unless reason is limited in Kant’s manner"
+          ]
+        },
+        {
+          "paragraph": 11,
+          "words": 46,
+          "boldWords": 15,
+          "selected": [
+            "intellectual assent to a proposition because it is revealed by God",
+            "antecedent probabilities favour it"
+          ],
+          "markupSpans": [
+            "intellectual assent",
+            " to a proposition because it is revealed by God",
+            "antecedent probabilities favour it"
+          ]
+        },
+        {
+          "paragraph": 12,
+          "words": 40,
+          "boldWords": 20,
+          "selected": [
+            "emotional colouring of conscience, not moral judgement itself",
+            "Natural reason can explain moral judgements",
+            "cannot guarantee their appropriateness without reason"
+          ],
+          "markupSpans": [
+            "emotional colouring of conscience",
+            ", not moral judgement itself",
+            "Natural reason can explain moral judgements",
+            "cannot guarantee their appropriateness without reason"
+          ]
+        },
+        {
+          "paragraph": 13,
+          "words": 42,
+          "boldWords": 23,
+          "selected": [
+            "whether a concept has instances and how many",
+            "not characteristics within its definition",
+            "If possible objects are admitted",
+            "actual from merely possible objects"
+          ],
+          "markupSpans": [
+            "whether a concept has instances and how many",
+            "not characteristics within its definition",
+            "If possible objects are admitted",
+            "actual from merely possible objects"
+          ]
+        },
+        {
+          "paragraph": 14,
+          "words": 33,
+          "boldWords": 15,
+          "selected": [
+            "a proclamation, not a formal disproof",
+            "preserving its commands while rejecting God breaks the system"
+          ],
+          "markupSpans": [
+            "a proclamation, not a formal disproof",
+            "preserving its commands while rejecting God breaks the system"
+          ]
+        },
+        {
+          "paragraph": 15,
+          "words": 41,
+          "boldWords": 22,
+          "selected": [
+            "cannot claim universal authority",
+            "conduct a thought can produce its significance",
+            "without practical consequences lack intelligible significance",
+            "has not convincingly established them"
+          ],
+          "markupSpans": [
+            "cannot claim universal authority",
+            "conduct a thought can produce its significance",
+            "without practical consequences lack intelligible significance",
+            "has not convincingly established them"
+          ]
+        },
+        {
+          "paragraph": 16,
+          "words": 34,
+          "boldWords": 18,
+          "selected": [
+            "personal destiny and the particular have priority over science’s universal laws",
+            "positive conception of God is extremely nebulous"
+          ],
+          "markupSpans": [
+            "personal destiny and the particular have priority over science’s universal laws",
+            "positive conception of God is extremely nebulous"
+          ]
+        },
+        {
+          "paragraph": 17,
+          "words": 40,
+          "boldWords": 20,
+          "selected": [
+            "wish-shaped illusion, not for that reason necessarily false",
+            "Lifelong helplessness sustains the desire",
+            "can no more be disproved than proved"
+          ],
+          "markupSpans": [
+            "wish-shaped illusion, not for that reason necessarily false",
+            "Lifelong helplessness sustains the desire",
+            "can no more be disproved than proved"
+          ]
+        },
+        {
+          "paragraph": 18,
+          "words": 42,
+          "boldWords": 17,
+          "selected": [
+            "belief in God means seeing that life has meaning",
+            "unlike ordinary historical assent",
+            "neither atheism nor agnosticism"
+          ],
+          "markupSpans": [
+            "belief in God means seeing that life has meaning",
+            "unlike ordinary historical assent",
+            "neither atheism",
+            " nor agnosticism"
+          ]
+        },
+        {
+          "paragraph": 19,
+          "words": 50,
+          "boldWords": 19,
+          "selected": [
+            "excellence within a world from greatness across worlds",
+            "omniscience, omnipotence and moral perfection",
+            "transworld identity",
+            "less pressing for God"
+          ],
+          "markupSpans": [
+            "excellence within a world from greatness across worlds",
+            "omniscience",
+            ", omnipotence",
+            " and moral perfection",
+            "transworld identity",
+            "less pressing for God"
+          ]
+        },
+        {
+          "paragraph": 20,
+          "words": 28,
+          "boldWords": 15,
+          "selected": [
+            "does not establish its possibility premise",
+            "warns against treating a philosophical issue as definitively closed"
+          ],
+          "markupSpans": [
+            "does not establish its possibility premise",
+            "warns against treating a philosophical issue as definitively closed"
+          ]
+        }
+      ],
+      "depth": [
+        {
+          "paragraph": 1,
+          "record": "h313-depth-alienation",
+          "words": 54,
+          "boldWords": 24,
+          "selected": [
+            "human essence imagined without its limits",
+            "essential but imperfect stage of self-consciousness",
+            "Idea’s positing of nature, however, disguises creation",
+            "idealism itself becomes another alienation"
+          ],
+          "markupSpans": [
+            "human essence imagined without its limits",
+            "essential but imperfect stage of self-consciousness",
+            "Idea’s positing of nature, however, disguises creation",
+            "idealism itself becomes another alienation"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "record": "h313-depth-alienation",
+          "words": 34,
+          "boldWords": 19,
+          "selected": [
+            "capitalism is the greatest alienation",
+            "money, not God, becomes the object of capitalist worship",
+            "makes labour under capitalism bearable"
+          ],
+          "markupSpans": [
+            "capitalism is the greatest alienation",
+            "money, not God, becomes the object of capitalist worship",
+            "makes labour under capitalism bearable"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "record": "h313-depth-abraham",
+          "words": 64,
+          "boldWords": 22,
+          "selected": [
+            "A tragic hero sacrifices an individual good for the universal",
+            "Abraham’s sacrifice conflicts with his duty to his son",
+            "responsibility of solitude"
+          ],
+          "markupSpans": [
+            "A tragic hero sacrifices an individual good for the universal",
+            "Abraham’s sacrifice conflicts with his duty to his son",
+            "responsibility of solitude"
+          ]
+        },
+        {
+          "paragraph": 4,
+          "record": "h313-depth-abraham",
+          "words": 34,
+          "boldWords": 14,
+          "selected": [
+            "Few Christians accept infinite improbability",
+            "neither motive nor reason for belief",
+            "nevertheless attracts existentialists"
+          ],
+          "markupSpans": [
+            "Few Christians accept infinite improbability",
+            "neither motive nor reason for belief",
+            "nevertheless attracts existentialists"
+          ]
+        },
+        {
+          "paragraph": 5,
+          "record": "h313-depth-mill",
+          "words": 62,
+          "boldWords": 21,
+          "selected": [
+            "never had a religious belief to throw off",
+            "much suffering is conquerable by human effort",
+            "its occurrence counts against all-powerful goodness"
+          ],
+          "markupSpans": [
+            "never had a religious belief to throw off",
+            "much suffering is conquerable by human effort",
+            "its occurrence counts against all-powerful goodness"
+          ]
+        },
+        {
+          "paragraph": 6,
+          "record": "h313-depth-darwin",
+          "words": 61,
+          "boldWords": 31,
+          "selected": [
+            "Secondary causes do not by themselves refute an argument to ultimate intelligence",
+            "descent from a few created forms with subsequent modification",
+            "consonant with the laws impressed on matter by the Creator"
+          ],
+          "markupSpans": [
+            "Secondary causes do not by themselves refute an argument to ultimate intelligence",
+            "descent from a few created forms with subsequent modification",
+            "consonant with the laws impressed on matter by the Creator"
+          ]
+        },
+        {
+          "paragraph": 7,
+          "record": "h313-depth-darwin",
+          "words": 32,
+          "boldWords": 0,
+          "selected": [],
+          "markupSpans": []
+        },
+        {
+          "paragraph": 8,
+          "record": "h313-depth-frege",
+          "words": 67,
+          "boldWords": 24,
+          "selected": [
+            "possibility of reversing a belief during research",
+            "neither amounts to an intention that this should happen",
+            "only given prior belief in a divine judge"
+          ],
+          "markupSpans": [
+            "possibility of reversing a belief during research",
+            "neither amounts to an intention that this should happen",
+            "only given prior belief in a divine judge"
+          ]
+        },
+        {
+          "paragraph": 9,
+          "record": "h313-depth-frege",
+          "words": 35,
+          "boldWords": 20,
+          "selected": [
+            "affirmation of existence denies the number zero",
+            "zero instances",
+            "leaves open whether other conceptual conditions can establish existence or uniqueness"
+          ],
+          "markupSpans": [
+            "affirmation of existence denies the number zero",
+            "zero instances",
+            "leaves open whether other conceptual conditions can establish existence or uniqueness"
+          ]
+        },
+        {
+          "paragraph": 10,
+          "record": "h313-depth-illusion",
+          "words": 62,
+          "boldWords": 28,
+          "selected": [
+            "wish-motivation supplies no evidence",
+            "no evidence people were generally happier under it",
+            "Freud denies that they were morally better",
+            "this part of his criticism owes nothing to psychoanalysis"
+          ],
+          "markupSpans": [
+            "wish-motivation supplies no evidence",
+            "no evidence people were generally happier under it",
+            "Freud denies that they were morally better",
+            "this part of his criticism owes nothing to psychoanalysis"
+          ]
+        },
+        {
+          "paragraph": 11,
+          "record": "h313-depth-illusion",
+          "words": 43,
+          "boldWords": 12,
+          "selected": [
+            "separate conjectural account",
+            "no greater historical credibility than the myth it replaces"
+          ],
+          "markupSpans": [
+            "separate conjectural account",
+            "no greater historical credibility than the myth it replaces"
+          ]
+        },
+        {
+          "paragraph": 12,
+          "record": "h313-depth-plantinga",
+          "words": 50,
+          "boldWords": 28,
+          "selected": [
+            "does not assert the falsity of theism",
+            "a significant contradiction requires a significant proposition to contradict",
+            "also depends on properties across other worlds",
+            "He believes he has solved"
+          ],
+          "markupSpans": [
+            "does not assert the falsity of theism",
+            "a significant contradiction requires a significant proposition to contradict",
+            "also depends on properties across other worlds",
+            "He believes he has solved"
+          ]
+        },
+        {
+          "paragraph": 13,
+          "record": "h313-depth-plantinga",
+          "words": 29,
+          "boldWords": 14,
+          "selected": [
+            "definitively invalid after modern logic’s analysis of existence",
+            "warns against declaring philosophical questions closed"
+          ],
+          "markupSpans": [
+            "definitively invalid after modern logic’s analysis of existence",
+            "warns against declaring philosophical questions closed"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": "ch3-1-4",
+      "main": [
+        {
+          "paragraph": 1,
+          "words": 53,
+          "boldWords": 18,
+          "selected": [
+            "اقتران التدين بحياة الإنسان منذ القدم",
+            "الجذبة النفسية إلى موجود مفارق للطبيعة",
+            "دون أن يفرد له بحثًا مستقلًا"
+          ],
+          "markupSpans": [
+            "اقتران التدين بحياة الإنسان منذ القدم",
+            "الجذبة النفسية إلى موجود مفارق للطبيعة",
+            "دون أن يفرد له بحثًا مستقلًا"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "words": 33,
+          "boldWords": 19,
+          "selected": [
+            "الخلط بين الدين المنزل وممارسة الناس له منشأ خطأ",
+            "قد يصدق تفسير على دين وضعي معين دون الدين الإلهي"
+          ],
+          "markupSpans": [
+            "الخلط بين الدين المنزل وممارسة الناس له منشأ خطأ",
+            "قد يصدق تفسير على دين وضعي معين دون الدين الإلهي"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "words": 58,
+          "boldWords": 23,
+          "selected": [
+            "عجز الإنسان عن تفسير الظواهر الطبيعية",
+            "يستنفد الإيمان بالله غرضه في تصورهما",
+            "المعرفة العلمية على الظواهر المحسوسة وقوانينها",
+            "تقسيمه الثلاثي لتاريخ العقل البشري"
+          ],
+          "markupSpans": [
+            "عجز الإنسان عن تفسير الظواهر الطبيعية",
+            "يستنفد الإيمان بالله غرضه في تصورهما",
+            "المعرفة العلمية على الظواهر المحسوسة وقوانينها",
+            "تقسيمه الثلاثي لتاريخ العقل البشري"
+          ]
+        },
+        {
+          "paragraph": 4,
+          "words": 52,
+          "boldWords": 17,
+          "selected": [
+            "تقدم الغرب تقنيًا وعمرانيًا",
+            "العلم الوسيلة الوحيدة لإصلاح أحوال الإنسان",
+            "نمو آراء قادة المعرفة لا أحوال العامة"
+          ],
+          "markupSpans": [
+            "تقدم الغرب تقنيًا وعمرانيًا",
+            "العلم الوسيلة الوحيدة لإصلاح أحوال الإنسان",
+            "نمو آراء قادة المعرفة لا أحوال العامة"
+          ]
+        },
+        {
+          "paragraph": 5,
+          "words": 56,
+          "boldWords": 26,
+          "selected": [
+            "غير خاضعين لعلم الإنسان وجهله",
+            "يرفض الترديد بين صنع الله ووقوع الظاهرة بالسبب الطبيعي",
+            "العلاقة طولية",
+            "تستمد عليتها من عليته وتؤثر بإذنه، لا على نحو الاستقلال"
+          ],
+          "markupSpans": [
+            "غير خاضعين لعلم الإنسان وجهله",
+            "يرفض الترديد بين صنع الله ووقوع الظاهرة بالسبب الطبيعي",
+            "فالعلاقة طولية",
+            "تستمد عليتها من عليته وتؤثر بإذنه، لا على نحو الاستقلال"
+          ]
+        },
+        {
+          "paragraph": 6,
+          "words": 40,
+          "boldWords": 20,
+          "selected": [
+            "الإنسان ثنائي الأبعاد، المادي والروحي",
+            "العلم يسهل الحياة ويحُلّ مشكلاتها، ولكنه لا يكفي لقيادة المجتمع نحو كماله",
+            "الهدف الوجودي للإنسان"
+          ],
+          "markupSpans": [
+            "الإنسان ثنائي الأبعاد، المادي والروحي",
+            "العلم يسهل الحياة ويحُلّ مشكلاتها، ولكنه لا يكفي لقيادة المجتمع نحو كماله",
+            "الهدف الوجودي للإنسان"
+          ]
+        },
+        {
+          "paragraph": 7,
+          "words": 40,
+          "boldWords": 24,
+          "selected": [
+            "يبتكر الإنسان إلهًا يلوذ به لعجزه أمام المخاطر",
+            "العلم يساعد الإنسان على تجاوز الخوف",
+            "زوال الجهل بأسباب الظواهر يقتضي زوال الحاجة إلى الاعتقاد الموروث"
+          ],
+          "markupSpans": [
+            "يبتكر الإنسان إلهًا يلوذ به لعجزه أمام المخاطر",
+            "العلم يساعد الإنسان على تجاوز الخوف",
+            "زوال الجهل بأسباب الظواهر يقتضي زوال الحاجة إلى الاعتقاد الموروث"
+          ]
+        },
+        {
+          "paragraph": 8,
+          "words": 39,
+          "boldWords": 15,
+          "selected": [
+            "لو كان علة تامة لنشوء الإيمان",
+            "المؤمن يجد في الدين الحق تفسيرًا ذا هدف ومعنى"
+          ],
+          "markupSpans": [
+            "لو كان علة تامة لنشوء الإيمان",
+            "المؤمن يجد في الدين الحق تفسيرًا ذا هدف ومعنى"
+          ]
+        },
+        {
+          "paragraph": 9,
+          "words": 48,
+          "boldWords": 22,
+          "selected": [
+            "دقة الخلق",
+            "الشعور الديني سبق التجريد الفلسفي",
+            "حاملي مشعل الدين كانوا من أقوى الناس نفسًا",
+            "المنهج الحسي يكشف ألوان الاتساق ودلائل الحكمة"
+          ],
+          "markupSpans": [
+            "دقة الخلق",
+            "الشعور الديني سبق التجريد الفلسفي",
+            "حاملي مشعل الدين كانوا من أقوى الناس نفسًا",
+            "المنهج الحسي يكشف ألوان الاتساق ودلائل الحكمة"
+          ]
+        },
+        {
+          "paragraph": 10,
+          "words": 32,
+          "boldWords": 16,
+          "selected": [
+            "لا يرى عجمي أن الخوف في نفسه ذريعة لنقض الدين",
+            "دفع الضرر الأخروي",
+            "انقطاع الأسباب المادية"
+          ],
+          "markupSpans": [
+            "لا يرى عجمي أن الخوف في نفسه ذريعة لنقض الدين",
+            "دفع الضرر الأخروي",
+            "انقطاع الأسباب المادية"
+          ]
+        },
+        {
+          "paragraph": 11,
+          "words": 53,
+          "boldWords": 27,
+          "selected": [
+            "الإنسان مركب من بعد متسامٍ منجذب إلى الخير، وبعد متثاقل إلى الشر",
+            "يتصور ما يطمح إليه من الكمال موجودًا مفارقًا عنه",
+            "في تفسير فويرباخ جوهره الروحي نفسه"
+          ],
+          "markupSpans": [
+            "الإنسان مركب من بعد متسامٍ منجذب إلى الخير، وبعد متثاقل إلى الشر",
+            "يتصور ما يطمح إليه من الكمال موجودًا مفارقًا عنه",
+            "في تفسير فويرباخ جوهره الروحي نفسه"
+          ]
+        },
+        {
+          "paragraph": 12,
+          "words": 33,
+          "boldWords": 24,
+          "selected": [
+            "ينكر أن يلزم من هذه المقدمات أن الكامل المطلق لا واقعية له",
+            "السعي إلى تحصيل الكمال فرع فقدانه",
+            "فاقد الشيء لا يكون معطيًا له"
+          ],
+          "markupSpans": [
+            "ينكر أن يلزم من هذه المقدمات أن الكامل المطلق لا واقعية له",
+            "السعي إلى تحصيل الكمال فرع فقدانه",
+            "فاقد الشيء لا يكون معطيًا له"
+          ]
+        },
+        {
+          "paragraph": 13,
+          "words": 59,
+          "boldWords": 14,
+          "selected": [
+            "توجه من انقطعت به أسباب النجاة في البحر إلى متعلق قلبه",
+            "تفسيرها بالمعرفة بالله"
+          ],
+          "markupSpans": [
+            "توجه من انقطعت به أسباب النجاة في البحر إلى متعلق قلبه",
+            "تفسيرها بالمعرفة بالله"
+          ]
+        },
+        {
+          "paragraph": 14,
+          "words": 60,
+          "boldWords": 23,
+          "selected": [
+            "التناقض الطبقي أبرز عوامل نشوء الدين",
+            "تصور يجعل الطبقة المستغلة منشأ التديّن وتصور ينسب صنعه إلى الفقراء",
+            "الوضع الاقتصادي القائم على الإنتاج"
+          ],
+          "markupSpans": [
+            "التناقض الطبقي أبرز عوامل نشوء الدين",
+            "بين تصور يجعل الطبقة المستغلة منشأ التديّن وتصور ينسب صنعه إلى الفقراء",
+            "الوضع الاقتصادي القائم على الإنتاج"
+          ]
+        },
+        {
+          "paragraph": 15,
+          "words": 34,
+          "boldWords": 16,
+          "selected": [
+            "حركة الأنبياء نشأت في أحضان الفقراء",
+            "حرمت الربا، وأوجبت الزكاة والخمس على الأغنياء",
+            "المساواة والتفاضل بالتقوى"
+          ],
+          "markupSpans": [
+            "حركة الأنبياء نشأت في أحضان الفقراء",
+            "حرمت الربا، وأوجبت الزكاة والخمس على الأغنياء",
+            "المساواة والتفاضل بالتقوى"
+          ]
+        },
+        {
+          "paragraph": 16,
+          "words": 49,
+          "boldWords": 22,
+          "selected": [
+            "في مجتمعات تعدّها الماركسية لا طبقية",
+            "لا صلة لهم بالاضطهاد الاقتصادي",
+            "قد تنشأ على أساس فكري",
+            "التدين والإلحاد يجتمعان في كلا الطبقتين"
+          ],
+          "markupSpans": [
+            "في مجتمعات تعدّها الماركسية لا طبقية",
+            "لا صلة لهم بالاضطهاد الاقتصادي",
+            "قد تنشأ على أساس فكري",
+            "التدين والإلحاد",
+            " يجتمعان في كلا الطبقتين"
+          ]
+        },
+        {
+          "paragraph": 17,
+          "words": 46,
+          "boldWords": 22,
+          "selected": [
+            "الاستكبار والاستضعاف الناشئين عن العامل الاقتصادي",
+            "الاضطهاد القائم على الاختلاف في العقيدة",
+            "من دون أن يكون التناقض الاقتصادي سبب اختلافهما في الدين"
+          ],
+          "markupSpans": [
+            "الاستكبار والاستضعاف الناشئين عن العامل الاقتصادي",
+            "الاضطهاد القائم على الاختلاف في العقيدة",
+            "من دون أن يكون التناقض الاقتصادي سبب اختلافهما في الدين"
+          ]
+        }
+      ],
+      "depth": [
+        {
+          "paragraph": 1,
+          "record": "h314-depth-distinction",
+          "words": 42,
+          "boldWords": 22,
+          "selected": [
+            "بين ما يراه في تاريخ التدين وما يعتقده في مصدر الدين الإلهي",
+            "فلا تُنقل إليه مناقشة فرويد المفصلة الواردة في القراءة التالية"
+          ],
+          "markupSpans": [
+            "بين ما يراه في تاريخ التدين وما يعتقده في مصدر الدين الإلهي",
+            "فلا تُنقل إليه مناقشة فرويد المفصلة الواردة في القراءة التالية"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "record": "h314-depth-causality",
+          "words": 49,
+          "boldWords": 25,
+          "selected": [
+            "الباء في الإخراج بالماء على أنها للسببية",
+            "سوء إقامة الدين وهيمنة قوى خارجية، لا إلى الدين في ذاته",
+            "بين إقامة الدين والتحرر واستثمار العلوم التجريبية"
+          ],
+          "markupSpans": [
+            "الباء في الإخراج بالماء على أنها للسببية",
+            "سوء إقامة الدين وهيمنة قوى خارجية، لا إلى الدين في ذاته",
+            "بين إقامة الدين والتحرر واستثمار العلوم التجريبية"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "record": "h314-depth-fear",
+          "words": 41,
+          "boldWords": 19,
+          "selected": [
+            "الطمأنينة بالمعية",
+            "علاقة فقد الشعور الديني بالقلق والضياع",
+            "أمثلة داخل استدلال المؤلف، لا تقرير مستقل عن أحوال جميع الناس"
+          ],
+          "markupSpans": [
+            "الطمأنينة بالمعية",
+            "علاقة فقد الشعور الديني بالقلق والضياع",
+            "أمثلة داخل استدلال المؤلف، لا تقرير مستقل عن أحوال جميع الناس"
+          ]
+        },
+        {
+          "paragraph": 4,
+          "record": "h314-depth-self",
+          "words": 42,
+          "boldWords": 19,
+          "selected": [
+            "تبدل أحوال النفس",
+            "تعلق القلب بمن ينجي عند انقطاع أسباب النجاة في البحر",
+            "يربط معرفة النفس بآيات الآفاق والأنفس"
+          ],
+          "markupSpans": [
+            "تبدل أحوال النفس",
+            "تعلق القلب بمن ينجي عند انقطاع أسباب النجاة في البحر",
+            "يربط معرفة النفس بآيات الآفاق والأنفس"
+          ]
+        },
+        {
+          "paragraph": 5,
+          "record": "h314-depth-class",
+          "words": 37,
+          "boldWords": 22,
+          "selected": [
+            "بين وقوع الاستغلال في التاريخ وبين جعل الاقتصاد سببًا وحيدًا للاعتقاد",
+            "اشتراك الناس في الطبقة لا يستلزم اشتراكهم في التدين أو الإلحاد"
+          ],
+          "markupSpans": [
+            "بين وقوع الاستغلال في التاريخ وبين جعل الاقتصاد سببًا وحيدًا للاعتقاد",
+            "اشتراك الناس في الطبقة لا يستلزم اشتراكهم في التدين أو الإلحاد"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": "ch3-1-5",
+      "main": [
+        {
+          "paragraph": 1,
+          "words": 50,
+          "boldWords": 21,
+          "selected": [
+            "الإنسان عاش أولًا بلا دين، ثم صنعه نتيجة النقص والجهل",
+            "العثور على أثر لممارسة يختلف عن معرفة المعنى الذي قصده أصحابها"
+          ],
+          "markupSpans": [
+            "الإنسان عاش أولًا بلا دين، ثم صنعه نتيجة النقص والجهل",
+            "العثور على أثر لممارسة يختلف عن معرفة المعنى الذي قصده أصحابها"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "words": 42,
+          "boldWords": 21,
+          "selected": [
+            "قصور المادة الأثرية وصعوبات الدراسة الميدانية",
+            "لا تصح إقامة نظرية علمية ملزمة",
+            "ثبوت القرآن الكريم أقوى بكثير من ثبوت المصادر الظنية"
+          ],
+          "markupSpans": [
+            "قصور المادة الأثرية",
+            " وصعوبات الدراسة الميدانية",
+            "لا تصح إقامة نظرية علمية ملزمة",
+            "ثبوت القرآن الكريم أقوى بكثير من ثبوت المصادر الظنية"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "words": 45,
+          "boldWords": 25,
+          "selected": [
+            "لا يصح التسليم بفرضية التطور",
+            "خطًا تصاعديًا من الأدنى إلى الأعلى",
+            "لا ينتقل الحكم من جماعة قديمة إلى جميع الجماعات المتأخرة إلا بإثبات محاكاتها لها"
+          ],
+          "markupSpans": [
+            "لا يصح التسليم بفرضية التطور",
+            "خطًا تصاعديًا من الأدنى إلى الأعلى",
+            "لا ينتقل الحكم من جماعة قديمة إلى جميع الجماعات المتأخرة إلا بإثبات محاكاتها لها"
+          ]
+        },
+        {
+          "paragraph": 4,
+          "words": 40,
+          "boldWords": 16,
+          "selected": [
+            "أكثر من ثلاثة وعشرين قولًا",
+            "تعقد أنظمة المجتمعات المسماة بدائية",
+            "تباين منطلقاتها",
+            "الأغراض المنافية للتجرد العلمي"
+          ],
+          "markupSpans": [
+            "أكثر من ثلاثة وعشرين قولًا",
+            "تعقد أنظمة المجتمعات المسماة بدائية",
+            "تباين منطلقاتها",
+            "الأغراض المنافية للتجرد العلمي"
+          ]
+        },
+        {
+          "paragraph": 5,
+          "words": 67,
+          "boldWords": 28,
+          "selected": [
+            "اختلفوا في تعيين منشئه",
+            "انعدام الدليل على الدافع الأول لنقص المعلومات",
+            "فقدان مسوغ التعميم",
+            "الأسئلة الوجودية الأعمق",
+            "ولا ينفي ذلك أثر الخوف في بعض التدين",
+            "وإنما يبطل تعميمه"
+          ],
+          "markupSpans": [
+            "اختلفوا في تعيين منشئه",
+            "انعدام الدليل على الدافع الأول لنقص المعلومات",
+            "فقدان مسوغ التعميم",
+            "الأسئلة الوجودية الأعمق",
+            "ولا ينفي ذلك أثر الخوف في بعض التدين",
+            "وإنما يبطل تعميمه"
+          ]
+        },
+        {
+          "paragraph": 6,
+          "words": 61,
+          "boldWords": 31,
+          "selected": [
+            "حاجة الإنسان إلى الدين إلى الخوف",
+            "نشأته إلى الجهل بطرق الطبيعة",
+            "فلا يبعث على الدعاء ما لم يقترن به أمل في النجاة",
+            "أثر الاعتياد عند دوركايم",
+            "مخالفة الأديان الكبرى لعبادة الطبيعة"
+          ],
+          "markupSpans": [
+            "حاجة الإنسان إلى الدين إلى الخوف",
+            "نشأته إلى الجهل بطرق الطبيعة",
+            "فلا يبعث على الدعاء ما لم يقترن به أمل في النجاة",
+            "أثر الاعتياد عند دوركايم",
+            "مخالفة الأديان الكبرى لعبادة الطبيعة"
+          ]
+        },
+        {
+          "paragraph": 7,
+          "words": 40,
+          "boldWords": 22,
+          "selected": [
+            "علّقوا الاستدلال على عجز العلم عن تفسير الظواهر",
+            "جعلوا تفسير السبب نفيًا للخالق",
+            "المؤمن يستدل بالحدوث وضبط القوانين، لا بمجرد جهله بالكيفية"
+          ],
+          "markupSpans": [
+            "علّقوا الاستدلال على عجز العلم عن تفسير الظواهر",
+            "جعلوا تفسير السبب نفيًا للخالق",
+            "المؤمن يستدل بالحدوث",
+            " وضبط القوانين، لا بمجرد جهله بالكيفية"
+          ]
+        },
+        {
+          "paragraph": 8,
+          "words": 59,
+          "boldWords": 28,
+          "selected": [
+            "نقص المعلومات عن المجتمعات الأولى",
+            "تحديد النشأة بالعصر الرأسمالي",
+            "معارضة الوجهاء دعوات المسيحية والإسلام",
+            "تقييد أحكام الدين استغلال الأغنياء",
+            "استعمال الدين في الاستغلال لا يثبت أن الاستغلال منشؤه"
+          ],
+          "markupSpans": [
+            "نقص المعلومات عن المجتمعات الأولى",
+            "تحديد النشأة بالعصر الرأسمالي",
+            "معارضة الوجهاء دعوات المسيحية والإسلام",
+            "تقييد أحكام الدين استغلال الأغنياء",
+            "استعمال الدين في الاستغلال لا يثبت أن الاستغلال منشؤه"
+          ]
+        },
+        {
+          "paragraph": 9,
+          "words": 49,
+          "boldWords": 21,
+          "selected": [
+            "عقدة أوديب وقصة قتل الأب",
+            "تعميم ما يُستخرج من حالات العيادة على الجميع",
+            "اختلاف حال المرضى عن الأصحاء",
+            "مستنداته ومفاهيمه ولوازمه"
+          ],
+          "markupSpans": [
+            "عقدة أوديب",
+            " وقصة قتل الأب",
+            "تعميم ما يُستخرج من حالات العيادة على الجميع",
+            "اختلاف حال المرضى عن الأصحاء",
+            "مستنداته ومفاهيمه ولوازمه"
+          ]
+        },
+        {
+          "paragraph": 10,
+          "words": 53,
+          "boldWords": 23,
+          "selected": [
+            "التعلق بالأرواح الميتة",
+            "أسبقية الأسئلة الوجودية المتعلقة بنشأة الكون وغايته على الخوف من الأرواح",
+            "غيابُها في بعض المجتمعات الأسترالية ووجودُها في مجتمعات متمدنة"
+          ],
+          "markupSpans": [
+            "التعلق بالأرواح الميتة",
+            "أسبقية الأسئلة الوجودية المتعلقة بنشأة الكون وغايته على الخوف من الأرواح",
+            "غيابُها في بعض المجتمعات الأسترالية ووجودُها في مجتمعات متمدنة"
+          ]
+        },
+        {
+          "paragraph": 11,
+          "words": 50,
+          "boldWords": 25,
+          "selected": [
+            "مستقلة عن وعي الأفراد، وذات سلطان قاهر على سلوكهم",
+            "من اجتماع القبيلة حول الطوطم",
+            "وجود طقوس ذات طابع اجتماعي لا يثبت أن الاجتماع منشأ التدين"
+          ],
+          "markupSpans": [
+            "مستقلة عن وعي الأفراد، وذات سلطان قاهر على سلوكهم",
+            "من اجتماع القبيلة حول الطوطم",
+            "وجود طقوس ذات طابع اجتماعي لا يثبت أن الاجتماع منشأ التدين"
+          ]
+        },
+        {
+          "paragraph": 12,
+          "words": 35,
+          "boldWords": 18,
+          "selected": [
+            "بحسب أصحابه، نتيجة عرضية في التطور البيولوجي",
+            "أنتج الانتخاب الطبيعي الجين المتعلق بالتدين",
+            "اعتراضين في حدود الدرس المقرر"
+          ],
+          "markupSpans": [
+            "بحسب أصحابه، نتيجة عرضية في التطور البيولوجي",
+            "أنتج الانتخاب الطبيعي",
+            " الجين المتعلق بالتدين",
+            "اعتراضين في حدود الدرس المقرر"
+          ]
+        }
+      ],
+      "depth": [
+        {
+          "paragraph": 1,
+          "record": "h315-depth-evidence",
+          "words": 33,
+          "boldWords": 15,
+          "selected": [
+            "قصور المادة الأثرية والدراسة الميدانية",
+            "تبقى هذه المادة الظنية دون المصادر الدينية في قوة الثبوت"
+          ],
+          "markupSpans": [
+            "قصور المادة الأثرية والدراسة الميدانية",
+            "تبقى هذه المادة الظنية دون المصادر الدينية في قوة الثبوت"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "record": "h315-depth-inference",
+          "words": 28,
+          "boldWords": 10,
+          "selected": [
+            "وجود مدارس عديدة لا يسوغ إلزام الجميع بتفسير مدرسة بعينها"
+          ],
+          "markupSpans": [
+            "وجود مدارس عديدة لا يسوغ إلزام الجميع بتفسير مدرسة بعينها"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "record": "h315-depth-gap",
+          "words": 32,
+          "boldWords": 16,
+          "selected": [
+            "قلّة المادة عن أوائل المجتمعات",
+            "يكشف أسئلة جديدة ودلائل على الإتقان",
+            "أثر الاعتياد الذي بحثه دوركايم"
+          ],
+          "markupSpans": [
+            "قلّة المادة عن أوائل المجتمعات",
+            "يكشف أسئلة جديدة ودلائل على الإتقان",
+            "أثر الاعتياد الذي بحثه دوركايم"
+          ]
+        },
+        {
+          "paragraph": 4,
+          "record": "h315-depth-freud",
+          "words": 41,
+          "boldWords": 19,
+          "selected": [
+            "بأصله الأسطوري، واختزال الدوافع، وغموض مفاهيم التحليل، وعينة المرضى",
+            "مصدر الذنب",
+            "ضيق الفرضيات الثقافية",
+            "آثار الحتمية",
+            "بأنها آراؤه الشخصية"
+          ],
+          "markupSpans": [
+            "بأصله الأسطوري، واختزال الدوافع، وغموض مفاهيم التحليل، وعينة المرضى",
+            "مصدر الذنب",
+            "ضيق الفرضيات الثقافية",
+            "آثار الحتمية",
+            "بأنها آراؤه الشخصية"
+          ]
+        },
+        {
+          "paragraph": 5,
+          "record": "h315-depth-totem",
+          "words": 40,
+          "boldWords": 25,
+          "selected": [
+            "لها قهر على سلوكه لا مجرد التأثير فيه",
+            "قد يكون الطوطم شعارًا، أو يكون قد تشعب من دين سابق",
+            "فلا يحسم وجوده ترتيب تاريخ الأديان"
+          ],
+          "markupSpans": [
+            "لها قهر على سلوكه لا مجرد التأثير فيه",
+            "قد يكون الطوطم شعارًا، أو يكون قد تشعب من دين سابق",
+            "فلا يحسم وجوده ترتيب تاريخ الأديان"
+          ]
+        },
+        {
+          "paragraph": 6,
+          "record": "h315-depth-bio",
+          "words": 11,
+          "boldWords": 0,
+          "selected": [],
+          "markupSpans": []
+        }
+      ]
+    }
+  ],
+  "cueAdjustments": [
+    {
+      "id": "h311-compartment",
+      "chapter": "ch3-1-1",
+      "paragraph": 3,
+      "text": "an arbitrary separation of faith"
+    },
+    {
+      "id": "h311-experience",
+      "chapter": "ch3-1-1",
+      "paragraph": 5,
+      "text": "a kind of experience available to human beings"
+    },
+    {
+      "id": "h311-language",
+      "chapter": "ch3-1-1",
+      "paragraph": 9,
+      "text": "can this be literally true"
+    },
+    {
+      "id": "h311-plurality",
+      "chapter": "ch3-1-1",
+      "paragraph": 13,
+      "text": "Some Hindu traditions are polytheistic, others non-theistic"
+    },
+    {
+      "id": "h312-cure",
+      "chapter": "ch3-1-2",
+      "paragraph": 5,
+      "text": "proposes a permanent, desirable cure"
+    },
+    {
+      "id": "h312-person",
+      "chapter": "ch3-1-2",
+      "paragraph": 8,
+      "text": "an enduring self that continues into enlightenment"
+    },
+    {
+      "id": "h312-frog",
+      "chapter": "ch3-1-2",
+      "paragraph": 15,
+      "text": "Disagreement about existence differs from disagreement about modality"
+    },
+    {
+      "id": "h312-nn",
+      "chapter": "ch3-1-2",
+      "paragraph": 16,
+      "text": "This does not decide which modal account of God is true"
+    },
+    {
+      "id": "h314-causality",
+      "chapter": "ch3-1-4",
+      "paragraph": 5,
+      "text": "فالعلاقة طولية"
+    },
+    {
+      "id": "h314-class",
+      "chapter": "ch3-1-4",
+      "paragraph": 14,
+      "text": "بين تصور يجعل الطبقة المستغلة"
+    }
+  ],
+  "unbolded": [
+    {
+      "label": "ch3-1-3 depth 7",
+      "reason": "Source-context anecdote/illustration or source-boundary note; no substantive selection"
+    },
+    {
+      "label": "ch3-1-5 depth 6",
+      "reason": "Source-context anecdote/illustration or source-boundary note; no substantive selection"
+    }
+  ]
+}
