@@ -6,6 +6,7 @@ import json
 import re
 from pathlib import Path
 from regression_text import author_credit_matches
+from verify_requested_analogy_additions import LEDGER as REQUESTED, reconstruct_before_requested_additions
 
 SRC = Path(__file__).resolve().parents[1]
 MODULE = (SRC / "chapters/subtopic-3-2.html").read_text()
@@ -74,7 +75,17 @@ for n, (hue, author, pages, pinned, anchors) in SPEC.items():
         previous = (SRC / "archive/pre-el10-restoration-2026-12-02/dossier-3.2.7.html").read_text()
         before = Words()
         before.feed(DEPTH.sub("", previous.split('<div class="chapter-body">',1)[1].split('<nav class="chapter-endnav"',1)[0]))
-        assert (p, a) == (before.count[0], before.count[1]+31), (key,before.count,w.count)
+        # The original +31 contract still holds at its exact verified stage.
+        prior_module = reconstruct_before_requested_additions("src/chapters/subtopic-3-2.html")
+        prior_chap = prior_module[prior_module.index(opening):].split("\n</section>",1)[0]
+        prior_words = Words()
+        prior_words.feed(DEPTH.sub("",prior_chap.split('<div class="chapter-body">',1)[1].split('<nav class="chapter-endnav"',1)[0]))
+        assert prior_words.count == [before.count[0],before.count[1]+31], (key,before.count,prior_words.count)
+        new = next(e for e in REQUESTED["changes"] if e["id"]=="3-2-7")
+        added = Words()
+        added.feed(new["box"])
+        assert (p,a) == (prior_words.count[0],prior_words.count[1]+added.count[1]), (key,prior_words.count,w.count)
+        assert visible.count(new["box"]) == 1
         assert 650 <= p <= 850 and a <= 1150 and p+a <= 2000
         assert (SRC / "docs/editorial/READING_3_2_7_STUDY_AID_REFINEMENT_AUDIT.md").is_file()
     else:

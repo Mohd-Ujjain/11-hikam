@@ -6,6 +6,7 @@ from html.parser import HTMLParser
 import json
 import re
 import subprocess
+from verify_requested_analogy_additions import reconstruct_before_requested_additions
 
 ROOT = Path(__file__).resolve().parents[2]
 LEDGER = json.loads((ROOT / "src/docs/editorial/data/borderline_el10_followup_2026_12_02.json").read_text(encoding="utf-8"))
@@ -24,7 +25,7 @@ def chapter_path(key):
     return f"src/chapters/subtopic-{key.rsplit('-',1)[0]}.html"
 
 def reconstruct_before_followup(path):
-    raw = (ROOT / path).read_text(encoding="utf-8")
+    raw = reconstruct_before_requested_additions(path)
     prior = before(path)
     for entry in LEDGER["changes"]:
         key = entry["id"]
@@ -85,7 +86,7 @@ def main():
     for module in (ROOT / "src/chapters").glob("subtopic-*.html"):
         prior = reconstruct_before_followup(module.relative_to(ROOT).as_posix())
         old_total += prior.count('class="analogy"')
-        new_total += module.read_text(encoding="utf-8").count('class="analogy"')
+        new_total += reconstruct_before_requested_additions(module.relative_to(ROOT).as_posix()).count('class="analogy"')
     assert (old_total,new_total) == (115,118)
     assert (old_total,new_total) == (LEDGER["analogy_count_before"], LEDGER["analogy_count_after"])
     for path in ("src/reading_companions.json","src/main.html","src/philosophy_notes.css","src/philosophy_notes.js","src/reading_companions.js","src/offline-reader.js","src/build.py","src/service-worker.template.js"):
@@ -94,7 +95,7 @@ def main():
         key = entry["id"]
         path = chapter_path(key)
         prior = chapter(before(path),key)
-        live = chapter((ROOT/path).read_text(encoding="utf-8"),key)
+        live = chapter(reconstruct_before_requested_additions(path),key)
         visible = DEPTH.sub("",body(live))
         assert DEPTH.findall(body(prior)) == DEPTH.findall(body(live)), key
         assert prior.split('<div class="chapter-body">',1)[0] == live.split('<div class="chapter-body">',1)[0]

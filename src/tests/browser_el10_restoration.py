@@ -6,6 +6,9 @@ from playwright.sync_api import sync_playwright
 from browser_quality import ARTIFACTS, context, launch, load, no_errors, site
 
 SAMPLES = {
+    "ch2-1-3": ("ltr", ["EL10 — Starting a fight and fighting fairly (Teaching analogy)"]),
+    "ch2-2-2": ("rtl", ["تقريب تعليمي من صياغة الملاحظات: ما الخصائص؟ وكيف نعرفها؟"]),
+    "ch3-2-7": ("rtl", ["تقريب تعليمي من صياغة الملاحظات: الكتاب بلا مؤلف"]),
     "ch1-1-3": ("ltr", ["Source Example — Sodium and Potassium (pp. 286–287)", "Source worked example — Papineau’s Dutch Book (p. 293)", "Source example — Papineau’s barometer and rain (pp. 307–308)"]),
     "ch3-2-3": ("rtl", ["مثال المصدر: حبة الرمل وتقدير بُعد الاحتمال (ص ٤٥٠–٤٥٢)", "مثال المصدر: القطعة النقدية الحمراء (ص ٤٥٠–٤٥٢)"]),
     "ch3-5-4": ("rtl", ["مثال المصدر: نور الشمس والظل (ص ١٤١)"]),
