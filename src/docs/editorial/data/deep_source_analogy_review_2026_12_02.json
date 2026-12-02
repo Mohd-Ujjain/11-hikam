@@ -1,0 +1,262 @@
+{
+  "baseline": "9346e5ceaa8a72552c0c7371666d11d52b1ccb9f",
+  "date": "2026-12-02",
+  "changes": [
+    {
+      "id": "1-1-2",
+      "edits": [
+        {
+          "before": "A common wavelength range may characterize yellow things without defining yellow. Likewise, a feature shared by good things need not define goodness.",
+          "after": "Yellow things may reflect light within a certain frequency range. If that were the meaning of yellow, the claim would merely say that things reflecting that frequency reflect it. Likewise, a feature shared by good things does not define goodness."
+        },
+        {
+          "before": "Trained recognition of an unhealthy tree need not proceed by inference from a universal rule; conceptual skill can be non-inferential.",
+          "after": "A trained tree surgeon can recognize an unhealthy tree without inferring the judgment from a universal rule. Refined recognitional skill, rather than a special faculty, can account for such non-inferential judgment."
+        },
+        {
+          "before": "A trained tree surgeon can recognize unhealthy trees by applying a refined concept. ",
+          "after": ""
+        }
+      ]
+    },
+    {
+      "id": "1-1-4",
+      "edits": [
+        {
+          "before": "I arrive late at a café to meet the punctual Pierre <bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\" data-person-name=\"PN-510\">(بيير)</bdi>. Every object and person I encounter recedes as not-Pierre. My expectation makes his absence concretely perceptible: I nihilate the café and the absent Pierre without annihilating any being.",
+          "after": "I arrive late at a café to meet the punctual Pierre <bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\" data-person-name=\"PN-510\">(بيير)</bdi>, worried that he has already left. The café is full of objects and activity, yet every figure recedes as not-Pierre. My expectation makes his absence concretely perceptible: I nihilate the café and the absent Pierre without annihilating any being."
+        },
+        {
+          "before": "Sartre's café experience begins with apparent fullness: objects and activities are everywhere. Because the appointment with Pierre governs the search, the figures and activities recede as not-Pierre; the absent person and the café lacking him are both nihilated. The absence is not merely an intellectual judgment made after perception. It is a concrete negation within the perceptual field.",
+          "after": "The negation in the café example occurs within immediate perception, rather than in a reflective intellectual judgment made afterwards. Nihilation is therefore not annihilation of the being encountered; it is the concrete introduction of negation into the perceptual field."
+        }
+      ]
+    },
+    {
+      "id": "1-1-5",
+      "edits": [
+        {
+          "before": "The image of the appendix captures the apparently obsolete question of wisdom that continues to irritate despite science's progress. The proposed appendectomy of wisdom would eliminate questions that resist empirical enquiry.",
+          "after": "The proposed appendectomy of wisdom, in the extreme empiricist view, would eliminate questions that resist empirical enquiry."
+        }
+      ]
+    },
+    {
+      "id": "2-1-1",
+      "edits": [
+        {
+          "before": "Why like strawberry ice cream? Saying that one simply likes it can be sufficient. Why maintain slavery, enormous disparities in wealth or innocent deaths in war? Saying that we simply do so is insufficient: political arrangements require well-reasoned justification and may need to change.",
+          "after": "Why like strawberry ice cream? Saying that one simply likes it may suffice. Why maintain slavery, enormous disparities between the wealthy West and the world's poor, or sacrifice innocent life in war? Saying that we simply do so is insufficient: these arrangements demand reasoned justification and may need to be changed or eliminated."
+        },
+        {
+          "before": "A question about a person's taste for strawberry ice cream can reasonably be answered by saying that one simply likes it. A question about enslavement, enormous inequalities between citizens of prosperous Western nations and the world's poor, or the willingness to sacrifice innocent life in war requires a reasoned answer. If proposed justifications fail to convince, the practice may be changed or eliminated. Human political habits do not remove the possibility of rational criticism and choice.",
+          "after": "The demand for justification presupposes that human political practices are open to reasoned criticism and choice. Habitual political activity does not become wholly mindless merely because its participants have not reflected on their reasons."
+        }
+      ]
+    },
+    {
+      "id": "2-1-2",
+      "edits": [
+        {
+          "before": "A patient follows a regimen in the belief that it improves health. The regimen may be effective, less effective or toxic. Similarly, a positive morality claiming to enhance the lives of its adherents may actually harm them. Establishing such harm falsifies its claim to be a genuine common good.",
+          "after": "A patient internalises prescribed rules, such as taking pills twice daily or avoiding coffee after 4 p.m., believing them beneficial. The regimen may nevertheless be effective, less effective or toxic. Likewise, a positive morality may be sincerely accepted yet actually harm its adherents. Demonstrating that harm falsifies its claim to be a genuine common good."
+        },
+        {
+          "before": "The medical comparison includes examples of prescribed practices: pills twice a day, avoiding coffee after 4 p.m., or even a strange preparation involving sacrificial animal entrails and fumes. Each regimen purports to advance health; believing it does so is distinct from the belief being sound. A toxic treatment loses its medical credentials. Similarly, a positive morality must show that it enhances, or at least does not harm, the lives of its adherents. A working account of human well-being is needed before alternative moralities can be evaluated. Plato's conditional challenge to liberal democratic justice sets up the following, more detailed inquiry.",
+          "after": "The medical comparison also includes a prescription involving sacrificial animal entrails and inhaling the fumes. The criterion for evaluating a positive morality is actual benefit, or at least non-harm; applying it requires a working account of human well-being. Plato's conditional challenge to liberal democratic justice sets up the following, more detailed inquiry."
+        }
+      ]
+    },
+    {
+      "id": "2-2-3",
+      "edits": [
+        {
+          "before": "غير أن قصور إدراك البارئ يرجع إلى ضعفنا الناشئ عن ملابسة المادة المقيدة لمعارفنا، كضعف البصر أمام أقوى الأنوار.",
+          "after": "غير أن قصور إدراك البارئ يرجع إلى ضعفنا الناشئ عن ملابسة المادة المقيدة لمعارفنا."
+        }
+      ]
+    },
+    {
+      "id": "3-2-6",
+      "edits": [
+        {
+          "before": "يطفئ الاعتياد دلالة المشاهد المهيمنة على حياة الإنسان. فالطفل يسأل عن منشأ اللعبة الجديدة وأخيه الوليد، ولا يسأل أولًا عن نفسه أو الأشياء التي عهدها، مع تماثل الموارد. ويوقظ نمو الوعي وتنبيه الوالدين هذا السؤال. وكذلك لا ينشأ استثناء الكون من قاعدة العلية عن فرق منطقي، بل عن أثر المعايشة.",
+          "after": "يطفئ الاعتياد شعور الإنسان بدلالة المشاهد المهيمنة على حياته، ويوقظ نمو الوعي وتنبيه الوالدين السؤال عن منشأ المألوف. وكذلك لا ينشأ استثناء الكون من قاعدة العلية عن فرق منطقي، بل عن أثر المعايشة."
+        },
+        {
+          "before": "الطفل الذي يجد ثوبًا جديدًا يسأل عمن جاء به، مع أنه لا يسأل عن منشأ ثيابه المعهودة. ولا فرق في الحدوث بين الجديد والقديم بالنسبة إلى وعيه؛ إنما الفرق في شعوره بالدلالة.",
+          "after": "يسأل الطفل عمّن جاء بثوبه أو لعبته الجديدة، ومن أين أتى أخوه الوليد؛ ولا يسأل في بادئ وعيه عن منشأ وجوده هو، ولا عن ثيابه وغرفته وأبويه الذين عهدهم. وليس بين هذه الموارد فرق من جهة الافتقار إلى العلة، وإنما يَحجب الاعتياد شعوره بدلالة الحدوث."
+        }
+      ]
+    },
+    {
+      "id": "3-2-8",
+      "edits": [
+        {
+          "before": "the wheelwright Bian <bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\" data-person-name=\"PN-412\">(بيان)</bdi> learns the right touch and a cicada catcher perfects concentration through months of practice.",
+          "after": "the wheelwright Bian <bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\" data-person-name=\"PN-412\">(بيان)</bdi> and a cicada catcher exemplify capacities acquired through sustained practice; the catcher perfects concentration over months."
+        },
+        {
+          "before": "Neither soft nor furious blows make a good wheel. Bian’s trained hand finds the appropriate touch, a capacity he cannot fully communicate in words.",
+          "after": "In Zhuangzi’s account, Bian strikes the wheel too softly and it will not be well made; furious blows tire him without success. His trained hand finds the appropriate touch, an understanding he possesses but cannot fully communicate in words."
+        },
+        {
+          "before": "Zhuangzi (c. 370–311 BCE) presents carpenter Bian working between blows that are too soft and too vigorous. The catcher’s hands seem to move independently as he becomes absorbed in the task.",
+          "after": "Zhuangzi (c. 370–311 BCE) also describes the catcher’s hands seeming to move independently as he becomes absorbed in the task."
+        }
+      ]
+    },
+    {
+      "id": "3-3-3",
+      "edits": [
+        {
+          "before": "استقبال الكعبة في الصلاة ليس إثباتًا لحلول الله فيها. وكذلك رفع اليدين نحو السماء في الدعاء امتثال لأمر، وطلب للرزق من موضعه في الخبر، لا تعيين لمكان ذات الخالق.",
+          "after": "استقبال الكعبة المشرفة في الصلاة امتثال لأمر الله تعالى لحكمة أرادها، لا إثبات لحلوله فيها. وكذلك رفع الأكف إلى السماء في الدعاء، كما في القنوت. وفي خبر أمير المؤمنين عليه السلام بيان أن السماء موضع الرزق وما يوعد به العباد، لا مكان ذات الخالق."
+        },
+        {
+          "before": "لا يلزم من رفع الأكف إلى السماء حلول الله فيها، كما لا يلزم من استقبال الكعبة حلوله فيها. والمعية في الأمكنة بالعلم، لا بالذات.",
+          "after": "امتثال أمر بتوجيه العبادة لا يدل على تحيّز المعبود. والمعية في الأمكنة بالعلم، لا بالذات."
+        },
+        {
+          "before": "رفع الأكف إلى السماء مأمور به، كما أن استقبال الكعبة مأمور به في الصلاة، وليس أي منهما دالًا على موقع ذات الخالق. وفي الخبر عن أمير المؤمنين عليه السلام يبين رفع اليدين بكون السماء موضع الرزق وما يوعد به العباد، كما في الذاريات: ٢٢.",
+          "after": "وفي الخبر عن أمير المؤمنين عليه السلام أنه أجاب عن سؤال ابن سبأ في رفع اليدين إلى السماء بالاستشهاد بقول الله تعالى: ﴿وفي السماء رزقكم وما توعدون﴾ (الذاريات: ٢٢). وطلب الرزق من موضعه غير القول بتحيّز ذات الخالق."
+        }
+      ]
+    },
+    {
+      "id": "3-3-4",
+      "edits": [
+        {
+          "before": "ليس كل استدلال من صفة الأجزاء إلى الكل مغالطة؛ فصغر الطوبة لا يوجب صغر الجدار، بخلاف حمرة الطوب. والأصل بقاء الصفة في المجموع ما لم تقم قرينة على زوالها.",
+          "after": "ليس كل استدلال من صفة الأجزاء إلى الكل مغالطة؛ والأصل بقاء الصفة في المجموع ما لم تقم قرينة على زوالها."
+        },
+        {
+          "before": "الوجه الأول: تتفاوت الصفات في بقائها عند جمع الأجزاء؛ فالصغر قد يزول، والحمرة تبقى في مثال الجدار. وعلى من يدعي الاستثناء إقامة قرينة فيزيائية أو حسابية أو غيرها تدل على زوال الصفة بالجمع.",
+          "after": "الوجه الأول: على من يدعي الاستثناء إقامة قرينة فيزيائية أو حسابية أو غيرها تدل على زوال الصفة بالجمع. ومن صور الاستثناء المذكورة زوال أثر الشفافية عند تقابل الأجزاء."
+        }
+      ]
+    },
+    {
+      "id": "3-3-5",
+      "edits": [
+        {
+          "before": "ليس الدعاء علّة تامّة لتحقّق المطلوب، بل جعله الله تعالى سببًا من الأسباب كما جعل الدواء سببًا للشفاء.",
+          "after": "ليس الدعاء علّة تامّة لتحقّق المطلوب، بل جعله الله تعالى سببًا من الأسباب."
+        }
+      ]
+    },
+    {
+      "id": "3-4-4",
+      "edits": [
+        {
+          "before": "Water, cork, needle, beer, bird, spring, string, cannon and dog set off a chain ending in relief from an itch. Removing a necessary link stops the result. Clotting similarly depends on coordinated events.",
+          "after": "Water raises a cork whose needle punctures a cup of beer. The beer intoxicates a bird, which bounces on a spring and pulls a string that triggers a cannon. A frightened dog’s breathing drives the scratcher. Like blood clotting, this coordinated chain fails if a necessary link is removed."
+        },
+        {
+          "before": "In Rube Goldberg’s Mosquito Bite Scratcher, water raises a cork bearing a needle; it punctures a cup of beer, the beer intoxicates a bird, the bird lands on a spring and pulls a string, a cannon frightens a dog, and its breathing raises and lowers a scratcher. Missing a required participant or connection defeats the task.",
+          "after": "In Goldberg’s cartoon, a drainpipe fills a flask, the bird mistakes the string for a worm, and the dog lands precisely where its breathing raises and lowers the scratcher over the man’s neck. Behe singles out the needle and dog as examples of indispensable links."
+        }
+      ]
+    },
+    {
+      "id": "3-4-5",
+      "edits": [
+        {
+          "before": "Source analogy — Calvin’s <bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\" data-person-name=\"PN-230\">(جون&nbsp;كالفن)</bdi> cardboard box",
+          "after": "Source analogy — Calvin’s cardboard box (Calvin and Hobbes)"
+        },
+        {
+          "before": "Calvin can imagine a box that flies, travels through time or duplicates people because its inner operations are unspecified. Similarly, the supposed simplicity of the cell made spontaneous generation&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(التولد&nbsp;التلقائي)</bdi> appear easy. Opening the box changes what must be explained.",
+          "after": "In the comic strip, the boy Calvin jumps into a box with his stuffed tiger Hobbes and imagines flying, travelling through time or making copies of himself. Such feats seem easy because he does not know the mechanisms. Similarly, the supposed simplicity of the cell made spontaneous generation&nbsp;<bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\">(التولد&nbsp;التلقائي)</bdi> appear easy. Opening the box changes what must be explained."
+        },
+        {
+          "before": "Calvin and Hobbes use a cardboard box for time travel, changes of form and duplication. The imagined simplicity comes from not knowing the mechanism that would make such effects possible.",
+          "after": "The section titled “Calvinism” names the tendency to imagine that an unopened system is simple. Figure 1-4 shows Calvin and Hobbes flying in their black box; the same box also serves as an imaginary means of changing Calvin’s form."
+        }
+      ]
+    },
+    {
+      "id": "3-4-6",
+      "edits": [
+        {
+          "before": "An account of why adding a glass cover improves a watch begins by assuming that a factory already makes a working watch. It explains the addition, not how the timekeeping mechanism originated. Attacking Paley’s weaker additions is like attacking the icing rather than the cake.</p></div></div>",
+          "after": "An account of why adding a glass cover improves a watch begins by assuming that a factory already makes a working watch. It explains the addition, not how the timekeeping mechanism originated.</p></div></div>\n<div class=\"analogy\"><div class=\"aico\" aria-hidden=\"true\">◇</div><div><div class=\"box-label\">Source analogy — The cake and its icing</div><p>Paley may have treated his weaker examples as icing on a cake already supplied by his strongest cases. Behe suggests that Paley likely did not anticipate later opponents attacking the icing to refute the argument itself.</p></div></div>"
+        },
+        {
+          "before": "Matching letters are frozen while others spin again, making the target phrase attainable in comparatively few iterations. A partly correct combination, however, does not open an actual lock. If opening it determines reproduction, partial matches provide no advantage. Moreover, the operator already knows the target and decides which letters to retain. Behe regards this as guided construction, not evidence of selectable biochemical intermediates.",
+          "after": "A partly correct combination is not a functioning lock: the question is whether intermediate stages supply a presently selectable function. Behe regards the target-directed matching procedure as guided construction, not evidence of selectable biochemical intermediates."
+        },
+        {
+          "before": "A single random spin of 19 disks with 26 letters each has a probability of 1/26¹⁹ of matching METHINKSITISAWEASEL. Freezing each correct letter speeds the search. Yet a wrong combination still cannot open a lock, and the retention procedure uses a target known to its operator.",
+          "after": "A single random spin of 19 disks with 26 letters each has a probability of 1/26¹⁹ of matching METHINKSITISAWEASEL. Freezing correct letters while spinning the others speeds the search. Yet even every other letter correct leaves the lock shut. If opening it determines reproduction, partial matches confer no benefit; the operator, meanwhile, already knows the target."
+        },
+        {
+          "before": "Behe uses a string with every other letter correct to illustrate that a wrong code does not open a combination lock. If reproduction depends on opening the lock, the partly correct string yields no reproductive benefit.",
+          "after": "Behe’s concrete test string is MDTUIFKQINIOAFERSCL: every other letter matches the target METHINKSITISAWEASEL. This is the partial match whose functional value the comparison tests."
+        },
+        {
+          "before": "A photocopier makes many correct copies and one smeared copy. The mistake demonstrates a possible result of operating machinery, not the origin of that machinery. This is the distinction Behe applies to the production of a pseudogene.",
+          "after": "A photocopier makes twelve good copies of a letter and one copy with two large smears. The defective copy does not establish that the copier arose by chance. Likewise, an account of a pseudogene’s production does not explain the origin of the working copying machinery."
+        },
+        {
+          "before": "A photocopier producing twelve good copies and one smeared one is not thereby shown to have arisen by chance. Likewise explaining degradation of an organ or gene is not an explanation of the earlier functioning system.",
+          "after": "The same explanatory distinction applies to vestigial organs: an account of their degradation does not explain how the earlier functioning organ arose. Both functioning and vestigial organs require explanation."
+        }
+      ]
+    },
+    {
+      "id": "3-4-7",
+      "edits": [
+        {
+          "before": "A higher stone mound can provide a better barrier. Its lower stones can become necessary to sustain it. Behe grants that this simple case might be termed irreducible in an uninteresting sense.",
+          "after": "The qualification concerns Orr’s abstract model: the case does not identify the part A that would function alone as a mousetrap or flagellum, or the part B that would improve it. Those concrete interactions require explanation."
+        }
+      ]
+    },
+    {
+      "id": "3-4-9",
+      "edits": [
+        {
+          "before": "Balbus imagines scattering copies of the alphabet made of gold. Their material and number do not produce the Annals of Ennius <bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\" data-person-name=\"PN-118\">(إنيوس)</bdi>. A meaningful verse requires the letters in a particular order, just as amino-acid positions matter in the protein comparison.",
+          "after": "Balbus imagines countless copies of the twenty-one letters of the alphabet, made of gold or other material, shaken out onto the ground. He doubts that chance could produce even one verse of the Annals of Ennius <bdi lang=\"ar\" dir=\"rtl\" style=\"white-space:nowrap\" data-person-name=\"PN-118\">(إنيوس)</bdi>. The required order of letters parallels the significance of amino-acid positions."
+        },
+        {
+          "before": "Hoyle’s tornado and Boeing 747 comparison concerns assembling an entire organized machine by chance. Cicero’s report of the Stoic Balbus compares scattered copies of the alphabet with the production of a verse of the Annals of Ennius.",
+          "after": "Hoyle’s tornado and Boeing 747 comparison concerns assembling an entire organized machine by chance. Lennox treats this modern comparison as an update of the classical difficulty of chance producing language-like organization."
+        }
+      ]
+    }
+  ],
+  "cueUpdates": [
+    {
+      "id": "h223-farabilight",
+      "prevPassage": "لما كان البارئ أكمل الموجودات كان ينبغي أن تكون معرفتنا به أكمل معرفة، كما أن معرفة الرياضيات أكمل من معرفة الطبيعيات لكمال موضوعها. غير أن قصور إدراك البارئ يرجع إلى ضعفنا الناشئ عن ملابسة المادة المقيدة لمعارفنا، كضعف البصر أمام أقوى الأنوار.",
+      "newPassage": "لما كان البارئ أكمل الموجودات كان ينبغي أن تكون معرفتنا به أكمل معرفة، كما أن معرفة الرياضيات أكمل من معرفة الطبيعيات لكمال موضوعها. غير أن قصور إدراك البارئ يرجع إلى ضعفنا الناشئ عن ملابسة المادة المقيدة لمعارفنا.",
+      "text": "قصور إدراك البارئ"
+    },
+    {
+      "id": "h328-practice",
+      "prevPassage": "In Zhuangzi’s (جوانغ تسي) Daoist examples, the wheelwright Bian (بيان) learns the right touch and a cicada catcher perfects concentration through months of practice. Their trained self-forgetfulness permits action without explicit instructions. Ekstasis displaces the constraining ego and opens a sacred dimension identical with the deepest level of being, variously called God, Dao, Brahman or Nirvana.",
+      "newPassage": "In Zhuangzi’s (جوانغ تسي) Daoist examples, the wheelwright Bian (بيان) and a cicada catcher exemplify capacities acquired through sustained practice; the catcher perfects concentration over months. Their trained self-forgetfulness permits action without explicit instructions. Ekstasis displaces the constraining ego and opens a sacred dimension identical with the deepest level of being, variously called God, Dao, Brahman or Nirvana.",
+      "text": "trained self-forgetfulness"
+    },
+    {
+      "id": "h334-composition",
+      "prevPassage": "ليس كل استدلال من صفة الأجزاء إلى الكل مغالطة؛ فصغر الطوبة لا يوجب صغر الجدار، بخلاف حمرة الطوب. والأصل بقاء الصفة في المجموع ما لم تقم قرينة على زوالها. ولا قرينة على أن اجتماع الممكنات يجعلها واجبة الوجود، إذ يزول المجموع بزوال أجزائه. والوجوب تابع لحقيقة الجوهر، والمركب يحتاج إلى تفسير تركيبه.",
+      "newPassage": "ليس كل استدلال من صفة الأجزاء إلى الكل مغالطة؛ والأصل بقاء الصفة في المجموع ما لم تقم قرينة على زوالها. ولا قرينة على أن اجتماع الممكنات يجعلها واجبة الوجود، إذ يزول المجموع بزوال أجزائه. والوجوب تابع لحقيقة الجوهر، والمركب يحتاج إلى تفسير تركيبه.",
+      "text": "لا قرينة على أن اجتماع الممكنات يجعلها واجبة الوجود"
+    },
+    {
+      "id": "h335-prayer",
+      "prevPassage": "ليس الدعاء علّة تامّة لتحقّق المطلوب، بل جعله الله تعالى سببًا من الأسباب كما جعل الدواء سببًا للشفاء. فلا يلزم من الدعاء حصول عين المطلوب دائمًا، وقد تكون الاستجابة بقضاء الحاجة أو تأخيرها أو دفع بلاء آخر أو رفع الدرجة في الآخرة. وفوق ذلك فإن الدعاء من أعظم مظاهر العبادة الروحية، وبه يلتجئ المؤمن إلى موجود عليم قدير في الشدائد. ولهذا الاتصال والمواساة أثر إيجابي في النفس وإن لم يحصل المطلوب مباشرة.",
+      "newPassage": "ليس الدعاء علّة تامّة لتحقّق المطلوب، بل جعله الله تعالى سببًا من الأسباب. فلا يلزم من الدعاء حصول عين المطلوب دائمًا، وقد تكون الاستجابة بقضاء الحاجة أو تأخيرها أو دفع بلاء آخر أو رفع الدرجة في الآخرة. وفوق ذلك فإن الدعاء من أعظم مظاهر العبادة الروحية، وبه يلتجئ المؤمن إلى موجود عليم قدير في الشدائد. ولهذا الاتصال والمواساة أثر إيجابي في النفس وإن لم يحصل المطلوب مباشرة.",
+      "text": "ليس الدعاء علّة تامّة لتحقّق المطلوب"
+    },
+    {
+      "id": "h346-lock",
+      "prevPassage": "Sober presents Dawkins’s cumulative-selection illustration as an explanation of how complexity could arise. Matching letters are frozen while others spin again, making the target phrase attainable in comparatively few iterations. A partly correct combination, however, does not open an actual lock. If opening it determines reproduction, partial matches provide no advantage. Moreover, the operator already knows the target and decides which letters to retain. Behe regards this as guided construction, not evidence of selectable biochemical intermediates.",
+      "newPassage": "Sober presents Dawkins’s cumulative-selection illustration as an explanation of how complexity could arise. A partly correct combination is not a functioning lock: the question is whether intermediate stages supply a presently selectable function. Behe regards the target-directed matching procedure as guided construction, not evidence of selectable biochemical intermediates.",
+      "text": "partly correct combination"
+    }
+  ]
+}

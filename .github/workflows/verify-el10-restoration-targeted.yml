@@ -23,7 +23,7 @@ jobs:
       - name: Recheck passed scoped contracts
         run: |
           set -e
-          for test in verify_source_analogy_restoration verify_el10_restoration verify_dossier_archive verify_reading_companions verify_publication validate_structure verify_moran_1_1_1_source_fidelity verify_stout_1_1_2_source_fidelity verify_gutting_source_fidelity verify_critchley_source_fidelity verify_arabic_politics_source_fidelity verify_arabic_metaphysics_source_fidelity verify_arabic_metaphysics_division_source_fidelity verify_kenny_3_1_3_source_fidelity verify_philosophy_religion_3_1_4_3_1_5_arabic verify_ajami_3_1_4_pedagogical_aids; do
+          for test in verify_deep_source_analogy_review verify_source_analogy_restoration verify_el10_restoration verify_dossier_archive verify_reading_companions verify_publication validate_structure verify_moran_1_1_1_source_fidelity verify_stout_1_1_2_source_fidelity verify_gutting_source_fidelity verify_critchley_source_fidelity verify_arabic_politics_source_fidelity verify_arabic_metaphysics_source_fidelity verify_arabic_metaphysics_division_source_fidelity verify_kenny_3_1_3_source_fidelity verify_philosophy_religion_3_1_4_3_1_5_arabic verify_ajami_3_1_4_pedagogical_aids; do
             python "src/tests/$test.py"
           done
       - name: Compare existing contracts with upstream or pre-source candidate
@@ -58,6 +58,20 @@ jobs:
             after=$?
             cat "test-artifacts/$test-candidate.log"
             echo "$test before-source=$before candidate=$after" | tee -a test-artifacts/legacy-status.txt
+            if [ "$after" -ne 0 ]; then failures=$((failures+1)); fi
+            if [ "$after" -ne 0 ] && [ "$before" -eq 0 ]; then new_failures=$((new_failures+1)); fi
+          done
+          git worktree add --detach "$RUNNER_TEMP/hikam-before-deep" 9346e5ceaa8a72552c0c7371666d11d52b1ccb9f
+          for test in verify_hikam_3_3_2_and_3_3_3 verify_hikam_3_3_4_through_3_3_6 verify_hikam_3_4_2_through_3_4_9 verify_hikam_3_4_5 verify_hikam_3_4_6 verify_hikam_3_4_7 verify_hikam_3_4_9; do
+            echo "=== $test (before deep review) ==="
+            (cd "$RUNNER_TEMP/hikam-before-deep" && python "src/tests/$test.py") >"test-artifacts/$test-before-deep.log" 2>&1
+            before=$?
+            cat "test-artifacts/$test-before-deep.log"
+            echo "=== $test (candidate) ==="
+            python "src/tests/$test.py" >"test-artifacts/$test-deep-candidate.log" 2>&1
+            after=$?
+            cat "test-artifacts/$test-deep-candidate.log"
+            echo "$test before-deep=$before candidate=$after" | tee -a test-artifacts/legacy-status.txt
             if [ "$after" -ne 0 ]; then failures=$((failures+1)); fi
             if [ "$after" -ne 0 ] && [ "$before" -eq 0 ]; then new_failures=$((new_failures+1)); fi
           done

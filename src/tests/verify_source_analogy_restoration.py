@@ -6,6 +6,7 @@ from html import unescape
 from hashlib import sha1
 import json
 import re
+from verify_deep_source_analogy_review import reconstruct_before_deep
 
 ROOT = Path(__file__).resolve().parents[2]
 LEDGER = json.loads((ROOT / "src/docs/editorial/data/source_analogy_restoration_2026_12_02.json").read_text())
@@ -47,7 +48,7 @@ def saved_chapter(key):
     return data.decode("utf-8")
 def reconstruct_before_source(path):
     """Reverse only the authorized source-restoration scope for the earlier EL10 guard."""
-    raw=(ROOT/path).read_text(encoding="utf-8")
+    raw=reconstruct_before_deep(path)
     if path.startswith("src/chapters/"):
         for entry in LEDGER["changes"]:
             key=entry["id"]
@@ -82,7 +83,7 @@ def main():
         key=entry["id"]
         path=f"src/chapters/subtopic-{key.rsplit('-',1)[0]}.html"
         previous=saved_chapter(key)
-        live=chapter((ROOT/path).read_text(encoding="utf-8"),key)
+        live=chapter(reconstruct_before_deep(path),key)
         old_body,new_body=body(previous),body(live)
         assert live.split('<nav class="chapter-endnav"',1)[1]==previous.split('<nav class="chapter-endnav"',1)[1],key
         assert live.split('<div class="chapter-body">',1)[0]==previous.split('<div class="chapter-body">',1)[0],key
@@ -108,7 +109,7 @@ def main():
         total+=len(new_blocks)-len(old_blocks)
         print("PASS",key,actual)
     assert total==19,total
-    manifest=json.loads((ROOT/"src/reading_companions.json").read_text())
+    manifest=json.loads(reconstruct_before_deep("src/reading_companions.json"))
     assert len(manifest["companions"])==526
     for cue in LEDGER["cueUpdates"]:
         item=next(x for x in manifest["companions"] if x["id"]==cue["id"])
