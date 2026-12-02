@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Exact scoped regression for the 2 December 2026 EL10 restoration."""
 from pathlib import Path
+from verify_source_analogy_restoration import reconstruct_before_source
 from html import unescape
 from hashlib import sha1
 import json
@@ -32,7 +33,7 @@ el10_total = source_total = 0
 for group in groups:
     path = f"src/chapters/subtopic-{group}.html"
     old = base_file(path)
-    current = (ROOT/path).read_text(encoding="utf-8")
+    current = reconstruct_before_source(path)
     reconstructed = current
     for key in (k for k in EXPECTED if k.rsplit("-",1)[0]==group):
         saved = (ARCHIVE / f"dossier-{key.replace('-', '.')}.html").read_bytes()
@@ -68,7 +69,7 @@ for group in groups:
 assert (el10_total,source_total)==(21,1)
 manifest_path="src/reading_companions.json"
 previous=json.loads(base_file(manifest_path))
-current=json.loads((ROOT/manifest_path).read_text())
+current=json.loads(reconstruct_before_source(manifest_path))
 old_cue=next(c for c in previous["companions"] if c["id"]=="h218-justice")
 cue=next(c for c in current["companions"] if c["id"]=="h218-justice")
 assert cue["passage"]==old_cue["passage"].split(" ومبنى ذلك مماثلة",1)[0]

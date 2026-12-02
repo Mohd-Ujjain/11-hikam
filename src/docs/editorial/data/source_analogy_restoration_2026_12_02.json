@@ -1,0 +1,390 @@
+{
+  "date": "2026-12-02",
+  "predecessor": "e93e6a48555424c8122e1e61607fe1145acffb08",
+  "records": [
+    {
+      "id": "1-1-3",
+      "label": "Source worked example — Papineau’s Dutch Book (p. 293)",
+      "source": "Papineau, Philosophy of Science, p. 293, Bayesianism: The Dutch Book Argument",
+      "mode": "reclassify and restore source inference",
+      "body_words": 49
+    },
+    {
+      "id": "1-1-3",
+      "label": "Source example — Papineau’s barometer and rain (pp. 307–308)",
+      "source": "Papineau, pp. 307–308, spurious probabilistic association and common cause",
+      "mode": "separate source example from general mistake; retain relation diagram",
+      "body_words": 25
+    },
+    {
+      "id": "2-2-6",
+      "label": "Source metaphor — Lawson-Tancred’s pig’s ear and silk purse (PDF pp. 3–4)",
+      "source": "Hugh Lawson-Tancred, Introduction §1, supplied PDF pp. 3–4",
+      "mode": "restore omitted source metaphor; attribute to Lawson-Tancred, not Aristotle",
+      "body_words": 36
+    },
+    {
+      "id": "3-1-2",
+      "label": "Source thought experiment — Yandell’s Tim, Tom and Tex (pp. 91–92)",
+      "source": "Keith E. Yandell, assigned Philosophy of Religion reading, pp. 91–92, modality of existence",
+      "mode": "move original example; preserve direct explanation of logical possibility",
+      "body_words": 38
+    },
+    {
+      "id": "3-2-2",
+      "label": "استعارة عامري من المصدر: الوجود غابة بلا حَكَم",
+      "source": "سامي عامري، البرهان الأخلاقي، المبحث الأول: البرهان الأخلاقي وسلطانه النفسي؛ الصفحات المقررة ٢٢١–٢٦٢ (الموضع بعد شاهد كاي نيلسون؛ لم تتوفر صفحة دقيقة من النص المستخرج)",
+      "mode": "استعادة استعارة المؤلف مع قيدها الصريح",
+      "body_words": 48
+    },
+    {
+      "id": "3-2-3",
+      "label": "مثال المصدر: حبة الرمل وتقدير بُعد الاحتمال (ص ٤٥٠–٤٥٢)",
+      "source": "سامي عامري، براهين وجود الله، المطلب الأول: رهافة برهان الضبط الدقيق، ص ٤٥٠–٤٥٢",
+      "mode": "إثبات نسبة المثال وإعادة تقدير المصدر",
+      "body_words": 44
+    },
+    {
+      "id": "3-2-3",
+      "label": "مثال المصدر: القطعة النقدية الحمراء (ص ٤٥٠–٤٥٢)",
+      "source": "سامي عامري، الموضع نفسه، تقدير الاحتمال للقطعة الحمراء",
+      "mode": "استعادة المثال الثاني بتفاصيله وتقديره المنقول",
+      "body_words": 45
+    },
+    {
+      "id": "3-2-4",
+      "label": "مثال ابن تيمية كما أورده العجيري: الصبي والسؤال عن الفاعل (ص ١٠٤–١٠٨)",
+      "source": "عبد الله بن صالح العجيري، شموع النهار، ص ١٠٤–١٠٨، نقل كلام ابن تيمية",
+      "mode": "نقل المثال إلى الظاهر مع إبقاء بقية التفصيل الاختياري",
+      "body_words": 28
+    },
+    {
+      "id": "3-2-6",
+      "label": "مثال المصدر: مشاهدة الحادثة واستنباط مسببها (ص ٧–١٠)",
+      "source": "محمد باقر السيستاني، أفي الله شك؟، ص ٧، ٨، ١٠، الوعي والمشاهدة",
+      "mode": "نقل مثال المؤلف من المتن مع إبقاء تعريف الوعي",
+      "body_words": 22
+    },
+    {
+      "id": "3-4-4",
+      "label": "Source analogy — Behe’s automobile (assigned PDF leaves 3–4)",
+      "source": "Michael J. Behe, A Mousetrap for Darwin, assigned PDF leaves 3–4, molecular sophistication",
+      "mode": "move source comparison; preserve original argument and paragraph id",
+      "body_words": 33
+    },
+    {
+      "id": "3-5-4",
+      "label": "مثال المصدر: نور الشمس والظل (ص ١٤١)",
+      "source": "محمد محمد رضائي وحسين رهنمائي، إجابة ابن سينا عن مفارقة العناية الإلهية والشر في العالم، ص ١٤١؛ استخراج PDF مشوش الاتجاه لكنه يحفظ موضع النور والظل؛ اعتمدت صياغة الدرس المعتمدة",
+      "mode": "نقل مثال المصدر مع إيضاح وجه المقارنة الموجود في تفصيل المصدر",
+      "body_words": 27
+    },
+    {
+      "id": "2-1-1",
+      "label": "Source comparison — Bird on ants, bees and human political choice (PDF pp. 4–5)",
+      "source": "Colin Bird, Introduction, The Quest for Justification, PDF pp. 4–5; Aristotle’s distinction",
+      "mode": "move source comparison from prose",
+      "body_words": 45
+    },
+    {
+      "id": "2-1-2",
+      "label": "Source analogy — Bird’s football referee (PDF pp. 4–5)",
+      "source": "Colin Bird, The Common Good, PDF pp. 4–5",
+      "mode": "separate case from ordinary prose cue",
+      "body_words": 68
+    },
+    {
+      "id": "2-1-3",
+      "label": "Source historical example — The 1914 Christmas Truce (PDF pp. 1–3)",
+      "source": "Colin Bird, War, PDF pp. 1–3",
+      "mode": "reclassify source historical illustration, preserving reportedly",
+      "body_words": 25
+    },
+    {
+      "id": "2-1-3",
+      "label": "Source thought experiments — Moellendorf’s tests of innocence (PDF pp. 23–25)",
+      "source": "Colin Bird reporting Moellendorf, War, PDF pp. 23–25; stipulated defensive necessity and innocence",
+      "mode": "reclassify source thought experiments",
+      "body_words": 32
+    },
+    {
+      "id": "2-1-4",
+      "label": "Source analogy — Plato’s craft and the doctor (Wolff, pp. 66–67)",
+      "source": "Jonathan Wolff, Who Should Rule?, printed pp. 66–67, Plato’s craft analogy",
+      "mode": "restore medical comparison without duplicating ship case",
+      "body_words": 31
+    },
+    {
+      "id": "2-1-4",
+      "label": "Source analogy — Wolff’s homemade table and training voyage (pp. 76–77)",
+      "source": "Jonathan Wolff, Who Should Rule?, printed pp. 76–77",
+      "mode": "move paired source examples; preserve intrinsic/instrumental distinction",
+      "body_words": 24
+    },
+    {
+      "id": "2-1-5",
+      "label": "Source metaphor — Mill’s sleeping guard (Wolff, pp. 110–111)",
+      "source": "Jonathan Wolff, The Place of Liberty, pp. 110–111, Mill On Liberty p. 170",
+      "mode": "move source metaphor; retain separate EL10",
+      "body_words": 19
+    },
+    {
+      "id": "2-1-6",
+      "label": "Source analogy — Wolff on Bradley’s body politic (p. 181)",
+      "source": "Jonathan Wolff, Individualism, Justice, Feminism, p. 181, Bradley’s organic conception",
+      "mode": "move source analogy; retain distinct team EL10",
+      "body_words": 35
+    },
+    {
+      "id": "2-1-8",
+      "label": "تمثيل أفلاطون كما أورده المصدر: ألم الإصبع والجسد الواحد (ص ٧–٨)",
+      "source": "النص المقرر، الفصل الرابع أفلاطون: المدينة الفاضلة، ص ٧–٨، الشيوعية ومثال الجسد",
+      "mode": "نقل تمثيل المصدر من المتن",
+      "body_words": 18
+    }
+  ],
+  "changes": [
+    {
+      "id": "1-1-3",
+      "old": 2,
+      "new": 4,
+      "sameRevision": true
+    },
+    {
+      "id": "2-2-6",
+      "old": 0,
+      "new": 1,
+      "sameRevision": true
+    },
+    {
+      "id": "3-1-2",
+      "old": 2,
+      "new": 3,
+      "sameRevision": true
+    },
+    {
+      "id": "3-2-2",
+      "old": 1,
+      "new": 2,
+      "sameRevision": true
+    },
+    {
+      "id": "3-2-3",
+      "old": 1,
+      "new": 2,
+      "sameRevision": true
+    },
+    {
+      "id": "3-2-4",
+      "old": 1,
+      "new": 2,
+      "sameRevision": true
+    },
+    {
+      "id": "3-2-6",
+      "old": 4,
+      "new": 5,
+      "sameRevision": true
+    },
+    {
+      "id": "3-4-4",
+      "old": 5,
+      "new": 6,
+      "sameRevision": true
+    },
+    {
+      "id": "3-5-4",
+      "old": 0,
+      "new": 1,
+      "sameRevision": true
+    },
+    {
+      "id": "2-1-1",
+      "old": 1,
+      "new": 2,
+      "sameRevision": true
+    },
+    {
+      "id": "2-1-2",
+      "old": 1,
+      "new": 2,
+      "sameRevision": true
+    },
+    {
+      "id": "2-1-3",
+      "old": 0,
+      "new": 2,
+      "sameRevision": true
+    },
+    {
+      "id": "2-1-4",
+      "old": 0,
+      "new": 2,
+      "sameRevision": true
+    },
+    {
+      "id": "2-1-5",
+      "old": 1,
+      "new": 2,
+      "sameRevision": true
+    },
+    {
+      "id": "2-1-6",
+      "old": 2,
+      "new": 3,
+      "sameRevision": true
+    },
+    {
+      "id": "2-1-8",
+      "old": 1,
+      "new": 2,
+      "sameRevision": true
+    }
+  ],
+  "cueUpdates": [
+    {
+      "id": "h312-frog",
+      "prevPassage": "Tim says there are frogs; Tom (توم) denies it. Tex (تكس) agrees with Tim (تيم) that frogs exist but insists a frogless world is logically impossible. The Tim–Tom dispute concerns fact; the Tex–Tim dispute concerns modality (الجهة المنطقية). Logical possibility (الإمكان المنطقي) means absence of self-contradiction, not uncertainty.",
+      "newPassage": "Disagreement about existence differs from disagreement about modality. Logical possibility (الإمكان المنطقي) means absence of self-contradiction, not uncertainty.",
+      "prevText": "Tim says there are frogs",
+      "newText": "Disagreement about existence differs from disagreement about modality"
+    },
+    {
+      "id": "h326-awareness",
+      "prevPassage": "الوعي التفات إلى دلالة ما يشاهد الإنسان واعتباره بها. فقد يتساوى شخصان في مشاهدة الحادثة ويختلفان في استنباط مسببها، أو يسمعان كلامًا واحدًا ويفهم النابه منه التورية التي تغيب عن الآخر. كذلك تتجلى دلالات الكون بالتأمل والمقارنة واستنطاق المشاهد.",
+      "newPassage": "الوعي التفات إلى دلالة ما يشاهد الإنسان واعتباره بها. كذلك تتجلى دلالات الكون بالتأمل والمقارنة واستنطاق المشاهد.",
+      "prevText": "التفات إلى دلالة ما يشاهد",
+      "newText": "التفات إلى دلالة ما يشاهد"
+    },
+    {
+      "id": "h344-networks",
+      "prevPassage": "Postwar discoveries reached the molecular foundation of life. The 1950s breakthroughs overturned the image of a primitive cell. Sophisticated genetic control networks coordinate the production of molecules at the right times and places; multiple levels of codes, programs and controls govern cellular activity. Darwinian selection acts on small random variations without foresight. No proposed mechanism accounts for the whole of this molecular sophistication. The dents and scratches of a fine automobile do not erase its functional arrangement, which is the primary explanatory problem.",
+      "newPassage": "Postwar discoveries reached the molecular foundation of life. The 1950s breakthroughs overturned the image of a primitive cell. Sophisticated genetic control networks coordinate the production of molecules at the right times and places; multiple levels of codes, programs and controls govern cellular activity. Darwinian selection acts on small random variations without foresight. No proposed mechanism accounts for the whole of this molecular sophistication.",
+      "prevText": "genetic control networks",
+      "newText": "genetic control networks"
+    },
+    {
+      "id": "h211-choice",
+      "prevPassage": "For Aristotle, humans are political animals in a different sense from instinct-driven ants and bees. Their communities take incompatible forms: democracies, monarchies, theocracies, aristocracies and oligarchies, each with defenders and opponents. This variability makes our arrangements alterable objects of choice, even if we recognise that choice only retrospectively. Why continue organising ourselves this way when we could have done otherwise?",
+      "newPassage": "Human political communities take incompatible forms: democracies, monarchies, theocracies, aristocracies and oligarchies, each with defenders and opponents. This variability makes our arrangements alterable objects of choice, even if we recognise that choice only retrospectively. Why continue organising ourselves this way when we could have done otherwise?",
+      "prevText": "alterable objects of choice",
+      "newText": "alterable objects of choice"
+    },
+    {
+      "id": "h211-wejustdo",
+      "prevPassage": "The demand for justification seems misplaced when behaviour is determined by reflex or instinct: swarming bees or frightened wildebeest fleeing a predator do not demand reasons for what they do. Human political activity can also be habitual and unreflective, but it is not wholly mindless. “We just do” cannot adequately answer why we enslave people, tolerate enormous disparities in global wealth or sacrifice innocent lives in war. Such questions require well-reasoned answers. If proposed justifications do not convince us, we may conclude that the relevant practice should be changed or eliminated. The possibility of rational criticism and choice grounds the project of political philosophy.",
+      "newPassage": "Human political activity can also be habitual and unreflective, but it is not wholly mindless. “We just do” cannot adequately answer why we enslave people, tolerate enormous disparities in global wealth or sacrifice innocent lives in war. Such questions require well-reasoned answers. If proposed justifications do not convince us, we may conclude that the relevant practice should be changed or eliminated. The possibility of rational criticism and choice grounds the project of political philosophy.",
+      "prevText": "“We just do”",
+      "newText": "“We just do”"
+    },
+    {
+      "id": "h212-referee",
+      "prevPassage": "Consider a soccer referee who sends a player off. If players riot, practical control may collapse, but the referee's rule-based right to dismiss the player need not disappear. Players and spectators can judge penalties, team performance, proposals to relax the offside rule or the disgrace of rioting because they recognise the same standards and know that others recognise them too. In accepting shared responsibility for the game's flourishing, the soccer community makes the game a common good.",
+      "newPassage": "The distinction between right and practical power is illustrated by a soccer referee who sends a player off.",
+      "prevText": "sends a player off",
+      "newText": "sends a player off"
+    },
+    {
+      "id": "h213-truce",
+      "prevPassage": "In the spontaneous, sporadic 1914 Christmas Truce, enemies fraternised, reportedly played soccer, then resumed killing. Fellowship reveals common humanity; resumed killing shows institutional expectations overriding personal relations.",
+      "newPassage": "The 1914 Christmas Truce illustrates the institutional character of war.",
+      "prevText": "1914 Christmas Truce",
+      "newText": "1914 Christmas Truce"
+    },
+    {
+      "id": "h213-innocent",
+      "prevPassage": "Pacifists ask whether combatants necessarily forfeit their right not to be killed. Conscripts and economically constrained volunteers may be innocent of aggression. Hobbes and Walzer extend individual self-defence (الدفاع عن النفس) to states; Hobbes's pre-emption is set aside here. Moellendorf's sleepwalking attacker and armed group with one restraining member test innocence: with identified victims, imminent danger and no nonlethal option, unjust attacking defeats the presumption against killing innocents in his account.",
+      "newPassage": "Pacifists ask whether combatants necessarily forfeit their right not to be killed. Conscripts and economically constrained volunteers may be innocent of aggression. Hobbes and Walzer extend individual self-defence (الدفاع عن النفس) to states; Hobbes's pre-emption is set aside here. Moellendorf's cases test innocence and the conditions of defensive necessity.",
+      "prevText": "combatants necessarily forfeit their right not to be killed",
+      "newText": "combatants necessarily forfeit their right not to be killed"
+    },
+    {
+      "id": "h213-moellendorf",
+      "prevPassage": "Pacifists ask whether combatants necessarily forfeit their right not to be killed. Conscripts and economically constrained volunteers may be innocent of aggression. Hobbes and Walzer extend individual self-defence (الدفاع عن النفس) to states; Hobbes's pre-emption is set aside here. Moellendorf's sleepwalking attacker and armed group with one restraining member test innocence: with identified victims, imminent danger and no nonlethal option, unjust attacking defeats the presumption against killing innocents in his account.",
+      "newPassage": "Pacifists ask whether combatants necessarily forfeit their right not to be killed. Conscripts and economically constrained volunteers may be innocent of aggression. Hobbes and Walzer extend individual self-defence (الدفاع عن النفس) to states; Hobbes's pre-emption is set aside here. Moellendorf's cases test innocence and the conditions of defensive necessity.",
+      "prevText": "sleepwalking attacker",
+      "newText": "conditions of defensive necessity"
+    },
+    {
+      "id": "h214-craft",
+      "prevPassage": "In classical Greek demos can mean the people or the mob. Plato’s serious objection is the craft analogy: a sick person seeks a trained doctor, not a crowd’s vote. On the ship, ambitious sailors manipulate the powerful but impaired captain, while the true navigator is ignored. Similarly, Sophists and ambitious politicians can persuade people without the knowledge needed to govern.",
+      "newPassage": "In classical Greek demos can mean the people or the mob. Plato’s serious objection is the craft analogy. On the ship, ambitious sailors manipulate the powerful but impaired captain, while the true navigator is ignored. Similarly, Sophists and ambitious politicians can persuade people without the knowledge needed to govern.",
+      "prevText": "craft analogy",
+      "newText": "craft analogy"
+    },
+    {
+      "id": "h214-navigator",
+      "prevPassage": "In classical Greek demos can mean the people or the mob. Plato’s serious objection is the craft analogy: a sick person seeks a trained doctor, not a crowd’s vote. On the ship, ambitious sailors manipulate the powerful but impaired captain, while the true navigator is ignored. Similarly, Sophists and ambitious politicians can persuade people without the knowledge needed to govern.",
+      "newPassage": "In classical Greek demos can mean the people or the mob. Plato’s serious objection is the craft analogy. On the ship, ambitious sailors manipulate the powerful but impaired captain, while the true navigator is ignored. Similarly, Sophists and ambitious politicians can persuade people without the knowledge needed to govern.",
+      "prevText": "true navigator",
+      "newText": "true navigator"
+    },
+    {
+      "id": "h214-intrinsic",
+      "prevPassage": "An instrumental defence values democracy as a means of achieving the common good. An intrinsic defence asks whether political activity is good in itself even when outcomes are less desirable. Making one's own table may exercise abilities and develop self-worth despite cheaper alternatives; on a training voyage, taking turns steering matters alongside efficient arrival.",
+      "newPassage": "An instrumental defence values democracy as a means of achieving the common good. An intrinsic defence asks whether political activity is good in itself even when outcomes are less desirable.",
+      "prevText": "intrinsic",
+      "newText": "intrinsic"
+    },
+    {
+      "id": "h214-voyage",
+      "prevPassage": "An instrumental defence values democracy as a means of achieving the common good. An intrinsic defence asks whether political activity is good in itself even when outcomes are less desirable. Making one's own table may exercise abilities and develop self-worth despite cheaper alternatives; on a training voyage, taking turns steering matters alongside efficient arrival.",
+      "newPassage": "An instrumental defence values democracy as a means of achieving the common good. An intrinsic defence asks whether political activity is good in itself even when outcomes are less desirable.",
+      "prevText": "training voyage",
+      "newText": "even when outcomes are less desirable"
+    },
+    {
+      "id": "h215-dogma",
+      "prevPassage": "Even known truth becomes dead dogma without frequent challenge: its meaning and influence on conduct fade, and its defenders may fail against plausible error. Mill likens this to guards neglecting their post when no enemy appears. In the United States, “according to some accounts”, defenders of evolutionary theory were unprepared for skilfully packaged creationist objections.",
+      "newPassage": "Even known truth becomes dead dogma without frequent challenge: its meaning and influence on conduct fade, and its defenders may fail against plausible error. In the United States, “according to some accounts”, defenders of evolutionary theory were unprepared for skilfully packaged creationist objections.",
+      "prevText": "dead dogma",
+      "newText": "dead dogma"
+    }
+  ],
+  "predecessor_blob_sha1": {
+    "src/build.py": "4a384f34f0a4a733676f4a1a17d426ca15c80779",
+    "src/chapters/subtopic-1-1.html": "51c5b115294dee58382de1a82d8ad510115fdc77",
+    "src/chapters/subtopic-2-1.html": "de4f6614385c033a9b09bc70d4fda86e333f1490",
+    "src/chapters/subtopic-2-2.html": "6ec82d251a9b96d6c603c43d2dcc881161ab1451",
+    "src/chapters/subtopic-3-1.html": "d97a2dabab37f7ed408273fd24948f9d1c4706c2",
+    "src/chapters/subtopic-3-2.html": "e837ff5fdf490cca87eefb9d3767c6b2af7bf471",
+    "src/chapters/subtopic-3-3.html": "e0b6b21bc2a374262729e0710d4f98195e63e966",
+    "src/chapters/subtopic-3-4.html": "61477e9255078b1d78a457ed780e20518a5116ec",
+    "src/chapters/subtopic-3-5.html": "33f564e232f16d8dfe4af6331a80b03b895cb99c",
+    "src/chapters/subtopic-3-6.html": "c09c377e92786d03453beacc580b486965c46848",
+    "src/chapters/subtopic-3-7.html": "ce33396bf6517c012549fb948f82b88adff66e2a",
+    "src/chapters/subtopic-3-8.html": "45f718d2be2fdfc9fb93c229216cecd769bc0aba",
+    "src/main.html": "ba9bf9218be742cde9bfaae6aec09bb63cb8646e",
+    "src/offline-reader.js": "2d16a7ecb4b99adeded7678e36dfa6b9512be805",
+    "src/philosophy_notes.css": "ea7666d2f661c594bbdf3b531362737f70d3609a",
+    "src/philosophy_notes.js": "2dd4be6fda24f5d00d902fd253a1262c7e8aca97",
+    "src/reading_companions.js": "2e678c16451fda5f9e2c9ef42a6bed55ca446a3d",
+    "src/reading_companions.json": "16ad7dd385a71b4b882953b7f98de6a8310c6d47",
+    "src/service-worker.template.js": "bee8aa76b739187bdfae7fb31da438d749b9b8e9"
+  },
+  "archive_blob_sha1": {
+    "src/archive/pre-source-analogy-restoration-2026-12-02/dossier-1.1.3.html": "08d778f7366a01c607408a8d55220bac34caa808",
+    "src/archive/pre-source-analogy-restoration-2026-12-02/dossier-2.1.1.html": "d96ad0d73f5288f8eeca68bbd259a302a48709f3",
+    "src/archive/pre-source-analogy-restoration-2026-12-02/dossier-2.1.2.html": "ec7257932df6a5536b4dff53ee8ed355f5c2c43b",
+    "src/archive/pre-source-analogy-restoration-2026-12-02/dossier-2.1.3.html": "12723ff03e2f8a909d82325b9a755aa0eea43f0b",
+    "src/archive/pre-source-analogy-restoration-2026-12-02/dossier-2.1.4.html": "6f8f29f51906a200676541ae2ac2179337bfdc06",
+    "src/archive/pre-source-analogy-restoration-2026-12-02/dossier-2.1.5.html": "9bc3bf8f442301be1803e30301c67fb0bbdf6ca1",
+    "src/archive/pre-source-analogy-restoration-2026-12-02/dossier-2.1.6.html": "bedcd73210381ce43fc588d7aa33732c5136eb2a",
+    "src/archive/pre-source-analogy-restoration-2026-12-02/dossier-2.1.8.html": "16e43703da6ce795fd0e49d0cf5806175cc3572a",
+    "src/archive/pre-source-analogy-restoration-2026-12-02/dossier-2.2.6.html": "42eec2073e71a085307da15c9d8e846e5733460d",
+    "src/archive/pre-source-analogy-restoration-2026-12-02/dossier-3.1.2.html": "fc05b3c3ae06919868c25d72b6dc49691dd6e24c",
+    "src/archive/pre-source-analogy-restoration-2026-12-02/dossier-3.2.2.html": "daca4f064946fc6f8828d510c510cd8e5789be4d",
+    "src/archive/pre-source-analogy-restoration-2026-12-02/dossier-3.2.3.html": "193cb6588e151fbd8d60749a1857452325262043",
+    "src/archive/pre-source-analogy-restoration-2026-12-02/dossier-3.2.4.html": "2f6c76fc32a074f5fb1a2cd9c48195925aa30b97",
+    "src/archive/pre-source-analogy-restoration-2026-12-02/dossier-3.2.6.html": "dff5583bd5b31ff83f80e91564f8872254e82178",
+    "src/archive/pre-source-analogy-restoration-2026-12-02/dossier-3.4.4.html": "2e07b64f1841095a2ed11877802f807ee78e0a17",
+    "src/archive/pre-source-analogy-restoration-2026-12-02/dossier-3.5.4.html": "895bd7b28d193a819eec37266a1f630d3e2e710a"
+  },
+  "inventory": {
+    "requested_source_illustrations": 57,
+    "already_present_unchanged": 37,
+    "already_present_expanded": 1,
+    "restored": 19,
+    "dossiers_changed": 16
+  }
+}

@@ -6,8 +6,11 @@ from playwright.sync_api import sync_playwright
 from browser_quality import ARTIFACTS, context, launch, load, no_errors, site
 
 SAMPLES = {
+    "ch1-1-3": ("ltr", ["Source worked example — Papineau’s Dutch Book (p. 293)", "Source example — Papineau’s barometer and rain (pp. 307–308)"]),
+    "ch3-2-3": ("rtl", ["مثال المصدر: حبة الرمل وتقدير بُعد الاحتمال (ص ٤٥٠–٤٥٢)", "مثال المصدر: القطعة النقدية الحمراء (ص ٤٥٠–٤٥٢)"]),
+    "ch3-5-4": ("rtl", ["مثال المصدر: نور الشمس والظل (ص ١٤١)"]),
     "ch1-1-1": ("ltr", ["EL10 — One question, different tools (Teaching analogy)", "EL10 — Taking a toy apart (Teaching analogy)"]),
-    "ch2-1-8": ("rtl", ["تمثيل أفلاطون من المصدر: النفس والدولة (ص ٦–٧)"]),
+    "ch2-1-8": ("rtl", ["تمثيل أفلاطون من المصدر: النفس والدولة (ص ٦–٧)", "تمثيل أفلاطون كما أورده المصدر: ألم الإصبع والجسد الواحد (ص ٧–٨)"]),
     "ch3-4-8": ("ltr", ["EL10 — Choosing paintings (Teaching analogy)", "EL10 — Ordering frames and establishing a sequence (Teaching analogy)"]),
 }
 def aid_locator(root,label):
