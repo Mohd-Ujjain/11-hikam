@@ -1,0 +1,192 @@
+{
+  "baseline": "6da62fad6178e4cf841a8d511192b689d5c7fffd",
+  "folder": "src/archive/pre-source-analogy-restoration-2026-12-02",
+  "records": [
+    {
+      "id": "2-1-1",
+      "label": "Source comparison — Bird on ants, bees and human political choice (PDF pp. 4–5)",
+      "source": "Colin Bird, Introduction, The Quest for Justification, PDF pp. 4–5; Aristotle’s distinction",
+      "mode": "move source comparison from prose",
+      "body_words": 45
+    },
+    {
+      "id": "2-1-2",
+      "label": "Source analogy — Bird’s football referee (PDF pp. 4–5)",
+      "source": "Colin Bird, The Common Good, PDF pp. 4–5",
+      "mode": "separate case from ordinary prose cue",
+      "body_words": 68
+    },
+    {
+      "id": "2-1-3",
+      "label": "Source historical example — The 1914 Christmas Truce (PDF pp. 1–3)",
+      "source": "Colin Bird, War, PDF pp. 1–3",
+      "mode": "reclassify source historical illustration, preserving reportedly",
+      "body_words": 25
+    },
+    {
+      "id": "2-1-3",
+      "label": "Source thought experiments — Moellendorf’s tests of innocence (PDF pp. 23–25)",
+      "source": "Colin Bird reporting Moellendorf, War, PDF pp. 23–25; stipulated defensive necessity and innocence",
+      "mode": "reclassify source thought experiments",
+      "body_words": 32
+    },
+    {
+      "id": "2-1-4",
+      "label": "Source analogy — Plato’s craft and the doctor (Wolff, pp. 66–67)",
+      "source": "Jonathan Wolff, Who Should Rule?, printed pp. 66–67, Plato’s craft analogy",
+      "mode": "restore medical comparison without duplicating ship case",
+      "body_words": 31
+    },
+    {
+      "id": "2-1-4",
+      "label": "Source analogy — Wolff’s homemade table and training voyage (pp. 76–77)",
+      "source": "Jonathan Wolff, Who Should Rule?, printed pp. 76–77",
+      "mode": "move paired source examples; preserve intrinsic/instrumental distinction",
+      "body_words": 24
+    },
+    {
+      "id": "2-1-5",
+      "label": "Source metaphor — Mill’s sleeping guard (Wolff, pp. 110–111)",
+      "source": "Jonathan Wolff, The Place of Liberty, pp. 110–111, Mill On Liberty p. 170",
+      "mode": "move source metaphor; retain separate EL10",
+      "body_words": 19
+    },
+    {
+      "id": "2-1-6",
+      "label": "Source analogy — Wolff on Bradley’s body politic (p. 181)",
+      "source": "Jonathan Wolff, Individualism, Justice, Feminism, p. 181, Bradley’s organic conception",
+      "mode": "move source analogy; retain distinct team EL10",
+      "body_words": 35
+    },
+    {
+      "id": "2-1-8",
+      "label": "تمثيل أفلاطون كما أورده المصدر: ألم الإصبع والجسد الواحد (ص ٧–٨)",
+      "source": "النص المقرر، الفصل الرابع أفلاطون: المدينة الفاضلة، ص ٧–٨، الشيوعية ومثال الجسد",
+      "mode": "نقل تمثيل المصدر من المتن",
+      "body_words": 18
+    }
+  ],
+  "changes": [
+    {
+      "id": "2-1-1",
+      "old": 1,
+      "new": 2,
+      "sameRevision": true
+    },
+    {
+      "id": "2-1-2",
+      "old": 1,
+      "new": 2,
+      "sameRevision": true
+    },
+    {
+      "id": "2-1-3",
+      "old": 0,
+      "new": 2,
+      "sameRevision": true
+    },
+    {
+      "id": "2-1-4",
+      "old": 0,
+      "new": 2,
+      "sameRevision": true
+    },
+    {
+      "id": "2-1-5",
+      "old": 1,
+      "new": 2,
+      "sameRevision": true
+    },
+    {
+      "id": "2-1-6",
+      "old": 2,
+      "new": 3,
+      "sameRevision": true
+    },
+    {
+      "id": "2-1-8",
+      "old": 1,
+      "new": 2,
+      "sameRevision": true
+    }
+  ],
+  "cueUpdates": [
+    {
+      "id": "h211-choice",
+      "prevPassage": "For Aristotle, humans are political animals in a different sense from instinct-driven ants and bees. Their communities take incompatible forms: democracies, monarchies, theocracies, aristocracies and oligarchies, each with defenders and opponents. This variability makes our arrangements alterable objects of choice, even if we recognise that choice only retrospectively. Why continue organising ourselves this way when we could have done otherwise?",
+      "newPassage": "Human political communities take incompatible forms: democracies, monarchies, theocracies, aristocracies and oligarchies, each with defenders and opponents. This variability makes our arrangements alterable objects of choice, even if we recognise that choice only retrospectively. Why continue organising ourselves this way when we could have done otherwise?",
+      "prevText": "alterable objects of choice",
+      "newText": "alterable objects of choice"
+    },
+    {
+      "id": "h211-wejustdo",
+      "prevPassage": "The demand for justification seems misplaced when behaviour is determined by reflex or instinct: swarming bees or frightened wildebeest fleeing a predator do not demand reasons for what they do. Human political activity can also be habitual and unreflective, but it is not wholly mindless. “We just do” cannot adequately answer why we enslave people, tolerate enormous disparities in global wealth or sacrifice innocent lives in war. Such questions require well-reasoned answers. If proposed justifications do not convince us, we may conclude that the relevant practice should be changed or eliminated. The possibility of rational criticism and choice grounds the project of political philosophy.",
+      "newPassage": "Human political activity can also be habitual and unreflective, but it is not wholly mindless. “We just do” cannot adequately answer why we enslave people, tolerate enormous disparities in global wealth or sacrifice innocent lives in war. Such questions require well-reasoned answers. If proposed justifications do not convince us, we may conclude that the relevant practice should be changed or eliminated. The possibility of rational criticism and choice grounds the project of political philosophy.",
+      "prevText": "“We just do”",
+      "newText": "“We just do”"
+    },
+    {
+      "id": "h212-referee",
+      "prevPassage": "Consider a soccer referee who sends a player off. If players riot, practical control may collapse, but the referee's rule-based right to dismiss the player need not disappear. Players and spectators can judge penalties, team performance, proposals to relax the offside rule or the disgrace of rioting because they recognise the same standards and know that others recognise them too. In accepting shared responsibility for the game's flourishing, the soccer community makes the game a common good.",
+      "newPassage": "The distinction between right and practical power is illustrated by a soccer referee who sends a player off.",
+      "prevText": "sends a player off",
+      "newText": "sends a player off"
+    },
+    {
+      "id": "h213-truce",
+      "prevPassage": "In the spontaneous, sporadic 1914 Christmas Truce, enemies fraternised, reportedly played soccer, then resumed killing. Fellowship reveals common humanity; resumed killing shows institutional expectations overriding personal relations.",
+      "newPassage": "The 1914 Christmas Truce illustrates the institutional character of war.",
+      "prevText": "1914 Christmas Truce",
+      "newText": "1914 Christmas Truce"
+    },
+    {
+      "id": "h213-innocent",
+      "prevPassage": "Pacifists ask whether combatants necessarily forfeit their right not to be killed. Conscripts and economically constrained volunteers may be innocent of aggression. Hobbes and Walzer extend individual self-defence (الدفاع عن النفس) to states; Hobbes's pre-emption is set aside here. Moellendorf's sleepwalking attacker and armed group with one restraining member test innocence: with identified victims, imminent danger and no nonlethal option, unjust attacking defeats the presumption against killing innocents in his account.",
+      "newPassage": "Pacifists ask whether combatants necessarily forfeit their right not to be killed. Conscripts and economically constrained volunteers may be innocent of aggression. Hobbes and Walzer extend individual self-defence (الدفاع عن النفس) to states; Hobbes's pre-emption is set aside here. Moellendorf's cases test innocence and the conditions of defensive necessity.",
+      "prevText": "combatants necessarily forfeit their right not to be killed",
+      "newText": "combatants necessarily forfeit their right not to be killed"
+    },
+    {
+      "id": "h213-moellendorf",
+      "prevPassage": "Pacifists ask whether combatants necessarily forfeit their right not to be killed. Conscripts and economically constrained volunteers may be innocent of aggression. Hobbes and Walzer extend individual self-defence (الدفاع عن النفس) to states; Hobbes's pre-emption is set aside here. Moellendorf's sleepwalking attacker and armed group with one restraining member test innocence: with identified victims, imminent danger and no nonlethal option, unjust attacking defeats the presumption against killing innocents in his account.",
+      "newPassage": "Pacifists ask whether combatants necessarily forfeit their right not to be killed. Conscripts and economically constrained volunteers may be innocent of aggression. Hobbes and Walzer extend individual self-defence (الدفاع عن النفس) to states; Hobbes's pre-emption is set aside here. Moellendorf's cases test innocence and the conditions of defensive necessity.",
+      "prevText": "sleepwalking attacker",
+      "newText": "conditions of defensive necessity"
+    },
+    {
+      "id": "h214-craft",
+      "prevPassage": "In classical Greek demos can mean the people or the mob. Plato’s serious objection is the craft analogy: a sick person seeks a trained doctor, not a crowd’s vote. On the ship, ambitious sailors manipulate the powerful but impaired captain, while the true navigator is ignored. Similarly, Sophists and ambitious politicians can persuade people without the knowledge needed to govern.",
+      "newPassage": "In classical Greek demos can mean the people or the mob. Plato’s serious objection is the craft analogy. On the ship, ambitious sailors manipulate the powerful but impaired captain, while the true navigator is ignored. Similarly, Sophists and ambitious politicians can persuade people without the knowledge needed to govern.",
+      "prevText": "craft analogy",
+      "newText": "craft analogy"
+    },
+    {
+      "id": "h214-navigator",
+      "prevPassage": "In classical Greek demos can mean the people or the mob. Plato’s serious objection is the craft analogy: a sick person seeks a trained doctor, not a crowd’s vote. On the ship, ambitious sailors manipulate the powerful but impaired captain, while the true navigator is ignored. Similarly, Sophists and ambitious politicians can persuade people without the knowledge needed to govern.",
+      "newPassage": "In classical Greek demos can mean the people or the mob. Plato’s serious objection is the craft analogy. On the ship, ambitious sailors manipulate the powerful but impaired captain, while the true navigator is ignored. Similarly, Sophists and ambitious politicians can persuade people without the knowledge needed to govern.",
+      "prevText": "true navigator",
+      "newText": "true navigator"
+    },
+    {
+      "id": "h214-intrinsic",
+      "prevPassage": "An instrumental defence values democracy as a means of achieving the common good. An intrinsic defence asks whether political activity is good in itself even when outcomes are less desirable. Making one's own table may exercise abilities and develop self-worth despite cheaper alternatives; on a training voyage, taking turns steering matters alongside efficient arrival.",
+      "newPassage": "An instrumental defence values democracy as a means of achieving the common good. An intrinsic defence asks whether political activity is good in itself even when outcomes are less desirable.",
+      "prevText": "intrinsic",
+      "newText": "intrinsic"
+    },
+    {
+      "id": "h214-voyage",
+      "prevPassage": "An instrumental defence values democracy as a means of achieving the common good. An intrinsic defence asks whether political activity is good in itself even when outcomes are less desirable. Making one's own table may exercise abilities and develop self-worth despite cheaper alternatives; on a training voyage, taking turns steering matters alongside efficient arrival.",
+      "newPassage": "An instrumental defence values democracy as a means of achieving the common good. An intrinsic defence asks whether political activity is good in itself even when outcomes are less desirable.",
+      "prevText": "training voyage",
+      "newText": "even when outcomes are less desirable"
+    },
+    {
+      "id": "h215-dogma",
+      "prevPassage": "Even known truth becomes dead dogma without frequent challenge: its meaning and influence on conduct fade, and its defenders may fail against plausible error. Mill likens this to guards neglecting their post when no enemy appears. In the United States, “according to some accounts”, defenders of evolutionary theory were unprepared for skilfully packaged creationist objections.",
+      "newPassage": "Even known truth becomes dead dogma without frequent challenge: its meaning and influence on conduct fade, and its defenders may fail against plausible error. In the United States, “according to some accounts”, defenders of evolutionary theory were unprepared for skilfully packaged creationist objections.",
+      "prevText": "dead dogma",
+      "newText": "dead dogma"
+    }
+  ]
+}
