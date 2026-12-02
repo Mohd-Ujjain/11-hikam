@@ -1,0 +1,10 @@
+# HTML architecture repair — 2 December 2026
+
+Base: `c86a0b013b64dd7cc4acf294137cb0ea15629552`. User-authorized structural correction only; no source rewriting, translation change, word-pool correction, CSS/JS or A4/H22 boundary change. The audit covers all 62 canonical dossiers. Only two had malformed nesting. The six authorized chapter-level repairs are:
+
+- 3.5.1: restore all eight individual definition wrappers (seven missing closes); group the existing eight terms into two existing .keydefs containers of four. Split the 21 unchanged examination questions at their five category boundaries.
+- 3.8.3–3.8.4: restore all ten individual definition wrappers (nine missing closes); group 4/4/2. Split 18 unchanged questions at their five category boundaries.
+- 3.1.4: relocate the intact h314-depth-class native disclosure from after the table to immediately after its existing associated Marx/Politzer paragraph, without modifying the paragraph, quotation, table, Companion record, or disclosure text.
+- 2.1.3, 3.2.2, 3.2.3: add meaningful semantic captions to the three previously uncaptioned revision tables; all existing cells are unchanged. Captions are the only newly authored displayed words.
+
+The existing validator now checks explicit opening/closing tags before browser recovery, four chapter sibling layers, direct revision headings and correct six function payloads, definition siblings, exam category/list wrappers, native paragraph-adjacent depth and captioned comparison tables across all 62. Targeted browser checks exercise actual DOM at 390/1366 pixels, native disclosure keyboard behavior without JavaScript, actual selected A4 for both repaired revision dossiers, entry allocation and page geometry. Word-budget drift and historical chapter-specific exact count tests are separate editorial issues; this structural pass does not waive or alter them. Earlier snapshots remain immutable. Git base preserves all exact predecessor markup. The fork-only workflow is not part of upstream publication.
