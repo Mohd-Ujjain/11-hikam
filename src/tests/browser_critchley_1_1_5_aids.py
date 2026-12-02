@@ -28,7 +28,7 @@ def screen(browser, url):
             assert table.evaluate("(e)=>getComputedStyle(e).direction")=="ltr"
         for selector,n in ((".hierarchy",0),(".box.mistake",1),
                            (".box.definition",4),(".box.memory",2),(".box.concept",1),(".box.highyield",1),(".golden-quote",3),
-                           (".box.tip",0),(".analogy",1),
+                           (".box.tip",0),(".analogy",2),
                            (".concept-rel",1),(".checkpoint",0)):
             got=chapter.locator(":scope > .chapter-body "+selector).count()
             assert got==n,(selector,width,got)

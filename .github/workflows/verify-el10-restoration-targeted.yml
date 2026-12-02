@@ -1,0 +1,67 @@
+name: EL10 restoration — scoped verification
+on:
+  push:
+    branches: [editorial/el10-archive-restoration-2026-12-02]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Canonical build and reproducibility
+        run: |
+          python src/build.py
+          python src/build.py --check
+      - name: Verify exact restoration and affected source contracts
+        run: |
+          set +e
+          failed=0
+          for test in verify_el10_restoration verify_dossier_archive verify_reading_companions verify_publication validate_structure verify_moran_1_1_1_source_fidelity verify_stout_1_1_2_source_fidelity verify_gutting_source_fidelity verify_critchley_source_fidelity verify_liberty_source_fidelity verify_individualism_source_fidelity verify_arabic_politics_source_fidelity verify_arabic_plato_source_fidelity verify_arabic_metaphysics_source_fidelity verify_arabic_metaphysics_division_source_fidelity verify_arabic_metaphysics_islam_christian_source_fidelity verify_philosophy_religion_3_1_1_kellenberger verify_philosophy_religion_3_1_2_yandell verify_kenny_3_1_3_source_fidelity verify_philosophy_religion_3_1_4_3_1_5_arabic verify_ajami_3_1_4_pedagogical_aids verify_amiri_3_2_1_source_led_aids verify_hikam_3_2_7_and_3_2_8 verify_hikam_3_4_8; do
+            echo "=== $test ==="
+            python "src/tests/$test.py"
+            result=$?
+            if [ "$result" -ne 0 ]; then
+              echo "::error::$test failed ($result)"
+              failed=1
+            fi
+          done
+          exit "$failed"
+      - name: Verify only affected 3.2.1 paired source check
+        run: python src/tests/verify_hikam_3_2_1_through_3_2_6.py --dossier 1
+      - name: Install browser and PDF inspection tools
+        run: |
+          python -m pip install playwright==1.57.0 pypdf==5.9.0
+          python -m playwright install chromium
+      - name: Representative English and Arabic browser and real A4 checks
+        run: |
+          python src/tests/browser_moran_1_1_1_aids.py
+          python src/tests/browser_plato_2_1_8_aids.py
+      - name: Commit exact generated edition after verification
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html src/philosophy_study_notes.html service-worker.js
+          if ! git diff --cached --quiet; then
+            git commit -m 'Build and verify combined EL10 restoration [skip ci]'
+            git push
+          fi
+          python src/build.py --check
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hikam-el10-targeted-evidence
+          path: |
+            test-artifacts/
+            index.html
+            src/philosophy_study_notes.html
+            service-worker.js
+          if-no-files-found: ignore
+          retention-days: 7

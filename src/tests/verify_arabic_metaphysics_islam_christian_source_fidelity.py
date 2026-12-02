@@ -44,7 +44,13 @@ class WordPools(HTMLParser):
 
 p = WordPools()
 p.feed(body)
-assert p.counts == {"prose":870,"aids":853,"depth":1163}, p.counts
+# The pinned immediate predecessor and exact EL10 increment supersede the older edition's word snapshot.
+previous = (ROOT / "src/archive/pre-el10-restoration-2026-12-02/dossier-2.2.3.html").read_text(encoding="utf-8")
+previous_body = previous[previous.index('<div class="chapter-body">'):previous.index('<nav class="chapter-endnav"')]
+before = WordPools()
+before.feed(previous_body)
+assert p.counts == {**before.counts, "aids":before.counts["aids"]+30}, (before.counts,p.counts)
+assert body.count("تقريب تعليمي من صياغة الملاحظات:")==1
 # Audited source-proportionate allocation; the optional layer has no quota.
 assert (ROOT / "src/docs/editorial/READING_2_2_3_STUDY_AID_REFINEMENT_AUDIT.md").is_file()
 

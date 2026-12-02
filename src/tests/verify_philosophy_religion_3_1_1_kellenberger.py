@@ -114,7 +114,7 @@ for role, lo, hi in [('concept',40,75),('definition',1,40),('highyield',1,40),('
         if role=='definition':
             entries=re.findall(r'<p>(.*?)</p>',value,re.S)
             assert 1<=len(entries)<=2 and all(count(e)<=20 for e in entries)
-assert 'class="analogy"' not in visible
+assert visible.count('class="analogy"')==1 and visible.count("EL10 — ")==1
 for term, definition in re.findall(r'<div class="kd-term">(.*?)</div><div class="kd-def">(.*?)</div>',chapter,re.S):
     assert count(term+' '+definition)<=20,(term,count(term+' '+definition))
 for cell in re.findall(r'<t[dh](?: [^>]*)?>(.*?)</t[dh]>',chapter,re.S):

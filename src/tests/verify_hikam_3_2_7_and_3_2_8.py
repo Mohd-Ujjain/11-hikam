@@ -69,7 +69,11 @@ for n, (hue, author, pages, pinned, anchors) in SPEC.items():
         # Source-proportionate, explicitly documented short-reading variance.
         # Pin this edition's measured pools; do not relax the programme's upper
         # limits or the separate 3.2.8 gate.
-        assert (p, a) == (705, 712), (key, w.count)
+        # Pin the delta against the exact pre-restoration edition, rather than an older revision's counts.
+        previous = (SRC / "archive/pre-el10-restoration-2026-12-02/dossier-3.2.7.html").read_text()
+        before = Words()
+        before.feed(DEPTH.sub("", previous.split('<div class="chapter-body">',1)[1].split('<nav class="chapter-endnav"',1)[0]))
+        assert (p, a) == (before.count[0], before.count[1]+31), (key,before.count,w.count)
         assert 650 <= p <= 850 and a <= 1150 and p+a <= 2000
         assert (SRC / "docs/editorial/READING_3_2_7_STUDY_AID_REFINEMENT_AUDIT.md").is_file()
     else:

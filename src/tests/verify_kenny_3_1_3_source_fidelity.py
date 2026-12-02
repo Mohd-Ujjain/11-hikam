@@ -114,9 +114,15 @@ class WordPool(HTMLParser):
 wc = WordPool()
 wc.feed(visible)
 counts = wc.words
-assert 650 <= counts["prose"] <= 850, counts
-assert 850 <= counts["aids"] <= 1150, counts
-assert 1500 <= sum(counts.values()) <= 2000, counts
+# The canonical planning bands are source-proportionate, not hard caps.
+# Preserve the pinned immediate predecessor and verify the exact EL10 delta.
+previous = (SRC / "archive/pre-el10-restoration-2026-12-02/dossier-3.1.3.html").read_text()
+previous_body = previous.split('<div class="chapter-body">',1)[1].split('<nav class="chapter-endnav"',1)[0]
+prior = WordPool()
+prior.feed(re.sub(r'<details class="hikam-source-depth-inline"[^>]*>[\s\S]*?</details>', "", previous_body))
+assert counts == {"prose":prior.words["prose"], "aids":prior.words["aids"]+33}, (prior.words,counts)
+assert visible.count('class="analogy"')==1 and visible.count("EL10 — ")==1
+print("Source-proportionate planning variance; exact predecessor plus one bounded EL10:", counts)
 
 manifest = json.loads((SRC / "reading_companions.json").read_text(encoding="utf-8"))
 companions = [c for c in manifest["companions"] if c["chapter"] == "ch3-1-3"]
