@@ -53,7 +53,9 @@ for c in cues:
  assert not re.search(r'المؤلف|آل محسن|بحسب النص', ' '.join(c[k] for k in ('title','simple','why_here','remember','explanation','added_value')))
  target=next(d for d in blocks if 'id="'+c['sourceDepthId']+'"' in d[0])
  preceding=re.search(r'<p(?:\s[^>]*)?>((?:(?!</p>)[\s\S])*)</p>\s*$',body[:target.start()])
- assert preceding and c['text'] in plain(preceding[1]) and c['passage']==plain(preceding[1])
+ # Inline markup is not a text separator; preserve exact punctuation after bdi.
+ anchor=' '.join(unescape(re.sub(r'<[^>]+>','',preceding[1])).split()) if preceding else ''
+ assert preceding and c['text'] in anchor and c['passage']==anchor,c['id']
 definitions=re.findall(r'<div class="kd-term">([^<]+)</div><div class="kd-def">([^<]+)</div>',rev)
 assert len(definitions)==10 and all(words(x+' '+y)<=20 for x,y in definitions)
 mem=re.search(r'<ul class="memlist">([\s\S]*?)</ul>',rev)[1]
