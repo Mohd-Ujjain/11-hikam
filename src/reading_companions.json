@@ -1929,11 +1929,11 @@
     {
       "id": "h213-institution",
       "chapter": "ch2-1-3",
-      "passage": "Philosophers seem powerless beside modern states and war's fear, hatred and revenge. Yet war is",
+      "passage": "Philosophers seem powerless beside modern states and war's fear, hatred and revenge. Yet professional armies pursue strategic objectives through rules and hierarchies, cultivating courage and loyalty: war is not mindless violence but an organised human practice, assessable in causes, conduct and possible elimination.",
       "text": "organised human practice",
       "kind": "Contextual explanation",
       "title": "Why does organisation make war assessable?",
-      "explanation": "An army does not operate by impulse alone: leaders plan, soldiers obey rules, and institutions set expectations. Bird opens with this point because deliberate practices can be evaluated for their reasons and rules.",
+      "explanation": "An army does not operate by impulse alone: leaders plan, soldiers obey rules, and institutions set expectations. Deliberate practices can be judged by their reasons and rules, unlike sheer unorganised violence.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, 2nd ed. (2019), chapter 11: War (supplied PDF page indices)",
@@ -1942,20 +1942,20 @@
           2
         ]
       },
-      "added_value": "Brief clarification of the current source passage and its argumentative role; additional primary-source context is separately disclosed.",
+      "added_value": "Clarifies the local concept and its role in the argument; optional original-source detail is separately disclosed where relevant.",
       "simple": "An army does not operate by impulse alone: leaders plan, soldiers obey rules, and institutions set expectations.",
-      "why_here": "Bird opens with this point because deliberate practices can be evaluated for their reasons and rules.",
+      "why_here": "Deliberate practices can be judged by their reasons and rules, unlike sheer unorganised violence.",
       "remember": "An institution can be judged.",
       "sourceDepthId": "source-depth-h213-truce"
     },
     {
       "id": "h213-truce",
       "chapter": "ch2-1-3",
-      "passage": "Bird invokes the 1914 Christmas Truce: enemies fraternised, reportedly played soccer, then resum",
+      "passage": "In the spontaneous, sporadic 1914 Christmas Truce, enemies fraternised, reportedly played soccer, then resumed killing. Fellowship reveals common humanity; resumed killing shows institutional expectations overriding personal relations.",
       "text": "1914 Christmas Truce",
       "kind": "Contextual explanation",
-      "title": "What does Bird find disturbing about the truce?",
-      "explanation": "Former enemies treated one another as human companions briefly, yet later resumed their assigned military roles. Bird uses the contrast to show how institutional expectations can override personal fellowship.",
+      "title": "Why is the return to fighting disturbing?",
+      "explanation": "Former enemies briefly treated one another as companions, then resumed their assigned military roles. The contrast reveals how institutional expectations can override decent personal relations.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, 2nd ed. (2019), chapter 11: War (supplied PDF page indices)",
@@ -1963,20 +1963,20 @@
           2
         ]
       },
-      "added_value": "Brief clarification of the current source passage and its argumentative role; additional primary-source context is separately disclosed.",
-      "simple": "Former enemies treated one another as human companions briefly, yet later resumed their assigned military roles.",
-      "why_here": "Bird uses the contrast to show how institutional expectations can override personal fellowship.",
-      "remember": "Fellowship did not end the institution of war.",
+      "added_value": "Clarifies the local concept and its role in the argument; optional original-source detail is separately disclosed where relevant.",
+      "simple": "Former enemies briefly treated one another as companions, then resumed their assigned military roles.",
+      "why_here": "The contrast reveals how institutional expectations can override decent personal relations.",
+      "remember": "Fellowship did not end institutional war.",
       "sourceDepthId": "source-depth-h213-truce"
     },
     {
       "id": "h213-hobbes",
       "chapter": "ch2-1-3",
-      "passage": "For Hobbes's state of nature (حالة الطبيعة), mutual fear permits the “blameless liberty” of pre-emptive attack.",
+      "passage": "In Hobbes's state of nature (حالة الطبيعة), mutual fear permits the “blameless liberty” of pre-emptive attack. A known disposition to fight can constitute war without fighting. No common power means no law or injustice; interstate anarchy raises this realist possibility.",
       "text": "disposition to fight",
       "kind": "Contextual explanation",
-      "title": "Can war exist without anyone fighting at that moment?",
-      "explanation": "Hobbes calls a standing willingness to fight a condition of war even during periods with no shots fired. Bird needs this idea later when public declarations of just cause create hostility without initiating battle.",
+      "title": "Can war exist without active fighting?",
+      "explanation": "For Hobbes, a known standing willingness to fight constitutes war even without actual fighting. This distinction matters when openly acknowledging just cause cultivates hostility without starting a battle.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, 2nd ed. (2019), chapter 11: War (supplied PDF page indices)",
@@ -1986,20 +1986,20 @@
           18
         ]
       },
-      "added_value": "Brief clarification of the current source passage and its argumentative role; additional primary-source context is separately disclosed.",
-      "simple": "Hobbes calls a standing willingness to fight a condition of war even during periods with no shots fired.",
-      "why_here": "Bird needs this idea later when public declarations of just cause create hostility without initiating battle.",
-      "remember": "A known threat to fight can itself be a state of war.",
+      "added_value": "Clarifies the local concept and its role in the argument; optional original-source detail is separately disclosed where relevant.",
+      "simple": "For Hobbes, a known standing willingness to fight constitutes war even without actual fighting.",
+      "why_here": "This distinction matters when openly acknowledging just cause cultivates hostility without starting a battle.",
+      "remember": "War can be a disposition.",
       "sourceDepthId": "source-depth-h213-hobbes"
     },
     {
       "id": "h213-enmity",
       "chapter": "ch2-1-3",
-      "passage": "Justice protects people from interference yet can authorise limited force. War instead cultivate",
+      "passage": "Justice marks out responsibilities, protecting against or authorising interference. The cultivation of enmity defines war: aggression often generates the hostility it presupposes. For Walzer, aggression is “morally coercive”: affronted independence draws victims into defending rights. Turning the other cheek may frustrate hostility without preventing seizure.",
       "text": "cultivation of enmity",
       "kind": "Contextual explanation",
-      "title": "What does 'cultivating enmity' mean?",
-      "explanation": "It means treating others as enemies and creating a durable relationship of hostile opposition, not just one violent incident. This frames Bird's later worry that even identifying just cause can increase international hostility.",
+      "title": "What does cultivating enmity mean?",
+      "explanation": "Treating others as enemies creates a relationship of hostile opposition, not merely a single violent incident. A claim to just cause can therefore have political consequences even before force is used.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, 2nd ed. (2019), chapter 11: War (supplied PDF page indices)",
@@ -2008,20 +2008,20 @@
           17
         ]
       },
-      "added_value": "Brief clarification of the current source passage and its argumentative role; additional primary-source context is separately disclosed.",
-      "simple": "It means treating others as enemies and creating a durable relationship of hostile opposition, not just one violent incident.",
-      "why_here": "This frames Bird's later worry that even identifying just cause can increase international hostility.",
+      "added_value": "Clarifies the local concept and its role in the argument; optional original-source detail is separately disclosed where relevant.",
+      "simple": "Treating others as enemies creates a relationship of hostile opposition, not merely a single violent incident.",
+      "why_here": "A claim to just cause can therefore have political consequences even before force is used.",
       "remember": "War makes and sustains enemies.",
       "sourceDepthId": "source-depth-h213-aggression"
     },
     {
       "id": "h213-morally-coercive",
       "chapter": "ch2-1-3",
-      "passage": "Justice protects people from interference yet can authorise limited force. War instead cultivate",
+      "passage": "Justice marks out responsibilities, protecting against or authorising interference. The cultivation of enmity defines war: aggression often generates the hostility it presupposes. For Walzer, aggression is “morally coercive”: affronted independence draws victims into defending rights. Turning the other cheek may frustrate hostility without preventing seizure.",
       "text": "morally coercive",
       "kind": "Contextual explanation",
       "title": "How can aggression morally coerce its victim?",
-      "explanation": "An attack confronts a victim with a threat to independence and puts pressure on that person to resist and vindicate their rights. Bird uses Walzer to explain why belligerence itself often generates the enmity it presupposes.",
+      "explanation": "An attack challenges independence and pressures victims to resist and vindicate their rights. Walzer's distinction explains why belligerence often generates the hostility it presupposes.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, 2nd ed. (2019), chapter 11: War (supplied PDF page indices)",
@@ -2030,20 +2030,20 @@
           7
         ]
       },
-      "added_value": "Brief clarification of the current source passage and its argumentative role; additional primary-source context is separately disclosed.",
-      "simple": "An attack confronts a victim with a threat to independence and puts pressure on that person to resist and vindicate their rights.",
-      "why_here": "Bird uses Walzer to explain why belligerence itself often generates the enmity it presupposes.",
+      "added_value": "Clarifies the local concept and its role in the argument; optional original-source detail is separately disclosed where relevant.",
+      "simple": "An attack challenges independence and pressures victims to resist and vindicate their rights.",
+      "why_here": "Walzer's distinction explains why belligerence often generates the hostility it presupposes.",
       "remember": "Aggression draws its victim into conflict.",
       "sourceDepthId": "source-depth-h213-aggression"
     },
     {
       "id": "h213-ad-bellum",
       "chapter": "ch2-1-3",
-      "passage": "Just war theory (نظرية الحرب العادلة) distinguishes when anyone may resort to war (jus ad bellum) from how war is foug",
+      "passage": "Just war theory (نظرية الحرب العادلة) distinguishes when anyone may resort to war (jus ad bellum) from how war is fought (jus in bello). Defensive just cause answers prior unjust aggression or grave injustice against innocents, excluding conquest, crusades, commercial and preventive wars. Overall proportionality (التناسب) weighs costs against aims; conduct proportionality measures force against immediate military objectives. Traditional noncombatant immunity permits deliberate attacks only on combatants (المقاتلون).",
       "text": "when anyone may resort to war",
       "kind": "Contextual explanation",
-      "title": "What is the first of the two just-war questions?",
-      "explanation": "It asks whether a political authority has adequate grounds to initiate organised fighting in the first place. Bird separates this from whether each subsequent military action is permissible.",
+      "title": "What is the first just-war question?",
+      "explanation": "It asks whether a political authority has adequate grounds to initiate organised fighting. Resort and conduct are separate moral questions; permission to fight does not settle permission for particular acts.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, 2nd ed. (2019), chapter 11: War (supplied PDF page indices)",
@@ -2052,19 +2052,19 @@
           9
         ]
       },
-      "added_value": "Brief clarification of the current source passage and its argumentative role; additional primary-source context is separately disclosed.",
-      "simple": "It asks whether a political authority has adequate grounds to initiate organised fighting in the first place.",
-      "why_here": "Bird separates this from whether each subsequent military action is permissible.",
+      "added_value": "Clarifies the local concept and its role in the argument; optional original-source detail is separately disclosed where relevant.",
+      "simple": "It asks whether a political authority has adequate grounds to initiate organised fighting.",
+      "why_here": "Resort and conduct are separate moral questions; permission to fight does not settle permission for particular acts.",
       "remember": "Resort and conduct require different tests."
     },
     {
       "id": "h213-iraq",
       "chapter": "ch2-1-3",
-      "passage": "In the 2003 invasion of Iraq, Catholic critics and Jean Bethke Elshtain used just war criteria t",
+      "passage": "Rawls's reflective equilibrium requires discriminating criteria. In the 2003 invasion of Iraq, Catholic critics and Jean Bethke Elshtain reached opposite, defensible judgments under just war criteria. Elshtain's rejection of appeals to national interest alone is too weak a defence. Unanimity is unrealistic, but lives are at stake: the criteria should give substantially clear guidance.",
       "text": "opposite, defensible judgments",
       "kind": "Contextual explanation",
-      "title": "What is Bird's objection to contradictory just-war verdicts?",
-      "explanation": "A list of principles is less helpful if people who accept it can reasonably reach opposing conclusions about the same grave case. The dispute over Iraq makes Bird ask whether a moral theory really gives usable guidance when lives are at stake.",
+      "title": "Why do contradictory verdicts weaken just-war guidance?",
+      "explanation": "A list of principles offers less guidance if careful interpreters can reasonably reach opposite judgments about the same case. The Iraq dispute tests whether the theory can resolve genuinely contested life-and-death decisions.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, 2nd ed. (2019), chapter 11: War (supplied PDF page indices)",
@@ -2074,20 +2074,20 @@
           11
         ]
       },
-      "added_value": "Brief clarification of the current source passage and its argumentative role; additional primary-source context is separately disclosed.",
-      "simple": "A list of principles is less helpful if people who accept it can reasonably reach opposing conclusions about the same grave case.",
-      "why_here": "The dispute over Iraq makes Bird ask whether a moral theory really gives usable guidance when lives are at stake.",
-      "remember": "Agreement is not required, but useful discrimination is.",
+      "added_value": "Clarifies the local concept and its role in the argument; optional original-source detail is separately disclosed where relevant.",
+      "simple": "A list of principles offers less guidance if careful interpreters can reasonably reach opposite judgments about the same case.",
+      "why_here": "The Iraq dispute tests whether the theory can resolve genuinely contested life-and-death decisions.",
+      "remember": "Useful discrimination, not unanimity.",
       "sourceDepthId": "source-depth-h213-equivocation"
     },
     {
       "id": "h213-sliding",
       "chapter": "ch2-1-3",
-      "passage": "The traditional theory keeps ad bellum and in bello duties independent: even soldiers in an unju",
+      "passage": "Traditional ad bellum and in bello duties are independent: civilian officials bear responsibility for resort; officials and soldiers share responsibility for conduct. Even soldiers in an unjust Nazi war must avoid atrocities. Walzer rejects the utilitarian “sliding scale”, yet considers a narrow “supreme emergency” exception for Britain's genuine peril until about 1942, not later bombing raids. Later unjust conduct does not undo the Allied cause's separate justice.",
       "text": "sliding scale",
       "kind": "Contextual explanation",
       "title": "Why does a sliding scale threaten the separation of war duties?",
-      "explanation": "The more righteous the war's goal is judged, the more violence this view would allow in pursuing it. Bird describes traditional just-war theory as rejecting that trade-off between ends and means.",
+      "explanation": "On this view a more righteous aim permits greater relaxation of restrictions on the means. Independent resort and conduct criteria normally forbid this trade-off between ends and means.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, 2nd ed. (2019), chapter 11: War (supplied PDF page indices)",
@@ -2096,20 +2096,20 @@
           13
         ]
       },
-      "added_value": "Brief clarification of the current source passage and its argumentative role; additional primary-source context is separately disclosed.",
-      "simple": "The more righteous the war's goal is judged, the more violence this view would allow in pursuing it.",
-      "why_here": "Bird describes traditional just-war theory as rejecting that trade-off between ends and means.",
+      "added_value": "Clarifies the local concept and its role in the argument; optional original-source detail is separately disclosed where relevant.",
+      "simple": "On this view a more righteous aim permits greater relaxation of restrictions on the means.",
+      "why_here": "Independent resort and conduct criteria normally forbid this trade-off between ends and means.",
       "remember": "A good cause does not freely license bad means.",
       "sourceDepthId": "source-depth-h213-walzer"
     },
     {
       "id": "h213-emergency",
       "chapter": "ch2-1-3",
-      "passage": "The traditional theory keeps ad bellum and in bello duties independent: even soldiers in an unju",
+      "passage": "Traditional ad bellum and in bello duties are independent: civilian officials bear responsibility for resort; officials and soldiers share responsibility for conduct. Even soldiers in an unjust Nazi war must avoid atrocities. Walzer rejects the utilitarian “sliding scale”, yet considers a narrow “supreme emergency” exception for Britain's genuine peril until about 1942, not later bombing raids. Later unjust conduct does not undo the Allied cause's separate justice.",
       "text": "supreme emergency",
       "kind": "Contextual explanation",
       "title": "What changes under Walzer's supreme-emergency exception?",
-      "explanation": "Walzer considers briefly suspending some restrictions on wartime conduct in an extreme threat to a political community. Bird introduces this as a significant qualification to Walzer's general refusal to weigh just ends against forbidden means.",
+      "explanation": "Walzer entertains temporarily suspending conduct restrictions during a genuine supreme emergency. This narrow qualification differs from a general sliding scale; later acts after the emergency remain separately judged.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, 2nd ed. (2019), chapter 11: War (supplied PDF page indices)",
@@ -2117,20 +2117,20 @@
           13
         ]
       },
-      "added_value": "Brief clarification of the current source passage and its argumentative role; additional primary-source context is separately disclosed.",
-      "simple": "Walzer considers briefly suspending some restrictions on wartime conduct in an extreme threat to a political community.",
-      "why_here": "Bird introduces this as a significant qualification to Walzer's general refusal to weigh just ends against forbidden means.",
+      "added_value": "Clarifies the local concept and its role in the argument; optional original-source detail is separately disclosed where relevant.",
+      "simple": "Walzer entertains temporarily suspending conduct restrictions during a genuine supreme emergency.",
+      "why_here": "This narrow qualification differs from a general sliding scale; later acts after the emergency remain separately judged.",
       "remember": "The exception does not become a general sliding scale.",
       "sourceDepthId": "source-depth-h213-walzer"
     },
     {
       "id": "h213-statism",
       "chapter": "ch2-1-3",
-      "passage": "The statist view of Vattel and Walzer protects territorial sovereignty through mutual forbearanc",
+      "passage": "Vattel and Walzer's statist view protects territorial sovereignty (السيادة) through mutual forbearance (الامتناع المتبادل عن العدوان) (UN Charter Article 2(4)). What about persecution within borders? For Darrel Moellendorf (داريل مولندورف), the cosmopolitan criterion considers persons' justified claims, justice in a state's basic structure and international effects of domestic policy. Elshtain, invoking Aquinas, permits intervention to defend victims or punish grave abuses.",
       "text": "mutual forbearance",
       "kind": "Contextual explanation",
       "title": "What is mutual forbearance among sovereign states?",
-      "explanation": "Each state refrains from forcibly directing the internal affairs of other independent states. Bird shows why statist just cause can sustain international peace but may also shield domestic oppression.",
+      "explanation": "States refrain from forcibly directing the internal affairs of other independent states. Statist just cause makes restraint a shared basis for peace, but sovereignty may also shield oppression.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, 2nd ed. (2019), chapter 11: War (supplied PDF page indices)",
@@ -2139,20 +2139,20 @@
           15
         ]
       },
-      "added_value": "Brief clarification of the current source passage and its argumentative role; additional primary-source context is separately disclosed.",
-      "simple": "Each state refrains from forcibly directing the internal affairs of other independent states.",
-      "why_here": "Bird shows why statist just cause can sustain international peace but may also shield domestic oppression.",
+      "added_value": "Clarifies the local concept and its role in the argument; optional original-source detail is separately disclosed where relevant.",
+      "simple": "States refrain from forcibly directing the internal affairs of other independent states.",
+      "why_here": "Statist just cause makes restraint a shared basis for peace, but sovereignty may also shield oppression.",
       "remember": "Sovereignty requires reciprocal restraint.",
       "sourceDepthId": "source-depth-h213-statism"
     },
     {
       "id": "h213-cosmo",
       "chapter": "ch2-1-3",
-      "passage": "The statist view of Vattel and Walzer protects territorial sovereignty through mutual forbearanc",
+      "passage": "Vattel and Walzer's statist view protects territorial sovereignty (السيادة) through mutual forbearance (الامتناع المتبادل عن العدوان) (UN Charter Article 2(4)). What about persecution within borders? For Darrel Moellendorf (داريل مولندورف), the cosmopolitan criterion considers persons' justified claims, justice in a state's basic structure and international effects of domestic policy. Elshtain, invoking Aquinas, permits intervention to defend victims or punish grave abuses.",
       "text": "cosmopolitan",
       "kind": "Contextual explanation",
-      "title": "Why can human rights override a sovereign boundary in this account?",
-      "explanation": "Moellendorf asks first whether a state's institutions satisfy justified claims of persons affected by its policies. This challenges a view that state sovereignty automatically protects rulers even when they commit grave abuses.",
+      "title": "Why can individual rights limit sovereign immunity?",
+      "explanation": "Moellendorf asks whether state institutions and the effects of domestic policy satisfy persons' justified claims. The cosmopolitan criterion challenges an exclusively territorial account of just cause.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, 2nd ed. (2019), chapter 11: War (supplied PDF page indices)",
@@ -2161,20 +2161,20 @@
           17
         ]
       },
-      "added_value": "Brief clarification of the current source passage and its argumentative role; additional primary-source context is separately disclosed.",
-      "simple": "Moellendorf asks first whether a state's institutions satisfy justified claims of persons affected by its policies.",
-      "why_here": "This challenges a view that state sovereignty automatically protects rulers even when they commit grave abuses.",
-      "remember": "The relevant claim belongs to persons as well as states.",
+      "added_value": "Clarifies the local concept and its role in the argument; optional original-source detail is separately disclosed where relevant.",
+      "simple": "Moellendorf asks whether state institutions and the effects of domestic policy satisfy persons' justified claims.",
+      "why_here": "The cosmopolitan criterion challenges an exclusively territorial account of just cause.",
+      "remember": "Persons' claims matter, not only states' boundaries.",
       "sourceDepthId": "source-depth-h213-humanitarian"
     },
     {
       "id": "h213-hostility",
       "chapter": "ch2-1-3",
-      "passage": "Moellendorf says just cause is necessary, never sufficient: proportion, prospects and last resor",
+      "passage": "Moellendorf replies: just cause is necessary, not sufficient; proportion, prospects and last resort constrain force. Yet publicly acknowledging a just cause for violence may cultivate enmity before fighting. For Hobbes and Grotius, hostile disposition defines war; Vattel's restraint aids peace but shields some injustice. Whether justice must outrank peace remains disputed.",
       "text": "publicly acknowledging a just cause for violence",
       "kind": "Contextual explanation",
-      "title": "Why does Bird think merely stating just cause can threaten peace?",
-      "explanation": "Declaring another state liable to violent intervention signals a willingness to fight even if no operation follows. Bird replies to the claim that success and last-resort conditions remove the danger of an expansive just-cause doctrine.",
+      "title": "Why can merely stating just cause threaten peace?",
+      "explanation": "Acknowledging a cause for violent intervention signals willingness to fight even when no intervention follows. Other necessary conditions may restrain action, but they do not erase the hostility of the public acknowledgement.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, 2nd ed. (2019), chapter 11: War (supplied PDF page indices)",
@@ -2183,20 +2183,20 @@
           18
         ]
       },
-      "added_value": "Brief clarification of the current source passage and its argumentative role; additional primary-source context is separately disclosed.",
-      "simple": "Declaring another state liable to violent intervention signals a willingness to fight even if no operation follows.",
-      "why_here": "Bird replies to the claim that success and last-resort conditions remove the danger of an expansive just-cause doctrine.",
-      "remember": "The declaration may foster hostility by itself.",
+      "added_value": "Clarifies the local concept and its role in the argument; optional original-source detail is separately disclosed where relevant.",
+      "simple": "Acknowledging a cause for violent intervention signals willingness to fight even when no intervention follows.",
+      "why_here": "Other necessary conditions may restrain action, but they do not erase the hostility of the public acknowledgement.",
+      "remember": "The declaration can foster enmity itself.",
       "sourceDepthId": "source-depth-h213-enmity"
     },
     {
       "id": "h213-just-war-pacifist",
       "chapter": "ch2-1-3",
-      "passage": "Radical pacifists oppose political violence; “just war pacifists” accept the standards but doubt",
+      "passage": "Radical pacifists reject political violence; “just war pacifists” accept criteria but deny actual wars meet them. Pure intentions are rare; proportionality requires foresight and precision. King's nonviolent direct action compels negotiation through crisis and tension. Quaker William Penn distinguishes war's enmity from legally restrained “force of the magistrate”, which can express impartial justice rather than hostility.",
       "text": "just war pacifists",
       "kind": "Contextual explanation",
       "title": "How can someone accept just-war rules and still oppose every war?",
-      "explanation": "They can regard the principles as sound while believing that no real war satisfies demanding intentions and proportionality standards. Bird distinguishes this argument from rejecting the moral framework from the outset.",
+      "explanation": "A pacifist can accept the standards while denying that real states meet demanding intention and proportionality conditions. This differs from radical rejection of the moral framework itself.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, 2nd ed. (2019), chapter 11: War (supplied PDF page indices)",
@@ -2205,19 +2205,19 @@
           21
         ]
       },
-      "added_value": "Brief clarification of the current source passage and its argumentative role; additional primary-source context is separately disclosed.",
-      "simple": "They can regard the principles as sound while believing that no real war satisfies demanding intentions and proportionality standards.",
-      "why_here": "Bird distinguishes this argument from rejecting the moral framework from the outset.",
+      "added_value": "Clarifies the local concept and its role in the argument; optional original-source detail is separately disclosed where relevant.",
+      "simple": "A pacifist can accept the standards while denying that real states meet demanding intention and proportionality conditions.",
+      "why_here": "This differs from radical rejection of the moral framework itself.",
       "remember": "Accepting a test does not mean any war passes it."
     },
     {
       "id": "h213-king",
       "chapter": "ch2-1-3",
-      "passage": "Radical pacifists oppose political violence; “just war pacifists” accept the standards but doubt",
+      "passage": "Radical pacifists reject political violence; “just war pacifists” accept criteria but deny actual wars meet them. Pure intentions are rare; proportionality requires foresight and precision. King's nonviolent direct action compels negotiation through crisis and tension. Quaker William Penn distinguishes war's enmity from legally restrained “force of the magistrate”, which can express impartial justice rather than hostility.",
       "text": "nonviolent direct action",
       "kind": "Contextual explanation",
       "title": "Why is nonviolent direct action not passive?",
-      "explanation": "King advocates intentionally generating political pressure and a crisis that makes negotiation unavoidable. Bird includes him to show that opposing military violence does not mean abandoning confrontation or forceful demands.",
+      "explanation": "King deliberately creates political pressure, crisis and tension to make negotiation unavoidable. Opposition to military violence need not mean renouncing confrontation or forceful demands.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, 2nd ed. (2019), chapter 11: War (supplied PDF page indices)",
@@ -2226,20 +2226,20 @@
           22
         ]
       },
-      "added_value": "Brief clarification of the current source passage and its argumentative role; additional primary-source context is separately disclosed.",
-      "simple": "King advocates intentionally generating political pressure and a crisis that makes negotiation unavoidable.",
-      "why_here": "Bird includes him to show that opposing military violence does not mean abandoning confrontation or forceful demands.",
+      "added_value": "Clarifies the local concept and its role in the argument; optional original-source detail is separately disclosed where relevant.",
+      "simple": "King deliberately creates political pressure, crisis and tension to make negotiation unavoidable.",
+      "why_here": "Opposition to military violence need not mean renouncing confrontation or forceful demands.",
       "remember": "Nonviolence can be actively disruptive.",
       "sourceDepthId": "source-depth-h213-king"
     },
     {
       "id": "h213-magistrate",
       "chapter": "ch2-1-3",
-      "passage": "Radical pacifists oppose political violence; “just war pacifists” accept the standards but doubt",
+      "passage": "Radical pacifists reject political violence; “just war pacifists” accept criteria but deny actual wars meet them. Pure intentions are rare; proportionality requires foresight and precision. King's nonviolent direct action compels negotiation through crisis and tension. Quaker William Penn distinguishes war's enmity from legally restrained “force of the magistrate”, which can express impartial justice rather than hostility.",
       "text": "force of the magistrate",
       "kind": "Contextual explanation",
-      "title": "How can a pacifist allow magistrate's force?",
-      "explanation": "Some Quakers distinguish the state enforcing justice under law from parties cultivating violent enmity in warfare. Bird uses Penn to show that pacifism does not always renounce every use of legally restrained coercion.",
+      "title": "How can a pacifist allow the force of a magistrate?",
+      "explanation": "Penn and other Quakers distinguish punishment channelled by law from violent enmity in warfare. Legally restrained force can express impartial justice, so opposition to war does not entail renouncing every use of force.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, 2nd ed. (2019), chapter 11: War (supplied PDF page indices)",
@@ -2247,20 +2247,20 @@
           22
         ]
       },
-      "added_value": "Brief clarification of the current source passage and its argumentative role; additional primary-source context is separately disclosed.",
-      "simple": "Some Quakers distinguish the state enforcing justice under law from parties cultivating violent enmity in warfare.",
-      "why_here": "Bird uses Penn to show that pacifism does not always renounce every use of legally restrained coercion.",
+      "added_value": "Clarifies the local concept and its role in the argument; optional original-source detail is separately disclosed where relevant.",
+      "simple": "Penn and other Quakers distinguish punishment channelled by law from violent enmity in warfare.",
+      "why_here": "Legally restrained force can express impartial justice, so opposition to war does not entail renouncing every use of force.",
       "remember": "Not all coercion is war.",
       "sourceDepthId": "source-depth-h213-penn"
     },
     {
       "id": "h213-innocent",
       "chapter": "ch2-1-3",
-      "passage": "Pacifists ask whether combatants necessarily forfeit their right not to be killed; conscripts ma",
+      "passage": "Pacifists ask whether combatants necessarily forfeit their right not to be killed. Conscripts and economically constrained volunteers may be innocent of aggression. Hobbes and Walzer extend individual self-defence (الدفاع عن النفس) to states; Hobbes's pre-emption is set aside here. Moellendorf's sleepwalking attacker and armed group with one restraining member test innocence: with identified victims, imminent danger and no nonlethal option, unjust attacking defeats the presumption against killing innocents in his account.",
       "text": "combatants necessarily forfeit their right not to be killed",
       "kind": "Contextual explanation",
       "title": "Why might soldiers remain innocent?",
-      "explanation": "Soldiers may follow campaigns they did not design, through conscription, economic necessity or orders they are not free to refuse. Bird presents this pacifist objection before examining whether self-defence can justify killing such soldiers.",
+      "explanation": "Soldiers may follow campaigns they did not design, through conscription, economic necessity or orders they cannot refuse. This presumption creates the challenge for a defence of killing innocent combatants by analogy with individual self-defence.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, 2nd ed. (2019), chapter 11: War (supplied PDF page indices)",
@@ -2268,20 +2268,20 @@
           23
         ]
       },
-      "added_value": "Brief clarification of the current source passage and its argumentative role; additional primary-source context is separately disclosed.",
-      "simple": "Soldiers may follow campaigns they did not design, through conscription, economic necessity or orders they are not free to refuse.",
-      "why_here": "Bird presents this pacifist objection before examining whether self-defence can justify killing such soldiers.",
+      "added_value": "Clarifies the local concept and its role in the argument; optional original-source detail is separately disclosed where relevant.",
+      "simple": "Soldiers may follow campaigns they did not design, through conscription, economic necessity or orders they cannot refuse.",
+      "why_here": "This presumption creates the challenge for a defence of killing innocent combatants by analogy with individual self-defence.",
       "remember": "Combatant status does not automatically imply blame.",
       "sourceDepthId": "source-depth-h213-cases"
     },
     {
       "id": "h213-moellendorf",
       "chapter": "ch2-1-3",
-      "passage": "Pacifists ask whether combatants necessarily forfeit their right not to be killed; conscripts ma",
+      "passage": "Pacifists ask whether combatants necessarily forfeit their right not to be killed. Conscripts and economically constrained volunteers may be innocent of aggression. Hobbes and Walzer extend individual self-defence (الدفاع عن النفس) to states; Hobbes's pre-emption is set aside here. Moellendorf's sleepwalking attacker and armed group with one restraining member test innocence: with identified victims, imminent danger and no nonlethal option, unjust attacking defeats the presumption against killing innocents in his account.",
       "text": "sleepwalking attacker",
       "kind": "Contextual explanation",
       "title": "Why does Moellendorf choose an unknowing attacker?",
-      "explanation": "His examples make an innocent person's actions an immediate lethal threat while excluding safer ways to stop it. He aims to show that some defensive killing may be permissible even when attackers are not personally blameworthy.",
+      "explanation": "The two examples stipulate that innocent persons are involved in imminent attacks and no alternative defence is available. For Moellendorf, the activity of unjust attacking can defeat the presumption against killing innocents even when personal blame is absent.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, 2nd ed. (2019), chapter 11: War (supplied PDF page indices)",
@@ -2290,20 +2290,20 @@
           25
         ]
       },
-      "added_value": "Brief clarification of the current source passage and its argumentative role; additional primary-source context is separately disclosed.",
-      "simple": "His examples make an innocent person's actions an immediate lethal threat while excluding safer ways to stop it.",
-      "why_here": "He aims to show that some defensive killing may be permissible even when attackers are not personally blameworthy.",
-      "remember": "Imminent attack is the test, not malice.",
+      "added_value": "Clarifies the local concept and its role in the argument; optional original-source detail is separately disclosed where relevant.",
+      "simple": "The two examples stipulate that innocent persons are involved in imminent attacks and no alternative defence is available.",
+      "why_here": "For Moellendorf, the activity of unjust attacking can defeat the presumption against killing innocents even when personal blame is absent.",
+      "remember": "The stipulations are essential to the inference.",
       "sourceDepthId": "source-depth-h213-cases"
     },
     {
       "id": "h213-excuse",
       "chapter": "ch2-1-3",
-      "passage": "Bird notes Moellendorf assumes known attackers, imminent danger and no alternative to killing. T",
+      "passage": "Moellendorf's cases assume known attackers, imminent danger and no alternative to killing. It is not obvious that they justify war after a completed outrage or over nonlethal border crossings; an attack planned next week may permit arrest and protection. Sudden danger may excuse (العذر) killing without justifying it; civilian leaders declaring war seldom face soldiers' immediate emergency.",
       "text": "excuse",
       "kind": "Contextual explanation",
       "title": "Why does an excuse differ from moral permission?",
-      "explanation": "An excuse may lessen blame for someone's panicked act while admitting that the act remained wrong. Bird distinguishes this from calling killing itself the right choice, especially for distant officials planning war.",
+      "explanation": "Extreme stress may lessen blame for a reflexive act even if the act remains wrong. Civilian officials who decide on war rarely confront the immediate necessity experienced by soldiers.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, 2nd ed. (2019), chapter 11: War (supplied PDF page indices)",
@@ -2312,20 +2312,20 @@
           29
         ]
       },
-      "added_value": "Brief clarification of the current source passage and its argumentative role; additional primary-source context is separately disclosed.",
-      "simple": "An excuse may lessen blame for someone's panicked act while admitting that the act remained wrong.",
-      "why_here": "Bird distinguishes this from calling killing itself the right choice, especially for distant officials planning war.",
+      "added_value": "Clarifies the local concept and its role in the argument; optional original-source detail is separately disclosed where relevant.",
+      "simple": "Extreme stress may lessen blame for a reflexive act even if the act remains wrong.",
+      "why_here": "Civilian officials who decide on war rarely confront the immediate necessity experienced by soldiers.",
       "remember": "Excused conduct need not be justified.",
       "sourceDepthId": "source-depth-h213-command"
     },
     {
       "id": "h213-command",
       "chapter": "ch2-1-3",
-      "passage": "If culpable participation makes people targets, civilian officials who direct aggression may be",
+      "passage": "If unjust attacking defeats the presumption against killing, civilian officials who direct aggression may be more responsible than conscripts, challenging traditional civilian immunity. Whether just war is wholly congruent with ordinary morality remains unclear. Threatened civilians in London and Moscow motivate the realist challenge; its full treatment lies beyond the assigned excerpt.",
       "text": "civilian officials who direct aggression",
       "kind": "Contextual explanation",
-      "title": "Why do civilian planners create a problem for immunity?",
-      "explanation": "If participation in attacking defeats immunity, those authorising and organising a wrong attack may appear more involved than the soldiers they order. Bird asks whether this conflicts with the rule protecting civilians; he is not recommending their targeting.",
+      "title": "Why does civilian command create a problem for immunity?",
+      "explanation": "If participation in unjust attacking defeats the presumption against killing, the officials directing the aggression may be more responsible than the soldiers who obey. This puts Moellendorf's principle into tension with traditional civilian immunity; the consistency problem remains unresolved.",
       "source": {
         "author": "Colin Bird",
         "work": "An Introduction to Political Philosophy, 2nd ed. (2019), chapter 11: War (supplied PDF page indices)",
@@ -2333,9 +2333,9 @@
           29
         ]
       },
-      "added_value": "Brief clarification of the current source passage and its argumentative role; additional primary-source context is separately disclosed.",
-      "simple": "If participation in attacking defeats immunity, those authorising and organising a wrong attack may appear more involved than the soldiers they order.",
-      "why_here": "Bird asks whether this conflicts with the rule protecting civilians; he is not recommending their targeting.",
+      "added_value": "Clarifies the local concept and its role in the argument; optional original-source detail is separately disclosed where relevant.",
+      "simple": "If participation in unjust attacking defeats the presumption against killing, the officials directing the aggression may be more responsible than the soldiers who obey.",
+      "why_here": "This puts Moellendorf's principle into tension with traditional civilian immunity; the consistency problem remains unresolved.",
       "remember": "Responsibility and combatant status diverge.",
       "sourceDepthId": "source-depth-h213-command"
     },
