@@ -6,6 +6,7 @@ from html.parser import HTMLParser
 import json
 import re
 import subprocess
+from verify_borderline_el10_followup import reconstruct_before_followup
 ROOT=Path(__file__).resolve().parents[2]
 LEDGER=json.loads((ROOT/"src/docs/editorial/data/borderline_source_review_2026_12_02.json").read_text(encoding="utf-8"))
 ARCHIVE="src/archive/pre-borderline-source-review-2026-12-02"
@@ -19,7 +20,7 @@ def chapter(raw,key):
 def body(ch):
     return ch.split('<div class="chapter-body">',1)[1].split('<nav class="chapter-endnav"',1)[0]
 def reconstruct_before_borderline(path):
-    raw=(ROOT/path).read_text(encoding="utf-8")
+    raw=reconstruct_before_followup(path)
     prior=before(path)
     if path.startswith("src/chapters/"):
         for e in LEDGER["changes"]:

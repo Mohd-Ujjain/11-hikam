@@ -67,7 +67,7 @@ assert 'Original author: <strong>Dermot Moran</strong>' in chapter
 assert chapter.count('<h2 class="sec">')==7
 assert all(f'class="{k}"' not in body for k in ("box tip","checkpoint","hierarchy"))
 assert body.count('class="historical-timeline-event"')==4
-assert body.count('class="analogy"')==3 and 'Source thought experiment' in body and body.count('EL10 — ')==2
+assert body.count('class="analogy"')==5 and 'Source thought experiment' in body and body.count('EL10 — ')==4
 assert body.count('class="golden-quote"')==2
 assert body.count('class="concept-rel"')==0
 visible=re.sub(r'<details class="hikam-source-depth-inline"[\s\S]*?</details>',"",body)

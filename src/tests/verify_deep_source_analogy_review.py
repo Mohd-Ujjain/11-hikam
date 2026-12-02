@@ -6,6 +6,7 @@ import json
 import re
 import subprocess
 from verify_borderline_source_review import reconstruct_before_borderline
+from verify_borderline_el10_followup import reconstruct_before_followup
 ROOT=Path(__file__).resolve().parents[2]
 LEDGER=json.loads((ROOT/"src/docs/editorial/data/deep_source_analogy_review_2026_12_02.json").read_text(encoding="utf-8"))
 INVENTORY=json.loads((ROOT/"src/docs/editorial/data/deep_source_analogy_inventory_2026_12_02.json").read_text(encoding="utf-8"))
@@ -72,7 +73,7 @@ def main():
     reconstruct_before_deep("src/reading_companions.json")
     for e in LEDGER["changes"]:
         key=e["id"]; path=f"src/chapters/subtopic-{key.rsplit('-',1)[0]}.html"
-        prior=chapter(before(path),key); live=chapter((ROOT/path).read_text(encoding="utf-8"),key)
+        prior=chapter(before(path),key); live=chapter(reconstruct_before_followup(path),key)
         assert live.split('<div class="chapter-body">',1)[0]==prior.split('<div class="chapter-body">',1)[0],key
         assert live.split('<nav class="chapter-endnav"',1)[1]==prior.split('<nav class="chapter-endnav"',1)[1],key
         for pat in (r'<h[234]\b[^>]*>[\s\S]*?</h[234]>',r'<section class="hikam-source-depth-item" id="[^"]+"',r'<p class="hikam-source-depth-citation">[\s\S]*?</p>',r'<details class="hikam-source-depth-inline"[^>]*>',r'<p id="[^"]+"'):
@@ -84,7 +85,7 @@ def main():
         print("PASS exact scope",key)
     for item in INVENTORY:
         key=item["id"]; path=f"src/chapters/subtopic-{key.rsplit('-',1)[0]}.html"
-        live=chapter((ROOT/path).read_text(encoding="utf-8"),key)
+        live=chapter(reconstruct_before_followup(path),key)
         matches=[b for b in boxes(DEPTH.sub("",body(live))) if item["marker"] in plain(b)]
         if item["item"]=="King Arthur's computer":
             matches=[b for b in matches if "King Arthur" in plain(b)]
