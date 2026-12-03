@@ -432,10 +432,12 @@ table.comparison td strong{color:var(--ink);}
 /* ---------- Concept Relationships ---------- */
 .concept-rel{background:var(--white-card); border:1px solid var(--paper-line); padding:20px 24px; margin:22px 0; break-inside:avoid; border-radius:var(--radius-md);}
 .concept-rel .cr-title{font-family:var(--font-sans); font-size:11.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-soft); margin-bottom:14px; display:flex; align-items:center; gap:8px;}
-.rel-row{display:flex; align-items:center; gap:10px; padding:8px 0; border-bottom:1px dashed var(--paper-line); font-family:var(--font-sans); font-size:13.5px; flex-wrap:wrap;}
+.rel-row{display:flex; flex-direction:row; justify-content:start; align-items:center; gap:10px; padding:8px 0; border-bottom:1px dashed var(--paper-line); font-family:var(--font-sans); font-size:13.5px; flex-wrap:wrap;}
 .rel-row:last-child{border-bottom:none;}
 .rel-node{background:var(--parchment); border:1px solid var(--paper-line); padding:5px 11px; border-radius:var(--radius-sm); color:var(--ink); font-weight:600;}
-.rel-badge{padding:4px 10px; border-radius:20px; font-size:11px; letter-spacing:.04em; text-transform:uppercase; font-weight:700; white-space:nowrap;}
+.rel-badge{padding:4px 10px; border-radius:20px; font-size:11px; letter-spacing:.04em; text-transform:uppercase; font-weight:700; white-space:normal;}
+/* Flex items retain authored reading order in the inherited direction, even when wrapped. */
+.rel-row > .rel-node, .rel-row > .rel-badge{min-width:0; max-width:100%; overflow-wrap:anywhere;}
 .rel-badge.leads{background:hsl(var(--hue) 45% 92%); color:hsl(var(--hue) 55% 28%);}
 .rel-badge.contra{background:var(--c-mistake-bg); color:var(--c-mistake);}
 .rel-badge.support{background:var(--c-concept-bg); color:var(--c-concept);}
@@ -560,7 +562,7 @@ hr.rule{border:none; border-top:1px solid var(--paper-line); margin:38px 0;}
 .rtl .chapter-banner-inner{margin-left:0; margin-right:36px;}
 .rtl .chapter-stamp{right:auto; left:56px; transform:rotate(-9deg);}
 .rtl .in-this-chapter, .rtl .golden-quote, .rtl .box, .rtl .analogy,
-.rtl .concept-rel, .rtl .hierarchy, .rtl .checkpoint{border-left:none;}
+.rtl .hierarchy, .rtl .checkpoint{border-left:none;}
 .rtl .in-this-chapter{border-right:4px solid var(--ink);}
 .rtl .golden-quote{border-right:4px solid hsl(var(--hue) 45% 38%);}
 .rtl .box{border-right-width:5px; border-left-width:1px;}
@@ -570,7 +572,7 @@ hr.rule{border:none; border-top:1px solid var(--paper-line); margin:38px 0;}
 .rtl table.comparison th, .rtl table.comparison td{text-align:right;}
 /* caption stays centered in both directions (set on the base rule above),
    so no RTL override needed here -- deliberately absent, not forgotten. */
-.rtl .rel-row{flex-direction:row-reverse; justify-content:flex-end;}
+.rtl .rel-badge, .rtl .cr-title{letter-spacing:normal; text-transform:none;}
 .rtl .memlist li, .rtl .keydef-item, .rtl .rev-item{border-left:none;}
 .rtl .memlist li{border-right:3px solid hsl(var(--hue) 60% 55%);}
 .rtl p, .rtl li{line-height:1.9;} /* Arabic script wants more vertical breathing room */
@@ -2731,25 +2733,33 @@ hr.rule{border:none; border-top:1px solid var(--paper-line); margin:38px 0;}
   font:700 11.5px/1.5 var(--font-sans);
   letter-spacing:.12em;text-transform:uppercase;
 }
-.historical-timeline-events {list-style:none;margin:0;padding:0 0 0 9px;}
-.historical-timeline-event {
+.historical-timeline .historical-timeline-events {list-style:none;margin:0;padding:0;padding-inline-start:9px;}
+.historical-timeline .historical-timeline-event {
   position:relative;display:grid;grid-template-columns:minmax(95px,120px) minmax(0,1fr);
-  gap:12px;padding:0 0 19px 18px;
+  gap:12px;margin:0;padding:0;padding-block-end:19px;padding-inline-start:18px;
   border-inline-start:2px solid hsl(var(--hue) 42% 48%);
 }
-.historical-timeline-event:last-child {border-inline-start-color:transparent;padding-bottom:5px;}
+.historical-timeline .historical-timeline-event:last-child {border-inline-start-color:transparent;padding-block-end:5px;}
 .historical-timeline-event::before {
-  content:"";position:absolute;inset-inline-start:-6px;top:4px;
-  width:10px;height:10px;border-radius:50%;
+  content:"";position:absolute;inset-inline-start:-8px;top:4px;
+  box-sizing:border-box;width:14px;height:14px;border-radius:50%;
   background:hsl(var(--hue) 46% 45%);border:2px solid var(--white-card);
 }
 .historical-timeline-date {
   color:hsl(var(--hue) 52% 28%);font:700 13.5px/1.45 var(--font-sans);
 }
 .historical-timeline-description {font-size:14.5px;line-height:1.55;}
-@media(max-width:540px) {
+.historical-timeline-date, .historical-timeline-description {min-width:0;overflow-wrap:anywhere;}
+/* Use the same Arabic faces in reading, pagination measurement and print. */
+.rtl .historical-timeline-title, .rtl .historical-timeline-date {
+  font-family:var(--font-arabic-sans);letter-spacing:normal;text-transform:none;
+}
+.rtl .historical-timeline-title {font-size:12.5px;}
+.rtl .historical-timeline-date {font-size:14.5px;}
+.rtl .historical-timeline-description {font-family:var(--font-arabic);font-size:17px;line-height:1.75;}
+@media screen and (max-width:540px) {
   .historical-timeline {padding:17px 15px 8px;}
-  .historical-timeline-event {grid-template-columns:1fr;gap:2px;padding-inline-start:16px;}
+  .historical-timeline .historical-timeline-event {grid-template-columns:minmax(0,1fr);gap:2px;padding-inline-start:16px;}
 }
 
 /* Source Depth is not a Reading Companion. Native, intentionally opt-in
@@ -2932,9 +2942,7 @@ hr.rule{border:none; border-top:1px solid var(--paper-line); margin:38px 0;}
   .rtl .chapter-stamp,
   .rtl .toc-back,
   .rtl .endnav-btn,
-  .rtl .box .box-label .ico,
-  .rtl .historical-timeline-title,
-  .rtl .historical-timeline-date {
+  .rtl .box .box-label .ico {
     font-family:var(--font-arabic-sans);
     letter-spacing:normal;
     text-transform:none;
