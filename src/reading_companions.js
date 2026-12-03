@@ -45,7 +45,7 @@
     var value = document.createElement('span');
     value.className = 'hikam-companion-field-value';
     container.append(label, value);
-    return {container:container, value:value};
+    return {container:container, label:label, value:value};
   }
   var simpleField = contextField('In simple words', 'hikam-companion-simple');
   var whyField = contextField('Why this appears here', 'hikam-companion-why');
@@ -99,6 +99,10 @@
     popup.style.left = Math.round(left) + 'px';
     popup.style.top = Math.round(Math.max(edge, Math.min(y, h - size.height - edge))) + 'px';
   }
+  // Derive the interface language from the dossier, not the term or manifest's legacy label.
+  function chapterIsArabic(chapter) {
+    return !!chapter && (chapter.lang === 'ar' || chapter.dir === 'rtl' || chapter.classList.contains('rtl'));
+  }
   function show(button, keepOpen) {
     var item = records.get(button);
     if (!item) return;
@@ -106,7 +110,13 @@
     current = button; pinned = !!keepOpen;
     popup.dataset.pinned = pinned ? 'true' : 'false';
     closeButton.hidden = !pinned;
-    kind.textContent = item.kind;
+    var chapter = button.closest('.chapter');
+    var arabic = chapterIsArabic(chapter);
+    kind.textContent = arabic ? 'توضيح سياقي' : 'Contextual explanation';
+    simpleField.label.textContent = arabic ? 'بعبارة مبسطة' : 'In simple words';
+    whyField.label.textContent = arabic ? 'وجه وروده هنا' : 'Why this appears here';
+    rememberField.label.textContent = arabic ? 'تذكّر' : 'Remember';
+    closeButton.setAttribute('aria-label', arabic ? 'إغلاق التوضيح السياقي' : 'Close reading companion');
     heading.textContent = item.title;
     var isContextual = !!(item.simple && item.why_here && item.remember);
     detail.hidden = isContextual;
@@ -119,13 +129,12 @@
       whyField.value.textContent = item.why_here;
       rememberField.value.textContent = item.remember;
     }
-    var chapter = button.closest('.chapter');
     var hue = chapter && chapter.style.getPropertyValue('--hue').trim();
     if (hue && /^\d{1,3}$/.test(hue))
       popup.style.setProperty('--hikam-companion-accent', 'hsl(' + hue + ' 47% 34%)');
     else popup.style.removeProperty('--hikam-companion-accent');
-    popup.dir = chapter && (chapter.dir === 'rtl' || chapter.classList.contains('rtl')) ? 'rtl' : 'ltr';
-    popup.lang = chapter && chapter.getAttribute('lang') || 'en';
+    popup.dir = arabic ? 'rtl' : 'ltr';
+    popup.lang = arabic ? 'ar' : 'en';
     button.setAttribute('aria-expanded', 'true');
     button.setAttribute('aria-describedby', popup.id);
     popup.hidden = false;
@@ -167,7 +176,7 @@
     trigger.tabIndex = 0;
     trigger.textContent = after.nodeValue;
     trigger.dataset.companionId = item.id;
-    trigger.setAttribute('aria-label', item.text + ', reading companion available');
+    trigger.setAttribute('aria-label', item.text + (chapterIsArabic(chapter) ? '، يتوفر توضيح سياقي' : ', reading companion available'));
     trigger.setAttribute('aria-controls', popup.id);
     trigger.setAttribute('aria-expanded', 'false');
     after.parentNode.replaceChild(trigger, after);

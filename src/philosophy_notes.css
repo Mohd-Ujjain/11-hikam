@@ -2962,3 +2962,23 @@ hr.rule{border:none; border-top:1px solid var(--paper-line); margin:38px 0;}
 @media print {
   .hikam-source-depth-inline {display:none!important;}
 }
+
+/* Screen-only table role refinement: preserve semantic headers and the
+   existing chapter-hue tokens. Revision and printed tables are deferred. */
+@media screen {
+  .chapter-body table.comparison tbody th[scope="row"] {
+    background:hsl(var(--hue) 22% 96%);
+    border-bottom:1px solid var(--paper-line-soft);
+    vertical-align:top;
+    letter-spacing:normal;
+  }
+  .chapter-body table.comparison tbody tr:last-child th[scope="row"] {border-bottom:none;}
+  .chapter[lang="ar"] .chapter-body table.comparison caption {
+    font-family:var(--font-arabic-sans);font-size:13px;line-height:1.6;
+    letter-spacing:normal;text-transform:none;
+  }
+  .chapter[lang="ar"] .chapter-body table.comparison th {
+    font-family:var(--font-arabic-sans);font-size:14px;line-height:1.6;
+    letter-spacing:normal;text-transform:none;
+  }
+}
