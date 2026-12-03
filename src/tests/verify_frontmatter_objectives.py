@@ -17,7 +17,7 @@ QUESTIONS={
 }
 def audit(s):
     # Count only authored chapter frontmatter and body, not JS strings or other page templates.
-    chapters=re.findall(r'<section\b[^>]*class="chapter(?: [^"]*)?"[^>]*>[\s\S]*?<nav class="chapter-endnav"',s)
+    chapters=re.findall(r'<section\b[^>]*class="chapter(?: [^"]*)?"[^>]*\bid="ch\d+-\d+-\d+"[^>]*>[\s\S]*?<nav class="chapter-endnav"',s)
     assert len(chapters)==62,('chapter blocks',len(chapters))
     s='\n'.join(chapters)
     assert len(re.findall(r'class="chapter-source"',s))==62
