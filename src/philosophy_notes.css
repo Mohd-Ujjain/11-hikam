@@ -288,20 +288,20 @@ a.toc-topic-title:hover{color:var(--gold-deep); border-bottom-color:var(--gold-d
   min-height:210px;
 }
 .chapter-banner::after{
-  content:""; position:absolute; right:-60px; top:-60px; width:220px; height:220px; border-radius:50%;
+  content:""; position:absolute; inset-inline-end:-60px; top:-60px; width:220px; height:220px; border-radius:50%;
   background:radial-gradient(circle, hsla(var(--hue),70%,60%,.18), transparent 70%);
 }
 .chapter-tabnum{
-  position:absolute; left:0; top:0; bottom:0; width:46px;
+  position:absolute; inset-inline-start:0; top:0; bottom:0; width:46px;
   background:hsl(var(--hue) 42% 28%);
   display:flex; align-items:center; justify-content:center;
-  border-right:3px solid var(--gold);
+  border-inline-end:3px solid var(--gold);
 }
 .chapter-tabnum span{
   writing-mode:vertical-rl; transform:rotate(180deg);
   font-family:var(--font-sans); letter-spacing:.15em; font-size:13px; color:var(--gold-pale); font-weight:600;
 }
-.chapter-banner-inner{margin-left:36px;}
+.chapter-banner-inner{margin-inline-start:36px;min-width:0;}
 .chapter-kicker{font-family:var(--font-sans); font-size:11.5px; letter-spacing:.22em; text-transform:uppercase; color:var(--gold-pale); display:flex; gap:10px; align-items:center; max-width:560px; flex-wrap:wrap; row-gap:8px;}
 .chapter-kicker .dot{width:4px; height:4px; border-radius:50%; background:var(--gold);}
 /* Previously lived inside .chapter-kicker's flex row, pushed to the far right
@@ -324,12 +324,12 @@ a.toc-topic-title:hover{color:var(--gold-deep); border-bottom-color:var(--gold-d
 }
 .toc-back:hover{background:rgba(255,255,255,.18); color:#fff; border-color:rgba(255,255,255,.6);}
 .chapter-title{font-family:var(--font-display); font-weight:700; font-size:38px; line-height:1.12; margin:12px 0 8px; color:#fff; max-width:640px;}
-.chapter-source{font-family:var(--font-sans); font-size:12.5px; color:#B9C2D9; font-style:italic;}
+.chapter-source{font-family:var(--font-sans); font-size:12.5px; color:var(--parchment); font-style:italic; overflow-wrap:anywhere;}
 /* The author's name is emphasised within a DARK banner. Do not inherit the
    global strong{color:var(--ink)} intended for light chapter prose. */
 .chapter-source strong{color:inherit;}
 .chapter-stamp{
-  position:absolute; right:56px; top:38px; width:104px; height:104px; border-radius:50%;
+  position:absolute; inset-inline-end:56px; top:38px; width:104px; height:104px; border-radius:50%;
   border:1.5px dashed hsla(var(--hue),70%,75%,.7); outline:1px solid hsla(var(--hue),70%,75%,.4); outline-offset:4px;
   display:flex; align-items:center; justify-content:center; text-align:center; transform:rotate(9deg);
   font-family:var(--font-sans); color:hsla(var(--hue),70%,85%,.95); padding:8px;
@@ -339,11 +339,11 @@ a.toc-topic-title:hover{color:var(--gold-deep); border-bottom-color:var(--gold-d
 .chapter-body{padding:46px 60px 56px;}
 
 .in-this-chapter{
-  background:var(--white-card); border:1px solid var(--paper-line); border-left:4px solid var(--ink);
+  background:var(--white-card); border:1px solid var(--paper-line); border-inline-start:4px solid var(--ink);
   padding:22px 26px; margin-bottom:30px; border-radius:var(--radius-md);
 }
 .in-this-chapter h3{margin:0 0 10px; font-family:var(--font-sans); font-size:12.5px; letter-spacing:.16em; text-transform:uppercase; color:var(--ink-soft);}
-.in-this-chapter ol{margin:0; padding-left:20px;}
+.in-this-chapter ol{margin:0;padding:0;padding-inline-start:20px;}
 .in-this-chapter li{margin-bottom:6px; font-size:15px;}
 
 .golden-quote{
@@ -557,13 +557,10 @@ hr.rule{border:none; border-top:1px solid var(--paper-line); margin:38px 0;}
 .rtl .rel-row, .rtl table.comparison caption{
   font-family:var(--font-arabic-sans);
 }
-.rtl .chapter-tabnum{right:0; left:auto; border-right:none; border-left:3px solid var(--gold);}
 .rtl .chapter-tabnum span{writing-mode:vertical-rl; transform:rotate(0deg);}
-.rtl .chapter-banner-inner{margin-left:0; margin-right:36px;}
-.rtl .chapter-stamp{right:auto; left:56px; transform:rotate(-9deg);}
-.rtl .in-this-chapter, .rtl .golden-quote, .rtl .box, .rtl .analogy,
+.rtl .chapter-stamp{transform:rotate(-9deg);}
+.rtl .golden-quote, .rtl .box, .rtl .analogy,
 .rtl .hierarchy, .rtl .checkpoint{border-left:none;}
-.rtl .in-this-chapter{border-right:4px solid var(--ink);}
 .rtl .golden-quote{border-right:4px solid hsl(var(--hue) 45% 38%);}
 .rtl .box{border-right-width:5px; border-left-width:1px;}
 .rtl .h-node{border-left:none; border-right:3px solid hsl(var(--hue) 45% 45%); padding:9px 26px 9px 0; margin-left:0; margin-right:6px;}
@@ -602,6 +599,7 @@ hr.rule{border:none; border-top:1px solid var(--paper-line); margin:38px 0;}
 .rtl p, .rtl li{font-size:17.5px;}
 .rtl .chapter-title{font-size:44px;}
 .rtl .chapter-source{font-size:14px;}
+.rtl .in-this-chapter h3{font-family:var(--font-arabic-sans);letter-spacing:normal;text-transform:none;}
 .rtl h2.sec{font-size:30px;}
 .rtl h3.subsec{font-size:18.5px;}
 .rtl h4.subsub{font-size:15.5px;}
@@ -1790,7 +1788,7 @@ hr.rule{border:none; border-top:1px solid var(--paper-line); margin:38px 0;}
      independently-paginated zones — strip its screen box model entirely. */
   .chapter{max-width:none; margin:0; border:none; box-shadow:none;}
   .chapter-banner{padding:30px 44px 26px 44px;}
-  .chapter-banner-inner{margin-left:24px;}
+  .chapter-banner-inner{margin-inline-start:24px;}
   .chapter-map-pad{padding:22px 44px 0;}
   /* .chapter-body's inset is now DELIBERATELY DOUBLE-LAYERED, not left to
      @page margin alone: a browser's interactive print dialog offers its own
@@ -1889,11 +1887,15 @@ hr.rule{border:none; border-top:1px solid var(--paper-line); margin:38px 0;}
   .part-divider{min-height:297mm;}
 }
 
+/* Reserve the visible stamp column in screen frontmatter, not in A4 pagination. */
+@media screen and (min-width:721px){
+  .chapter-banner-inner{margin-inline-end:124px;}
+}
 @media screen and (max-width:720px){
   .page{padding:34px 20px;}
   .chapter-banner{padding:34px 24px 30px;}
   .chapter-tabnum{display:none;}
-  .chapter-banner-inner{margin-left:0;}
+  .chapter-banner-inner{margin-inline-start:0;}
   .chapter-map-pad{padding:24px 22px 4px;}
   .chapter-body{padding:30px 22px 40px;}
   .chapter-stamp{display:none;}
