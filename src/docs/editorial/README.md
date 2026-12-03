@@ -19,6 +19,8 @@ Read the binding and supporting documents in this order (the first two intellect
 
 The present pass implements documentation only. Chapter content, reader behavior, CSS, JavaScript and generated outputs have not been migrated by publishing these instructions. The whole-corpus scope of the policy must not be described as completed whole-corpus implementation.
 
+**Future logical-structure enrichment — 3 December 2026:** See the [whole-corpus logical structure audit and reading-by-reading future register](LOGICAL_STRUCTURE_CORPUS_AUDIT_AND_FUTURE_ENRICHMENT_2026_12_03.md). It covers every published reading, records 52 hierarchy gaps and five indented structures for source review, documents relationship direction and timeline findings, and defers intellectual enrichment until explicitly authorized. It does not replace the role protocol or claim any source-led migration.
+
 ## Preservation and revision boundaries
 
 **This permission does not authorize an independent judgment that the author’s position is unproved, generalized or unacceptable.**
