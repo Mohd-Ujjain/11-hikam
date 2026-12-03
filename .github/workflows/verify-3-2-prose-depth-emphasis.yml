@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.22'
+          python-version: '3.12'
       - run: python src/build.py
       - run: python src/build.py --check
       - run: python src/tests/verify_prose_depth_emphasis_3_2.py
