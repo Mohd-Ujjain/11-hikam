@@ -1,0 +1,55 @@
+name: Verify bilingual Companions and table presentation
+on:
+  push:
+    branches: ['reader/companion-localization-table-review-2026-12-03']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python src/build.py
+      - run: python src/build.py --check
+      - run: python src/tests/verify_companion_localization.py
+      - run: python src/tests/verify_reading_companions.py
+      - run: python src/tests/validate_structure.py
+      - run: python -m pip install playwright==1.57.0 pypdf==5.9.0
+      - run: python -m playwright install chromium
+      - name: Install intended Arabic fonts
+        run: |
+          sudo apt-get -o Acquire::Retries=2 -o Acquire::http::Timeout=20 update -qq
+          sudo apt-get -o Acquire::Retries=2 -o Acquire::http::Timeout=20 install -y fonts-hosny-amiri fonts-noto-core
+      - name: Verify localized popups, all table roles and representative A4
+        run: |
+          mkdir -p test-artifacts
+          git show 16dcbe707eb03c4d8e0a89e6b500a072fa659e45:index.html > test-artifacts/companion-base-index.html
+          python src/tests/browser_companion_localization.py
+          rm test-artifacts/companion-base-index.html
+      - name: Record exact verified generated outputs
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html src/philosophy_study_notes.html service-worker.js
+          if ! git diff --cached --quiet; then
+            git commit -m 'Generate verified bilingual Companion and table reader [skip ci]'
+            git push
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: companion-localization-verification
+          path: |
+            test-artifacts/companion-*.png
+            test-artifacts/companion-*-a4.pdf
+          if-no-files-found: ignore
+          retention-days: 7
