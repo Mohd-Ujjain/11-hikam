@@ -16,9 +16,13 @@ QUESTIONS={
     "<h2 class=\"sec\"><span class=\"secnum\">§VI</span>Conclusion — A Powerful but Unfinished Investigation</h2>": "Why is Aristotle’s attempt to reconcile being, change and intelligibility powerful yet unfinished?",
 }
 def audit(s):
+    # Count only authored chapter frontmatter and body, not JS strings or other page templates.
+    chapters=re.findall(r'<section\b[^>]*class="chapter(?: [^"]*)?"[^>]*>[\s\S]*?<nav class="chapter-endnav"',s)
+    assert len(chapters)==62,('chapter blocks',len(chapters))
+    s='\n'.join(chapters)
     assert len(re.findall(r'class="chapter-source"',s))==62
     assert OLD not in s
-    assert len(re.findall(r'<h2 class="sec"[^>]*>',s))==451
+    assert len(re.findall(r'<h2 class="sec"[^>]*>',s))==451,('headings',len(re.findall(r'<h2 class="sec"[^>]*>',s)))
     assert len(re.findall(r'class="section-objective"',s))==451
     assert len(re.findall(r'<h2 class="sec"[^>]*>[\s\S]*?</h2>\s*<div class="section-objective"',s))==451
     roads=re.findall(r'<div class="in-this-chapter"[^>]*>[\s\S]*?</ol>',s)
