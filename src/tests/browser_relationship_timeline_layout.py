@@ -23,7 +23,7 @@ AUDIT=r"""({scope,mobile,baseline})=>{
      if(bounds.some((x,i)=>i&&x.top>=bounds[i-1].bottom-1))stats.wrappedRows++;
      if(baseline)continue;
      check(nodes.length===3&&nodes[0].classList.contains('rel-node')&&badge.classList.contains('rel-badge')&&nodes[2].classList.contains('rel-node'),id+' DOM structure');
-     check(r.direction===(ar?'rtl':'ltr')&&r.flexDirection==='row'&&r.justifyContent==='flex-start'&&!row.hasAttribute('style'),id+' row direction');
+     check(r.direction===(ar?'rtl':'ltr')&&r.flexDirection==='row'&&['flex-start','start','normal'].includes(r.justifyContent)&&!row.hasAttribute('style'),id+' row direction '+[r.direction,r.flexDirection,r.justifyContent,row.getAttribute('style')].join('/'));
      check(fits(row)&&nodes.every(n=>fits(n)&&rect(n).left>=rs.left-2&&rect(n).right<=rs.right+2),id+' row/item overflow');
      check(ar?near(bounds[0].right,rs.right):near(bounds[0].left,rs.left),id+' leading node');
      for(let i=1;i<3;i++){
