@@ -1,0 +1,58 @@
+name: Verify relationship maps and historical timeline layout
+on:
+  push:
+    branches: ['reader/relationship-timeline-rtl-2026-12-03']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 3
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python src/build.py
+      - run: python src/build.py --check
+      - run: python src/tests/verify_relationship_timeline_layout.py --base 0bd67ccfe1763a4dfe61f7c4d5181682193ab307
+      - run: python src/tests/validate_structure.py
+      - run: python src/tests/verify_reading_companions.py
+      - run: python src/tests/verify_dossier_archive.py
+      - run: python -m pip install playwright==1.57.0 pypdf==5.9.0
+      - run: python -m playwright install chromium
+      - name: Install intended Arabic fonts
+        run: |
+          sudo apt-get -o Acquire::Retries=2 -o Acquire::http::Timeout=20 update -qq
+          sudo apt-get -o Acquire::Retries=2 -o Acquire::http::Timeout=20 install -y fonts-hosny-amiri fonts-noto-core
+          fc-match Amiri
+          fc-match 'Noto Sans Arabic'
+      - name: Verify all maps, timelines and selected A4
+        run: |
+          mkdir -p test-artifacts
+          git show 0bd67ccfe1763a4dfe61f7c4d5181682193ab307:index.html > test-artifacts/layout-base-index.html
+          python src/tests/browser_relationship_timeline_layout.py
+          rm test-artifacts/layout-base-index.html
+      - name: Record exact verified generated outputs
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html src/philosophy_study_notes.html service-worker.js
+          if ! git diff --cached --quiet; then
+            git commit -m 'Generate verified relationship and timeline layout [skip ci]'
+            git push
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: relationship-timeline-verification
+          path: |
+            test-artifacts/layout-*.png
+            test-artifacts/layout-*-a4.pdf
+          if-no-files-found: ignore
+          retention-days: 7
