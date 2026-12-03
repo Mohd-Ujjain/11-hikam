@@ -22,13 +22,28 @@ AUDIT=r"""selector=>{
  }
  return {counts,errors};
 }"""
-IDS=['ch1-1-1','ch1-1-2','ch2-2-3','ch3-4-4','ch3-6-1']
+IDS=['ch1-1-1','ch1-1-2','ch2-2-3','ch3-4-4','ch3-6-1','ch3-6-4']
 
 def screen(browser,url):
     for width in (390,1366):
         ctx=context(browser,width)
         page=load(ctx,url)
         page.evaluate('document.fonts.ready')
+        if width==390:
+            term=page.locator('#ch3-6-4 .analogy').last.locator('bdi').last
+            assert 'necessity' in term.text_content()
+            override=page.add_style_tag(content='@media screen and (max-width:720px){.analogy > .aico + div bdi[lang]{white-space:nowrap !important;overflow-wrap:normal !important;}}')
+            diagnostic=term.evaluate("""e=>{
+              const panel=e.closest('.analogy'), column=panel.children[1];
+              return {term:e.textContent, termWidth:e.getBoundingClientRect().width,
+                      columnWidth:column.clientWidth, overflow:column.scrollWidth-column.clientWidth};
+            }""")
+            print('Narrow-screen prior constraint:',diagnostic,flush=True)
+            assert diagnostic['overflow']>2,diagnostic
+            override.evaluate('(e)=>e.remove()')
+            corrected=term.evaluate("""e=>{const c=e.closest('.analogy').children[1];return c.scrollWidth-c.clientWidth}""")
+            assert corrected<=2,corrected
+            print('PASS 3.6.4 long technical gloss emergency wrap:',corrected,flush=True)
         report=page.evaluate(AUDIT,'section.chapter .analogy')
         assert report['counts']=={'default':88,'custom':80} and not report['errors'],report
         semantic=page.evaluate(ICON_AUDIT,'section.chapter .box')
