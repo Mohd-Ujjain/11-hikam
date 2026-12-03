@@ -1,0 +1,51 @@
+name: Verify screen-only chapter navigation
+on:
+  push:
+    branches: ['reader/screen-navigation-cleanup-2026-12-03']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python src/build.py
+      - run: python src/build.py --check
+      - run: python src/tests/verify_revision_visibility.py
+      - run: python -m pip install playwright==1.57.0 pypdf==5.9.0
+      - run: python -m playwright install chromium
+      - name: Verify actual reader navigation and independent PDF export
+        run: |
+          PYTHONPATH=src/tests python - <<'PY'
+          from browser_quality import site, sync_playwright, launch, screen_chapter_navigation, print_and_restore
+          with site() as url, sync_playwright() as p:
+              browser = launch(p)
+              try:
+                  screen_chapter_navigation(browser, url)
+                  print_and_restore(browser, url)
+              finally:
+                  browser.close()
+          PY
+      - name: Record exact verified generated outputs
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html src/philosophy_study_notes.html service-worker.js
+          if ! git diff --cached --quiet; then
+            git commit -m 'Generate verified screen navigation reader outputs [skip ci]'
+            git push
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screen-navigation-pdf-regression
+          path: test-artifacts/
+          if-no-files-found: ignore
+          retention-days: 7
