@@ -273,7 +273,7 @@ No new event-word maximum has been selected. Existing Arabic timeline font, spac
 
 > **This permission does not authorize an independent judgment that the author’s position is unproved, generalized or unacceptable.**
 
-A section objective states the actual question or purpose of the section immediately ahead. Keep it concise, intelligible and consistent with what the source discussion establishes. It is orientation, not a hidden checkpoint demanding an answer. No new objective-word limit has been selected; count objectives in the main-aid planning pool.
+Every main section heading, including conclusions, is immediately followed by one section objective. A section objective states the actual question or purpose of the section immediately ahead. Keep it concise, intelligible and consistent with what the source discussion establishes. It is orientation, not a hidden checkpoint demanding an answer. No new objective-word limit has been selected; count objectives in the main-aid planning pool.
 
 Each roadmap point contains **7–15 words**, including a **bold topic lead-in followed by a short, source-faithful preview**. The preview identifies the topic, relationship or question encountered in that part, in direct student-facing language under the [Direct Exposition protocol](DIRECT_EXPOSITION_AND_STUDENT_FACING_TEACHING_PROTOCOL.md). It need not narrate the author's acts of examining or explaining. It should help the reader anticipate the discussion rather than merely reproduce the section heading. The roadmap belongs to frontmatter and is outside the main-aid budget.
 
