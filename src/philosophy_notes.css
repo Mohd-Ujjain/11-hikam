@@ -2888,6 +2888,43 @@ hr.rule{border:none; border-top:1px solid var(--paper-line); margin:38px 0;}
 .chapter[lang="ar"] .hikam-source-depth-inline-content {
   font-family:var(--font-arabic);font-size:18px;
 }
+/* Arabic Source Depth: prose/title remain Amiri; explicit compact UI,
+   item-heading and citation font shorthands must not fall back to Latin. */
+@media screen {
+  .chapter[lang="ar"] .hikam-source-depth-inline .hikam-source-depth-mini,
+  .chapter[lang="ar"] .hikam-source-depth-inline .hikam-source-depth-hint,
+  .chapter[lang="ar"] .hikam-source-depth-inline-content .hikam-source-depth-item h4,
+  .chapter[lang="ar"] .hikam-source-depth-inline-content .hikam-source-depth-citation {
+    font-family:var(--font-arabic-sans);
+    letter-spacing:normal;
+    text-transform:none;
+  }
+
+  /* The Index is compact reader chrome, including dynamically marked
+     Arabic runs inside otherwise English or bilingual labels. */
+  #tocTree [lang="ar"] {
+    font-family:var(--font-arabic-sans);
+    letter-spacing:normal;
+    text-transform:none;
+  }
+  #tocTree .toc-section-link[lang="ar"] .reader-section-marker {
+    font-family:var(--font-sans);
+  }
+
+  /* Existing Arabic reader labels with explicit Latin declarations.
+     Only font selection/tracking changes; print typography is untouched. */
+  .rtl .chapter-source,
+  .rtl .chapter-stamp,
+  .rtl .toc-back,
+  .rtl .endnav-btn,
+  .rtl .box .box-label .ico,
+  .rtl .historical-timeline-title,
+  .rtl .historical-timeline-date {
+    font-family:var(--font-arabic-sans);
+    letter-spacing:normal;
+    text-transform:none;
+  }
+}
 @media (max-width:480px){
   .chapter-body .hikam-source-depth-inline > summary {padding:12px 10px;}
   .hikam-source-depth-inline-content {padding-inline:11px;}

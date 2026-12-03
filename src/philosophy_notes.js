@@ -426,6 +426,32 @@
     if(record!==false) wrap.dataset.manualSections=open?'true':'false';
   }
 
+  // The authored kickers may contain raw Arabic text, a marked Arabic span,
+  // or mixed English and Arabic. Mark Arabic runs only in the generated
+  // Index, keeping original text, existing language markup and LTR numbers.
+  function markIndexArabic(container){
+    var walker=document.createTreeWalker(container,NodeFilter.SHOW_TEXT);
+    var nodes=[];
+    for(var node=walker.nextNode();node;node=walker.nextNode()){
+      if(node.parentElement.closest('[lang="ar"]')) continue;
+      if(/\p{Script=Arabic}/u.test(node.nodeValue)) nodes.push(node);
+    }
+    nodes.forEach(function(node){
+      var runs=/[\p{Script_Extensions=Arabic}]+(?:[ \t\u00a0]+[\p{Script_Extensions=Arabic}]+)*/gu;
+      var fragment=document.createDocumentFragment(), cursor=0;
+      for(var match of node.nodeValue.matchAll(runs)){
+        fragment.appendChild(document.createTextNode(node.nodeValue.slice(cursor,match.index)));
+        var label=document.createElement('bdi');
+        label.lang='ar';label.dir='rtl';label.textContent=match[0];
+        fragment.appendChild(label);
+        cursor=match.index+match[0].length;
+      }
+      fragment.appendChild(document.createTextNode(node.nodeValue.slice(cursor)));
+      node.replaceWith(fragment);
+    });
+    container.querySelectorAll('[lang="ar"]:not([dir])').forEach(function(label){label.dir='rtl';});
+  }
+
   function buildTree(container){
     var topics={},order=[];
     chapters.forEach(function(c){
@@ -489,6 +515,7 @@
       });
       container.appendChild(topic);
     });
+    markIndexArabic(container);
   }
 
   // "All" means the complete four-level Topic > Sub-topic > Chapter > § tree.
