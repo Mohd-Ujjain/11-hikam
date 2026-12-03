@@ -76,6 +76,16 @@ The shared authored structure is `.box-label > .ico + .box-heading`, with `.box-
 
 The 819-box migration retains 460 existing descriptive-only titles and 146 titles previously paired with category prefixes; the 213 category-only headings receive 180 term-derived definition titles and 33 source-grounded central-concept titles. The exact non-heading bytes and all existing icon symbols are preserved. The current migration's scope is these five semantic boxes only; analogy, EL10, quotations, optional layers and revision headings are not renamed.
 
+
+
+### Analogy presentation and decorative icons — 3 December 2026
+
+The user authorizes a separate presentation-only pass for the 168 existing source illustrations and compiler/teaching analogies across 56 dossiers. Normalize every live container to `<div class="analogy"><div class="aico" aria-hidden="true"></div><div><div class="box-label">Existing provenance/title</div><p>Existing illustration</p></div></div>` (retain any existing additional body paragraphs and inline markup). The former .atext inline heading and .an-title variant are migrated to the shared heading and text wrapper. Preserve all source titles, page references, quoted speakers, body text, links, inline language markup and assigned provenance. Do not change the historical archives or infer provenance from a title, icon or container.
+
+The default icon is 💡, supplied by the shared CSS `.analogy > .aico:empty::before` rule, including print and no-JavaScript reading. Leave the decorative aria-hidden slot empty for the default. Override only with one pictogram that directly represents the concrete object of the comparison (for example 🚗 for the car manual, ⏰ for a clock, 🧭 for a compass). If there is no clearly superior icon, or choosing one object would misrepresent a multi-part example, retain the bulb. No abstract diamond, arrows or arbitrary category-specific icon variants. The corpus migration selects 80 explicit subject-specific pictograms and 88 default bulbs. Icon selection is presentation only, not a new source claim.
+
+Memory Aid is **not an analogy container**. Its only icons remain M / ذ, in the fixed semantic circle; no bulb, subject-specific pictogram or analogue layout is used for Memory Aid. Source illustration and EL10 share the separate analogy layout and bulb fallback but remain different intellectual roles, identifiable through their existing source/teaching headings and actual provenance. Retain credited comparisons from other works as credited, including the separate Frege essay. This is not a new provenance, source-fidelity or EL10 word-limit audit; do not silently reclassify ambiguous or historical labels. The two provenance roles do not require different icons or new colours. Preserve the existing analogy palette, spacing, print boundaries and semantic box design.
+
 ## Cross-component contrast and hue allocation
 
 **This permission does not authorize an independent judgment that the author’s position is unproved, generalized or unacceptable.**

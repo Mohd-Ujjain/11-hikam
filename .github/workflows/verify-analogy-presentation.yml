@@ -1,0 +1,60 @@
+name: Verify corpus-wide analogy presentation
+on:
+  push:
+    branches: ['reader/analogy-presentation-2026-12-03']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python src/build.py
+      - run: python src/build.py --check
+      - run: python src/tests/verify_analogy_presentation.py --base 7b2c7018773643eb0a5e74ed73274c6eac92cfa8
+      - run: python src/tests/verify_callout_headings.py
+      - run: python src/tests/validate_structure.py
+      - run: python src/tests/verify_dossier_archive.py
+      - run: python src/tests/verify_reading_companions.py
+      - run: python -m pip install playwright==1.57.0 pypdf==5.9.0
+      - run: python -m playwright install chromium
+      - name: Install Arabic and pictogram fonts
+        run: |
+          sudo apt-get -o Acquire::Retries=2 -o Acquire::http::Timeout=20 update -qq
+          sudo apt-get -o Acquire::Retries=2 -o Acquire::http::Timeout=20 install -y fonts-hosny-amiri fonts-noto-core fonts-noto-color-emoji
+          fc-match Amiri
+          fc-match 'Noto Sans Arabic'
+          fc-match 'Noto Color Emoji'
+      - name: Verify analogy layouts and selected print
+        run: |
+          mkdir -p test-artifacts
+          git show 7b2c7018773643eb0a5e74ed73274c6eac92cfa8:index.html > test-artifacts/analogy-base-index.html
+          python src/tests/browser_analogy_presentation.py
+          rm test-artifacts/analogy-base-index.html
+      - name: Record exact verified generated outputs
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html src/philosophy_study_notes.html service-worker.js
+          if ! git diff --cached --quiet; then
+            git commit -m 'Generate verified analogy presentation [skip ci]'
+            git push
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: analogy-presentation-verification
+          path: |
+            test-artifacts/analogy-*.png
+            test-artifacts/analogy-*-a4.pdf
+          if-no-files-found: ignore
+          retention-days: 7
