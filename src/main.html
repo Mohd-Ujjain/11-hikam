@@ -11,7 +11,7 @@ try {
     document.documentElement.classList.add('reader-hide-revisions');
 } catch (error) { /* Reading remains available when device storage is blocked. */ }
 </script>
-<meta name="description" content="11AM Hikam — a bilingual Arabic and English academic philosophy dossier with 46 chapters, revision tools and offline reading.">
+<meta name="description" content="11AM Hikam — a bilingual Arabic and English study edition covering philosophy, politics, metaphysics and religious study, revision tools and offline reading.">
 <meta name="theme-color" content="#132239">
 <meta name="application-name" content="11AM — Takhassus Hikam Dossier">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -159,7 +159,7 @@ try {
     <div class="toc-print-panel">
       <label for="tocPrintRange">Chapters to print</label>
       <input type="text" id="tocPrintRange" placeholder="e.g. 8-10,1,15" autocomplete="off" aria-describedby="tocPrintHint tocPrintPreview tocPrintError">
-      <p class="hint" id="tocPrintHint">Use the <strong>#</strong> numbers below. Ranges and individual chapters print <strong>in the order entered</strong> (for example, 8-10,1).</p>
+      <p class="hint" id="tocPrintHint">Use the <strong>#</strong> print selection numbers in the Index tab. Each identifies a dossier independently of its curriculum number and the page numbers in the exported PDF. Ranges and individual chapters print <strong>in the order entered</strong> (for example, 8-10,1).</p>
       <label class="toc-print-option"><input type="checkbox" id="tocPrintRevision" checked> Include chapter revision pages</label>
       <p class="toc-print-preview" id="tocPrintPreview" role="status" aria-live="polite"></p>
       <p class="toc-print-error" id="tocPrintError"></p>
@@ -189,18 +189,16 @@ try {
 <div class="page cover">
   <div class="cover-top">
     <span>11AM · Takhassus Hikam Dossier</span>
-    <span>Vol. I &amp; II</span>
   </div>
 
   <div class="cover-main">
     <div class="cover-seal">
-      <span class="s1">Est.</span>
       <span class="s2">Φ</span>
       <span class="s3">Philosophy</span>
     </div>
-    <div class="cover-eyebrow">A Premium Revision Guide</div>
+    <div class="cover-eyebrow">Arabic–English Study Edition</div>
     <h1 class="cover-title">Philosophy<br><em>The Complete Dossier</em></h1>
-    <p class="cover-sub">Twentieth-Century Thought &amp; the Foundations of Political Philosophy</p>
+    <p class="cover-sub">Twentieth-Century Philosophy, Politics, Metaphysics and Religious Study</p>
   </div>
 
   <div class="cover-parts">
@@ -208,25 +206,24 @@ try {
       <div class="pk">Topic 1 · Sub-topic 1.1</div>
       <h3><span class="ar" lang="ar">المدخل</span></h3>
       <div class="pk-en">Introduction to Philosophy</div>
-      <p>One sub-topic — 20th-Century Philosophy. Five dossiers from Husserl and Frege to Sartre, Foucault, Derrida, and the modern crisis of meaning.</p>
+      <p>Five readings trace twentieth-century philosophy through its changing methods, debates in moral philosophy and the philosophy of science, the work of Sartre, Foucault and Derrida, and the question of how knowledge relates to wisdom.</p>
     </div>
     <div class="cover-part-card gold">
       <div class="pk">Topic 2 · Sub-topics 2.1 – 2.2</div>
       <h3><span class="ar" lang="ar">القضايا الفلسفية</span></h3>
       <div class="pk-en">Philosophical Ideas</div>
-      <p><strong>2.1 <span class="ar" lang="ar">السياسة</span> · Politics</strong> — eight dossiers: justification, the common good, war, democracy, liberty, individualism, the evolution of political science, and Plato's utopia. <strong>2.2 <span class="ar" lang="ar">الميتافيزيقا</span> · Metaphysics</strong> — six dossiers: the nature of being, its traditional fourfold division, Islamic &amp; Christian metaphysics, and Aristotle's <em>Metaphysics</em>.</p>
+      <p>Political philosophy asks how authority, war and the limits of liberty can be justified. Metaphysics examines being and first principles, the traditional divisions of inquiry, and the interpretation of Aristotle in Islamic, Christian and modern scholarship.</p>
     </div>
     <div class="cover-part-card">
       <div class="pk">Topic 3 · Sub-topics 3.1 – 3.8</div>
       <h3><span class="ar" lang="ar">الدراسة المذهبية</span></h3>
       <div class="pk-en">Religious Study</div>
-      <p><strong>3.1 Philosophy &amp; Religion</strong> — five dossiers, complete: the human roots of belief, philosophy's toolbox against religion's diagnosis-and-cure, God from Feuerbach to Plantinga, and a critical study of the materialist theories of religion's origin. <strong>3.2 Arguments for God</strong> — eight dossiers, complete: innate disposition, the moral argument, fine-tuning, the argument from creation (kalam), an anatomy of New Atheism, two objection-and-rebuttal dossiers, and a closing premodern corrective on mythos, logos, and the "knack" of faith. <strong>3.3 The New Atheism</strong> — seven reading dossiers are ready. <strong>3.4 Design &amp; Evolution</strong> — seven of nine dossiers now ready: an Arabic critique of Darwinism in <em>جدلية الإلحاد والدين</em>, and six English studies of molecular machinery, the design inference, evolutionary scope and the origin of life. The contents below list the assigned readings on evil, prophecy, ethics, and the relationship between science and religion.</p>
+      <p>The readings begin with philosophy and religion, arguments for God, and the New Atheism. They then examine design and evolution, the problem of evil, prophecy and revelation, the foundations of morality, and accounts of conflict and cooperation between science and religion.</p>
     </div>
   </div>
 
   <div class="cover-bottom">
-    <span>Compiled &amp; Redesigned Study Edition</span>
-    <span>For Examination Revision Only</span>
+    <a href="#t1">Begin with Topic 1 →</a>
   </div>
 </div>
 
@@ -241,17 +238,17 @@ try {
 <!-- ============================================================ -->
 <div class="page" id="toc">
   <h2 class="sec" style="border-color:var(--ink);"><span class="secnum" style="background:var(--gold-pale); color:var(--gold-deep); border-color:var(--gold);">Contents</span> Table of Dossiers</h2>
-  <p class="toc-note">Every entry below, and every "↑ Contents" link throughout the book, is a live clickable link — both on screen and inside an exported PDF. This edition does not display page numbers next to each entry: that specific feature (resolving a link to the page number it points to) needs a dedicated PDF renderer that Chrome's own built-in "Print to PDF" doesn't include, so the column is intentionally left blank here rather than showing a number that may not match.</p>
+  <p class="toc-note">Select a curriculum number or title to open its dossier in the PDF. Use the Contents link in a dossier to return here.</p>
 
   <div class="toc-topic">
     <a class="toc-topic-title" href="#t1"><span class="tt-num">Topic 1</span><span class="ar" lang="ar">المدخل</span><span class="tt-en">Introduction to Philosophy</span></a>
     <div class="toc-part">
       <div class="toc-part-title">Sub-topic 1.1 — 20th-Century Philosophy (<span class="ar" lang="ar">فلسفة القرن العشرين</span>)</div>
-      <a class="toc-item" href="#ch1-1-1"><span class="tn">1.1.1</span><span class="tt">Towards an Assessment of Twentieth-Century Philosophy</span><span class="ts">Dermot Moran · Routledge</span></a>
-      <a class="toc-item" href="#ch1-1-2"><span class="tn">1.1.2</span><span class="tt">Twentieth-Century Moral Philosophy</span><span class="ts">Rowland Stout · Routledge</span></a>
-      <a class="toc-item" href="#ch1-1-3"><span class="tn">1.1.3</span><span class="tt">Philosophy of Science</span><span class="ts">Blackwell</span></a>
-      <a class="toc-item" href="#ch1-1-4"><span class="tn">1.1.4</span><span class="tt">Sartre, Foucault and Derrida</span><span class="ts">Blackwell</span></a>
-      <a class="toc-item" href="#ch1-1-5"><span class="tn">1.1.5</span><span class="tt">The Gap Between Knowledge and Wisdom</span><span class="ts">Simon Critchley · Continental Philosophy</span></a>
+      <a class="toc-item" href="#ch1-1-1"><span class="tn">1.1.1</span><span class="tt">Towards an Assessment of Twentieth-Century Philosophy</span><span class="ts">Dermot Moran</span></a>
+      <a class="toc-item" href="#ch1-1-2"><span class="tn">1.1.2</span><span class="tt">Twentieth-Century Moral Philosophy</span><span class="ts">Rowland Stout</span></a>
+      <a class="toc-item" href="#ch1-1-3"><span class="tn">1.1.3</span><span class="tt">Philosophy of Science</span><span class="ts">David Papineau</span></a>
+      <a class="toc-item" href="#ch1-1-4"><span class="tn">1.1.4</span><span class="tt">Sartre, Foucault and Derrida</span><span class="ts">Gary Gutting</span></a>
+      <a class="toc-item" href="#ch1-1-5"><span class="tn">1.1.5</span><span class="tt">The Gap Between Knowledge and Wisdom</span><span class="ts">Simon Critchley</span></a>
     </div>
   </div>
 
@@ -259,38 +256,38 @@ try {
     <a class="toc-topic-title" href="#t2"><span class="tt-num">Topic 2</span><span class="ar" lang="ar">القضايا الفلسفية</span><span class="tt-en">Philosophical Ideas</span></a>
     <div class="toc-part">
       <div class="toc-part-title">Sub-topic 2.1 — Politics (<span class="ar" lang="ar">السياسة</span>)</div>
-      <a class="toc-item" href="#ch2-1-1"><span class="tn">2.1.1</span><span class="tt">Introduction</span><span class="ts">Colin Bird · Cambridge</span></a>
-      <a class="toc-item" href="#ch2-1-2"><span class="tn">2.1.2</span><span class="tt">The Common Good</span><span class="ts">Colin Bird · Cambridge</span></a>
-      <a class="toc-item" href="#ch2-1-3"><span class="tn">2.1.3</span><span class="tt">War</span><span class="ts">Colin Bird · Cambridge</span></a>
-      <a class="toc-item" href="#ch2-1-4"><span class="tn">2.1.4</span><span class="tt">Introduction &amp; Who Should Rule?</span><span class="ts">Jonathan Wolff · Oxford</span></a>
-      <a class="toc-item" href="#ch2-1-5"><span class="tn">2.1.5</span><span class="tt">The Place of Liberty</span><span class="ts">Jonathan Wolff · Oxford</span></a>
-      <a class="toc-item" href="#ch2-1-6"><span class="tn">2.1.6</span><span class="tt">Individualism, Justice, Feminism</span><span class="ts">Oxford</span></a>
-      <a class="toc-item" href="#ch2-1-7"><span class="tn">2.1.7</span><span class="tt ar" lang="ar">تطور علم السياسة</span><span class="ts">Brief</span></a>
-      <a class="toc-item" href="#ch2-1-8"><span class="tn">2.1.8</span><span class="tt ar" lang="ar">أفلاطون والمدينة الفاضلة</span><span class="ts">Brief</span></a>
+      <a class="toc-item" href="#ch2-1-1"><span class="tn">2.1.1</span><span class="tt">Introduction</span><span class="ts">Colin Bird</span></a>
+      <a class="toc-item" href="#ch2-1-2"><span class="tn">2.1.2</span><span class="tt">The Common Good</span><span class="ts">Colin Bird</span></a>
+      <a class="toc-item" href="#ch2-1-3"><span class="tn">2.1.3</span><span class="tt">War</span><span class="ts">Colin Bird</span></a>
+      <a class="toc-item" href="#ch2-1-4"><span class="tn">2.1.4</span><span class="tt">Introduction &amp; Who Should Rule?</span><span class="ts">Jonathan Wolff</span></a>
+      <a class="toc-item" href="#ch2-1-5"><span class="tn">2.1.5</span><span class="tt">The Place of Liberty</span><span class="ts">Jonathan Wolff</span></a>
+      <a class="toc-item" href="#ch2-1-6"><span class="tn">2.1.6</span><span class="tt">Individualism, Justice, Feminism</span><span class="ts">Jonathan Wolff</span></a>
+      <a class="toc-item" href="#ch2-1-7"><span class="tn">2.1.7</span><span class="tt ar" lang="ar">تطور علم السياسة</span><span class="ts">Author unnamed in excerpt</span></a>
+      <a class="toc-item" href="#ch2-1-8"><span class="tn">2.1.8</span><span class="tt ar" lang="ar">أفلاطون والمدينة الفاضلة</span><span class="ts">Author unnamed in excerpt</span></a>
     </div>
     <div class="toc-part">
       <div class="toc-part-title">Sub-topic 2.2 — Metaphysics (<span class="ar" lang="ar">الميتافيزيقا</span>)</div>
-      <a class="toc-item" href="#ch2-2-1"><span class="tn">2.2.1</span><span class="tt ar" lang="ar">ما الميتافيزيقا</span><span class="ts">Brief</span></a>
-      <a class="toc-item" href="#ch2-2-2"><span class="tn">2.2.2</span><span class="tt ar" lang="ar">التقسيم التقليدي للميتافيزيقا</span><span class="ts">Brief</span></a>
-      <a class="toc-item" href="#ch2-2-3"><span class="tn">2.2.3</span><span class="tt ar" lang="ar">الميتافيزيقا عند فلاسفة الإسلام والمسيحية</span><span class="ts">Brief</span></a>
-      <a class="toc-item" href="#ch2-2-4"><span class="tn">2.2.4</span><span class="tt ar" lang="ar">أرسطوطاليس والميتافيزيقا</span><span class="ts">Brief</span></a>
-      <a class="toc-item" href="#ch2-2-5"><span class="tn">2.2.5</span><span class="tt">The Structure of Aristotle's Metaphysics</span><span class="ts">Introduction</span></a>
-      <a class="toc-item" href="#ch2-2-6"><span class="tn">2.2.6</span><span class="tt">Substance, Change and Intelligibility</span><span class="ts">Introduction</span></a>
+      <a class="toc-item" href="#ch2-2-1"><span class="tn">2.2.1</span><span class="tt ar" lang="ar">ما الميتافيزيقا</span><span class="ts">Author unnamed in excerpt</span></a>
+      <a class="toc-item" href="#ch2-2-2"><span class="tn">2.2.2</span><span class="tt ar" lang="ar">التقسيم التقليدي للميتافيزيقا</span><span class="ts">Author unnamed in excerpt</span></a>
+      <a class="toc-item" href="#ch2-2-3"><span class="tn">2.2.3</span><span class="tt ar" lang="ar">الميتافيزيقا عند فلاسفة الإسلام والمسيحية</span><span class="ts">Author unnamed in excerpt</span></a>
+      <a class="toc-item" href="#ch2-2-4"><span class="tn">2.2.4</span><span class="tt ar" lang="ar">أرسطوطاليس والميتافيزيقا</span><span class="ts">Author unnamed in excerpt</span></a>
+      <a class="toc-item" href="#ch2-2-5"><span class="tn">2.2.5</span><span class="tt">The Structure of Aristotle's Metaphysics</span><span class="ts">W. D. Ross</span></a>
+      <a class="toc-item" href="#ch2-2-6"><span class="tn">2.2.6</span><span class="tt">Substance, Change and Intelligibility</span><span class="ts">Hugh Lawson-Tancred</span></a>
     </div>
   </div>
 
   <div class="toc-topic">
     <a class="toc-topic-title" href="#t3"><span class="tt-num">Topic 3</span><span class="ar" lang="ar">الدراسة المذهبية</span><span class="tt-en">Religious Study</span></a>
     <div class="toc-part">
-      <div class="toc-part-title">Sub-topic 3.1 — Philosophy &amp; Religion</div>
-      <a class="toc-item" href="#ch3-1-1"><span class="tn">3.1.1</span><span class="tt">Introduction: Philosophy and Religion</span><span class="ts">Kellenberger</span></a>
-      <a class="toc-item" href="#ch3-1-2"><span class="tn">3.1.2</span><span class="tt">What is philosophy? What is religion? What is philosophy of religion?</span><span class="ts">Yandell</span></a>
+      <div class="toc-part-title">Sub-topic 3.1 — Philosophy &amp; Religion (<span class="ar" lang="ar">الفلسفة والدين</span>)</div>
+      <a class="toc-item" href="#ch3-1-1"><span class="tn">3.1.1</span><span class="tt">Introduction: Philosophy and Religion</span><span class="ts">James Kellenberger</span></a>
+      <a class="toc-item" href="#ch3-1-2"><span class="tn">3.1.2</span><span class="tt">What is philosophy? What is religion? What is philosophy of religion?</span><span class="ts">Keith E. Yandell</span></a>
       <a class="toc-item" href="#ch3-1-3"><span class="tn">3.1.3</span><span class="tt">God</span><span class="ts">Anthony Kenny</span></a>
       <a class="toc-item" href="#ch3-1-4"><span class="tn">3.1.4</span><span class="tt ar" lang="ar">نظريات حول نشوء الدين: دراسة تحليلية نقدية</span><span class="ts ar" lang="ar">سامر توفيق عجمي</span></a>
       <a class="toc-item" href="#ch3-1-5"><span class="tn">3.1.5</span><span class="tt ar" lang="ar">الاعتراضات الإجمالية التي اعترض بها الناقدون على الأديان</span><span class="ts ar" lang="ar">سلطان بن عبد الرحمن العميري</span></a>
     </div>
     <div class="toc-part">
-      <div class="toc-part-title">Sub-topic 3.2 — Arguments for God</div>
+      <div class="toc-part-title">Sub-topic 3.2 — Arguments for God (<span class="ar" lang="ar">أدلة وجود الله</span>)</div>
       <a class="toc-item" href="#ch3-2-1"><span class="tn">3.2.1</span><span class="tt ar" lang="ar">تمهيد — برهان النزوع الفطري</span><span class="ts ar" lang="ar">سامي عامري</span></a>
       <a class="toc-item" href="#ch3-2-2"><span class="tn">3.2.2</span><span class="tt ar" lang="ar">البرهان الأخلاقي</span><span class="ts ar" lang="ar">سامي عامري</span></a>
       <a class="toc-item" href="#ch3-2-3"><span class="tn">3.2.3</span><span class="tt ar" lang="ar">برهان الضبط الدقيق</span><span class="ts ar" lang="ar">سامي عامري</span></a>
@@ -301,8 +298,7 @@ try {
       <a class="toc-item" href="#ch3-2-8"><span class="tn">3.2.8</span><span class="tt">Introduction (The Case for God)</span><span class="ts">Karen Armstrong</span></a>
     </div>
     <div class="toc-part">
-      <div class="toc-part-title">Sub-topic 3.3 — The New Atheism</div>
-      <div class="toc-forthcoming"><span class="tn">3.3.1</span><span class="tt">Index of Famous Atheists' Books</span></div>
+      <div class="toc-part-title">Sub-topic 3.3 — The New Atheism (<span class="ar" lang="ar">الإلحاد الجديد</span>)</div>
       <a class="toc-item" href="#ch3-3-2"><span class="tn">3.3.2</span><span class="tt ar" lang="ar">اختراق عقل: دلائل الإيمان في مواجهة شبهات الملحدين والمتشككين</span><span class="ts ar" lang="ar">أحمد إبراهيم</span></a>
       <a class="toc-item" href="#ch3-3-3"><span class="tn">3.3.3</span><span class="tt ar" lang="ar">جدلية الإلحاد والدين</span><span class="ts ar" lang="ar">علي آل محسن</span></a>
       <a class="toc-item" href="#ch3-3-4"><span class="tn">3.3.4</span><span class="tt ar" lang="ar">فمن خلق الله؟</span><span class="ts ar" lang="ar">سامي عامري</span></a>
@@ -312,8 +308,7 @@ try {
       <a class="toc-item" href="#ch3-3-8"><span class="tn">3.3.8</span><span class="tt">The Monkey Machine</span><span class="ts">John C. Lennox</span></a>
     </div>
     <div class="toc-part">
-      <div class="toc-part-title">Sub-topic 3.4 — Design &amp; Evolution</div>
-      <div class="toc-forthcoming"><span class="tn">3.4.1</span><span class="tt ar" lang="ar">الاقتباسات النورانية 1446هـ — المجلس الأول</span></div>
+      <div class="toc-part-title">Sub-topic 3.4 — Design &amp; Evolution (<span class="ar" lang="ar">التصميم والتطور</span>)</div>
       <a class="toc-item" href="#ch3-4-2"><span class="tn">3.4.2</span><span class="tt ar" lang="ar">برهان النظم في عالم الأحياء — هل يتحدى التطور وجود الله؟</span><span class="ts ar" lang="ar">سامي عامري</span></a>
       <a class="toc-item" href="#ch3-4-3"><span class="tn">3.4.3</span><span class="tt ar" lang="ar">نظرية داروين (جدلية الإلحاد والدين)</span><span class="ts ar" lang="ar">علي آل محسن</span></a>
       <a class="toc-item" href="#ch3-4-4"><span class="tn">3.4.4</span><span class="tt">Introduction + Part One — A Black Box under the Microscope</span><span class="ts">Michael J. Behe</span></a>
@@ -324,14 +319,14 @@ try {
       <a class="toc-item" href="#ch3-4-9"><span class="tn">3.4.9</span><span class="tt">The Origin of Life</span><span class="ts">John C. Lennox</span></a>
     </div>
     <div class="toc-part">
-      <div class="toc-part-title">Sub-topic 3.5 — The Problem of Evil</div>
+      <div class="toc-part-title">Sub-topic 3.5 — The Problem of Evil (<span class="ar" lang="ar">مشكلة الشر</span>)</div>
       <a class="toc-item" href="#ch3-5-1"><span class="tn">3.5.1</span><span class="tt ar" lang="ar">مشكلة الشر ووجود الله</span><span class="ts ar" lang="ar">سامي عامري</span></a>
       <a class="toc-item" href="#ch3-5-2"><span class="tn">3.5.2</span><span class="tt ar" lang="ar">اختراق عقل: دلائل الإيمان في مواجهة شبهات الملحدين والمتشككين</span><span class="ts ar" lang="ar">أحمد إبراهيم</span></a>
       <a class="toc-item" href="#ch3-5-3"><span class="tn">3.5.3</span><span class="tt ar" lang="ar">شبهات وجود الشرور والنقص في العالم الدنيوي (١–٢)</span><span class="ts ar" lang="ar">مركز المعارف للمناهج والمتون التعليمية</span></a>
       <a class="toc-item" href="#ch3-5-4"><span class="tn">3.5.4</span><span class="tt ar" lang="ar">إجابة ابن سينا عن مفارقة العناية الإلهية والشر في العالم</span><span class="ts ar" lang="ar">محمد محمد رضائي وحسين رهنمائي</span></a>
     </div>
     <div class="toc-part">
-      <div class="toc-part-title">Sub-topic 3.6 — Prophecy &amp; Polemics</div>
+      <div class="toc-part-title">Sub-topic 3.6 — Prophecy &amp; Polemics (<span class="ar" lang="ar">النبوة وشبهاتها</span>)</div>
       <a class="toc-item" href="#ch3-6-1"><span class="tn">3.6.1</span><span class="tt ar" lang="ar">براهين النبوة</span><span class="ts ar" lang="ar">سامي عامري</span></a>
       <a class="toc-item" href="#ch3-6-2"><span class="tn">3.6.2</span><span class="tt ar" lang="ar">عالم دون أنبياء!</span><span class="ts ar" lang="ar">حسين أحمد الخشن</span></a>
       <a class="toc-item" href="#ch3-6-3"><span class="tn">3.6.3</span><span class="tt ar" lang="ar">ما هي الحاجة إلى الدين؟</span><span class="ts ar" lang="ar">علي آل محسن</span></a>
@@ -340,16 +335,15 @@ try {
       <a class="toc-item" href="#ch3-6-6"><span class="tn">3.6.6</span><span class="tt ar" lang="ar">أهمّيّة الدين وشبهات النبوّة وأصل الدين</span><span class="ts ar" lang="ar">مركز المعارف للمناهج والمتون التعليمية</span></a>
     </div>
     <div class="toc-part">
-      <div class="toc-part-title">Sub-topic 3.7 — Religion &amp; Ethics</div>
+      <div class="toc-part-title">Sub-topic 3.7 — Religion &amp; Ethics (<span class="ar" lang="ar">الدين والأخلاق</span>)</div>
       <a class="toc-item" href="#ch3-7-1"><span class="tn">3.7.1</span><span class="tt ar" lang="ar">الادعاء بأن الأديان تفسد الأخلاق الإنسانية</span><span class="ts ar" lang="ar">سلطان بن عبد الرحمن العميري</span></a>
       <a class="toc-item" href="#ch3-7-2"><span class="tn">3.7.2</span><span class="tt ar" lang="ar">الدين والأخلاق</span><span class="ts ar" lang="ar">محمد باقر السيستاني</span></a>
       <a class="toc-item" href="#ch3-7-3"><span class="tn">3.7.3</span><span class="tt ar" lang="ar">منشأ الأخلاق والكتاب الصالح</span><span class="ts ar" lang="ar">أيمن المصري</span></a>
     </div>
     <div class="toc-part">
-      <div class="toc-part-title">Sub-topic 3.8 — Science &amp; Religion</div>
-      <div class="toc-forthcoming"><span class="tn">3.8.1</span><span class="tt ar" lang="ar">الاقتباسات النورانية 1447هـ</span></div>
+      <div class="toc-part-title">Sub-topic 3.8 — Science &amp; Religion (<span class="ar" lang="ar">العلم والدين</span>)</div>
       <a class="toc-item" href="#ch3-8-2"><span class="tn">3.8.2</span><span class="tt ar" lang="ar">النظريّات في نسبة العلم والدين</span><span class="ts ar" lang="ar">مصطفى عزيزي</span></a>
-      <a class="toc-item" href="#ch3-8-3"><span class="tn">3.8.3<br> 3.8.4</span><span class="tt ar" lang="ar">الخدمات المتبادلة بين العلم والدين والردّ على دعوى التعارض</span><span class="ts ar" lang="ar">مصطفى عزيزي وسلطان بن عبد الرحمن العميري</span></a>
+      <a class="toc-item" href="#ch3-8-3"><span class="tn">3.8.3</span><span class="tt ar" lang="ar">الخدمات المتبادلة بين العلم والدين والردّ على دعوى التعارض</span><span class="ts ar" lang="ar">مصطفى عزيزي وسلطان بن عبد الرحمن العميري</span></a>
     </div>
   </div>
 </div>
@@ -369,8 +363,8 @@ try {
   <div class="pd-sub">Two sub-topics</div>
   <p class="pd-lede">The second topic gathers the questions philosophy asks about how we should live together, and what — beneath appearances — actually exists. It divides into two sub-topics.</p>
   <div class="pd-list">
-    <div class="pd-list-item"><span class="n">2.1</span><span class="t"><span class="ar" lang="ar">السياسة</span> · Politics<small>Eight dossiers, ready — justification, the common good, war, democracy, liberty, individualism, the evolution of political science, Plato's utopia</small></span></div>
-    <div class="pd-list-item"><span class="n">2.2</span><span class="t"><span class="ar" lang="ar">الميتافيزيقا</span> · Metaphysics<small>Six dossiers, ready — the nature of being, its traditional division, Islamic &amp; Christian metaphysics, Aristotle's Metaphysics</small></span></div>
+    <a class="pd-list-item" href="#s2-1"><span class="n">2.1</span><span class="t"><span class="ar" lang="ar">السياسة</span> · Politics<small>Eight dossiers — justification, the common good, war, democracy, liberty, individualism, the evolution of political science, Plato's utopia</small></span></a>
+    <a class="pd-list-item" href="#s2-2"><span class="n">2.2</span><span class="t"><span class="ar" lang="ar">الميتافيزيقا</span> · Metaphysics<small>Six dossiers — the nature of being, its traditional division, Islamic &amp; Christian metaphysics, Aristotle's Metaphysics</small></span></a>
   </div>
 </div>
 
@@ -389,14 +383,14 @@ try {
   <div class="pd-sub">Eight sub-topics</div>
   <p class="pd-lede">The third topic asks whether belief in the divine can be reasoned about at all — and follows that question from first philosophical principles, through the classical arguments for and against God, into evolutionary biology, the problem of evil, prophecy, ethics, and the relationship between science and faith. It divides into eight sub-topics.</p>
   <div class="pd-list">
-    <div class="pd-list-item"><span class="n">3.1</span><span class="t">Philosophy &amp; Religion<small>Five dossiers, ready — the human roots of belief, the toolbox-and-diagnosis architecture, God from Feuerbach to Plantinga, and a critical study of religion's-origin theories</small></span></div>
-    <div class="pd-list-item"><span class="n">3.2</span><span class="t">Arguments for God<small>Complete — eight dossiers, from innate disposition and fine-tuning through the classical kalam argument to a closing corrective on what "God" even means</small></span></div>
-    <div class="pd-list-item"><span class="n">3.3</span><span class="t">The New Atheism<small>Seven dossiers ready — the reference index remains forthcoming</small></span></div>
-    <div class="pd-list-item"><span class="n">3.4</span><span class="t">Design &amp; Evolution<small>Eight of nine ready — design in biology, Darwin’s theory, biochemical complexity, evolutionary scope and the origin of life; one forthcoming</small></span></div>
-    <div class="pd-list-item"><span class="n">3.5</span><span class="t">The Problem of Evil<small>Four dossiers ready — the problem of evil, divine action and Ibn Sina on providence</small></span></div>
-    <div class="pd-list-item"><span class="n">3.6</span><span class="t">Prophecy &amp; Polemics<small>Six dossiers ready — prophecy, revelation, and objections to religion</small></span></div>
-    <div class="pd-list-item"><span class="n">3.7</span><span class="t">Religion &amp; Ethics<small>Three dossiers ready — the foundations, scope and practice of morality</small></span></div>
-    <div class="pd-list-item"><span class="n">3.8</span><span class="t">Science &amp; Religion<small>Two dossiers ready; 3.8.1 forthcoming — competing models, cooperation, and the alleged conflict</small></span></div>
+    <a class="pd-list-item" href="#s3-1"><span class="n">3.1</span><span class="t">Philosophy &amp; Religion<small>Five dossiers — the human roots of belief, the toolbox-and-diagnosis architecture, God from Feuerbach to Plantinga, and a critical study of religion's-origin theories</small></span></a>
+    <a class="pd-list-item" href="#s3-2"><span class="n">3.2</span><span class="t">Arguments for God<small>Eight dossiers — innate disposition, fine-tuning, the kalam argument, and Karen Armstrong on divine transcendence and religious practice</small></span></a>
+    <a class="pd-list-item" href="#s3-3"><span class="n">3.3</span><span class="t">The New Atheism<small>Seven dossiers — objections to belief, divine attributes, religion and violence, and the role of chance</small></span></a>
+    <a class="pd-list-item" href="#s3-4"><span class="n">3.4</span><span class="t">Design &amp; Evolution<small>Eight dossiers — design in biology, Darwin’s theory, biochemical complexity, evolutionary scope and the origin of life</small></span></a>
+    <a class="pd-list-item" href="#s3-5"><span class="n">3.5</span><span class="t">The Problem of Evil<small>Four dossiers — the problem of evil, divine action and Ibn Sina on providence</small></span></a>
+    <a class="pd-list-item" href="#s3-6"><span class="n">3.6</span><span class="t">Prophecy &amp; Polemics<small>Six dossiers — prophecy, revelation, and objections to religion</small></span></a>
+    <a class="pd-list-item" href="#s3-7"><span class="n">3.7</span><span class="t">Religion &amp; Ethics<small>Three dossiers — the foundations, scope and practice of morality</small></span></a>
+    <a class="pd-list-item" href="#s3-8"><span class="n">3.8</span><span class="t">Science &amp; Religion<small>Two dossiers — competing models, cooperation, and the alleged conflict</small></span></a>
   </div>
 </div>
 
@@ -420,11 +414,10 @@ try {
 
 <!-- COLOPHON / CLOSING                                            -->
 <!-- ============================================================ -->
-<div class="page colophon">
+<div class="page colophon" id="colophon">
   <div class="cseal">Φ</div>
   <h3>End of Dossier</h3>
-  <p>Sixty-two dossiers across eleven started sub-topics, one continuous argument: philosophy spent the twentieth century tightening its tools of meaning, political philosophy has spent centuries asking who gets to wield power, metaphysics has spent millennia asking what is actually there beneath it all, and the philosophy of religion asks whether any of it can be reasoned about at the highest stakes. The new design-and-evolution chapters examine how those questions intersect with biology and the inference of purpose. Revise in cycles — banners first, then full text, then amber/purple/gold only — and this book will hold up under exam pressure.</p>
-  <p style="margin-top:28px; font-family:var(--font-sans); font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint);">Compiled &amp; Redesigned Study Edition · For Examination Revision Only</p>
+  <p>This study edition brings together 62 dossiers across eleven sub-topics in philosophy and religious study. To review a reading, return to its opening questions, trace the author’s argument through the section headings, and use the revision sheet and examination questions to test recall. The contents identify each reading by its curriculum number.</p>
 </div>
 
 
