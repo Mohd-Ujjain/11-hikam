@@ -301,6 +301,79 @@ def index_landing_with_hidden_revisions(browser, url):
             print(f'PASS index landing {width}px, revisions={show_revisions}', flush=True)
 
 
+
+def screen_chapter_navigation(browser, url):
+    """Every canonical nav, both reader states, responsive spacing and print isolation."""
+    for width in (390, 1366):
+        ctx = context(browser, width)
+        page = load(ctx, url)
+        inspect = """hidden => {
+          const shown = e => getComputedStyle(e).display !== 'none';
+          const chapters = [...document.querySelectorAll('section.chapter')];
+          const failures = [];
+          let surviving = 0;
+          for (const chapter of chapters) {
+            const header = chapter.querySelector('.chapter-banner .toc-back');
+            const nav = chapter.querySelector(':scope > .chapter-endnav');
+            const revision = chapter.querySelector(':scope > .end-block');
+            const fail = message => failures.push(chapter.id + ': ' + message);
+            if (!header || shown(header)) fail('header Contents visible/missing');
+            if (!nav || !revision) { fail('missing nav/revision'); continue; }
+            const links = [...nav.querySelectorAll(':scope > .endnav-btn')];
+            const expected = links.filter(a => a.getAttribute('href') !== '#toc' &&
+                (!hidden || !a.classList.contains('endnav-next')));
+            if (shown(nav) !== Boolean(expected.length)) fail('wrong bar visibility');
+            if (shown(revision) === hidden) fail('wrong revision visibility');
+            for (const a of links) {
+              if (shown(a) !== expected.includes(a)) fail('wrong link visibility: ' + a.outerHTML);
+            }
+            if (expected.length) {
+              surviving++;
+              const padding = parseFloat(getComputedStyle(nav).paddingBottom);
+              if (hidden) {
+                if (padding < 25) fail('insufficient bottom padding');
+                const lastBottom = Math.max(...expected.map(a => a.getBoundingClientRect().bottom));
+                if (chapter.getBoundingClientRect().bottom - lastBottom < 25)
+                  fail('insufficient chapter-edge clearance');
+              } else if (padding !== 0) fail('visible-revision spacing changed');
+            }
+          }
+          return {count: chapters.length, surviving, failures};
+        }"""
+        shown_state = page.evaluate(inspect, False)
+        assert shown_state['count'] == 62 and not shown_state['failures'], shown_state
+        page.locator('#tocFab').click()
+        page.locator('#tocToolsTab').click()
+        page.locator('#tocShowRevisionBlocks').uncheck()
+        page.keyboard.press('Escape')
+        hidden_state = page.evaluate(inspect, True)
+        assert hidden_state['count'] == 62 and not hidden_state['failures'], hidden_state
+        assert hidden_state['surviving'] == 30, hidden_state
+        for ident in ('ch3-3-2', 'ch3-4-4', 'ch3-8-3'):
+            assert page.locator(f'#{ident} > .chapter-endnav .endnav-btn:not(.endnav-next):not([href="#toc"])').is_visible()
+        assert not page.locator('#ch1-1-1 > .chapter-endnav').is_visible()
+        page.reload(wait_until='domcontentloaded')
+        page.wait_for_function('Boolean(window.__hikamRevisions)')
+        assert not page.evaluate(inspect, True)['failures']
+        # Screen-only rules must not remove or pad authored print links.
+        page.emulate_media(media='print')
+        assert page.evaluate("""() => [...document.querySelectorAll('section.chapter')].every(c => {
+          const nav = c.querySelector(':scope > .chapter-endnav');
+          return getComputedStyle(c.querySelector('.chapter-banner .toc-back')).display !== 'none'
+            && getComputedStyle(nav).display !== 'none'
+            && parseFloat(getComputedStyle(nav).paddingBottom) === 0
+            && [...nav.querySelectorAll('a')].every(a => getComputedStyle(a).display !== 'none');
+        })"""), 'Screen navigation rules leaked into print'
+        page.emulate_media(media='screen')
+        page.locator('#tocFab').click()
+        page.locator('#tocToolsTab').click()
+        page.locator('#tocShowRevisionBlocks').check()
+        page.keyboard.press('Escape')
+        assert not page.evaluate(inspect, False)['failures']
+        no_errors(page, f'screen navigation {width}')
+        ctx.close()
+        print(f'PASS {width}px: all 62 header links hidden on screen; 30 surviving Previous bars with clearance; print links unchanged', flush=True)
+
 def preference_and_resume(browser, url):
     ctx = context(browser, 390)
     page = load(ctx, url)
@@ -419,6 +492,7 @@ def main():
             viewport_and_accessibility(browser, url)
             full_text_and_keyboard(browser, url)
             index_landing_with_hidden_revisions(browser, url)
+            screen_chapter_navigation(browser, url)
             preference_and_resume(browser, url)
             print_and_restore(browser, url)
         finally:

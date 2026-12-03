@@ -21,8 +21,14 @@ assert index.count('<div class="end-block">')==62
 assert index.count('class="chapter')>=62
 assert 'tocShowRevisionBlocks' in index
 # Context-sensitive chapter navigation is independent in HTML and PDF.
-assert 'section.chapter > .chapter-endnav .endnav-toc' in css
-assert 'html.reader-hide-revisions section.chapter > .chapter-endnav:has(> .endnav-toc)' in css
+navigation = css.split('/* Reader navigation:', 1)[1].split('/* Reading Companions', 1)[0]
+assert '@media screen {' in navigation and '@media print' not in navigation
+assert 'section.chapter .chapter-banner .toc-back' in navigation
+assert 'section.chapter > .chapter-endnav .endnav-btn[href="#toc"]' in navigation
+assert 'html.reader-hide-revisions section.chapter > .chapter-endnav:not(:has(> .endnav-btn:not(.endnav-next):not([href="#toc"])))' in navigation
+assert 'padding-bottom:26px;' in navigation
+assert 'html.reader-hide-revisions section.chapter > .chapter-endnav:has(> .endnav-toc)' not in css
+assert index.count('class="toc-back"') == 62
 assert 'navClone.querySelectorAll(\'.endnav-next:not([href="#toc"])\')' in js
 assert 'if (!state.includeRevision)' in js
 
