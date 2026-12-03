@@ -8,7 +8,7 @@
 
 This document describes the existing visual system and the acceptance requirements for later authorized work. For pagination and printing architecture, read [PAGINATION_SYSTEM.md](../pagination/PAGINATION_SYSTEM.md). For current component functions, word limits, source ownership and reading priorities, read the [Study Aid Roles and Reading Design Protocol](../editorial/STUDY_AID_ROLES_AND_READING_DESIGN_PROTOCOL.md), together with the [Language and Source Fidelity Protocol](../editorial/LANGUAGE_AND_SOURCE_FIDELITY_REFINEMENT_PROTOCOL.md). The [Audit and Migration Plan](../editorial/STUDY_AID_REFINEMENT_AUDIT_AND_MIGRATION_PLAN.md) separates observed evidence from pending work.
 
-**28 November 2026 — policy and follow-up scope:** the latest accepted role rules supersede conflicting older component descriptions. The subsequent user request authorizes a focused 3.2.5 pass and places concise explanatory support within the expanded memory-aid role; no separate explanatory family or priority visual system is required. Colour/icon finalization, exact Arabic typography and the ordinary-prose bullet/highlighting pass remain deferred. Keep the existing tokens and architecture. Measured typography is a baseline, not a selected replacement specification. Dated changelog entries preserve implementation evidence; they are not current permissions to add retired tips/checkpoints or embed EL10 in other roles.
+**28 November 2026 — policy and follow-up scope:** the latest accepted role rules supersede conflicting older component descriptions. The subsequent user request authorizes a focused 3.2.5 pass and places concise explanatory support within the expanded memory-aid role; no separate explanatory family or priority visual system is required. Colour finalization, callout naming and the ordinary-prose bullet/highlighting pass remain deferred; see the dated 3 December decisions below for the authorized icon and Arabic font corrections. Keep the existing tokens and architecture. Measured typography is a baseline, not a selected replacement specification. Dated changelog entries preserve implementation evidence; they are not current permissions to add retired tips/checkpoints or embed EL10 in other roles.
 
 The source controls the author's intellectual position, certainty, evidence, qualifications, quotations and conclusions. Design, simplification and reading-priority decisions must preserve them. Essential reasoning remains in the visible main path and ordinary print; optional controls or a proposed future appendix cannot be its only home.
 
@@ -49,18 +49,18 @@ generic template. Two rules that protect that:
 
 **This permission does not authorize an independent judgment that the author’s position is unproved, generalized or unacceptable.**
 
-These are the **existing** colours and observed icons, not a newly approved final colour/icon assignment. Preserve the tokens while documenting the accepted functional changes. A class or colour does not by itself establish that its content satisfies the role.
+**3 December 2026 — semantic callout icons:** the user has selected one consistent bilingual icon set for the five active semantic families across the corpus. The existing colours remain unchanged; callout names are reserved for the next pass. A class or colour does not by itself establish that its content satisfies the role.
 
-| Existing class | Observed icon | Existing colour | Current role boundary |
+| Existing class | English / Arabic icon | Existing colour | Current role boundary |
 |---|---|---|---|
-| `.box.definition` | D (🟦) | `#1F4173` blue | Definition of a term; not historical comparison or extended explanation. |
-| `.box.concept` | C (🟩) | `#256B45` green | The dossier's single opening central concept/thesis. |
-| `.box.tip` | ! (🟨) | `#96540E` amber | **Legacy examination-tip role, retired from the main body.** Token retained as implementation history; no automatic reassignment. |
-| `.box.mistake` | ✕ (🟥) | `#8C2E2E` red | A concrete source-based misunderstanding and its correction. |
-| `.box.memory` | ♥ (🟪) | `#5A3A78` purple | Retrieval or compact source-grounded explanatory support; compiler-added explanatory analogies retain the dedicated EL10 role. |
-| `.box.highyield` | ★ (gold) | `#7E5C0C` | A source-grounded point or relationship especially useful to grasp or remember; not a prediction about examiners. |
+| `.box.definition` | D / ت | `#1F4173` blue | Definition of a term; not historical comparison or extended explanation. |
+| `.box.concept` | C / م | `#256B45` green | The dossier's single opening central concept/thesis. |
+| `.box.tip` | ! (historical only) | `#96540E` amber | **Legacy examination-tip role, retired from the main body.** Token retained as implementation history; no automatic reassignment. |
+| `.box.mistake` | ✕ / ✕ | `#8C2E2E` red | A concrete source-based misunderstanding and its correction. |
+| `.box.memory` | M / ذ | `#5A3A78` purple | Retrieval or compact source-grounded explanatory support; compiler-added explanatory analogies retain the dedicated EL10 role. |
+| `.box.highyield` | ★ / ★ | `#7E5C0C` | A source-grounded point or relationship especially useful to grasp or remember; not a prediction about examiners. |
 
-Each has a `-bg` tint and `-bd` border variant, such as `--c-def-bg` and `--c-def-bd`. Shared uses of a token elsewhere do not revive a retired component. The 29-dossier audit found 13 icon omissions among 207 boxes, concentrated in 3.2.1–3.2.5; later correction must follow the eventual agreed icon treatment. This documentation pass selects no replacement icon set or palette.
+Each has a `-bg` tint and `-bd` border variant, such as `--c-def-bg` and `--c-def-bd`. Shared uses of a token elsewhere do not revive a retired component. The historical 29-dossier audit found 13 icon omissions among 207 boxes. The 3 December corpus-wide migration standardizes all 819 active semantic boxes using a single leading decorative `<span class="ico" aria-hidden="true">…</span>` inside `.box-label`. Use the chapter language to select the symbol, a fixed non-shrinking 20px circle, and the existing Noto Sans Arabic token for RTL icons. Preserve the complete original label and body, semantic colours, print geometry and all non-callout aids. Do not alter archives.
 
 ## Cross-component contrast and hue allocation
 
@@ -168,7 +168,7 @@ Memory can use mnemonics, acronyms, memorable phrases, visual associations, memo
 
 A compiler-created **explanatory analogy** belongs in the dedicated EL10 role even when memorable. A source author's own or cited analogy belongs to source content with its actual ownership. Check the supplied original before assigning provenance; an old class, missing quotation marks or a familiar image proves neither origin. Keep unresolved cases explicit. A direct explanation, classification or summary does not acquire an unlimited allowance by being source-derived or labelled “simple explanation.”
 
-The user has closed the separate general-purpose-callout proposal by placing that concise explanatory function within the expanded memory family. Essential/useful/supplementary is a framework for preparing and placing the notes and requires no added badge, icon, colour or reader-facing priority label. Final colour/icon assignments, exact Arabic typography and the ordinary-prose bullet/highlighting pass remain deferred. The optional page-based central-concept formula remains a planning proposal within 40–75 words; no source-page number or calibration silently becomes a required length. Reading priorities do not judge whether an author's claims are true or acceptable.
+The user has closed the separate general-purpose-callout proposal by placing that concise explanatory function within the expanded memory family. Essential/useful/supplementary is a framework for preparing and placing the notes and requires no added badge, icon, colour or reader-facing priority label. Final colour changes, callout naming, further Arabic typography and the ordinary-prose bullet/highlighting pass remain deferred. The five-family bilingual icon assignment above is settled. The optional page-based central-concept formula remains a planning proposal within 40–75 words; no source-page number or calibration silently becomes a required length. Reading priorities do not judge whether an author's claims are true or acceptable.
 
 ## Numbering & content conventions
 
@@ -381,7 +381,7 @@ The source's distinctions, uncertainty or certainty, attribution, sequence and e
 - `--radius-lg` and `--shadow-inset` were recorded as unused tokens. Do not remove or repurpose them in this documentation pass; verify actual use before a separately authorized change.
 - The older claim that Noto Sans Arabic was unused was incorrect for the current CSS. The explicit RTL exception list uses it; remaining font-cascade and tracking issues are identified above.
 - A historical print inventory recorded 23 templates for 22 chapters. It is not a current orphan-template finding; inspect the live print architecture before any cleanup.
-- Semantic table headers, RTL outlines/indents, selective Arabic emphasis, descendant typography, roadmap previews and missing icons are documented migration concerns. Final colours/icons and typography choices remain pending; documentation is not implementation.
+- Semantic table headers, RTL outlines/indents, selective Arabic emphasis, descendant typography, roadmap previews and missing icons are documented migration concerns. The five-family icon set and scoped Arabic font correction have been authorized; broader colours, names and typography choices remain pending. Documentation is not implementation.
 
 ## Changelog — historical implementation record
 
