@@ -1,0 +1,200 @@
+name: Scoped reader hover and publication rebuild
+on:
+  push:
+    branches: [design/reader-aid-elevation-2026-12-04]
+permissions:
+  contents: write
+jobs:
+  scoped:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify source scope and rebuild
+        run: |
+          git diff --name-only c5df24e116507581a3441f8b2b2660f9a6037566 HEAD
+          python - <<'PY'
+          import subprocess
+          from pathlib import Path
+          base='c5df24e116507581a3441f8b2b2660f9a6037566'
+          changed=set(subprocess.check_output(['git','diff','--name-only',base,'HEAD'],text=True).splitlines())
+          allowed={'src/main.html','src/philosophy_notes.css','src/docs/design/DESIGN_SYSTEM.md','.github/workflows/reader-hover-scoped.yml'}
+          assert changed==allowed,(changed,allowed)
+          old=subprocess.check_output(['git','show',base+':src/main.html']).decode()
+          fragment='\n  <div class="cover-bottom">\n    <a href="#t1">Begin with Topic 1 →</a>\n  </div>\n'
+          assert old.count(fragment)==1
+          assert Path('src/main.html').read_text()==old.replace(fragment,'')
+          PY
+          git show c5df24e116507581a3441f8b2b2660f9a6037566:index.html > .hover-baseline.html
+          python src/build.py
+          python src/build.py --check
+          python src/tests/verify_publication.py
+          node src/tests/test_offline_cache.mjs
+          node src/tests/test_optional_precache.mjs
+      - name: Install bounded browser dependencies
+        run: |
+          python -m pip install playwright==1.57.0 pypdf==5.9.0
+          python -m playwright install chromium
+          sudo apt-get update -qq
+          sudo apt-get install -y fonts-hosny-amiri fonts-noto-core
+      - name: Verify hover, accessibility, RTL and selected A4 pages
+        run: |
+          cat > /tmp/reader_hover_scoped.py <<'PY'
+          from pathlib import Path
+          from io import BytesIO
+          import sys, json
+          from pypdf import PdfReader
+          from playwright.sync_api import sync_playwright
+          ROOT=Path.cwd()
+          sys.path.insert(0,str(ROOT/'src/tests'))
+          from browser_design_tokens import site
+          
+          ART=ROOT/'test-artifacts'
+          ART.mkdir(exist_ok=True)
+          AIDS=['.box.concept','.box.definition','.box.highyield','.box.mistake','.box.memory','.golden-quote','.analogy','.tbl-wrap','.in-this-chapter','.section-objective','.concept-rel','.hierarchy','.historical-timeline','.checkpoint','.revision-sheet','.memlist > li']
+          def style(el):
+              return el.evaluate("""e=>{const c=getComputedStyle(e);return {shadow:c.boxShadow,transform:c.transform,duration:c.transitionDuration,color:c.color,bg:c.backgroundColor,radius:c.borderRadius,width:e.offsetWidth,height:e.offsetHeight,hover:e.matches(':hover')}}""")
+          def load(context,url):
+              page=context.new_page()
+              page.goto(url,wait_until='domcontentloaded',timeout=60000)
+              page.evaluate("document.fonts.ready")
+              assert page.locator('body > section.chapter').count()==62
+              return page
+          def choose(page,selector):
+              # Choose a normal-sized, visible representative whose center can be hovered.
+              locator=page.locator(selector)
+              idx=locator.evaluate_all("""els=>els.findIndex(e=>{const r=e.getBoundingClientRect();return r.width>80&&r.height>=20&&r.height<600&&getComputedStyle(e).visibility==='visible'})""")
+              return None if idx<0 else locator.nth(idx)
+          def hover(page,el,dy):
+              page.mouse.move(1,1)
+              el.scroll_into_view_if_needed()
+              page.wait_for_timeout(220)
+              before=style(el)
+              el.hover(position={'x':min(24, before['width']//2), 'y':min(12,before['height']//2)})
+              page.wait_for_timeout(250)
+              after=style(el)
+              assert after['hover'], ('not hovered',before,after)
+              assert after['shadow']!=before['shadow'], ('shadow',before,after)
+              if dy:
+                  assert after['transform']==f'matrix(1, 0, 0, 1, 0, {dy})', (dy,after)
+              else:
+                  assert after['transform']=='none', after
+              assert (before['width'],before['height'],before['color'],before['bg'],before['radius'])==(after['width'],after['height'],after['color'],after['bg'],after['radius'])
+              page.mouse.move(1,1)
+              page.wait_for_timeout(220)
+              assert style(el)['transform']=='none'
+              return before,after
+          def ctx(browser,**kw):
+              c=browser.new_context(viewport={'width':1366,'height':900},service_workers='block',**kw)
+              c.route('https://**/*',lambda r:r.abort())
+              c.add_init_script("try{localStorage.setItem('11am-hikam-show-revisions-v1','true')}catch(e){}")
+              return c
+          def printed(page):
+              page.evaluate("""()=>{window.__printControl.setFilter(['ch1-1-1','ch3-2-1']);window.__printControl.includeRevision(true);window.dispatchEvent(new Event('beforeprint'))}""")
+              debug=page.evaluate("window.__jsPagDebug.map(r=>[r.lightCount,r.darkCount])")
+              assert len(debug)==2
+              page.emulate_media(media='print')
+              # New screen effects must not activate in real print media.
+              for el in page.locator('.js-print-page :is(.box,.tbl-wrap,.analogy,.golden-quote)').all()[:12]:
+                  s=style(el)
+                  assert s['transform']=='none' and s['shadow']=='none', s
+              pdf=page.pdf(print_background=True,prefer_css_page_size=True)
+              reader=PdfReader(BytesIO(pdf))
+              dimensions=[(round(float(p.mediabox.width),1),round(float(p.mediabox.height),1)) for p in reader.pages]
+              assert all(594<=w<=597 and 840<=h<=843 for w,h in dimensions), dimensions
+              page.evaluate("window.dispatchEvent(new Event('afterprint'))")
+              page.emulate_media(media='screen')
+              assert page.locator('.js-print-page').count()==0
+              assert page.locator('body > section.chapter').count()==62
+              return debug,dimensions,pdf
+          
+          with site() as url,sync_playwright() as pw:
+              browser=pw.chromium.launch(headless=True,args=['--no-sandbox'])
+              desktop=ctx(browser,reduced_motion='no-preference')
+              page=load(desktop,url)
+              assert page.locator('.cover .cover-part-card').count()==3
+              assert page.locator('.cover').get_by_text('Begin with Topic 1',exact=False).count()==0
+              assert page.evaluate("matchMedia('(hover:hover) and (pointer:fine)').matches")
+              hover(page,page.locator('.cover-part-card').first,-3)
+              passed=[]
+              for selector in AIDS:
+                  el=choose(page,'body > section.chapter '+selector)
+                  if el is None:
+                      print('No suitable visible representative:',selector,flush=True)
+                      continue
+                  hover(page,el,-2)
+                  passed.append(selector)
+                  print('PASS hover',selector,flush=True)
+              assert set(['.box.concept','.box.definition','.box.memory','.golden-quote','.analogy','.tbl-wrap','.in-this-chapter','.section-objective','.concept-rel','.hierarchy','.revision-sheet','.memlist > li'])<=set(passed),passed
+              rtl=choose(page,'section.chapter[lang="ar"] .box')
+              assert rtl is not None
+              hover(page,rtl,-2)
+              depth=choose(page,'section.chapter details.hikam-source-depth-inline')
+              assert depth is not None
+              hover(page,depth,0)
+              summary=depth.locator('summary').first
+              summary.focus()
+              summary.press('Enter')
+              assert depth.get_attribute('open') is not None
+              summary.press('Enter')
+              assert depth.get_attribute('open') is None
+              print('PASS Arabic hover and native Source Depth keyboard interaction',flush=True)
+              page.locator('#ch1-1-1 .box.concept').first.scroll_into_view_if_needed()
+              page.locator('#ch1-1-1 .box.concept').first.hover()
+              page.wait_for_timeout(250)
+              page.screenshot(path=str(ART/'desktop-hover.png'))
+              page.mouse.move(1,1)
+              reduced=ctx(browser,reduced_motion='reduce')
+              rp=load(reduced,url)
+              el=rp.locator('section.chapter .box.concept').first
+              hover(rp,el,0)
+              assert style(el)['duration']=='0s',style(el)
+              hover(rp,rp.locator('.cover-part-card').first,0)
+              reduced.close()
+              touch=browser.new_context(viewport={'width':390,'height':860},is_mobile=True,has_touch=True,device_scale_factor=1,service_workers='block')
+              touch.route('https://**/*',lambda r:r.abort())
+              tp=load(touch,url)
+              assert not tp.evaluate("matchMedia('(hover:hover) and (pointer:fine)').matches")
+              card=tp.locator('section.chapter .box.concept').first
+              card.tap()
+              assert style(card)['transform']=='none'
+              assert style(card)['shadow']=='none'
+              tp.screenshot(path=str(ART/'mobile.png'))
+              touch.close()
+              print('PASS reduced motion, touch and cover',flush=True)
+              baseline=load(desktop,url+'.hover-baseline.html')
+              old=printed(baseline)
+              new=printed(page)
+              assert old[:2]==new[:2],(old[:2],new[:2])
+              (ART/'selected-a4.pdf').write_bytes(new[2])
+              print('PASS unchanged selected English/Arabic A4 pagination',json.dumps(new[:2]),flush=True)
+              desktop.close()
+              browser.close()
+          print('PASS targeted reader elevation verification',flush=True)
+          
+          PY
+          python /tmp/reader_hover_scoped.py
+          python src/tests/browser_design_tokens.py
+      - name: Preserve the exact verified generated reader
+        run: |
+          python src/build.py --check
+          git add -- index.html src/philosophy_study_notes.html service-worker.js
+          git diff --cached --check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Rebuild verified reader and offline assets"
+          git push origin HEAD:design/reader-aid-elevation-2026-12-04
+          git rev-parse HEAD
+          git ls-tree HEAD index.html src/philosophy_study_notes.html service-worker.js src/main.html src/philosophy_notes.css src/docs/design/DESIGN_SYSTEM.md
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: scoped-reader-hover-evidence
+          path: test-artifacts/
+          retention-days: 3
+          if-no-files-found: ignore
