@@ -153,6 +153,8 @@ corners before.
 **Circles stay circles** — seals, dots, the FAB, box icons all use
 `border-radius:50%` and are untouched by any of this.
 
+**Shared reader elevation (4 December 2026):** extend the existing cover-card micro-interaction to the live chapter roadmap, semantic callouts (including memory), quotation and analogy cards, table wrappers, section objectives, concept maps, hierarchies, timelines, existing legacy checkpoints, revision sheet and collected memory cards. Reuse `--shadow-soft`, `--shadow-pop` and the 180 ms transition. The study-aid lift is 2 px (cover remains 3 px); no nested double lift, cell/row animation or new click targets. Native Source Depth disclosures use shadow only, and inline Reading Companions retain their existing interaction. Screen only, hover-capable fine pointers only, no motion when reduced motion is requested; touch, print clones, A4 geometry, semantic colors and source text remain unchanged. Remove the redundant cover start link, retaining the three topic cards and Index navigation.
+
 **Current print behavior:** the v3 print reset makes physical page-boundary elements (`.page`, `.chapter`, `.chapter-banner`, `.end-block`, `.js-print-page`) square. Content islands inside the page, including boxes and tables, retain their rounded corners. Listed shadows and hover transforms are removed for print. Preserve this distinction: the earlier all-flat reset is a historical iteration, not the present rule. Inspect the actual print selectors and pagination behavior when later authorized work affects an element; do not add a blanket radius reset or an overflow rule that clips generated pages.
 
 ## Structural component glossary and accepted limits
