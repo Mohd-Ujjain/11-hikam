@@ -159,19 +159,13 @@ body > * + *{margin-top:14px;}
 .cover-part-card{
   border:1px solid var(--paper-line); background:var(--white-card); padding:22px 22px 24px; text-align:left;
   border-top:4px solid var(--ink); border-radius:var(--radius-md); box-shadow:var(--shadow-soft);
-  transition:transform .18s ease, box-shadow .18s ease;
 }
-.cover-part-card:hover{ transform:translateY(-3px); box-shadow:var(--shadow-pop); }
 .cover-part-card.gold{border-top-color:var(--gold-deep);}
 .cover-part-card.muted{border-top-color:var(--ink-faint); border-top-style:dashed; opacity:.82;}
 .cover-part-card .pk{font-family:var(--font-sans); font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; color:var(--gold-deep);}
 .cover-part-card h3{font-family:var(--font-arabic); font-weight:700; font-size:22px; margin:8px 0 2px; color:var(--ink); text-align:right; direction:rtl;}
 .cover-part-card .pk-en{font-family:var(--font-sans); font-size:11.5px; font-style:italic; color:var(--ink-soft); margin:0 0 10px;}
 .cover-part-card p{font-size:13px; color:var(--ink-soft); margin:0; line-height:1.55;}
-.cover-bottom{
-  display:flex; justify-content:space-between; align-items:flex-end; border-top:1px solid var(--paper-line); padding-top:18px;
-  font-family:var(--font-sans); font-size:11.5px; color:var(--ink-faint); letter-spacing:.05em;
-}
 
 /* ================= SECTION / PART DIVIDER ================= */
 .part-divider{
@@ -2982,5 +2976,37 @@ hr.rule{border:none; border-top:1px solid var(--paper-line); margin:38px 0;}
   .chapter[lang="ar"] .chapter-body table.comparison th {
     font-family:var(--font-arabic-sans);font-size:14px;line-height:1.6;
     letter-spacing:normal;text-transform:none;
+  }
+}
+
+/* Shared reader elevation — existing design tokens, no content or print changes.
+   Only live chapters participate: pagination probes and generated print pages
+   are not section.chapter children of body. Do not animate individual table
+   cells, map nodes, or revision rows; move the enclosing aid as one surface.
+   Native disclosure and Companion activation remain independent of elevation. */
+@media screen and (hover:hover) and (pointer:fine) {
+  body > section.chapter:not(.js-print-source) :is(.box, .golden-quote, .analogy, .tbl-wrap, .in-this-chapter, .section-objective, .concept-rel, .hierarchy, .historical-timeline, .checkpoint, .revision-sheet, .memlist > li) {
+    box-shadow:var(--shadow-soft);
+  }
+  body > section.chapter:not(.js-print-source) :is(.box, .golden-quote, .analogy, .tbl-wrap, .in-this-chapter, .section-objective, .concept-rel, .hierarchy, .historical-timeline, .checkpoint, .revision-sheet, .memlist > li):hover:not(:has(:is(.box, .golden-quote, .analogy, .tbl-wrap, .in-this-chapter, .section-objective, .concept-rel, .hierarchy, .historical-timeline, .checkpoint, .revision-sheet, .memlist > li):hover)),
+  .cover-part-card:hover {
+    box-shadow:var(--shadow-pop);
+  }
+  /* Depth opens and closes natively; lift its shadow, not its position. */
+  body > section.chapter:not(.js-print-source) :is(.hikam-source-depth-inline, .hikam-source-depth):hover {
+    box-shadow:var(--shadow-soft);
+  }
+}
+@media screen and (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+  .cover-part-card,
+  body > section.chapter:not(.js-print-source) :is(.box, .golden-quote, .analogy, .tbl-wrap, .in-this-chapter, .section-objective, .concept-rel, .hierarchy, .historical-timeline, .checkpoint, .revision-sheet, .memlist > li) {
+    transition:transform .18s ease, box-shadow .18s ease;
+  }
+  body > section.chapter:not(.js-print-source) :is(.box, .golden-quote, .analogy, .tbl-wrap, .in-this-chapter, .section-objective, .concept-rel, .hierarchy, .historical-timeline, .checkpoint, .revision-sheet, .memlist > li):hover:not(:has(:is(.box, .golden-quote, .analogy, .tbl-wrap, .in-this-chapter, .section-objective, .concept-rel, .hierarchy, .historical-timeline, .checkpoint, .revision-sheet, .memlist > li):hover)) {
+    transform:translateY(-2px);
+  }
+  .cover-part-card:hover {transform:translateY(-3px);}
+  body > section.chapter:not(.js-print-source) :is(.hikam-source-depth-inline, .hikam-source-depth) {
+    transition:box-shadow .18s ease;
   }
 }
