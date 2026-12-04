@@ -560,6 +560,7 @@
   function wireScrollSpy(){
     var STORAGE_KEY='11am-hikam-reading-place-v1';
     var els=chapters.map(function(c){return document.getElementById(c.id);}).filter(Boolean);
+    var locations=document.querySelectorAll('.cover, .part-divider, section.chapter, .colophon');
     var sectionsByChapter={};
     chapters.forEach(function(c){
       sectionsByChapter[c.id]=c.sections.map(function(s){return document.getElementById(s.id);}).filter(Boolean);
@@ -697,11 +698,10 @@
       scrollScheduled=false;
       if(printing)return;
       var centre=window.innerHeight*.42, best=null;
-      for(var i=0;i<els.length;i++){
-        var rect=els[i].getBoundingClientRect();
-        if(rect.top<=centre)best=els[i];
-        if(rect.top<=centre && rect.bottom>centre){best=els[i];break;}
-        if(rect.top>centre)break;
+      for(var i=0;i<locations.length;i++){
+        var locationTop=locations[i].getBoundingClientRect().top;
+        if(locationTop>centre && best)break;
+        best=locations[i];
       }
       var available=document.documentElement.scrollHeight-window.innerHeight;
       var whole=available>0?cap(window.scrollY/available):0;
@@ -712,13 +712,20 @@
         bookTrack.setAttribute('aria-valuenow',String(overall));
         bookTrack.setAttribute('aria-valuetext',overall+'% through the complete book');
       }
-      if(!best){
-        if(number){number.textContent='Complete dossier';number.setAttribute('aria-label','Show current chapter title');}
-        if(popoverNumber)popoverNumber.textContent='Complete dossier';
-        if(popoverTitle)popoverTitle.textContent='Start reading';
+      if(!best || !best.classList.contains('chapter')){
+        var kicker=best && best.querySelector('.pd-kicker');
+        var heading=best && best.querySelector('.pd-en-title, .cover-sub, h3');
+        var label=kicker?kicker.textContent:(best && best.classList.contains('colophon')?'Closing page':'Cover');
+        var locationTitle=heading?heading.textContent:'Philosophy';
+        if(lastPopoverChapter!==label){hideChapterPopover();lastPopoverChapter=label;}
+        if(number){number.textContent=label;number.setAttribute('aria-label','Show full title of '+label);}
+        if(popoverNumber)popoverNumber.textContent=label;
+        [title,popoverTitle].forEach(function(node){
+          if(node){node.textContent=locationTitle;node.lang='en';node.dir='ltr';}
+        });
         if(popoverSection)popoverSection.hidden=true;
-        if(lastPopoverChapter){hideChapterPopover();lastPopoverChapter='';}
-        if(title){title.textContent='Start reading';title.removeAttribute('lang');title.dir='auto';}
+        var status=document.getElementById('tocReadingStatus');
+        if(status)status.textContent=label+' · '+locationTitle;
         if(sectionLabel)sectionLabel.hidden=true;
         if(ring){ring.style.setProperty('--chapter-progress','0%');ring.setAttribute('aria-valuenow','0');ring.setAttribute('aria-valuetext','No chapter selected');}
         if(ringPct)ringPct.textContent='—';

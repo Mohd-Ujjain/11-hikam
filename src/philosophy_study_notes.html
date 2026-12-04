@@ -11,7 +11,7 @@ try {
     document.documentElement.classList.add('reader-hide-revisions');
 } catch (error) { /* Reading remains available when device storage is blocked. */ }
 </script>
-<meta name="description" content="11AM Hikam — a bilingual Arabic and English academic philosophy dossier with 46 chapters, revision tools and offline reading.">
+<meta name="description" content="11AM Hikam — a bilingual Arabic and English study edition covering philosophy, politics, metaphysics and religious study, revision tools and offline reading.">
 <meta name="theme-color" content="#132239">
 <meta name="application-name" content="11AM — Takhassus Hikam Dossier">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -159,7 +159,7 @@ try {
     <div class="toc-print-panel">
       <label for="tocPrintRange">Chapters to print</label>
       <input type="text" id="tocPrintRange" placeholder="e.g. 8-10,1,15" autocomplete="off" aria-describedby="tocPrintHint tocPrintPreview tocPrintError">
-      <p class="hint" id="tocPrintHint">Use the <strong>#</strong> numbers below. Ranges and individual chapters print <strong>in the order entered</strong> (for example, 8-10,1).</p>
+      <p class="hint" id="tocPrintHint">Use the <strong>#</strong> print selection numbers in the Index tab. Each identifies a dossier independently of its curriculum number and the page numbers in the exported PDF. Ranges and individual chapters print <strong>in the order entered</strong> (for example, 8-10,1).</p>
       <label class="toc-print-option"><input type="checkbox" id="tocPrintRevision" checked> Include chapter revision pages</label>
       <p class="toc-print-preview" id="tocPrintPreview" role="status" aria-live="polite"></p>
       <p class="toc-print-error" id="tocPrintError"></p>
@@ -189,18 +189,16 @@ try {
 <div class="page cover">
   <div class="cover-top">
     <span>11AM · Takhassus Hikam Dossier</span>
-    <span>Vol. I &amp; II</span>
   </div>
 
   <div class="cover-main">
     <div class="cover-seal">
-      <span class="s1">Est.</span>
       <span class="s2">Φ</span>
       <span class="s3">Philosophy</span>
     </div>
-    <div class="cover-eyebrow">A Premium Revision Guide</div>
+    <div class="cover-eyebrow">Arabic–English Study Edition</div>
     <h1 class="cover-title">Philosophy<br><em>The Complete Dossier</em></h1>
-    <p class="cover-sub">Twentieth-Century Thought &amp; the Foundations of Political Philosophy</p>
+    <p class="cover-sub">Twentieth-Century Philosophy, Politics, Metaphysics and Religious Study</p>
   </div>
 
   <div class="cover-parts">
@@ -208,25 +206,24 @@ try {
       <div class="pk">Topic 1 · Sub-topic 1.1</div>
       <h3><span class="ar" lang="ar">المدخل</span></h3>
       <div class="pk-en">Introduction to Philosophy</div>
-      <p>One sub-topic — 20th-Century Philosophy. Five dossiers from Husserl and Frege to Sartre, Foucault, Derrida, and the modern crisis of meaning.</p>
+      <p>Five readings trace twentieth-century philosophy through its changing methods, debates in moral philosophy and the philosophy of science, the work of Sartre, Foucault and Derrida, and the question of how knowledge relates to wisdom.</p>
     </div>
     <div class="cover-part-card gold">
       <div class="pk">Topic 2 · Sub-topics 2.1 – 2.2</div>
       <h3><span class="ar" lang="ar">القضايا الفلسفية</span></h3>
       <div class="pk-en">Philosophical Ideas</div>
-      <p><strong>2.1 <span class="ar" lang="ar">السياسة</span> · Politics</strong> — eight dossiers: justification, the common good, war, democracy, liberty, individualism, the evolution of political science, and Plato's utopia. <strong>2.2 <span class="ar" lang="ar">الميتافيزيقا</span> · Metaphysics</strong> — six dossiers: the nature of being, its traditional fourfold division, Islamic &amp; Christian metaphysics, and Aristotle's <em>Metaphysics</em>.</p>
+      <p>Political philosophy asks how authority, war and the limits of liberty can be justified. Metaphysics examines being and first principles, the traditional divisions of inquiry, and the interpretation of Aristotle in Islamic, Christian and modern scholarship.</p>
     </div>
     <div class="cover-part-card">
       <div class="pk">Topic 3 · Sub-topics 3.1 – 3.8</div>
       <h3><span class="ar" lang="ar">الدراسة المذهبية</span></h3>
       <div class="pk-en">Religious Study</div>
-      <p><strong>3.1 Philosophy &amp; Religion</strong> — five dossiers, complete: the human roots of belief, philosophy's toolbox against religion's diagnosis-and-cure, God from Feuerbach to Plantinga, and a critical study of the materialist theories of religion's origin. <strong>3.2 Arguments for God</strong> — eight dossiers, complete: innate disposition, the moral argument, fine-tuning, the argument from creation (kalam), an anatomy of New Atheism, two objection-and-rebuttal dossiers, and a closing premodern corrective on mythos, logos, and the "knack" of faith. <strong>3.3 The New Atheism</strong> — seven reading dossiers are ready. <strong>3.4 Design &amp; Evolution</strong> — seven of nine dossiers now ready: an Arabic critique of Darwinism in <em>جدلية الإلحاد والدين</em>, and six English studies of molecular machinery, the design inference, evolutionary scope and the origin of life. The contents below list the assigned readings on evil, prophecy, ethics, and the relationship between science and religion.</p>
+      <p>The readings begin with philosophy and religion, arguments for God, and the New Atheism. They then examine design and evolution, the problem of evil, prophecy and revelation, the foundations of morality, and accounts of conflict and cooperation between science and religion.</p>
     </div>
   </div>
 
   <div class="cover-bottom">
-    <span>Compiled &amp; Redesigned Study Edition</span>
-    <span>For Examination Revision Only</span>
+    <a href="#t1">Begin with Topic 1 →</a>
   </div>
 </div>
 
@@ -241,17 +238,17 @@ try {
 <!-- ============================================================ -->
 <div class="page" id="toc">
   <h2 class="sec" style="border-color:var(--ink);"><span class="secnum" style="background:var(--gold-pale); color:var(--gold-deep); border-color:var(--gold);">Contents</span> Table of Dossiers</h2>
-  <p class="toc-note">Every entry below, and every "↑ Contents" link throughout the book, is a live clickable link — both on screen and inside an exported PDF. This edition does not display page numbers next to each entry: that specific feature (resolving a link to the page number it points to) needs a dedicated PDF renderer that Chrome's own built-in "Print to PDF" doesn't include, so the column is intentionally left blank here rather than showing a number that may not match.</p>
+  <p class="toc-note">Select a curriculum number or title to open its dossier in the PDF. Use the Contents link in a dossier to return here.</p>
 
   <div class="toc-topic">
     <a class="toc-topic-title" href="#t1"><span class="tt-num">Topic 1</span><span class="ar" lang="ar">المدخل</span><span class="tt-en">Introduction to Philosophy</span></a>
     <div class="toc-part">
       <div class="toc-part-title">Sub-topic 1.1 — 20th-Century Philosophy (<span class="ar" lang="ar">فلسفة القرن العشرين</span>)</div>
-      <a class="toc-item" href="#ch1-1-1"><span class="tn">1.1.1</span><span class="tt">Towards an Assessment of Twentieth-Century Philosophy</span><span class="ts">Dermot Moran · Routledge</span></a>
-      <a class="toc-item" href="#ch1-1-2"><span class="tn">1.1.2</span><span class="tt">Twentieth-Century Moral Philosophy</span><span class="ts">Rowland Stout · Routledge</span></a>
-      <a class="toc-item" href="#ch1-1-3"><span class="tn">1.1.3</span><span class="tt">Philosophy of Science</span><span class="ts">Blackwell</span></a>
-      <a class="toc-item" href="#ch1-1-4"><span class="tn">1.1.4</span><span class="tt">Sartre, Foucault and Derrida</span><span class="ts">Blackwell</span></a>
-      <a class="toc-item" href="#ch1-1-5"><span class="tn">1.1.5</span><span class="tt">The Gap Between Knowledge and Wisdom</span><span class="ts">Simon Critchley · Continental Philosophy</span></a>
+      <a class="toc-item" href="#ch1-1-1"><span class="tn">1.1.1</span><span class="tt">Towards an Assessment of Twentieth-Century Philosophy</span><span class="ts">Dermot Moran</span></a>
+      <a class="toc-item" href="#ch1-1-2"><span class="tn">1.1.2</span><span class="tt">Twentieth-Century Moral Philosophy</span><span class="ts">Rowland Stout</span></a>
+      <a class="toc-item" href="#ch1-1-3"><span class="tn">1.1.3</span><span class="tt">Philosophy of Science</span><span class="ts">David Papineau</span></a>
+      <a class="toc-item" href="#ch1-1-4"><span class="tn">1.1.4</span><span class="tt">Sartre, Foucault and Derrida</span><span class="ts">Gary Gutting</span></a>
+      <a class="toc-item" href="#ch1-1-5"><span class="tn">1.1.5</span><span class="tt">The Gap Between Knowledge and Wisdom</span><span class="ts">Simon Critchley</span></a>
     </div>
   </div>
 
@@ -259,38 +256,38 @@ try {
     <a class="toc-topic-title" href="#t2"><span class="tt-num">Topic 2</span><span class="ar" lang="ar">القضايا الفلسفية</span><span class="tt-en">Philosophical Ideas</span></a>
     <div class="toc-part">
       <div class="toc-part-title">Sub-topic 2.1 — Politics (<span class="ar" lang="ar">السياسة</span>)</div>
-      <a class="toc-item" href="#ch2-1-1"><span class="tn">2.1.1</span><span class="tt">Introduction</span><span class="ts">Colin Bird · Cambridge</span></a>
-      <a class="toc-item" href="#ch2-1-2"><span class="tn">2.1.2</span><span class="tt">The Common Good</span><span class="ts">Colin Bird · Cambridge</span></a>
-      <a class="toc-item" href="#ch2-1-3"><span class="tn">2.1.3</span><span class="tt">War</span><span class="ts">Colin Bird · Cambridge</span></a>
-      <a class="toc-item" href="#ch2-1-4"><span class="tn">2.1.4</span><span class="tt">Introduction &amp; Who Should Rule?</span><span class="ts">Jonathan Wolff · Oxford</span></a>
-      <a class="toc-item" href="#ch2-1-5"><span class="tn">2.1.5</span><span class="tt">The Place of Liberty</span><span class="ts">Jonathan Wolff · Oxford</span></a>
-      <a class="toc-item" href="#ch2-1-6"><span class="tn">2.1.6</span><span class="tt">Individualism, Justice, Feminism</span><span class="ts">Oxford</span></a>
-      <a class="toc-item" href="#ch2-1-7"><span class="tn">2.1.7</span><span class="tt ar" lang="ar">تطور علم السياسة</span><span class="ts">Brief</span></a>
-      <a class="toc-item" href="#ch2-1-8"><span class="tn">2.1.8</span><span class="tt ar" lang="ar">أفلاطون والمدينة الفاضلة</span><span class="ts">Brief</span></a>
+      <a class="toc-item" href="#ch2-1-1"><span class="tn">2.1.1</span><span class="tt">Introduction</span><span class="ts">Colin Bird</span></a>
+      <a class="toc-item" href="#ch2-1-2"><span class="tn">2.1.2</span><span class="tt">The Common Good</span><span class="ts">Colin Bird</span></a>
+      <a class="toc-item" href="#ch2-1-3"><span class="tn">2.1.3</span><span class="tt">War</span><span class="ts">Colin Bird</span></a>
+      <a class="toc-item" href="#ch2-1-4"><span class="tn">2.1.4</span><span class="tt">Introduction &amp; Who Should Rule?</span><span class="ts">Jonathan Wolff</span></a>
+      <a class="toc-item" href="#ch2-1-5"><span class="tn">2.1.5</span><span class="tt">The Place of Liberty</span><span class="ts">Jonathan Wolff</span></a>
+      <a class="toc-item" href="#ch2-1-6"><span class="tn">2.1.6</span><span class="tt">Individualism, Justice, Feminism</span><span class="ts">Jonathan Wolff</span></a>
+      <a class="toc-item" href="#ch2-1-7"><span class="tn">2.1.7</span><span class="tt ar" lang="ar">تطور علم السياسة</span><span class="ts">Author unnamed in excerpt</span></a>
+      <a class="toc-item" href="#ch2-1-8"><span class="tn">2.1.8</span><span class="tt ar" lang="ar">أفلاطون والمدينة الفاضلة</span><span class="ts">Author unnamed in excerpt</span></a>
     </div>
     <div class="toc-part">
       <div class="toc-part-title">Sub-topic 2.2 — Metaphysics (<span class="ar" lang="ar">الميتافيزيقا</span>)</div>
-      <a class="toc-item" href="#ch2-2-1"><span class="tn">2.2.1</span><span class="tt ar" lang="ar">ما الميتافيزيقا</span><span class="ts">Brief</span></a>
-      <a class="toc-item" href="#ch2-2-2"><span class="tn">2.2.2</span><span class="tt ar" lang="ar">التقسيم التقليدي للميتافيزيقا</span><span class="ts">Brief</span></a>
-      <a class="toc-item" href="#ch2-2-3"><span class="tn">2.2.3</span><span class="tt ar" lang="ar">الميتافيزيقا عند فلاسفة الإسلام والمسيحية</span><span class="ts">Brief</span></a>
-      <a class="toc-item" href="#ch2-2-4"><span class="tn">2.2.4</span><span class="tt ar" lang="ar">أرسطوطاليس والميتافيزيقا</span><span class="ts">Brief</span></a>
-      <a class="toc-item" href="#ch2-2-5"><span class="tn">2.2.5</span><span class="tt">The Structure of Aristotle's Metaphysics</span><span class="ts">Introduction</span></a>
-      <a class="toc-item" href="#ch2-2-6"><span class="tn">2.2.6</span><span class="tt">Substance, Change and Intelligibility</span><span class="ts">Introduction</span></a>
+      <a class="toc-item" href="#ch2-2-1"><span class="tn">2.2.1</span><span class="tt ar" lang="ar">ما الميتافيزيقا</span><span class="ts">Author unnamed in excerpt</span></a>
+      <a class="toc-item" href="#ch2-2-2"><span class="tn">2.2.2</span><span class="tt ar" lang="ar">التقسيم التقليدي للميتافيزيقا</span><span class="ts">Author unnamed in excerpt</span></a>
+      <a class="toc-item" href="#ch2-2-3"><span class="tn">2.2.3</span><span class="tt ar" lang="ar">الميتافيزيقا عند فلاسفة الإسلام والمسيحية</span><span class="ts">Author unnamed in excerpt</span></a>
+      <a class="toc-item" href="#ch2-2-4"><span class="tn">2.2.4</span><span class="tt ar" lang="ar">أرسطوطاليس والميتافيزيقا</span><span class="ts">Author unnamed in excerpt</span></a>
+      <a class="toc-item" href="#ch2-2-5"><span class="tn">2.2.5</span><span class="tt">The Structure of Aristotle's Metaphysics</span><span class="ts">W. D. Ross</span></a>
+      <a class="toc-item" href="#ch2-2-6"><span class="tn">2.2.6</span><span class="tt">Substance, Change and Intelligibility</span><span class="ts">Hugh Lawson-Tancred</span></a>
     </div>
   </div>
 
   <div class="toc-topic">
     <a class="toc-topic-title" href="#t3"><span class="tt-num">Topic 3</span><span class="ar" lang="ar">الدراسة المذهبية</span><span class="tt-en">Religious Study</span></a>
     <div class="toc-part">
-      <div class="toc-part-title">Sub-topic 3.1 — Philosophy &amp; Religion</div>
-      <a class="toc-item" href="#ch3-1-1"><span class="tn">3.1.1</span><span class="tt">Introduction: Philosophy and Religion</span><span class="ts">Kellenberger</span></a>
-      <a class="toc-item" href="#ch3-1-2"><span class="tn">3.1.2</span><span class="tt">What is philosophy? What is religion? What is philosophy of religion?</span><span class="ts">Yandell</span></a>
+      <div class="toc-part-title">Sub-topic 3.1 — Philosophy &amp; Religion (<span class="ar" lang="ar">الفلسفة والدين</span>)</div>
+      <a class="toc-item" href="#ch3-1-1"><span class="tn">3.1.1</span><span class="tt">Introduction: Philosophy and Religion</span><span class="ts">James Kellenberger</span></a>
+      <a class="toc-item" href="#ch3-1-2"><span class="tn">3.1.2</span><span class="tt">What is philosophy? What is religion? What is philosophy of religion?</span><span class="ts">Keith E. Yandell</span></a>
       <a class="toc-item" href="#ch3-1-3"><span class="tn">3.1.3</span><span class="tt">God</span><span class="ts">Anthony Kenny</span></a>
       <a class="toc-item" href="#ch3-1-4"><span class="tn">3.1.4</span><span class="tt ar" lang="ar">نظريات حول نشوء الدين: دراسة تحليلية نقدية</span><span class="ts ar" lang="ar">سامر توفيق عجمي</span></a>
       <a class="toc-item" href="#ch3-1-5"><span class="tn">3.1.5</span><span class="tt ar" lang="ar">الاعتراضات الإجمالية التي اعترض بها الناقدون على الأديان</span><span class="ts ar" lang="ar">سلطان بن عبد الرحمن العميري</span></a>
     </div>
     <div class="toc-part">
-      <div class="toc-part-title">Sub-topic 3.2 — Arguments for God</div>
+      <div class="toc-part-title">Sub-topic 3.2 — Arguments for God (<span class="ar" lang="ar">أدلة وجود الله</span>)</div>
       <a class="toc-item" href="#ch3-2-1"><span class="tn">3.2.1</span><span class="tt ar" lang="ar">تمهيد — برهان النزوع الفطري</span><span class="ts ar" lang="ar">سامي عامري</span></a>
       <a class="toc-item" href="#ch3-2-2"><span class="tn">3.2.2</span><span class="tt ar" lang="ar">البرهان الأخلاقي</span><span class="ts ar" lang="ar">سامي عامري</span></a>
       <a class="toc-item" href="#ch3-2-3"><span class="tn">3.2.3</span><span class="tt ar" lang="ar">برهان الضبط الدقيق</span><span class="ts ar" lang="ar">سامي عامري</span></a>
@@ -301,8 +298,7 @@ try {
       <a class="toc-item" href="#ch3-2-8"><span class="tn">3.2.8</span><span class="tt">Introduction (The Case for God)</span><span class="ts">Karen Armstrong</span></a>
     </div>
     <div class="toc-part">
-      <div class="toc-part-title">Sub-topic 3.3 — The New Atheism</div>
-      <div class="toc-forthcoming"><span class="tn">3.3.1</span><span class="tt">Index of Famous Atheists' Books</span></div>
+      <div class="toc-part-title">Sub-topic 3.3 — The New Atheism (<span class="ar" lang="ar">الإلحاد الجديد</span>)</div>
       <a class="toc-item" href="#ch3-3-2"><span class="tn">3.3.2</span><span class="tt ar" lang="ar">اختراق عقل: دلائل الإيمان في مواجهة شبهات الملحدين والمتشككين</span><span class="ts ar" lang="ar">أحمد إبراهيم</span></a>
       <a class="toc-item" href="#ch3-3-3"><span class="tn">3.3.3</span><span class="tt ar" lang="ar">جدلية الإلحاد والدين</span><span class="ts ar" lang="ar">علي آل محسن</span></a>
       <a class="toc-item" href="#ch3-3-4"><span class="tn">3.3.4</span><span class="tt ar" lang="ar">فمن خلق الله؟</span><span class="ts ar" lang="ar">سامي عامري</span></a>
@@ -312,8 +308,7 @@ try {
       <a class="toc-item" href="#ch3-3-8"><span class="tn">3.3.8</span><span class="tt">The Monkey Machine</span><span class="ts">John C. Lennox</span></a>
     </div>
     <div class="toc-part">
-      <div class="toc-part-title">Sub-topic 3.4 — Design &amp; Evolution</div>
-      <div class="toc-forthcoming"><span class="tn">3.4.1</span><span class="tt ar" lang="ar">الاقتباسات النورانية 1446هـ — المجلس الأول</span></div>
+      <div class="toc-part-title">Sub-topic 3.4 — Design &amp; Evolution (<span class="ar" lang="ar">التصميم والتطور</span>)</div>
       <a class="toc-item" href="#ch3-4-2"><span class="tn">3.4.2</span><span class="tt ar" lang="ar">برهان النظم في عالم الأحياء — هل يتحدى التطور وجود الله؟</span><span class="ts ar" lang="ar">سامي عامري</span></a>
       <a class="toc-item" href="#ch3-4-3"><span class="tn">3.4.3</span><span class="tt ar" lang="ar">نظرية داروين (جدلية الإلحاد والدين)</span><span class="ts ar" lang="ar">علي آل محسن</span></a>
       <a class="toc-item" href="#ch3-4-4"><span class="tn">3.4.4</span><span class="tt">Introduction + Part One — A Black Box under the Microscope</span><span class="ts">Michael J. Behe</span></a>
@@ -324,14 +319,14 @@ try {
       <a class="toc-item" href="#ch3-4-9"><span class="tn">3.4.9</span><span class="tt">The Origin of Life</span><span class="ts">John C. Lennox</span></a>
     </div>
     <div class="toc-part">
-      <div class="toc-part-title">Sub-topic 3.5 — The Problem of Evil</div>
+      <div class="toc-part-title">Sub-topic 3.5 — The Problem of Evil (<span class="ar" lang="ar">مشكلة الشر</span>)</div>
       <a class="toc-item" href="#ch3-5-1"><span class="tn">3.5.1</span><span class="tt ar" lang="ar">مشكلة الشر ووجود الله</span><span class="ts ar" lang="ar">سامي عامري</span></a>
       <a class="toc-item" href="#ch3-5-2"><span class="tn">3.5.2</span><span class="tt ar" lang="ar">اختراق عقل: دلائل الإيمان في مواجهة شبهات الملحدين والمتشككين</span><span class="ts ar" lang="ar">أحمد إبراهيم</span></a>
       <a class="toc-item" href="#ch3-5-3"><span class="tn">3.5.3</span><span class="tt ar" lang="ar">شبهات وجود الشرور والنقص في العالم الدنيوي (١–٢)</span><span class="ts ar" lang="ar">مركز المعارف للمناهج والمتون التعليمية</span></a>
       <a class="toc-item" href="#ch3-5-4"><span class="tn">3.5.4</span><span class="tt ar" lang="ar">إجابة ابن سينا عن مفارقة العناية الإلهية والشر في العالم</span><span class="ts ar" lang="ar">محمد محمد رضائي وحسين رهنمائي</span></a>
     </div>
     <div class="toc-part">
-      <div class="toc-part-title">Sub-topic 3.6 — Prophecy &amp; Polemics</div>
+      <div class="toc-part-title">Sub-topic 3.6 — Prophecy &amp; Polemics (<span class="ar" lang="ar">النبوة وشبهاتها</span>)</div>
       <a class="toc-item" href="#ch3-6-1"><span class="tn">3.6.1</span><span class="tt ar" lang="ar">براهين النبوة</span><span class="ts ar" lang="ar">سامي عامري</span></a>
       <a class="toc-item" href="#ch3-6-2"><span class="tn">3.6.2</span><span class="tt ar" lang="ar">عالم دون أنبياء!</span><span class="ts ar" lang="ar">حسين أحمد الخشن</span></a>
       <a class="toc-item" href="#ch3-6-3"><span class="tn">3.6.3</span><span class="tt ar" lang="ar">ما هي الحاجة إلى الدين؟</span><span class="ts ar" lang="ar">علي آل محسن</span></a>
@@ -340,16 +335,15 @@ try {
       <a class="toc-item" href="#ch3-6-6"><span class="tn">3.6.6</span><span class="tt ar" lang="ar">أهمّيّة الدين وشبهات النبوّة وأصل الدين</span><span class="ts ar" lang="ar">مركز المعارف للمناهج والمتون التعليمية</span></a>
     </div>
     <div class="toc-part">
-      <div class="toc-part-title">Sub-topic 3.7 — Religion &amp; Ethics</div>
+      <div class="toc-part-title">Sub-topic 3.7 — Religion &amp; Ethics (<span class="ar" lang="ar">الدين والأخلاق</span>)</div>
       <a class="toc-item" href="#ch3-7-1"><span class="tn">3.7.1</span><span class="tt ar" lang="ar">الادعاء بأن الأديان تفسد الأخلاق الإنسانية</span><span class="ts ar" lang="ar">سلطان بن عبد الرحمن العميري</span></a>
       <a class="toc-item" href="#ch3-7-2"><span class="tn">3.7.2</span><span class="tt ar" lang="ar">الدين والأخلاق</span><span class="ts ar" lang="ar">محمد باقر السيستاني</span></a>
       <a class="toc-item" href="#ch3-7-3"><span class="tn">3.7.3</span><span class="tt ar" lang="ar">منشأ الأخلاق والكتاب الصالح</span><span class="ts ar" lang="ar">أيمن المصري</span></a>
     </div>
     <div class="toc-part">
-      <div class="toc-part-title">Sub-topic 3.8 — Science &amp; Religion</div>
-      <div class="toc-forthcoming"><span class="tn">3.8.1</span><span class="tt ar" lang="ar">الاقتباسات النورانية 1447هـ</span></div>
+      <div class="toc-part-title">Sub-topic 3.8 — Science &amp; Religion (<span class="ar" lang="ar">العلم والدين</span>)</div>
       <a class="toc-item" href="#ch3-8-2"><span class="tn">3.8.2</span><span class="tt ar" lang="ar">النظريّات في نسبة العلم والدين</span><span class="ts ar" lang="ar">مصطفى عزيزي</span></a>
-      <a class="toc-item" href="#ch3-8-3"><span class="tn">3.8.3<br> 3.8.4</span><span class="tt ar" lang="ar">الخدمات المتبادلة بين العلم والدين والردّ على دعوى التعارض</span><span class="ts ar" lang="ar">مصطفى عزيزي وسلطان بن عبد الرحمن العميري</span></a>
+      <a class="toc-item" href="#ch3-8-3"><span class="tn">3.8.3</span><span class="tt ar" lang="ar">الخدمات المتبادلة بين العلم والدين والردّ على دعوى التعارض</span><span class="ts ar" lang="ar">مصطفى عزيزي وسلطان بن عبد الرحمن العميري</span></a>
     </div>
   </div>
 </div>
@@ -364,11 +358,11 @@ try {
   <div class="pd-sub">Sub-topic 1.1 · <span class="ar" lang="ar">فلسفة القرن العشرين</span> · 20th-Century Philosophy</div>
   <p class="pd-lede">The "long twentieth century" reorganised philosophy around the investigation of meaning. Five dossiers trace this arc: the century's overall shape, its moral philosophy, its philosophy of science, its late-century French turn toward power and language, and its unresolved crisis of wisdom.</p>
   <div class="pd-list">
-    <div class="pd-list-item"><span class="n">1.1.1</span><span class="t">Towards an Assessment of Twentieth-Century Philosophy<small>The Big Four, the Analytic/Continental split, and the shadow of war</small></span></div>
-    <div class="pd-list-item"><span class="n">1.1.2</span><span class="t">Twentieth-Century Moral Philosophy<small>From Moore's Naturalistic Fallacy to Rawls's Veil of Ignorance</small></span></div>
-    <div class="pd-list-item"><span class="n">1.1.3</span><span class="t">Philosophy of Science<small>Induction, falsification, realism, and the metaphysics of law</small></span></div>
-    <div class="pd-list-item"><span class="n">1.1.4</span><span class="t">Sartre, Foucault and Derrida<small>From radical freedom to power/knowledge to différance</small></span></div>
-    <div class="pd-list-item"><span class="n">1.1.5</span><span class="t">The Gap Between Knowledge and Wisdom<small>Why more facts have not brought more meaning</small></span></div>
+    <a class="pd-list-item" href="#ch1-1-1"><span class="n">1.1.1</span><span class="t">Towards an Assessment of Twentieth-Century Philosophy<small>Dermot Moran · The Big Four, the Analytic/Continental split, and the shadow of war</small></span></a>
+    <a class="pd-list-item" href="#ch1-1-2"><span class="n">1.1.2</span><span class="t">Twentieth-Century Moral Philosophy<small>Rowland Stout · From Moore's Naturalistic Fallacy to Rawls's Veil of Ignorance</small></span></a>
+    <a class="pd-list-item" href="#ch1-1-3"><span class="n">1.1.3</span><span class="t">Philosophy of Science<small>David Papineau · Induction, falsification, realism, and the metaphysics of law</small></span></a>
+    <a class="pd-list-item" href="#ch1-1-4"><span class="n">1.1.4</span><span class="t">Sartre, Foucault and Derrida<small>Gary Gutting · From radical freedom to power/knowledge to différance</small></span></a>
+    <a class="pd-list-item" href="#ch1-1-5"><span class="n">1.1.5</span><span class="t">The Gap Between Knowledge and Wisdom<small>Simon Critchley · Why more facts have not brought more meaning</small></span></a>
   </div>
 </div>
 
@@ -806,6 +800,7 @@ try {
   <!-- ================= END OF CHAPTER BLOCK ================= -->
 
   <nav class="chapter-endnav" aria-label="Chapter navigation">
+    <a class="endnav-btn endnav-prev" href="#ch1-1-1">← Previous dossier · <bdi>1.1.1</bdi></a>
       <a href="#toc" class="endnav-btn endnav-toc">↑ Back to Contents</a>
       <a href="#ch1-1-3" class="endnav-btn endnav-next">Next Dossier: Philosophy of Science →</a>
     </nav>
@@ -1129,6 +1124,7 @@ try {
   </div>
 
   <nav class="chapter-endnav" aria-label="Chapter navigation">
+    <a class="endnav-btn endnav-prev" href="#ch1-1-2">← Previous dossier · <bdi>1.1.2</bdi></a>
       <a href="#toc" class="endnav-btn endnav-toc">↑ Back to Contents</a>
       <a href="#ch1-1-4" class="endnav-btn endnav-next">Next Dossier: Sartre, Foucault and Derrida →</a>
     </nav>
@@ -1382,6 +1378,7 @@ try {
   </div>
 
   <nav class="chapter-endnav" aria-label="Chapter navigation">
+    <a class="endnav-btn endnav-prev" href="#ch1-1-3">← Previous dossier · <bdi>1.1.3</bdi></a>
       <a href="#toc" class="endnav-btn endnav-toc">↑ Back to Contents</a>
       <a href="#ch1-1-5" class="endnav-btn endnav-next">Next Dossier: The Gap Between Knowledge and Wisdom →</a>
     </nav>
@@ -1578,7 +1575,8 @@ try {
     <details class="hikam-source-depth-inline" data-depth-chapter="ch1-1-5" data-depth-count="1"><summary><span class="hikam-source-depth-mini">SOURCE DEPTH</span><span class="hikam-source-depth-label">A task beyond school boundaries</span><span class="hikam-source-depth-hint">Optional original-source detail</span></summary><div class="hikam-source-depth-inline-content"><section class="hikam-source-depth-item" id="source-depth-h115-wittgenstein"><h4>A task beyond school boundaries</h4><p>The distinctive appeal of much Continental philosophy may arise from its closeness to human hopes, fears and everyday suffering. Yet the concern with existential meaning is <strong>not exclusively Continental</strong>. Even within Anglo-American philosophy, Wittgenstein's appeal might be understood through the way <strong>philosophical truth connects with a conception of meaningful life</strong>. The <strong>therapeutic interpretation is qualified</strong>. The conclusion is not a classification criterion for schools, but a <strong>requirement that philosophy as such attempt to unite wisdom and knowledge</strong>.</p><p class="hikam-source-depth-citation">Simon Critchley, <em>Continental Philosophy</em>, chapter 1, source PDF p. 8.</p></section></div></details>
     <div class="box memory"><div class="box-label"><span class="ico" aria-hidden="true">M</span><span class="box-heading"><span class="box-category">Memory Aid</span> — <span class="box-title">Necessary, not sufficient</span></span></div><p>Not a sufficient school test; the attempt to bridge knowledge and wisdom should be necessary for all philosophizing.</p></div>
   </div>
-  <nav class="chapter-endnav" aria-label="Chapter navigation"><a href="#toc" class="endnav-btn endnav-toc">↑ Back to Contents</a><a href="#ch2-1-1" class="endnav-btn endnav-next">Next Dossier: Introduction to Political Philosophy →</a></nav>
+  <nav class="chapter-endnav" aria-label="Chapter navigation">
+    <a class="endnav-btn endnav-prev" href="#ch1-1-4">← Previous dossier · <bdi>1.1.4</bdi></a><a href="#toc" class="endnav-btn endnav-toc">↑ Back to Contents</a><a class="endnav-btn endnav-next" href="#t2">Next topic · 2</a></nav>
   <div class="end-block">
     <span class="ekick">Revision Block · Dossier 1.1.5</span>
     <h2 class="endh">Chapter Summary</h2>
@@ -1643,8 +1641,8 @@ try {
   <div class="pd-sub">Two sub-topics</div>
   <p class="pd-lede">The second topic gathers the questions philosophy asks about how we should live together, and what — beneath appearances — actually exists. It divides into two sub-topics.</p>
   <div class="pd-list">
-    <div class="pd-list-item"><span class="n">2.1</span><span class="t"><span class="ar" lang="ar">السياسة</span> · Politics<small>Eight dossiers, ready — justification, the common good, war, democracy, liberty, individualism, the evolution of political science, Plato's utopia</small></span></div>
-    <div class="pd-list-item"><span class="n">2.2</span><span class="t"><span class="ar" lang="ar">الميتافيزيقا</span> · Metaphysics<small>Six dossiers, ready — the nature of being, its traditional division, Islamic &amp; Christian metaphysics, Aristotle's Metaphysics</small></span></div>
+    <a class="pd-list-item" href="#s2-1"><span class="n">2.1</span><span class="t"><span class="ar" lang="ar">السياسة</span> · Politics<small>Eight dossiers — justification, the common good, war, democracy, liberty, individualism, the evolution of political science, Plato's utopia</small></span></a>
+    <a class="pd-list-item" href="#s2-2"><span class="n">2.2</span><span class="t"><span class="ar" lang="ar">الميتافيزيقا</span> · Metaphysics<small>Six dossiers — the nature of being, its traditional division, Islamic &amp; Christian metaphysics, Aristotle's Metaphysics</small></span></a>
   </div>
 </div>
 
@@ -1659,14 +1657,14 @@ try {
   <div class="pd-sub">Eight dossiers</div>
   <p class="pd-lede">Political philosophy is the rational justification of our social arrangements. Eight dossiers trace this arc: why justification is unavoidable, the common good, the ethics of war, the guardianship-versus-democracy debate, the limits of liberty, the tension between individualism and its critics, the discipline's own evolution from ethics to behavioral science, and Plato's blueprint (and later retreat) for the just city.</p>
   <div class="pd-list">
-    <div class="pd-list-item"><span class="n">2.1.1</span><span class="t">Introduction to Political Philosophy<small>The quest for justification — why "we just do" politics is never a good enough answer</small></span></div>
-    <div class="pd-list-item"><span class="n">2.1.2</span><span class="t">The Common Good<small>From "I am the state" to the res publica and Plato's demand for proof of benefit</small></span></div>
-    <div class="pd-list-item"><span class="n">2.1.3</span><span class="t">War<small>Realism, Pacifism, and Just War Theory — jus ad bellum and jus in bello</small></span></div>
-    <div class="pd-list-item"><span class="n">2.1.4</span><span class="t">Introduction &amp; Who Should Rule?<small>Plato's Ship of State against the Condorcet Jury Theorem</small></span></div>
-    <div class="pd-list-item"><span class="n">2.1.5</span><span class="t">The Place of Liberty<small>Mill's Harm Principle and the sanctity of free discussion</small></span></div>
-    <div class="pd-list-item"><span class="n">2.1.6</span><span class="t">Individualism, Justice, Feminism<small>Atomism versus holism, and the feminist test case</small></span></div>
-    <div class="pd-list-item"><span class="n">2.1.7</span><span class="t"><span class="ar" lang="ar">تطور علم السياسة</span><small>From moral stewardship, through law and behavioral science, to the post-behavioral return to values</small></span></div>
-    <div class="pd-list-item"><span class="n">2.1.8</span><span class="t"><span class="ar" lang="ar">أفلاطون والمدينة الفاضلة</span><small>The corruption of regimes, the philosopher-king's curriculum, and the late turn to the rule of law</small></span></div>
+    <a class="pd-list-item" href="#ch2-1-1"><span class="n">2.1.1</span><span class="t">Introduction to Political Philosophy<small>Colin Bird · The quest for justification — why "we just do" politics is never a good enough answer</small></span></a>
+    <a class="pd-list-item" href="#ch2-1-2"><span class="n">2.1.2</span><span class="t">The Common Good<small>Colin Bird · From "I am the state" to the res publica and Plato's demand for proof of benefit</small></span></a>
+    <a class="pd-list-item" href="#ch2-1-3"><span class="n">2.1.3</span><span class="t">War<small>Colin Bird · Realism, Pacifism, and Just War Theory — jus ad bellum and jus in bello</small></span></a>
+    <a class="pd-list-item" href="#ch2-1-4"><span class="n">2.1.4</span><span class="t">Introduction &amp; Who Should Rule?<small>Jonathan Wolff · Plato's Ship of State against the Condorcet Jury Theorem</small></span></a>
+    <a class="pd-list-item" href="#ch2-1-5"><span class="n">2.1.5</span><span class="t">The Place of Liberty<small>Jonathan Wolff · Mill's Harm Principle and the sanctity of free discussion</small></span></a>
+    <a class="pd-list-item" href="#ch2-1-6"><span class="n">2.1.6</span><span class="t">Individualism, Justice, Feminism<small>Jonathan Wolff · Atomism versus holism, and the feminist test case</small></span></a>
+    <a class="pd-list-item" href="#ch2-1-7"><span class="n">2.1.7</span><span class="t"><span class="ar" lang="ar">تطور علم السياسة</span><small>Author unnamed in excerpt · From moral stewardship, through law and behavioral science, to the post-behavioral return to values</small></span></a>
+    <a class="pd-list-item" href="#ch2-1-8"><span class="n">2.1.8</span><span class="t"><span class="ar" lang="ar">أفلاطون والمدينة الفاضلة</span><small>Author unnamed in excerpt · The corruption of regimes, the philosopher-king's curriculum, and the late turn to the rule of law</small></span></a>
   </div>
 </div>
 
@@ -1760,6 +1758,7 @@ try {
     <div class="box memory"><div class="box-label"><span class="ico" aria-hidden="true">M</span><span class="box-heading"><span class="box-category">Memory Aid</span> — <span class="box-title">Involuntary involvement</span></span></div><p>Sales taxes recall the state's reach even without voluntary activism; habitual compliance and legitimating beliefs themselves require examination.</p></div>
   </div>
   <nav class="chapter-endnav" aria-label="Chapter navigation">
+    <a class="endnav-btn endnav-prev" href="#ch1-1-5">← Previous dossier · <bdi>1.1.5</bdi></a>
     <a href="#toc" class="endnav-btn endnav-toc">↑ Back to Contents</a>
     <a href="#ch2-1-2" class="endnav-btn endnav-next">Next Dossier: The Common Good →</a>
   </nav>
@@ -1927,7 +1926,8 @@ try {
     <div class="box memory"><div class="box-label"><span class="ico" aria-hidden="true">M</span><span class="box-heading"><span class="box-category">Memory Aid</span> — <span class="box-title">Belief versus benefit</span></span></div><p>A trusted treatment may poison its patient. Accepted justice must show actual benefit and, at minimum, non-harm.</p></div>
   </div>
 
-  <nav class="chapter-endnav" aria-label="Chapter navigation"><a href="#toc" class="endnav-btn endnav-toc">↑ Back to Contents</a><a href="#ch2-1-3" class="endnav-btn endnav-next">Next Dossier: War →</a></nav>
+  <nav class="chapter-endnav" aria-label="Chapter navigation">
+    <a class="endnav-btn endnav-prev" href="#ch2-1-1">← Previous dossier · <bdi>2.1.1</bdi></a><a href="#toc" class="endnav-btn endnav-toc">↑ Back to Contents</a><a href="#ch2-1-3" class="endnav-btn endnav-next">Next Dossier: War →</a></nav>
 
   <div class="end-block">
     <span class="ekick">Revision Block · Dossier 2.1.2</span>
@@ -2142,6 +2142,7 @@ try {
   </div>
 
   <nav class="chapter-endnav" aria-label="Chapter navigation">
+    <a class="endnav-btn endnav-prev" href="#ch2-1-2">← Previous dossier · <bdi>2.1.2</bdi></a>
     <a href="#toc" class="endnav-btn endnav-toc">↑ Back to Contents</a>
     <a href="#ch2-1-4" class="endnav-btn endnav-next">Next Dossier: Introduction &amp; Who Should Rule? →</a>
   </nav>
@@ -2491,6 +2492,7 @@ try {
   </div>
 
   <nav class="chapter-endnav" aria-label="Chapter navigation">
+    <a class="endnav-btn endnav-prev" href="#ch2-1-3">← Previous dossier · <bdi>2.1.3</bdi></a>
     <a href="#toc" class="endnav-btn endnav-toc">↑ Back to Contents</a>
     <a href="#ch2-1-5" class="endnav-btn endnav-next">Next Dossier: The Place of Liberty →</a>
   </nav>
@@ -2805,6 +2807,7 @@ try {
   </div>
 
   <nav class="chapter-endnav" aria-label="Chapter navigation">
+    <a class="endnav-btn endnav-prev" href="#ch2-1-4">← Previous dossier · <bdi>2.1.4</bdi></a>
     <a href="#toc" class="endnav-btn endnav-toc">↑ Back to Contents</a>
     <a href="#ch2-1-6" class="endnav-btn endnav-next">Next Dossier: Individualism, Justice, Feminism →</a>
   </nav>
@@ -3055,6 +3058,7 @@ try {
   </div>
 
   <nav class="chapter-endnav" aria-label="Chapter navigation">
+    <a class="endnav-btn endnav-prev" href="#ch2-1-5">← Previous dossier · <bdi>2.1.5</bdi></a>
       <a href="#toc" class="endnav-btn endnav-toc">↑ Back to Contents</a>
       <a href="#ch2-1-7" class="endnav-btn endnav-next">Next Dossier — 2.1.7 →</a>
     </nav>
@@ -3358,6 +3362,7 @@ try {
   </div>
 
   <nav class="chapter-endnav" aria-label="التنقل بين ملفات الدراسة">
+    <a class="endnav-btn endnav-prev" href="#ch2-1-6">→ الدرس السابق · <bdi>2.1.6</bdi></a>
       <a href="#toc" class="endnav-btn endnav-toc">↑ فهرس الكتاب</a>
       <a href="#ch2-1-8" class="endnav-btn endnav-next">الملف التالي · 2.1.8 ←</a>
     </nav>
@@ -3645,8 +3650,9 @@ try {
   </div>
 
   <nav class="chapter-endnav" aria-label="التنقل بين ملفات الدراسة">
+    <a class="endnav-btn endnav-prev" href="#ch2-1-7">→ الدرس السابق · <bdi>2.1.7</bdi></a>
       <a href="#toc" class="endnav-btn endnav-toc">↑ فهرس الكتاب</a>
-      <a href="#s2-2" class="endnav-btn endnav-next endnav-end">القسم التالي · 2.2 الميتافيزيقا ←</a>
+      <a class="endnav-btn endnav-next" href="#s2-2">المبحث التالي · <bdi>2.2</bdi></a>
     </nav>
 
     <div class="end-block">
@@ -3749,12 +3755,14 @@ try {
   <h1 class="ar" lang="ar">الميتافيزيقا</h1>
   <div class="pd-en-title">Metaphysics</div>
   <div class="pd-sub">Six dossiers</div>
-  <p class="pd-lede">Metaphysics asks what lies beneath appearances — being itself, the soul, the cosmos, and the divine. Six dossiers trace this arc: how a librarian's shelf-label became "the queen of the sciences," the traditional fourfold map of being/mind/cosmos/God, how Islamic and Christian philosophers absorbed and redirected Aristotle toward the First Cause, and three dossiers on Aristotle's own <em>Metaphysics</em> itself — how the text came to be, its Four Causes and ladder of cognition, and its final answer in the unmoved mover.</p>
+  <p class="pd-lede">What does it mean to study being and first principles? The opening readings trace the divisions of metaphysics and its development in Islamic and Christian philosophy. An Arabic introduction surveys Aristotle’s treatise. W. D. Ross examines how its books were composed and transmitted. Hugh Lawson-Tancred asks how substances can change and still be intelligible.</p>
   <div class="pd-list">
-    <div class="pd-list-item"><span class="n">2.2.1</span><span class="t"><span class="ar" lang="ar">ما الميتافيزيقا</span><small>From a shelving accident to the study of first principles — and the fight over its very worth</small></span></div>
-    <div class="pd-list-item"><span class="n">2.2.2</span><span class="t"><span class="ar" lang="ar">التقسيم التقليدي للميتافيزيقا</span><small>Wolff's four rooms: Ontology, rational psychology, cosmology, natural theology</small></span></div>
-    <div class="pd-list-item"><span class="n">2.2.3</span><span class="t"><span class="ar" lang="ar">الميتافيزيقا عند فلاسفة الإسلام والمسيحية</span><small>Al-Kindi, al-Farabi, Ibn Sina, Ibn Rushd, and Augustine on the First Cause and the problem of evil</small></span></div>
-    <div class="pd-list-item"><span class="n">2.2.4</span><span class="t"><span class="ar" lang="ar">أرسطوطاليس والميتافيزيقا</span><small>How "the books after the Physics" became first philosophy — a tour of all fourteen books</small></span></div>
+    <a class="pd-list-item" href="#ch2-2-1"><span class="n">2.2.1</span><span class="t"><span class="ar" lang="ar">ما الميتافيزيقا</span><small>Author unnamed in excerpt · From a shelving accident to the study of first principles — and the fight over its very worth</small></span></a>
+    <a class="pd-list-item" href="#ch2-2-2"><span class="n">2.2.2</span><span class="t"><span class="ar" lang="ar">التقسيم التقليدي للميتافيزيقا</span><small>Author unnamed in excerpt · Wolff's four rooms: Ontology, rational psychology, cosmology, natural theology</small></span></a>
+    <a class="pd-list-item" href="#ch2-2-3"><span class="n">2.2.3</span><span class="t"><span class="ar" lang="ar">الميتافيزيقا عند فلاسفة الإسلام والمسيحية</span><small>Author unnamed in excerpt · Al-Kindi, al-Farabi, Ibn Sina, Ibn Rushd, and Augustine on the First Cause and the problem of evil</small></span></a>
+    <a class="pd-list-item" href="#ch2-2-4"><span class="n">2.2.4</span><span class="t"><span class="ar" lang="ar">أرسطوطاليس والميتافيزيقا</span><small>Author unnamed in excerpt · How "the books after the Physics" became first philosophy — a tour of all fourteen books</small></span></a>
+    <a class="pd-list-item" href="#ch2-2-5"><span class="n">2.2.5</span><span class="t">The Structure of Aristotle's Metaphysics<small>W. D. Ross · Composition, cross-references and textual transmission</small></span></a>
+    <a class="pd-list-item" href="#ch2-2-6"><span class="n">2.2.6</span><span class="t">Substance, Change and Intelligibility<small>Hugh Lawson-Tancred · How substances persist through change</small></span></a>
   </div>
 </div>
 <!-- ============================================================ -->
@@ -3958,6 +3966,7 @@ try {
   </div>
 
   <nav class="chapter-endnav" aria-label="التنقل بين ملفات الدراسة">
+    <a class="endnav-btn endnav-prev" href="#ch2-1-8">→ الدرس السابق · <bdi>2.1.8</bdi></a>
       <a href="#toc" class="endnav-btn endnav-toc">↑ فهرس الكتاب</a>
       <a href="#ch2-2-2" class="endnav-btn endnav-next">الملف التالي · 2.2.2 ←</a>
     </nav>
@@ -4239,6 +4248,7 @@ try {
   </div>
 
   <nav class="chapter-endnav" aria-label="التنقل بين ملفات الدراسة">
+    <a class="endnav-btn endnav-prev" href="#ch2-2-1">→ الدرس السابق · <bdi>2.2.1</bdi></a>
       <a href="#toc" class="endnav-btn endnav-toc">↑ فهرس الكتاب</a>
       <a href="#ch2-2-3" class="endnav-btn endnav-next">الملف التالي · 2.2.3 ←</a>
     </nav>
@@ -4503,6 +4513,7 @@ try {
     <details class="hikam-source-depth-inline" data-depth-count="1"><summary><span class="hikam-source-depth-mini">تفصيل من المصدر</span><span class="hikam-source-depth-label">حد نهاية القراءة</span><span class="hikam-source-depth-hint">قراءة اختيارية</span></summary><div class="hikam-source-depth-inline-content"><section class="hikam-source-depth-item" id="h223-depth-augustinecut"><h4>حد نهاية القراءة</h4><p>آخر الجملة في الصفحة المصورة وفي ملف Word: «فما أن بلغ «أوغسطين» مرحلة المراهقة حتى احتلت علاقاته بالنساء مركز». لم تُرفق بقية الجملة.</p><p class="hikam-source-depth-citation">المؤلف غير مذكور في النص المقرر، الفصل الثاني: الميتافيزيقا في الفلسفة المسيحية، ص 125.</p></section></div></details>
   </div>
   <nav class="chapter-endnav" aria-label="التنقل بين الملفات">
+    <a class="endnav-btn endnav-prev" href="#ch2-2-2">→ الدرس السابق · <bdi>2.2.2</bdi></a>
       <a href="#toc" class="endnav-btn endnav-toc">↑ فهرس الكتاب</a>
       <a href="#ch2-2-4" class="endnav-btn endnav-next">الملف التالي · 2.2.4 ←</a>
     </nav>
@@ -4709,6 +4720,7 @@ try {
   </div>
 
   <nav class="chapter-endnav" aria-label="Chapter navigation">
+    <a class="endnav-btn endnav-prev" href="#ch2-2-3">→ الدرس السابق · <bdi>2.2.3</bdi></a>
     <a href="#toc" class="endnav-btn endnav-toc">↑ Back to Contents</a>
     <a href="#ch2-2-5" class="endnav-btn endnav-next">Next Dossier · 2.2.5 →</a>
   </nav>
@@ -4926,6 +4938,7 @@ try {
     <p>The supplied excerpt ends with the opening of section II, “Socrates, Plato, and the Platonists,” and two parallel Greek passages (A.987a29–b9 and M.1078b9–32). No continuation of that discussion is supplied.</p>
   </div>
   <nav class="chapter-endnav" aria-label="Chapter navigation">
+    <a class="endnav-btn endnav-prev" href="#ch2-2-4">← Previous dossier · <bdi>2.2.4</bdi></a>
     <a href="#toc" class="endnav-btn endnav-toc">↑ Back to Contents</a>
     <a href="#ch2-2-6" class="endnav-btn endnav-next">Next Dossier · 2.2.6 →</a>
   </nav>
@@ -5149,8 +5162,9 @@ try {
   </div>
 
   <nav class="chapter-endnav" aria-label="Chapter navigation">
+    <a class="endnav-btn endnav-prev" href="#ch2-2-5">← Previous dossier · <bdi>2.2.5</bdi></a>
       <a href="#toc" class="endnav-btn endnav-toc">↑ Back to Contents</a>
-      <a href="#ch3-1-1" class="endnav-btn endnav-next">Next Dossier · 3.1.1 →</a>
+      <a class="endnav-btn endnav-next" href="#t3">Next topic · 3</a>
     </nav>
 
     <div class="end-block">
@@ -5230,14 +5244,14 @@ try {
   <div class="pd-sub">Eight sub-topics</div>
   <p class="pd-lede">The third topic asks whether belief in the divine can be reasoned about at all — and follows that question from first philosophical principles, through the classical arguments for and against God, into evolutionary biology, the problem of evil, prophecy, ethics, and the relationship between science and faith. It divides into eight sub-topics.</p>
   <div class="pd-list">
-    <div class="pd-list-item"><span class="n">3.1</span><span class="t">Philosophy &amp; Religion<small>Five dossiers, ready — the human roots of belief, the toolbox-and-diagnosis architecture, God from Feuerbach to Plantinga, and a critical study of religion's-origin theories</small></span></div>
-    <div class="pd-list-item"><span class="n">3.2</span><span class="t">Arguments for God<small>Complete — eight dossiers, from innate disposition and fine-tuning through the classical kalam argument to a closing corrective on what "God" even means</small></span></div>
-    <div class="pd-list-item"><span class="n">3.3</span><span class="t">The New Atheism<small>Seven dossiers ready — the reference index remains forthcoming</small></span></div>
-    <div class="pd-list-item"><span class="n">3.4</span><span class="t">Design &amp; Evolution<small>Eight of nine ready — design in biology, Darwin’s theory, biochemical complexity, evolutionary scope and the origin of life; one forthcoming</small></span></div>
-    <div class="pd-list-item"><span class="n">3.5</span><span class="t">The Problem of Evil<small>Four dossiers ready — the problem of evil, divine action and Ibn Sina on providence</small></span></div>
-    <div class="pd-list-item"><span class="n">3.6</span><span class="t">Prophecy &amp; Polemics<small>Six dossiers ready — prophecy, revelation, and objections to religion</small></span></div>
-    <div class="pd-list-item"><span class="n">3.7</span><span class="t">Religion &amp; Ethics<small>Three dossiers ready — the foundations, scope and practice of morality</small></span></div>
-    <div class="pd-list-item"><span class="n">3.8</span><span class="t">Science &amp; Religion<small>Two dossiers ready; 3.8.1 forthcoming — competing models, cooperation, and the alleged conflict</small></span></div>
+    <a class="pd-list-item" href="#s3-1"><span class="n">3.1</span><span class="t">Philosophy &amp; Religion<small>Five dossiers — the human roots of belief, the toolbox-and-diagnosis architecture, God from Feuerbach to Plantinga, and a critical study of religion's-origin theories</small></span></a>
+    <a class="pd-list-item" href="#s3-2"><span class="n">3.2</span><span class="t">Arguments for God<small>Eight dossiers — innate disposition, fine-tuning, the kalam argument, and Karen Armstrong on divine transcendence and religious practice</small></span></a>
+    <a class="pd-list-item" href="#s3-3"><span class="n">3.3</span><span class="t">The New Atheism<small>Seven dossiers — objections to belief, divine attributes, religion and violence, and the role of chance</small></span></a>
+    <a class="pd-list-item" href="#s3-4"><span class="n">3.4</span><span class="t">Design &amp; Evolution<small>Eight dossiers — design in biology, Darwin’s theory, biochemical complexity, evolutionary scope and the origin of life</small></span></a>
+    <a class="pd-list-item" href="#s3-5"><span class="n">3.5</span><span class="t">The Problem of Evil<small>Four dossiers — the problem of evil, divine action and Ibn Sina on providence</small></span></a>
+    <a class="pd-list-item" href="#s3-6"><span class="n">3.6</span><span class="t">Prophecy &amp; Polemics<small>Six dossiers — prophecy, revelation, and objections to religion</small></span></a>
+    <a class="pd-list-item" href="#s3-7"><span class="n">3.7</span><span class="t">Religion &amp; Ethics<small>Three dossiers — the foundations, scope and practice of morality</small></span></a>
+    <a class="pd-list-item" href="#s3-8"><span class="n">3.8</span><span class="t">Science &amp; Religion<small>Two dossiers — competing models, cooperation, and the alleged conflict</small></span></a>
   </div>
 </div>
 
@@ -5248,14 +5262,14 @@ try {
   <div class="pd-kicker">Topic 3 · Sub-topic 3.1</div>
   <h1 class="ar" lang="ar">الفلسفة والدين</h1>
   <div class="pd-en-title">Philosophy &amp; Religion</div>
-  <div class="pd-sub">Five dossiers, ready</div>
+  <div class="pd-sub">Five dossiers</div>
   <p class="pd-lede">The philosophy of religion asks whether belief in the divine is grounded in reason and reality, or in unexamined habit. Five dossiers trace this arc: the human roots of religious reflection and the vocabulary of belief and unbelief; the architecture that separates philosophy's assessment-tools from religion's own diagnosis-and-cure claims; the nineteenth- and twentieth-century critiques — from Feuerbach's projection theory to Plantinga's modal logic — that reshaped how God is discussed in the modern world; and, closing the sub-topic, a two-dossier critical study of the materialist theories that tried to explain religion's origin away and a cross-examination of the broader case that religion is a transient human invention.</p>
   <div class="pd-list">
-    <div class="pd-list-item"><span class="n">3.1.1</span><span class="t">Philosophy and Religion: The Human Imperative<small>Awe, mortality, and the demand that belief be reasonable, not compartmentalized</small></span></div>
-    <div class="pd-list-item"><span class="n">3.1.2</span><span class="t">What is philosophy? What is religion? What is philosophy of religion?<small>Keith E. Yandell · also “Monotheistic conceptions of ultimate reality”</small></span></div>
-    <div class="pd-list-item"><span class="n">3.1.3</span><span class="t">God<small>Anthony Kenny · from faith and alienation to modal theology</small></span></div>
-    <div class="pd-list-item"><span class="n">3.1.4</span><span class="t"><span class="ar" lang="ar">نظريات حول نشوء الدين: دراسة تحليلية نقدية</span><small>سامر توفيق عجمي</small></span></div>
-    <div class="pd-list-item"><span class="n">3.1.5</span><span class="t"><span class="ar" lang="ar">الاعتراضات الإجمالية التي اعترض بها الناقدون على الأديان</span><small>سلطان بن عبد الرحمن العميري</small></span></div>
+    <a class="pd-list-item" href="#ch3-1-1"><span class="n">3.1.1</span><span class="t">Philosophy and Religion: The Human Imperative<small>James Kellenberger · Awe, mortality, and the demand that belief be reasonable, not compartmentalized</small></span></a>
+    <a class="pd-list-item" href="#ch3-1-2"><span class="n">3.1.2</span><span class="t">What is philosophy? What is religion? What is philosophy of religion?<small>Keith E. Yandell · also “Monotheistic conceptions of ultimate reality”</small></span></a>
+    <a class="pd-list-item" href="#ch3-1-3"><span class="n">3.1.3</span><span class="t">God<small>Anthony Kenny · from faith and alienation to modal theology</small></span></a>
+    <a class="pd-list-item" href="#ch3-1-4"><span class="n">3.1.4</span><span class="t"><span class="ar" lang="ar">نظريات حول نشوء الدين: دراسة تحليلية نقدية</span><small lang="ar" dir="rtl">سامر توفيق عجمي · تفسير نشأة الدين ونقد النظريات المادية</small></span></a>
+    <a class="pd-list-item" href="#ch3-1-5"><span class="n">3.1.5</span><span class="t"><span class="ar" lang="ar">الاعتراضات الإجمالية التي اعترض بها الناقدون على الأديان</span><small lang="ar" dir="rtl">سلطان بن عبد الرحمن العميري · الاعتراض على الدين من جهة أصله ووظيفته</small></span></a>
   </div>
 </div>
 
@@ -5370,6 +5384,7 @@ try {
   </div>
 
   <nav class="chapter-endnav" aria-label="Chapter navigation">
+    <a class="endnav-btn endnav-prev" href="#ch2-2-6">← Previous dossier · <bdi>2.2.6</bdi></a>
     <a href="#toc" class="endnav-btn endnav-toc">↑ Back to Contents</a>
     <a href="#ch3-1-2" class="endnav-btn endnav-next">Next Dossier · 3.1.2 →</a>
   </nav>
@@ -5519,6 +5534,7 @@ try {
   </div>
 
   <nav class="chapter-endnav" aria-label="Chapter navigation">
+    <a class="endnav-btn endnav-prev" href="#ch3-1-1">← Previous dossier · <bdi>3.1.1</bdi></a>
     <a href="#toc" class="endnav-btn endnav-toc">↑ Back to Contents</a>
     <a href="#ch3-1-3" class="endnav-btn endnav-next">Next Dossier · 3.1.3 →</a>
   </nav>
@@ -5634,7 +5650,8 @@ try {
     <p>Defining maximal greatness <strong>does not establish its possibility premise</strong>. The modal reinstatement after Russell’s <bdi lang="ar" dir="rtl" style="white-space:nowrap" data-person-name="PN-075">(برتراند&nbsp;راسل)</bdi> declaration of invalidity <strong>warns against treating a philosophical issue as definitively closed</strong>.</p>
     <div class="box memory"><div class="box-label"><span class="ico" aria-hidden="true">M</span><span class="box-heading"><span class="box-category">Memory Aid</span> — <span class="box-title">Three questions, three tests</span></span></div><p><b>Frege:</b> instances? <b>Ayer:</b> truth-apt? <b>Plantinga:</b> possible? Keep existence, significance and the indispensable premise distinct.</p></div>
   </div>
-  <nav class="chapter-endnav" aria-label="Chapter navigation"><a href="#toc" class="endnav-btn endnav-toc">↑ Back to Contents</a><a href="#ch3-1-4" class="endnav-btn endnav-next">Next Dossier · 3.1.4 →</a></nav>
+  <nav class="chapter-endnav" aria-label="Chapter navigation">
+    <a class="endnav-btn endnav-prev" href="#ch3-1-2">← Previous dossier · <bdi>3.1.2</bdi></a><a href="#toc" class="endnav-btn endnav-toc">↑ Back to Contents</a><a href="#ch3-1-4" class="endnav-btn endnav-next">Next Dossier · 3.1.4 →</a></nav>
   <div class="end-block">
     <span class="ekick">Revision Block · Dossier 3.1.3</span>
     <h2 class="endh">Chapter Summary</h2>
@@ -5733,7 +5750,8 @@ try {
     <div class="box memory"><div class="box-label"><span class="ico" aria-hidden="true">ذ</span><span class="box-heading"><span class="box-category">مفتاح الاستذكار</span> — <span class="box-title">استعمال، عزاء، منشأ</span></span></div><p>الاستعمال: تسكين المقهورين. العزاء: رجاء التعويض عن البؤس. والمنشأ: الدعوى التي ينقضها عجمي بتقدّم التدين على التناقض الطبقي.</p></div>
     <p>ويختم عجمي بالفرق بين <strong>الاستكبار والاستضعاف الناشئين عن العامل الاقتصادي</strong> وبين <strong>الاضطهاد القائم على الاختلاف في العقيدة</strong>. ويرى أن الثاني محور صراع الأنبياء وأقوامهم؛ فقد تجتمع طبقتان غنية وفقيرة على الوثنية والشرك مع استغلال إحداهما الأخرى، <strong>من دون أن يكون التناقض الاقتصادي سبب اختلافهما في الدين</strong>.</p>
   </div>
-  <nav class="chapter-endnav" aria-label="التنقّل بين الدروس"><a href="#toc" class="endnav-btn endnav-toc">↑ المحتويات</a><a href="#ch3-1-5" class="endnav-btn endnav-next">الدرس التالي · <bdi>3.1.5</bdi> ←</a></nav>
+  <nav class="chapter-endnav" aria-label="التنقّل بين الدروس">
+    <a class="endnav-btn endnav-prev" href="#ch3-1-3">→ الدرس السابق · <bdi>3.1.3</bdi></a><a href="#toc" class="endnav-btn endnav-toc">↑ المحتويات</a><a href="#ch3-1-5" class="endnav-btn endnav-next">الدرس التالي · <bdi>3.1.5</bdi> ←</a></nav>
   <div class="end-block">
     <span class="ekick">مراجعة الدرس · <bdi>3.1.4</bdi></span>
     <h2 class="endh">خلاصة الدرس</h2><p>لا يعدّ عجمي التفسير التجريبي منافيًا للعلية الإلهية، ولا يجعل الجهل والخوف أصلين مطردين للتدين. ويقبل وصف فويرباخ لحاجة الإنسان، لكنه لا يسلّم أن منها يلزم وهم الكامل المطلق. ثم يفرّق في نقد التفسير الماركسي بين استغلال الاعتقاد وإثبات منشئه، وبين الاضطهاد الاقتصادي والاضطهاد بسبب العقيدة.</p>
@@ -5807,7 +5825,8 @@ try {
     <details class="hikam-source-depth-inline" data-depth-count="1"><summary><span class="hikam-source-depth-mini">تفصيل من المصدر</span><span class="hikam-source-depth-label">ما حدّ الاعتراض البيولوجي؟</span><span class="hikam-source-depth-hint">تفصيل اختياري</span></summary><div class="hikam-source-depth-inline-content"><section class="hikam-source-depth-item" id="h315-depth-bio"><h4>ما حدّ الاعتراض البيولوجي؟</h4><p>حدود القراءة المقررة: ينتهي المقتطف عند الاعتراض الثاني على التفسير البيولوجي.</p><p class="hikam-source-depth-citation">سلطان بن عبد الرحمن العميري، ظاهرة نقد الدين في الفكر الغربي الحديث، المبحث الثاني، الاعتراض الأول، ص 442.</p></section></div></details>
     <div class="hierarchy"><div class="h-title">وجها الاعتراض على التفسير البيولوجي</div><div class="h-node l1"><div class="h-tag">1 · المستند العلمي</div><div class="h-val">لم يقدم أصحاب التفسير دليلًا علميًا على دعواهم بشأن الجين، وإنما افترضوا ذلك تخمينًا.</div></div><div class="h-node l1"><div class="h-tag">2 · العرض والقصد</div><div class="h-val">إذا كان الانتخاب في تصورهم أعمى بلا غاية ولا خطة، فكيف يميّزون بعض نتاجه بأنه بالعرض لا بالقصد؟</div></div></div>
   </div>
-  <nav class="chapter-endnav" aria-label="التنقّل بين الدروس"><a href="#toc" class="endnav-btn endnav-toc">↑ المحتويات</a><a href="#ch3-2-1" class="endnav-btn endnav-next">الدرس التالي · <bdi>3.2.1</bdi> ←</a></nav>
+  <nav class="chapter-endnav" aria-label="التنقّل بين الدروس">
+    <a class="endnav-btn endnav-prev" href="#ch3-1-4">→ الدرس السابق · <bdi>3.1.4</bdi></a><a href="#toc" class="endnav-btn endnav-toc">↑ المحتويات</a><a class="endnav-btn endnav-next" href="#s3-2">المبحث التالي · <bdi>3.2</bdi></a></nav>
   <div class="end-block">
     <span class="ekick">مراجعة الدرس · <bdi>3.1.5</bdi></span>
     <h2 class="endh">خلاصة الدرس</h2><p>تبطل دعوى طروء الدين باختلال مستندها الأنثروبولوجي من خمسة أوجه، ووثوقية القرآن مقدمة على الأخبار الظنية. وتبطل التفسيرات السبعة بالتمييز بين أثر البواعث وأصل الدين، ومعرفة الأسباب والاستدلال على الخالق، والاستغلال الطبقي والنشأة، وبنقد تعميم التحليل النفسي وتفسير الأرواح والجبرية الاجتماعية. وتختتم القراءة بوجهي الاعتراض على التفسير البيولوجي العرضي.</p>
@@ -5827,17 +5846,17 @@ try {
   <div class="pd-kicker">Topic 3 · Sub-topic 3.2</div>
   <h1 class="ar" lang="ar">أدلة وجود الله</h1>
   <div class="pd-en-title">Arguments for God</div>
-  <div class="pd-sub">Complete — eight dossiers</div>
-  <p class="pd-lede">Eight dossiers complete this sub-topic: the argument from innate disposition (<em>fitrah</em>); the moral argument; the fine-tuning argument; the classical argument from creation (<em>kalam</em>); an anatomy of New Atheism as a modern phenomenon; a recall guide answering three common objections; a systematic rebuttal of three further objections to theistic proof; and, closing the arc, a premodern corrective — that the entire debate between fundamentalism and atheism rests on a shared category error about what "God" even means.</p>
+  <div class="pd-sub">Eight dossiers</div>
+  <p class="pd-lede">Eight dossiers complete this sub-topic: the argument from innate disposition (<em>fitrah</em>); the moral argument; the fine-tuning argument; the classical argument from creation (<em>kalam</em>); an anatomy of New Atheism as a modern phenomenon; a recall guide answering three common objections; a systematic rebuttal of three further objections to theistic proof; and, closing the arc, Karen Armstrong’s argument that the entire debate between fundamentalism and atheism rests on a shared category error about what "God" even means.</p>
   <div class="pd-list">
-    <div class="pd-list-item"><span class="n">3.2.1</span><span class="t"><span class="ar" lang="ar">تمهيد — برهان النزوع الفطري</span><small>سامي عامري</small></span></div>
-    <div class="pd-list-item"><span class="n">3.2.2</span><span class="t"><span class="ar" lang="ar">البرهان الأخلاقي</span><small>سامي عامري</small></span></div>
-    <div class="pd-list-item"><span class="n">3.2.3</span><span class="t"><span class="ar" lang="ar">برهان الضبط الدقيق</span><small>سامي عامري</small></span></div>
-    <div class="pd-list-item"><span class="n">3.2.4</span><span class="t"><span class="ar" lang="ar">الدلالة العقلية الأولى على وجود الله: دلالة الخلق والإيجاد</span><small>عبد الله بن صالح العجيري</small></span></div>
-    <div class="pd-list-item"><span class="n">3.2.5</span><span class="t"><span class="ar" lang="ar">الإلحاد الجديد</span><small>هشام عزمي</small></span></div>
-    <div class="pd-list-item"><span class="n">3.2.6</span><span class="t"><span class="ar" lang="ar">أفي الله شك؟</span><small>محمد باقر السيستاني</small></span></div>
-    <div class="pd-list-item"><span class="n">3.2.7</span><span class="t"><span class="ar" lang="ar">شبهات حول أدلّة وجود الله تعالى</span><small>مركز المعارف للمناهج والمتون التعليمية</small></span></div>
-    <div class="pd-list-item"><span class="n">3.2.8</span><span class="t">Introduction (The Case for God)<small>Karen Armstrong</small></span></div>
+    <a class="pd-list-item" href="#ch3-2-1"><span class="n">3.2.1</span><span class="t"><span class="ar" lang="ar">تمهيد — برهان النزوع الفطري</span><small lang="ar" dir="rtl">سامي عامري · الفطرة بين الاستعداد والمعرفة</small></span></a>
+    <a class="pd-list-item" href="#ch3-2-2"><span class="n">3.2.2</span><span class="t"><span class="ar" lang="ar">البرهان الأخلاقي</span><small lang="ar" dir="rtl">سامي عامري · موضوعية القيم ودلالتها على وجود الله</small></span></a>
+    <a class="pd-list-item" href="#ch3-2-3"><span class="n">3.2.3</span><span class="t"><span class="ar" lang="ar">برهان الضبط الدقيق</span><small lang="ar" dir="rtl">سامي عامري · الضبط الدقيق والموازنة بين تفسيراته</small></span></a>
+    <a class="pd-list-item" href="#ch3-2-4"><span class="n">3.2.4</span><span class="t"><span class="ar" lang="ar">الدلالة العقلية الأولى على وجود الله: دلالة الخلق والإيجاد</span><small lang="ar" dir="rtl">عبد الله بن صالح العجيري · دلالة الحدوث على الخالق</small></span></a>
+    <a class="pd-list-item" href="#ch3-2-5"><span class="n">3.2.5</span><span class="t"><span class="ar" lang="ar">الإلحاد الجديد</span><small lang="ar" dir="rtl">هشام عزمي · نشأة الإلحاد الجديد وانتشاره</small></span></a>
+    <a class="pd-list-item" href="#ch3-2-6"><span class="n">3.2.6</span><span class="t"><span class="ar" lang="ar">أفي الله شك؟</span><small lang="ar" dir="rtl">محمد باقر السيستاني · دلالات النظم والتغيّر والحدوث</small></span></a>
+    <a class="pd-list-item" href="#ch3-2-7"><span class="n">3.2.7</span><span class="t"><span class="ar" lang="ar">شبهات حول أدلّة وجود الله تعالى</span><small lang="ar" dir="rtl">مركز المعارف للمناهج والمتون التعليمية · كفاية الأدلة ودلالة النظم</small></span></a>
+    <a class="pd-list-item" href="#ch3-2-8"><span class="n">3.2.8</span><span class="t">Introduction (The Case for God)<small>Karen Armstrong · Mythos, logos and religious practice</small></span></a>
   </div>
 </div>
 
@@ -5909,7 +5928,8 @@ try {
     <div class="box highyield"><div class="box-label"><span class="ico" aria-hidden="true">★</span><span class="box-heading"><span class="box-category">نقطة محورية</span> — <span class="box-title">موضع الحاجة في الاستدلال</span></span></div><p>ليست مجرد كثرة التدين نتيجة البرهان؛ فأصالة النزوع وحجية ضروريات النفس توجبان الإقرار بالحاجة الفطرية إلى الإله، وهذه الحاجة دليل على وجوده.</p></div>
     
   </div>
-  <nav class="chapter-endnav" aria-label="التنقّل بين الدروس"><a href="#toc" class="endnav-btn endnav-toc">↑ المحتويات</a><a href="#ch3-2-2" class="endnav-btn endnav-next">الدرس التالي · <bdi>3.2.2</bdi> ←</a></nav>
+  <nav class="chapter-endnav" aria-label="التنقّل بين الدروس">
+    <a class="endnav-btn endnav-prev" href="#ch3-1-5">→ الدرس السابق · <bdi>3.1.5</bdi></a><a href="#toc" class="endnav-btn endnav-toc">↑ المحتويات</a><a href="#ch3-2-2" class="endnav-btn endnav-next">الدرس التالي · <bdi>3.2.2</bdi> ←</a></nav>
   <div class="end-block">
     <span class="ekick">مراجعة الدرس · <bdi>3.2.1</bdi></span>
     <h2 class="endh">خلاصة الدرس</h2><p>الثقة بإدراك النفس أساس الثقة بالمعرفة. والإيمان من حقيقة الإنسان؛ فالفطرة استعداد، وتظهر شواهدها في التاريخ والافتقار والبحوث النفسية. والحاجة الفطرية دليل على وجود الإله. أما مسلك كانط فمقدمته ماهية الخير الأقصى ووجوب السعي إليه، وإلى هاتين المقدمتين تقتصر القراءة.</p>
@@ -5972,7 +5992,8 @@ try {
     <div class="tbl-wrap"><table class="comparison"><caption>العواقبية وأخلاق الواجب: معيار قيمة الفعل</caption><thead><tr><th scope="col">وجه المقارنة</th><th scope="col">العواقبية</th><th scope="col">أخلاق الواجب</th></tr></thead><tbody><tr><th scope="row">موضع التقويم</th><td>ينظر إلى نتائج الفعل وآثاره في النفع.</td><td>يرتبط الحكم بما يقتضيه الواجب لا بمحصلة الأثر.</td></tr><tr><th scope="row">الصلة بالرفاهية</th><td>يربط هاريس الصلاح بتحقيق الرفاهية.</td><td>تختلف المذاهب في جعل الرفاهية غاية.</td></tr></tbody></table></div>
     <div class="hierarchy"><div class="h-title">اختبار معيار الرفاهية عند هاريس: أربع جهات</div><div class="h-node l1"><div class="h-tag">١ · تحديد المعيار</div><div class="h-val">ماذا تعني الرفاهية، ومن يعرّفها؟ يعترض شون كارول باختلاف تعريفها وعدم بداهة جعلها غاية كل مذهب أخلاقي.</div></div><div class="h-node l1"><div class="h-tag">٢ · وجه الإلزام</div><div class="h-val">لماذا يجب طلب الرفاهية، ولماذا تسوغ رفاهية إنسان إهمال غيره عند تعارض المصالح؟</div></div><div class="h-node l1"><div class="h-tag">٣ · قيمة صاحب الرفاهية</div><div class="h-val">العلم يصف آثار الألم والمتعة لدى الإنسان والحيوان؛ لكنه لا ينشئ من الوصف وحده واجبًا بالرفق أو تقديم مصلحة أحدهما.</div></div><div class="h-node l1"><div class="h-tag">٤ · تاريخ النزوع</div><div class="h-val">في مثال مايكل روس قد تتغير أحكامنا الأخلاقية لو تغير التاريخ التطوري؛ فمن أين يقوم معيار ثابت؟</div></div></div><div class="concept-rel"><div class="cr-title">حدّ ما يلزم من الملاحظة التجريبية</div><div class="rel-row"><span class="rel-node">العلم يصف ما يحقّق الرفاهية</span><span class="rel-badge support">لا يساوي وحده</span><span class="rel-node">أن طلب الرفاهية واجب</span></div><div class="rel-row"><span class="rel-node">بداية المطلب الخامس في ص 262</span><span class="rel-badge leads">تفتح نقد</span><span class="rel-node">حصر الوجود والعلل والمعرفة في المادة والعلم التجريبي</span></div></div>
   </div>
-  <nav class="chapter-endnav" aria-label="التنقّل بين الدروس"><a href="#toc" class="endnav-btn endnav-toc">↑ المحتويات</a><a href="#ch3-2-3" class="endnav-btn endnav-next">الدرس التالي · <bdi>3.2.3</bdi> ←</a></nav>
+  <nav class="chapter-endnav" aria-label="التنقّل بين الدروس">
+    <a class="endnav-btn endnav-prev" href="#ch3-2-1">→ الدرس السابق · <bdi>3.2.1</bdi></a><a href="#toc" class="endnav-btn endnav-toc">↑ المحتويات</a><a href="#ch3-2-3" class="endnav-btn endnav-next">الدرس التالي · <bdi>3.2.3</bdi> ←</a></nav>
   <div class="end-block">
     <span class="ekick">مراجعة الدرس · <bdi>3.2.2</bdi></span>
     <h2 class="endh">خلاصة الدرس</h2><p>الإلزام الأخلاقي حاضر في النفس، وموضوعية القيمة غير إطلاق حكمها في كل ظرف. وتؤدي صيغتا البرهان والأحكام والشهادات ولوازم المادية إلى الحاجة إلى مصدر شخصي للإلزام. وترجع اعتراضات الأخلاق الذاتية والاختلاف والرفاهية إلى السؤال الوجودي عن معيار الواجب. أما الاعتراض البيولوجي فالمقرر منه بدايته دون تتمة الجواب.</p>
@@ -6038,7 +6059,8 @@ try {
 <div class="concept-rel"><div class="cr-title">صلات ينبغي ضبطها</div><div class="rel-row"><span class="rel-node">معدل التوسع</span><span class="rel-badge support">مثال على</span><span class="rel-node">أثر مقدار في إمكان بقاء البنى</span></div><div class="rel-row"><span class="rel-node">خواص الماء</span><span class="rel-badge support">تفصّل</span><span class="rel-node">ملاءمة البيئة لدور حيوي، لا سرعة الانطلاق</span></div></div>
     <div class="box highyield"><div class="box-label"><span class="ico" aria-hidden="true">★</span><span class="box-heading"><span class="box-category">نقطة محورية</span> — <span class="box-title">ثابت التوسّع وحالة التوسع الأولى</span></span></div><p><b>الثابت الكوني&nbsp;<bdi lang="en" dir="ltr" style="white-space:nowrap">(cosmological&nbsp;constant)</bdi></b> مثال لقيمة تؤثر في توسع الكون، أما <b>معدل التوسع الأول</b> فهو شاهد متعلق بظروف البداية. فأحد الموضعين لا يغني عن الآخر.</p></div>
   </div>
-  <nav class="chapter-endnav" aria-label="التنقّل بين الدروس"><a href="#toc" class="endnav-btn endnav-toc">↑ المحتويات</a><a href="#ch3-2-4" class="endnav-btn endnav-next">الدرس التالي · <bdi>3.2.4</bdi> ←</a></nav>
+  <nav class="chapter-endnav" aria-label="التنقّل بين الدروس">
+    <a class="endnav-btn endnav-prev" href="#ch3-2-2">→ الدرس السابق · <bdi>3.2.2</bdi></a><a href="#toc" class="endnav-btn endnav-toc">↑ المحتويات</a><a href="#ch3-2-4" class="endnav-btn endnav-next">الدرس التالي · <bdi>3.2.4</bdi> ←</a></nav>
   <div class="end-block">
     <span class="ekick">مراجعة الدرس · <bdi>3.2.3</bdi></span>
     <h2 class="endh">خلاصة الدرس</h2><p>الضبط الدقيق وجه من دليل النظم والعناية يتعلق بالشروط الفيزيائية والكيميائية لكل حياة ممكنة. ويقوم البرهان على أربع خطوات: ثبوت الضبط، ثم حصر تفسيره في الضرورة أو الصدفة أو الحكمة، ثم نفي كفاية الأولين، فإثبات بديع متعالٍ على المادة. وللضبط أربعة أوجه من الشواهد: القوانين، والثوابت، وانتظام الحالة الأولى، وملاءمة الماء والكربون. وتختلف وظائف التقديرات الاحتمالية والشهادات العلمية في الاستدلال. أما مباحث الاعتراضات اللاحقة فخارج حدود القراءة المقررة.</p>
@@ -6120,7 +6142,8 @@ try {
     <div class="hierarchy"><div class="h-title">الحجة الحرارية: فرض ولازم ومشاهدة</div><div class="h-node l1"><div class="h-tag">افترض الأزلية</div><div class="h-val">يكون للنظام المغلق زمن ماضٍ لا نهائي لبلوغ التعادل.</div></div><div class="h-node l2"><div class="h-tag">عيّن اللازم</div><div class="h-val">تتساوى الحرارة وتتوقف الحركة والعمليات الطبيعية.</div></div><div class="h-node l2"><div class="h-tag">قابل اللازم بالمشاهد</div><div class="h-val">الانتظام باقٍ، والكون لم يبلغ الموت الحراري.</div></div><div class="h-node l3"><div class="h-tag">استخرج النتيجة</div><div class="h-val">يبطل فرض الأزلية؛ فللكون عمر محدود من جهة الماضي.</div></div></div>
     <div class="concept-rel"><div class="cr-title">موضع الشاهد وموضع الانتقال</div><div class="rel-row"><span class="rel-node">التمدد والشاهد الحراري</span><span class="rel-badge support">يسندان</span><span class="rel-node">الكون له بداية</span></div><div class="rel-row"><span class="rel-node">بداية الكون مع السببية</span><span class="rel-badge leads">تفضيان إلى</span><span class="rel-node">محدث خارج عن إطاره المادي</span></div></div>
   </div>
-  <nav class="chapter-endnav" aria-label="التنقّل بين الدروس"><a href="#toc" class="endnav-btn endnav-toc">↑ المحتويات</a><a href="#ch3-2-5" class="endnav-btn endnav-next">الدرس التالي · <bdi>3.2.5</bdi> ←</a></nav>
+  <nav class="chapter-endnav" aria-label="التنقّل بين الدروس">
+    <a class="endnav-btn endnav-prev" href="#ch3-2-3">→ الدرس السابق · <bdi>3.2.3</bdi></a><a href="#toc" class="endnav-btn endnav-toc">↑ المحتويات</a><a href="#ch3-2-5" class="endnav-btn endnav-next">الدرس التالي · <bdi>3.2.5</bdi> ←</a></nav>
   <div class="end-block">
     <span class="ekick">مراجعة الدرس · <bdi>3.2.4</bdi></span>
     <h2 class="endh">خلاصة الدرس</h2><p>تقوم دلالة الخلق والإيجاد على وجود الحوادث وضرورة افتقارها إلى محدث، سواء عُرف حدوثها بالمشاهدة أو استُدل على بداية هذا الكون. وتوضح آية الطور امتناع الخلق بلا خالق وخلق النفس نفسها؛ وتظهر محاورتا موسى وإبراهيم إلزام المنكر بما يعرفه أو يدعيه. ولا يفسر الحدوثَ تسلسلُ العلل المفتقرة ولا الدور، فينتهي إلى واجب أزلي؛ ويدل تجدد الآثار في أوقات مخصوصة على الاختيار. أما حدوث هذا الكون فلا يعيّن أول مخلوق مطلقًا. وتدل شواهد التمدد والقانون الحراري على بدايته، فيفتقر إلى الله المتعالي على إطاره المادي.</p>
@@ -6200,7 +6223,8 @@ try {
     <details class="hikam-source-depth-inline" data-depth-count="1"><summary><span class="hikam-source-depth-mini">تفصيل من المصدر</span><span class="hikam-source-depth-label">شواهد حفظ الاجتماع</span><span class="hikam-source-depth-hint">تفصيل اختياري</span></summary><div class="hikam-source-depth-inline-content"><section class="hikam-source-depth-item" id="source-depth-h325-social-preservation"><h4>العهد والقسم وحفظ وظيفة الدين في المجتمع</h4><p><strong>يرفض جون لوك</strong> في «رسالة في التسامح» التسامح مع منكري وجود الله، لأن <strong>الوعد والعهد والقسم روابط المجتمع البشري</strong> التي يسقط إنكار الله قيمتها في نظر الملحد. وتطبيق هذا القول على ميثاق الزواج والقسم بالله يثير سؤال إمكان الثقة بمن لا يرى للقسم قيمة. ف<strong>قول لوك وتطبيقه على هذه المواثيق مرحلتان في الاستدلال</strong>.</p><p>«الكذبة النبيلة» عند أفلاطون <bdi lang="en" dir="ltr" style="white-space:nowrap" data-person-name="PN-341">(Plato)</bdi> وسقراط <bdi lang="en" dir="ltr" style="white-space:nowrap" data-person-name="PN-378">(Socrates)</bdi> <strong>ابتداع أفكار دينية تدفع الناس إلى الخير والحرص على المجتمع والدولة</strong>. وقد تأثر بهذا النهج ابن سينا <bdi lang="en" dir="ltr" style="white-space:nowrap" data-person-name="PN-195">(Ibn&nbsp;Sina&nbsp;/&nbsp;Avicenna)</bdi> والفارابي <bdi lang="en" dir="ltr" style="white-space:nowrap" data-person-name="PN-026">(Al-Farabi)</bdi> وابن رشد <bdi lang="en" dir="ltr" style="white-space:nowrap" data-person-name="PN-193">(Ibn&nbsp;Rushd)</bdi>، في قولهم ب<strong>ظاهر للشريعة يصلح أحوال العوام وباطن للخاصة</strong>، وهو قول نقضه الغزالي <bdi lang="en" dir="ltr" style="white-space:nowrap" data-person-name="PN-017">(Al-Ghazali)</bdi> وابن تيمية <bdi lang="en" dir="ltr" style="white-space:nowrap" data-person-name="PN-196">(Ibn&nbsp;Taymiyya)</bdi> وغيرهما.</p><p>وشبكة «بحر الإيمان» Sea of Faith Network منظمة إلحادية <strong>تدعو إلى التمسك بالإيمان الديني مع اعتباره اختراعًا بشريًا</strong>. وفي ذلك دلالة على أهمية الدين والإيمان لسلامة المجتمع وتماسكه، حتى لدى من يسعى إلى <strong>حفظ وظيفته الاجتماعية دون الإقرار بصدقه</strong>.</p><p class="hikam-source-depth-citation">هشام عزمي، الإلحاد للمبتدئين: دليلك المختصر في الحوار بين الإيمان والإلحاد، ص 96–97.</p></section></div></details>
     <div class="box highyield"><div class="box-label"><span class="ico" aria-hidden="true">★</span><span class="box-heading"><span class="box-category">نقطة محورية</span> — <span class="box-title">وجوه الترجيح الثلاثة</span></span></div><p><b>الحيطة:</b> موازنة العواقب ترجّح الإيمان. <b>النفس:</b> الإيمان يمنح المعنى والرجاء واحتمال أعباء الحياة. <b>المجتمع:</b> حفظ العهد وضبط المنفعة الفردية يصونان الأسرة والدولة؛ ومن شواهد ذلك تمسك فلاسفة ومنظمات بالدين لهذه الوظيفة.</p></div>
   </div>
-  <nav class="chapter-endnav" aria-label="التنقّل بين الدروس"><a href="#toc" class="endnav-btn endnav-toc">↑ المحتويات</a><a href="#ch3-2-6" class="endnav-btn endnav-next">الدرس التالي · <bdi>3.2.6</bdi> ←</a></nav>
+  <nav class="chapter-endnav" aria-label="التنقّل بين الدروس">
+    <a class="endnav-btn endnav-prev" href="#ch3-2-4">→ الدرس السابق · <bdi>3.2.4</bdi></a><a href="#toc" class="endnav-btn endnav-toc">↑ المحتويات</a><a href="#ch3-2-6" class="endnav-btn endnav-next">الدرس التالي · <bdi>3.2.6</bdi> ←</a></nav>
   <div class="end-block">
     <span class="ekick">مراجعة الدرس · <bdi>3.2.5</bdi></span>
     <h2 class="endh">خلاصة الدرس</h2><p>الموقف من وجود الله متميز عن الموقف من الأديان. وبعد سبتمبر 2001 صعدت موجة إلحادية علنية، اتسع جمهورها وانتقلت بالترجمة والإعلام. ولا يفسَّر قبول الشباب لها بدافع واحد؛ فأسبابه شخصية واجتماعية ومعرفية تتمايز آلياتها وأصحاب الأقوال فيها. ويختلف ترتيب الشواهد في العقلية الإيمانية والإلحادية من جهة المحكم والقطعي. وترجّح الحيطة والمنفعة النفسية وسلامة الاجتماع الإيمان؛ وهذه وجوه ترجيح خارجية لكل منها مقدماتها ونتيجتها.</p>
@@ -6318,7 +6342,8 @@ try {
 <tr><th scope="row">تحكيم الواضح</th><td>تجويز مخرج للغامض يلائم المعلوم.</td><td>لا يرفع الملتبس ما ثبت.</td></tr></tbody></table></div>
     <div class="box memory"><div class="box-label"><span class="ico" aria-hidden="true">ذ</span><span class="box-heading"><span class="box-category">مفتاح الاستذكار</span> — <span class="box-title">مفتاح الجواب الأخير</span></span></div><p>ثبوت أصل الصنعة لا يستلزم الإحاطة بكل اعتبار في صنعها؛ والغموض ليس بذاته دليلًا على النفي.</p></div>
   </div>
-  <nav class="chapter-endnav" aria-label="التنقّل بين الدروس"><a href="#toc" class="endnav-btn endnav-toc">↑ المحتويات</a><a href="#ch3-2-7" class="endnav-btn endnav-next">الدرس التالي · <bdi>3.2.7</bdi> ←</a></nav>
+  <nav class="chapter-endnav" aria-label="التنقّل بين الدروس">
+    <a class="endnav-btn endnav-prev" href="#ch3-2-5">→ الدرس السابق · <bdi>3.2.5</bdi></a><a href="#toc" class="endnav-btn endnav-toc">↑ المحتويات</a><a href="#ch3-2-7" class="endnav-btn endnav-next">الدرس التالي · <bdi>3.2.7</bdi> ←</a></nav>
   <div class="end-block"><span class="ekick">مراجعة الدرس · <bdi>3.2.6</bdi></span>
 <h2 class="endh">خلاصة الدرس</h2><p>تكفي دلالات الكون لإثبات الخالق ابتداءً. فالنظم ظاهر وباطن يدل على عاقل مدبر، والتغير يفتقر إلى سبب وراء سلسلة المتغيرات، والحدوث إلى موجد. ويطفئ الاعتياد شعور الإنسان بالدلالة، ولا يتلازم التخصص والوعي بمصدر السنن. والرسالات تحفز العقل، واكتشاف الأسباب يقوي دلالة الإبداع. يقتضي التحري الجاد مراعاة أهمية المسألة وقوة الإثارات وإنضاج الرأي والتجرد. ولا تعود أوصاف الافتقار على الخالق غير المتغير وغير الحادث. وتفسير كيفية البداية غير تفسير علتها. أما العوارض السلبية فلا ينفي خفاء اعتبارها ما ثبت من ظاهر النظم، ولا يساوي الغموض دليل النفي. ويظل البت في عناية الإله وقيمه متعلقًا ببحث حقانية الدين.</p>
 <h2 class="endh">ورقة المراجعة المختصرة</h2><div class="revision-sheet"><div class="rev-grid"><div class="rev-item"><b>الأنباء الثلاثة</b><span>الخالق، الرسالة والهداية، الخلود والجزاء.</span></div><div class="rev-item"><b>الاستقلال</b><span>ثبوت الرسالة يثبت مرسلها؛ ودلالة الكون تكفي ابتداءً.</span></div><div class="rev-item"><b>النظم</b><span>ظاهر وباطن؛ يدل التقنين على عاقل مدبر.</span></div><div class="rev-item"><b>التغير</b><span>كل حلقة مسببة؛ والمجموع مفتقر إلى سبب وراءه.</span></div><div class="rev-item"><b>الحدوث</b><span>التغير وشواهد البداية؛ وكل حادث يحتاج إلى سبب.</span></div><div class="rev-item"><b>الاعتياد</b><span>يطفئ الشعور بالدلالة ولا يخصص قاعدة العلية.</span></div><div class="rev-item"><b>العلم والوعي</b><span>توصيف السنن غير إدراك دلالتها على مصدرها.</span></div><div class="rev-item"><b>السنن</b><span>إيجاد الوسائط يدل على القدرة والإبداع.</span></div><div class="rev-item"><b>التحري</b><span>قدر الأهمية والإثارة، إنضاج الموقف، التجرد.</span></div><div class="rev-item"><b>فلو</b><span>شاهد للرجوع عن الخطأ لا حجة بالرجال.</span></div><div class="rev-item"><b>النتيجة</b><span>وجود الخالق يقين؛ القيم والعناية استقراب يحتاج بحث الرسالة.</span></div><div class="rev-item"><b>الخالق</b><span>غير متغير وغير حادث؛ لا عاقل آخر يلزم وراءه.</span></div><div class="rev-item"><b>الانفجار</b><span>بيان الكيفية لا يلغي سؤال السبب.</span></div><div class="rev-item"><b>العوارض</b><span>اعتبارات ممكنة لا حكمة محددة معلومة لكل عارض.</span></div><div class="rev-item"><b>الواضح والغامض</b><span>الغموض لا يدل بذاته على نفي ما ثبت.</span></div></div></div>
@@ -6415,7 +6440,8 @@ try {
 <tr><th scope="row">الزمان</th><td>تنزيهه عن التغير.</td><td>نقص الدهور وتغير الأزمان.</td></tr></tbody></table></div>
     <div class="box memory"><div class="box-label"><span class="ico" aria-hidden="true">ذ</span><span class="box-heading"><span class="box-category">مفتاح الاستذكار</span> — <span class="box-title">مفتاح القراءة الختامية</span></span></div><p>الأفاعيل تدل على الصانع؛ وإثبات حقيقته لا يقتضي إدراكه بالحواس أو وصفه بصفات الأجسام.</p></div>
   </div>
-  <nav class="chapter-endnav" aria-label="التنقّل بين الدروس"><a href="#toc" class="endnav-btn endnav-toc">↑ المحتويات</a><a href="#ch3-2-8" class="endnav-btn endnav-next">الدرس التالي · 3.2.8 ←</a></nav>
+  <nav class="chapter-endnav" aria-label="التنقّل بين الدروس">
+    <a class="endnav-btn endnav-prev" href="#ch3-2-6">→ الدرس السابق · <bdi>3.2.6</bdi></a><a href="#toc" class="endnav-btn endnav-toc">↑ المحتويات</a><a href="#ch3-2-8" class="endnav-btn endnav-next">الدرس التالي · 3.2.8 ←</a></nav>
   <div class="end-block">
     <span class="ekick">مراجعة الدرس · <bdi>3.2.7</bdi></span>
     <h2 class="endh">خلاصة الدرس</h2><p>عدم وجدان دليل لا يستلزم عدم وجود مدلوله. والبراهين المتنوعة معتبرة، وإلزام المستشكل بنفي دعواه نتيجة لقوله هو. والنظم يفتقر إلى ناظم مدرك حكيم، والمقارنة بالنظم البشري شاهد مؤيد. ونفي العلم عن المادة يردّ النظم إلى علّة مجرّدة، ولا يتوقف قيامه على مصالح البشر. والحدوث الذاتي يكفي لإثبات افتقار العالم إلى مُحدِث وإن نوزع في حدوثه الزماني؛ وتغيّر المادة دليل على حدوثها ذاتًا وزمانًا. أبدع الله الأشياء لا من شيء، لا بمعنى أن العدم مبدأ لها. وتدل الأفاعيل على الصانع المنزه عن الجسم والصورة والحس والوهم والتغير.</p>
@@ -6535,7 +6561,8 @@ try {
     <div class="box highyield"><div class="box-label"><span class="ico" aria-hidden="true">★</span><span class="box-heading"><span class="box-category">High-Yield</span> — <span class="box-title">The practical criterion</span></span></div><p>If conventional God-symbolism inspires empathy and respect for others, it fulfils its function. Religious revival alone is not evidence of skillful spirituality.</p></div>
     <div class="box memory"><div class="box-label"><span class="ico" aria-hidden="true">M</span><span class="box-heading"><span class="box-category">Memory Aid</span> — <span class="box-title">the closing discipline</span></span></div><p>Unlearn presumed knowledge; recover silence, reticence and awe; express spirituality in practical compassion.</p></div>
   </div>
-  <nav class="chapter-endnav" aria-label="Chapter navigation"><a href="#toc" class="endnav-btn endnav-toc">↑ Back to Contents</a><a href="#ch3-3-2" class="endnav-btn endnav-next">Next Available Dossier · 3.3.2 →</a></nav>
+  <nav class="chapter-endnav" aria-label="Chapter navigation">
+    <a class="endnav-btn endnav-prev" href="#ch3-2-7">← Previous dossier · <bdi>3.2.7</bdi></a><a href="#toc" class="endnav-btn endnav-toc">↑ Back to Contents</a><a class="endnav-btn endnav-next" href="#s3-3">Next sub-topic · <bdi>3.3</bdi></a></nav>
   <div class="end-block">
 <span class="ekick">Dossier Review · <bdi>3.2.8</bdi></span>
 <h2 class="endh">Chapter Summary</h2><p>Transcendence cannot be reduced to ordinary existence or familiar divine predicates. Mythos and logos are essential complementary modes, distinguished by purpose and criterion; ritual makes myth meaningful in practice. Religion, like a skill, requires sustained discipline and may lead to ekstasis. The exclusive modern authority of scientific verification produces literalist fundamentalism and a new atheism aimed at that theology. Its valid criticism of atrocities remains distinct from its narrow account of religion. Reticence was a major, not universal, religious tradition; the way forward is disciplined unknowing and practical compassion, not a recreation of the past.</p>
@@ -6560,16 +6587,16 @@ try {
   <div class="pd-kicker">Topic 3 · Sub-topic 3.3</div>
   <h1 class="ar" lang="ar">الإلحاد الجديد</h1>
   <div class="pd-en-title">The New Atheism</div>
-  <div class="pd-sub">Seven dossiers ready</div>
-  <p class="pd-lede">Readings in the arguments and replies examined by the assigned authors. The other entries remain forthcoming.</p>
+  <div class="pd-sub">Seven dossiers</div>
+  <p class="pd-lede">These readings take up objections about moral obligation, divine attributes and a first cause. The later selections turn to Dawkins, the charge that religion fosters violence, and the role of a predetermined target in a computer model of evolution.</p>
   <div class="pd-list">
-    <div class="pd-list-item"><span class="n">3.3.2</span><span class="t"><span class="ar" lang="ar">اختراق عقل: دلائل الإيمان في مواجهة شبهات الملحدين والمتشككين</span><small>أحمد إبراهيم</small></span></div>
-    <div class="pd-list-item"><span class="n">3.3.3</span><span class="t"><span class="ar" lang="ar">جدلية الإلحاد والدين</span><small>علي آل محسن</small></span></div>
-    <div class="pd-list-item"><span class="n">3.3.4</span><span class="t"><span class="ar" lang="ar">فمن خلق الله؟</span><small>سامي عامري</small></span></div>
-    <div class="pd-list-item"><span class="n">3.3.5</span><span class="t"><span class="ar" lang="ar">نهاية حلم «وهم الإله»</span><small>أيمن المصري</small></span></div>
-    <div class="pd-list-item"><span class="n">3.3.6</span><span class="t">Introduction<small>Alister E. McGrath and Joanna Collicutt McGrath</small></span></div>
-    <div class="pd-list-item"><span class="n">3.3.7</span><span class="t">Is Religion Evil?<small>Alister E. McGrath and Joanna Collicutt McGrath</small></span></div>
-    <div class="pd-list-item"><span class="n">3.3.8</span><span class="t">The Monkey Machine<small>John C. Lennox</small></span></div>
+    <a class="pd-list-item" href="#ch3-3-2"><span class="n">3.3.2</span><span class="t"><span class="ar" lang="ar">اختراق عقل: دلائل الإيمان في مواجهة شبهات الملحدين والمتشككين</span><small lang="ar" dir="rtl">أحمد إبراهيم · مرجع الأخلاق وغاية الحياة والجزاء والاختيار</small></span></a>
+    <a class="pd-list-item" href="#ch3-3-3"><span class="n">3.3.3</span><span class="t"><span class="ar" lang="ar">جدلية الإلحاد والدين</span><small lang="ar" dir="rtl">علي آل محسن · وحدانية الله ومعرفته بآثاره وتنزيهه عن المكان</small></span></a>
+    <a class="pd-list-item" href="#ch3-3-4"><span class="n">3.3.4</span><span class="t"><span class="ar" lang="ar">فمن خلق الله؟</span><small lang="ar" dir="rtl">سامي عامري · شبهة خالق الخالق وحدوث العالم</small></span></a>
+    <a class="pd-list-item" href="#ch3-3-5"><span class="n">3.3.5</span><span class="t"><span class="ar" lang="ar">نهاية حلم «وهم الإله»</span><small lang="ar" dir="rtl">أيمن المصري · حدود العلم الطبيعي وتجربة الدعاء</small></span></a>
+    <a class="pd-list-item" href="#ch3-3-6"><span class="n">3.3.6</span><span class="t">Introduction<small>Alister E. McGrath and Joanna Collicutt McGrath · Science, polemic and the persistence of faith</small></span></a>
+    <a class="pd-list-item" href="#ch3-3-7"><span class="n">3.3.7</span><span class="t">Is Religion Evil?<small>Alister E. McGrath and Joanna Collicutt McGrath · Violence, worldviews and the abuse of ideals</small></span></a>
+    <a class="pd-list-item" href="#ch3-3-8"><span class="n">3.3.8</span><span class="t">The Monkey Machine<small>John C. Lennox · Chance and the stored target in the weasel program</small></span></a>
   </div>
 </div>
 
@@ -7475,7 +7502,7 @@ try {
 <div class="concept-rel"><div class="cr-title">Three levels of knowing purpose</div><div class="rel-row"><span class="rel-node">World’s structures</span><span class="rel-badge support">accessible through</span><span class="rel-node">Scientific analysis</span></div><div class="rel-row"><span class="rel-node">Intelligibility and fine-tuning</span><span class="rel-badge support">point toward</span><span class="rel-node">A Mind and purpose</span></div><div class="rel-row"><span class="rel-node">Particular purpose</span><span class="rel-badge support">requires</span><span class="rel-node">Personal disclosure</span></div></div>
 <div class="box memory"><div class="box-label"><span class="ico" aria-hidden="true">M</span><span class="box-heading"><span class="box-category">Memory Aid</span> — <span class="box-title">Clues · purpose · disclosure</span></span></div><p>Recover the distinction in order: scientific structure offers clues; the clues point toward purpose; the personal Creator can disclose that particular purpose.</p></div>
 </div>
-<nav class="chapter-endnav" aria-label="Chapter navigation"><a href="#ch3-3-7" class="endnav-btn endnav-prev">← Previous · 3.3.7</a><a href="#toc" class="endnav-btn endnav-toc">↑ Contents</a><a href="#ch3-4-2" class="endnav-btn endnav-next">Next · 3.4.2 →</a></nav>
+<nav class="chapter-endnav" aria-label="Chapter navigation"><a href="#ch3-3-7" class="endnav-btn endnav-prev">← Previous · 3.3.7</a><a href="#toc" class="endnav-btn endnav-toc">↑ Contents</a><a class="endnav-btn endnav-next" href="#s3-4">Next sub-topic · <bdi>3.4</bdi></a></nav>
 <div class="end-block">
 <span class="ekick">Chapter revision · 3.3.8</span>
 <h2 class="endh">Chapter Summary</h2><p>Pure chance cannot generate specified complex information within finite cosmic resources. Cumulative sieving in the weasel model requires the target, comparison and retention rules in advance; it generates a known string without new information. Rechenberg’s algorithm measures an objective without knowing its solution. Behe’s lock and Fisher’s population objection expose the gap between matching a target and natural selection. Pennock’s defence leaves the designed retention rule intact; successful simulations could strengthen the plausibility of design. The separately assigned epilogue moves from scientifically accessible clues to purpose and the possibility of direct personal disclosure, culminating in the Christian claim of the divine Logos and the alternatives of mindless matter or Creator.</p>
@@ -7515,24 +7542,23 @@ try {
 <!-- ============================================================ -->
 
 <!-- ============================================================ -->
-<!-- SUB-TOPIC 3.4 DIVIDER — EIGHT OF NINE DOSSIERS READY -->
+<!-- SUB-TOPIC 3.4 DIVIDER — EIGHT DOSSIERS -->
 <!-- ============================================================ -->
 <div class="page part-divider" id="s3-4">
 <div class="pd-kicker">Topic 3 · Sub-topic 3.4</div>
 <h1 class="ar" lang="ar">التصميم والتطور</h1>
 <div class="pd-en-title">Design &amp; Evolution</div>
-<div class="pd-sub">Eight of nine dossiers ready</div>
-<p class="pd-lede">The eight dossiers from 3.4.2 to 3.4.9 follow the assigned readings on design, Darwin’s theory and the scope and origin of evolutionary processes. The opening reading, 3.4.1, remains forthcoming.</p>
+<div class="pd-sub">Eight dossiers</div>
+<p class="pd-lede">The eight dossiers from 3.4.2 to 3.4.9 follow the assigned readings on design, Darwin’s theory and the scope and origin of evolutionary processes.</p>
 <div class="pd-list">
-<div class="pd-list-item"><span class="n">3.4.1</span><span class="t"><span class="ar" lang="ar">الاقتباسات النورانية 1446هـ — المجلس الأول</span><small>Forthcoming</small></span></div>
-<div class="pd-list-item"><span class="n">3.4.2</span><span class="t"><span class="ar" lang="ar">برهان النظم في عالم الأحياء — هل يتحدى التطور وجود الله؟</span><small>سامي عامري</small></span></div>
-<div class="pd-list-item"><span class="n">3.4.3</span><span class="t"><span class="ar" lang="ar">نظرية داروين (جدلية الإلحاد والدين)</span><small>علي آل محسن</small></span></div>
-<div class="pd-list-item"><span class="n">3.4.4</span><span class="t">Introduction + Part One — A Black Box under the Microscope<small>Michael J. Behe</small></span></div>
-<div class="pd-list-item"><span class="n">3.4.5</span><span class="t">Liliputian Biology<small>Michael J. Behe</small></span></div>
-<div class="pd-list-item"><span class="n">3.4.6</span><span class="t">Questions about Design<small>Michael J. Behe</small></span></div>
-<div class="pd-list-item"><span class="n">3.4.7</span><span class="t">Ten Years Later<small>Michael J. Behe</small></span></div>
-<div class="pd-list-item"><span class="n">3.4.8</span><span class="t">The Nature and Scope of Evolution<small>John C. Lennox</small></span></div>
-<div class="pd-list-item"><span class="n">3.4.9</span><span class="t">The Origin of Life<small>John C. Lennox</small></span></div>
+<a class="pd-list-item" href="#ch3-4-2"><span class="n">3.4.2</span><span class="t"><span class="ar" lang="ar">برهان النظم في عالم الأحياء — هل يتحدى التطور وجود الله؟</span><small lang="ar" dir="rtl">سامي عامري · معاني التطور وصلتها ببرهان النظم</small></span></a>
+<a class="pd-list-item" href="#ch3-4-3"><span class="n">3.4.3</span><span class="t"><span class="ar" lang="ar">نظرية داروين (جدلية الإلحاد والدين)</span><small lang="ar" dir="rtl">علي آل محسن · نظرية داروين وحدود دلالتها العقدية</small></span></a>
+<a class="pd-list-item" href="#ch3-4-4"><span class="n">3.4.4</span><span class="t">Introduction + Part One — A Black Box under the Microscope<small>Michael J. Behe · Descent, its causes and the machinery of the cell</small></span></a>
+<a class="pd-list-item" href="#ch3-4-5"><span class="n">3.4.5</span><span class="t">Liliputian Biology<small>Michael J. Behe · From cells to their working parts</small></span></a>
+<a class="pd-list-item" href="#ch3-4-6"><span class="n">3.4.6</span><span class="t">Questions about Design<small>Michael J. Behe · Paley’s watch and objections to the design inference</small></span></a>
+<a class="pd-list-item" href="#ch3-4-7"><span class="n">3.4.7</span><span class="t">Ten Years Later<small>Michael J. Behe · Irreducible complexity and possible evolutionary routes</small></span></a>
+<a class="pd-list-item" href="#ch3-4-8"><span class="n">3.4.8</span><span class="t">The Nature and Scope of Evolution<small>John C. Lennox · Five meanings of evolution and the limits of selection</small></span></a>
+<a class="pd-list-item" href="#ch3-4-9"><span class="n">3.4.9</span><span class="t">The Origin of Life<small>John C. Lennox · Cellular complexity and proposed origins of life</small></span></a>
 </div>
 </div>
 <!-- CHAPTER 3.4.2 -->
@@ -8030,7 +8056,7 @@ try {
 <div class="analogy"><div class="aico" aria-hidden="true">⚙️</div><div><div class="box-label">Source analogy — Junkyard assembly and forest trap</div><p>A bar moves a chain and gears, spinning a striped rod: specific cooperation distinguishes the assembly from a heap. A trap of vines and branches likewise indicates design despite natural materials.</p></div></div>
 <div class="analogy"><div class="aico" aria-hidden="true">🪨</div><div><div class="box-label">Source analogy — Different causes of rock shapes</div><p>A sculptor shapes some rocks; wind, water and glaciers shape others. Recognizing one cause does not abolish the rest.</p></div></div>
 </div><!-- /chapter-body -->
-<nav class="chapter-endnav" aria-label="Chapter navigation"><a class="endnav-btn" href="#ch3-4-3">← Previous Dossier — Darwin’s Theory</a><a class="endnav-btn endnav-next" href="#ch3-4-5">Next Dossier — Liliputian Biology →</a></nav>
+<nav class="chapter-endnav" aria-label="Chapter navigation"><a class="endnav-btn endnav-prev" href="#ch3-4-3">← Previous Dossier — Darwin’s Theory</a><a class="endnav-btn endnav-toc" href="#toc">↑ Contents</a><a class="endnav-btn endnav-next" href="#ch3-4-5">Next Dossier — Liliputian Biology →</a></nav>
 <div class="end-block"><span class="ekick">Revision Block · Dossier 3.4.4</span>
 <h2 class="endh">Chapter Summary</h2><p>Evidence for descent with modification does not identify its cause. Molecular biochemistry exposes cellular machines and genetic control networks beyond the explanatory reach of Darwinism. The eye’s optical sequence presupposes the biochemical response to light. Irreducibly complex systems cannot arise directly through functioning precursors missing a necessary part; indirect routes are not absolutely excluded but become increasingly improbable. The cilium and blood-clotting cascade exemplify interacting molecular machinery. The 1996 literature survey distinguishes sequence comparisons from detailed models of functional intermediates. The purposeful arrangement of critical molecular systems warrants the conclusion of intelligent design; other evolutionary causes remain important.</p>
 <h2 class="endh">One-Page Revision Sheet</h2><div class="revision-sheet"><div class="rev-grid"><div class="rev-item"><b>Mere evolution</b><span>Evidence consistent with descent is distinct from proof of its mechanical cause.</span></div><div class="rev-item"><b>Historical synthesis</b><span>Darwin popularized mechanical variation and selection; the 1940s synthesis combined them with genetics.</span></div><div class="rev-item"><b>Molecular revolution</b><span>DNA, myoglobin, the code, regulatory networks and protein machines reveal cellular coordination.</span></div><div class="rev-item"><b>Anatomical eye</b><span>Patch → depression → deeper cup → lens: light sensitivity is assumed.</span></div><div class="rev-item"><b>Vision</b><span>Photon → retinal → rhodopsin → transducin → phosphodiesterase → cGMP falls → channel closes → electrical response.</span></div><div class="rev-item"><b>Irreducibility</b><span>Removing a required part destroys the specified function; direct formation is excluded, indirect routes not definitively ruled out.</span></div><div class="rev-item"><b>Cilium</b><span>9+2 microtubules; dynein drives sliding; radial spokes, nexin and bridge connect the structure.</span></div><div class="rev-item"><b>Clotting</b><span>Hageman/HMK → kallikrein feedback → PTA/convertin → Christmas/antihemophilic → Stuart/accelerin → thrombin → fibrin.</span></div><div class="rev-item"><b>Clot constraints</b><span>Fast, complete and localized sealing protects circulation.</span></div><div class="rev-item"><b>Literature audit</b><span>October 1994: 11/11 sequence papers; preceding decade: no detailed intermediate models among over 1,000 papers.</span></div><div class="rev-item"><b>Positive design inference</b><span>Purposeful arrangement, not literature silence or artificial materials, is the positive ground.</span></div><div class="rev-item"><b>Scope</b><span>Design of some critical systems does not exclude other operative evolutionary factors.</span></div></div></div>
@@ -8190,7 +8216,7 @@ try {
 <div class="box definition"><div class="box-label"><span class="ico" aria-hidden="true">D</span><span class="box-heading"><span class="box-category">Definition</span> — <span class="box-title">Evolutionary synthesis / Spontaneous generation</span></span></div><p><b>Evolutionary synthesis&nbsp;<bdi lang="ar" dir="rtl" style="white-space:nowrap">(التركيب&nbsp;التطوري)</bdi>:</b> Unification of formerly separate evolutionary disciplines on Darwinian principles.</p><p><b>Spontaneous generation:</b> Supposed production of living organisms directly from nonliving matter.</p></div>
 <div class="analogy"><div class="aico" aria-hidden="true">📦</div><div><div class="box-label">Source analogy — Calvin’s cardboard box (Calvin and Hobbes)</div><p>In the comic strip, the boy Calvin <bdi lang="ar" dir="rtl" style="white-space:nowrap">(كالفن)</bdi> jumps into a box with his stuffed tiger Hobbes <bdi lang="ar" dir="rtl" style="white-space:nowrap">(هوبز)</bdi> and imagines flying, travelling through time or making copies of himself. Such feats seem easy because he does not know the mechanisms. Similarly, the supposed simplicity of the cell made spontaneous generation&nbsp;<bdi lang="ar" dir="rtl" style="white-space:nowrap">(التولد&nbsp;التلقائي)</bdi> appear easy. Opening the box changes what must be explained.</p></div></div>
 </div><!-- /chapter-body -->
-<nav class="chapter-endnav" aria-label="Chapter navigation"><a class="endnav-btn" href="#ch3-4-4">← Previous Dossier — A Black Box under the Microscope</a><a class="endnav-btn endnav-next" href="#ch3-4-6">Next Dossier — Questions about Design →</a></nav>
+<nav class="chapter-endnav" aria-label="Chapter navigation"><a class="endnav-btn endnav-prev" href="#ch3-4-4">← Previous Dossier — A Black Box under the Microscope</a><a class="endnav-btn endnav-toc" href="#toc">↑ Contents</a><a class="endnav-btn endnav-next" href="#ch3-4-6">Next Dossier — Questions about Design →</a></nav>
 <div class="end-block"><span class="ekick">Revision Block · Dossier 3.4.5</span><h2 class="endh">Chapter Summary</h2><p>Natural selection accounts for many variations, but its universal explanatory reach encounters the molecular level. Harvey’s calculation, microscopy and structural chemistry successively expose hidden biological organization. The apparent simplicity of an intermediate eye form does not establish its molecular origin. A complete visual response requires a coordinated biochemical relay, signal termination and recovery. The contrast between observed little jumps and proposed large transitions therefore persists at molecular scale. Haeckel’s simple cell and Darwin’s light-sensitive spot illustrate the danger of assuming an unknown mechanism is simple. The evolutionary synthesis preceded modern biochemistry and must be reconsidered: Darwinian theory fails to explain molecular life.</p>
 <h2 class="endh">One-Page Revision Sheet</h2><div class="revision-sheet"><div class="rev-grid"><div class="rev-item"><b>Scope</b><span>Natural selection explains many variations; common descent is fairly convincing; molecular construction is the disputed mechanism.</span></div><div class="rev-item"><b>Black boxes</b><span>Knowledge of an effect precedes knowledge of its hidden mechanism.</span></div><div class="rev-item"><b>Harvey</b><span>540 pounds per hour rules out continual renewal and implies circulation.</span></div><div class="rev-item"><b>Microscopy</b><span>Naked eye → light microscope → electron microscope; each reveals further hidden structures.</span></div><div class="rev-item"><b>Chemical methods</b><span>Wöhler, Liebig, Hoppe-Seyler, Fischer; crystallography and NMR disclose molecular shapes.</span></div><div class="rev-item"><b>Little versus big jumps</b><span>Observed variation is not a demonstrated route to a new molecular system.</span></div><div class="rev-item"><b>Eye progression</b><span>Patch → cup → lens; optical benefits assume pre-existing sensitivity.</span></div><div class="rev-item"><b>Activation</b><span>Photon → retinal → rhodopsin → transducin → phosphodiesterase → reduced cGMP → channel closure.</span></div><div class="rev-item"><b>Recovery</b><span>Calcium feedback, guanylate cyclase, kinase, arrestin and retinal regeneration enable repeated vision.</span></div><div class="rev-item"><b>Calvinism</b><span>Apparent simplicity of a hidden mechanism cannot establish its easy origin.</span></div><div class="rev-item"><b>Synthesis</b><span>The nonmolecular synthesis preceded modern biochemistry and cannot account for molecular life.</span></div></div></div>
 <h2 class="endh">Key Definitions</h2><div class="keydefs"><div class="keydef-item"><div class="kd-term">Biochemistry</div><div class="kd-def">Study of life's molecules and the chemical processes they perform.</div></div><div class="keydef-item"><div class="kd-term">Natural selection</div><div class="kd-def">Differential reproductive success arising from advantageous inherited variation.</div></div><div class="keydef-item"><div class="kd-term">Black box</div><div class="kd-def">A system whose function is observable while its internal workings remain unknown.</div></div><div class="keydef-item"><div class="kd-term">Metabolism</div><div class="kd-def">Chemical processes that build up and break down substances in living bodies.</div></div></div>
@@ -8350,7 +8376,7 @@ try {
 <tr><th scope="row">Storage</th><td>DNA capacity; other storage possibilities</td><td>Assess information requirements</td></tr>
 <tr><th scope="row">Compound systems</th><td>Development of interacting irreducible assemblies</td><td>Test compounded irreducibility</td></tr></tbody></table></div>
 </div><!-- /chapter-body -->
-<nav class="chapter-endnav" aria-label="Chapter navigation"><a class="endnav-btn" href="#ch3-4-5">← Previous Dossier — Liliputian Biology</a><a class="endnav-btn endnav-next" href="#ch3-4-7">Next Dossier — Ten Years Later →</a></nav>
+<nav class="chapter-endnav" aria-label="Chapter navigation"><a class="endnav-btn endnav-prev" href="#ch3-4-5">← Previous Dossier — Liliputian Biology</a><a class="endnav-btn endnav-toc" href="#toc">↑ Contents</a><a class="endnav-btn endnav-next" href="#ch3-4-7">Next Dossier — Ten Years Later →</a></nav>
 <div class="end-block"><span class="ekick">Revision Block · Dossier 3.4.6</span>
 <h2 class="endh">Chapter Summary</h2><p>The simple design argument concerns functional organization of necessary parts, not subjective suitability. Paley’s watch and heart valves reveal the core inference; replaceable materials, removable conveniences and weaker examples obscure it. Hume objects to analogy and induction; Sober distinguishes inference to the best explanation, while Behe adds restricted analogies and biochemical design experience. The disk model fails to establish functional intermediates and uses a predetermined target. Imperfection does not settle a designer’s motives or demonstrate an evolutionary mechanism. Pseudogenes and vestiges raise separate questions of unknown function, copying machinery and age. An ancient designed cell followed by reproduction and loss is a speculative possibility, not an established history. Behe’s conditional treatment of the panda allows modification using existing machinery and many causes. His proposed research tests components, roles, separability, specificity and continuous or discontinuous development, alongside information storage and compound systems.</p>
 <h2 class="endh">One-Page Revision Sheet</h2><div class="revision-sheet"><div class="rev-grid"><div class="rev-item"><b>Simple ideas</b><span>Familiarity and subjective preferences can obscure a powerful inference.</span></div><div class="rev-item"><b>Paley’s core</b><span>Necessary interacting parts jointly achieve a function; peripheral conveniences are distinct.</span></div><div class="rev-item"><b>Hume’s first objection</b><span>Dissimilarity of watches and organisms; Sober’s best-explanation reply and Behe’s restricted analogy.</span></div><div class="rev-item"><b>Hume’s second objection</b><span>Lack of induction; Sober’s reply and actual experience assembling biochemical systems.</span></div><div class="rev-item"><b>Disk model</b><span>Target-matching retention presupposes the final phrase; a wrong code does not open a lock.</span></div><div class="rev-item"><b>Imperfection</b><span>Capability differs from intention; unknown motives and an invalid causal conclusion.</span></div><div class="rev-item"><b>Pseudogenes</b><span>Unknown use is not no use; even nonfunctional copies require copying machinery.</span></div><div class="rev-item"><b>Design and age</b><span>Recognition of design does not establish its date.</span></div><div class="rev-item"><b>Ancient-cell scenario</b><span>Possible initially designed systems or dormant information with subsequent reproduction and loss.</span></div><div class="rev-item"><b>Panda</b><span>Gould’s evidential burden and Behe’s separate conditional concession about existing machinery.</span></div><div class="rev-item"><b>Multiple causes</b><span>Design of particular systems does not exclude other biological processes.</span></div><div class="rev-item"><b>Research</b><span>Components, roles, separability, specificity, continuous pathways and necessary discontinuities.</span></div></div></div>
@@ -8521,7 +8547,7 @@ try {
 <tr><th scope="row">Functional organization</th><td>Purposeful arrangement of cooperating parts</td><td>Adequacy of competing causal account</td></tr></tbody></table></div>
 <div class="box memory"><div class="box-label"><span class="ico" aria-hidden="true">M</span><span class="box-heading"><span class="box-category">Memory Aid</span> — <span class="box-title">Confidence and reception</span></span></div><p>The scientific case and the public response are separate questions. The assigned excerpt concludes the first and only opens the second.</p></div>
 </div><!-- /chapter-body -->
-<nav class="chapter-endnav" aria-label="Chapter navigation"><a class="endnav-btn" href="#ch3-4-6">← Previous Dossier — Questions about Design</a><a class="endnav-btn endnav-next" href="#ch3-4-8">Next Dossier — The Nature and Scope of Evolution →</a></nav>
+<nav class="chapter-endnav" aria-label="Chapter navigation"><a class="endnav-btn endnav-prev" href="#ch3-4-6">← Previous Dossier — Questions about Design</a><a class="endnav-btn endnav-toc" href="#toc">↑ Contents</a><a class="endnav-btn endnav-next" href="#ch3-4-8">Next Dossier — The Nature and Scope of Evolution →</a></nav>
 <div class="end-block"><span class="ekick">Revision Block · Dossier 3.4.7</span>
 <h2 class="endh">Chapter Summary</h2><p>A decade of biochemical research reveals more complex cellular organization and strengthens Behe’s design inference. Irreducible complexity excludes direct gradual improvement of the same function, not every indirect route or reuse of parts. Pennock’s clock example presupposes complexity; Miller’s separate functions do not explain the original system; Orr’s acquired dependence needs a concrete biochemical pathway. Design is positively inferred from purposeful physical arrangement; its strength varies with the evidence and manifest design places the burden on the rival unintelligent account. The surveyed cilium, flagellum, immunity and coagulation papers are assessed as speculative or comparative rather than detailed Darwinian mechanisms. Coyne’s familiar selection examples leave the origin of molecular assemblies unexplained. Behe expects further discoveries to strengthen design; the assigned text ends as he begins the distinct question of public reaction.</p>
 <h2 class="endh">One-Page Revision Sheet</h2><div class="revision-sheet"><div class="rev-grid"><div class="rev-item"><b>A decade of advances</b><span>Genome sequencing, protein teams, microRNAs and molecular construction machinery.</span></div><div class="rev-item"><b>Removal criterion</b><span>The assembled system loses its basic function when a required part is removed.</span></div><div class="rev-item"><b>Direct and indirect</b><span>Direct routes excluded; indirect routes not logically impossible, but argued unlikely.</span></div><div class="rev-item"><b>Pennock</b><span>Damaging a chronometer presupposes its greater complexity; the origin pathway is missing.</span></div><div class="rev-item"><b>Miller and Begley</b><span>Component utility in another role does not establish original system function.</span></div><div class="rev-item"><b>Orr</b><span>A works alone; B helps; later change makes B indispensable; identify actual components.</span></div><div class="rev-item"><b>Positive and negative</b><span>Functional arrangement supports design; interdependence challenges gradualism.</span></div><div class="rev-item"><b>Strength and burden</b><span>Evidence increases confidence; a rival unintelligent process must show adequate causal power.</span></div><div class="rev-item"><b>Cilium and flagellum</b><span>Hypothesized stages or shared apparatuses do not demonstrate mutation-selection pathways.</span></div><div class="rev-item"><b>Immunity and clotting</b><span>Proposed experiments and sequence relationships do not establish the mechanism.</span></div><div class="rev-item"><b>Payoff question</b><span>Resistance and adaptation are small changes; explain integrated molecular machines.</span></div><div class="rev-item"><b>Future prospects</b><span>Scientific evidence strengthens design; public reaction is separately uncertain, with the assigned text ending mid-question.</span></div></div></div>
@@ -8701,7 +8727,7 @@ try {
 <section class="hikam-source-depth-item" id="source-depth-h348-logos-4"><h4>Biogenesis</h4><p>Dawkins gives the impression that selection accounts for existence and variation, but later acknowledges the prior requirement. <strong>Selection and mutation require an existing mutating replicator</strong>. The origin of life is the next chapter’s <strong>distinct and, for Lennox, more formidable problem</strong>.</p><p class="hikam-source-depth-citation">John C. Lennox, <em>God’s Undertaker: Has Science Buried God?</em>, ch. 6, p. 121.</p></section></div></details>
 <div class="box definition"><div class="box-label"><span class="ico" aria-hidden="true">D</span><span class="box-heading"><span class="box-category">Definition</span> — <span class="box-title">BioLogos</span></span></div><p><b>BioLogos:</b> Collins’s term for life through Logos, chosen to avoid relegating belief in God to secondary priority.</p></div>
 </div><!-- /chapter-body -->
-<nav class="chapter-endnav" aria-label="Chapter navigation"><a class="endnav-btn" href="#ch3-4-7">← Previous Dossier — Ten Years Later</a><a class="endnav-btn endnav-next" href="#ch3-4-9">Next Dossier — The Origin of Life →</a></nav>
+<nav class="chapter-endnav" aria-label="Chapter navigation"><a class="endnav-btn endnav-prev" href="#ch3-4-7">← Previous Dossier — Ten Years Later</a><a class="endnav-btn endnav-toc" href="#toc">↑ Contents</a><a class="endnav-btn endnav-next" href="#ch3-4-9">Next Dossier — The Origin of Life →</a></nav>
 <div class="end-block"><span class="ekick">Revision Block · Dossier 3.4.8</span>
 <h2 class="endh">Chapter Summary</h2><p>Evolution has five meanings; observed microevolution and selective breeding do not establish the origin of major innovations. Patterson and Müller distinguish selection from the production of novelty, and the resource thought experiment and Hooker–Darwin correspondence question selection’s probability-enhancing role. Scherer, Grassé and Behe propose limits from experimental variation and malaria; mathematical disagreements and fossil stasis challenge extrapolation. Intermediate forms are not necessarily transitional. Genetic similarity is compatible with common ancestry, common design or both; Smith illustrates the possibility of intentional input, not proof of supernatural input. The evidence suggests an edge and points to Logos, while a worldview cannot logically follow from science. Selection presupposes life; biogenesis is the next problem.</p>
 <h2 class="endh">One-Page Revision Sheet</h2><div class="revision-sheet"><div class="rev-grid"><div class="rev-item"><b>Five meanings</b><span>Change, microevolution, macroevolution, artificial selection and molecular evolution.</span></div><div class="rev-item"><b>Patterson and Müller</b><span>Selection follows from differential reproductive success, but does not supply novelty.</span></div><div class="rev-item"><b>Resources and Hooker</b><span>Reduced competition weakens filtering; variation can occur without selection.</span></div><div class="rev-item"><b>Basic types</b><span>Scherer groups by hybridization; Grassé identifies barriers to variation.</span></div><div class="rev-item"><b>Behe’s edge</b><span>Observed adaptation, rarity estimate, double-CCC inference and regulatory networks are distinct.</span></div><div class="rev-item"><b>Wistar</b><span>Ulam’s calculation, Medawar’s response and the problem of presupposing the conclusion.</span></div><div class="rev-item"><b>Fossil patterns</b><span>Stasis and sudden appearance motivate punctuated equilibrium.</span></div><div class="rev-item"><b>Intermediate and transitional</b><span>Classificatory position differs from demonstrated historical descent.</span></div><div class="rev-item"><b>Observation</b><span>Repeated observation differs from inference about an unrepeatable past event.</span></div><div class="rev-item"><b>Genetic relatedness</b><span>Similarity permits common design, common ancestry or both.</span></div><div class="rev-item"><b>Smith</b><span>Intentional input cannot simply be excluded; establishing supernatural involvement requires further evidence.</span></div><div class="rev-item"><b>Logos and biogenesis</b><span>Logical and evidential reasons oppose deducing atheism; selection requires a prior replicator.</span></div></div></div>
@@ -8865,7 +8891,7 @@ try {
 <p>Orgel finds the <strong>evidence for competing scenarios uncompelling and their hypothetical chemistry problematic</strong>. Klaus Dose’s <bdi lang="ar" dir="rtl" style="white-space:nowrap" data-person-name="PN-259">(كلاوس&nbsp;دوزه)</bdi> assessment emphasizes the immensity of the unresolved problem; Francis Crick <bdi lang="ar" dir="rtl" style="white-space:nowrap" data-person-name="PN-133">(فرانسيس&nbsp;كريك)</bdi> stresses the many required conditions. Kauffman and Francis Collins <bdi lang="ar" dir="rtl" style="white-space:nowrap" data-person-name="PN-132">(فرانسيس&nbsp;كولينز)</bdi> <strong>affirm that the origin is unknown</strong>. Collins <strong>allows reasonable hypotheses but judges their statistical prospects remote</strong> within a 150-million-year window. <strong>The origin of information is the next question, not a completed solution</strong>.</p>
 <div class="box memory"><div class="box-label"><span class="ico" aria-hidden="true">M</span><span class="box-heading"><span class="box-category">Memory Aid</span> — <span class="box-title">The endpoint is a new question</span></span></div><p>Patterns show how order can arise; they do not yet explain the origin of information. Behe’s earlier design inference remains distinct from the unresolved closing assessment.</p></div>
 </div><!-- /chapter-body -->
-<nav class="chapter-endnav" aria-label="Chapter navigation"><a class="endnav-btn" href="#ch3-4-8">← Previous Dossier — The Nature and Scope of Evolution</a><a class="endnav-btn endnav-next" href="#ch3-5-1">Next Dossier — <bdi lang="ar">مشكلة الشر ووجود الله</bdi> →</a></nav>
+<nav class="chapter-endnav" aria-label="Chapter navigation"><a class="endnav-btn endnav-prev" href="#ch3-4-8">← Previous Dossier — The Nature and Scope of Evolution</a><a class="endnav-btn endnav-toc" href="#toc">↑ Contents</a><a class="endnav-btn endnav-next" href="#s3-5">Next sub-topic · <bdi>3.5</bdi></a></nav>
 <div class="end-block"><span class="ekick">Revision Block · Dossier 3.4.9</span>
 <h2 class="endh">Chapter Summary</h2><p>The cellular machinery shared by bacteria and mammals presents a gap between regular physical patterns and biological organization. Behe argues that irreducible molecular machines point to design, but the controversy over his case remains open. Origin scenarios must account for building blocks under realistic atmospheric conditions, chirality, peptide bonds, thermodynamic direction, available time and specific protein sequences. Spontaneous convection and chemical clocks show order without genetic direction. Metabolism-first proposals also face Orgel’s problems of specificity, disruptive reactions, input provenance, purity and stability. Information encoded in DNA or RNA is the core explanatory issue. The origin of the first reproducing organism remains unresolved.</p>
 <h2 class="endh">One-Page Revision Sheet</h2><div class="revision-sheet"><div class="rev-grid"><div class="rev-item"><b>Cellular stasis</b><span>Known cells share biochemical roles, code meanings and protein-making machinery.</span></div><div class="rev-item"><b>Direct route</b><span>An incomplete irreducible precursor loses the basic function; the direct-route claim concerns the same working mechanism.</span></div><div class="rev-item"><b>Design inference</b><span>Behe’s conclusion and the continuing controversy are distinct.</span></div><div class="rev-item"><b>Two starting points</b><span>Replication first versus energy-driven cycles without initial heredity.</span></div><div class="rev-item"><b>Atmospheric conditions</b><span>Miller’s result depends on the simulated atmosphere.</span></div><div class="rev-item"><b>Chemical constraints</b><span>L forms and peptide bonds: two separate events, approximately 1 in 10³⁰ each in the model.</span></div><div class="rev-item"><b>Direction and time</b><span>The Second Law is statistical; the time interval is limited.</span></div><div class="rev-item"><b>Sequence</b><span>(1/20)¹⁰⁰ ≈ 1 in 10¹³⁰ for one specified sequence.</span></div><div class="rev-item"><b>Patterns</b><span>Convection: space; chemical clock: time.</span></div><div class="rev-item"><b>Orgel</b><span>Catalytic specificity, co-location, input synthesis, purity and stable cycles.</span></div><div class="rev-item"><b>Information</b><span>External boundary conditions differ from internal genetic instructions.</span></div><div class="rev-item"><b>Closing question</b><span>The origin of life remains unknown; the information problem is next.</span></div></div></div>
@@ -8898,13 +8924,13 @@ try {
 <div class="pd-kicker">Topic 3 · Sub-topic 3.5</div>
 <h1 class="ar" lang="ar">مشكلة الشر</h1>
 <div class="pd-en-title">The Problem of Evil</div>
-<div class="pd-sub">Four dossiers ready</div>
-<p class="pd-lede">Four assigned readings on the problem of evil, divine action, and the account of providence discussed in the Ibn Sina article.</p>
+<div class="pd-sub">Four dossiers</div>
+<p class="pd-lede">How can evil exist in a world governed by divine power, knowledge and wisdom? The first three readings distinguish challenges raised by suffering, moral choice and the limitations of material things. The closing study asks how Ibn Sina reconciles providence with the existence of evil.</p>
 <div class="pd-list">
-<div class="pd-list-item"><span class="n">3.5.1</span><span class="t"><span class="ar" lang="ar">مشكلة الشر ووجود الله</span><small>سامي عامري</small></span></div>
-<div class="pd-list-item"><span class="n">3.5.2</span><span class="t"><span class="ar" lang="ar">اختراق عقل: دلائل الإيمان في مواجهة شبهات الملحدين والمتشككين</span><small>أحمد إبراهيم</small></span></div>
-<div class="pd-list-item"><span class="n">3.5.3</span><span class="t"><span class="ar" lang="ar">شبهات وجود الشرور والنقص في العالم الدنيوي (١–٢)</span><small>مركز المعارف للمناهج والمتون التعليمية</small></span></div>
-<div class="pd-list-item"><span class="n">3.5.4</span><span class="t"><span class="ar" lang="ar">إجابة ابن سينا عن مفارقة العناية الإلهية والشر في العالم</span><small>محمد محمد رضائي وحسين رهنمائي</small></span></div>
+<a class="pd-list-item" href="#ch3-5-1"><span class="n">3.5.1</span><span class="t"><span class="ar" lang="ar">مشكلة الشر ووجود الله</span><small lang="ar" dir="rtl">سامي عامري · غاية الحياة ومسالك الجواب عن الشر</small></span></a>
+<a class="pd-list-item" href="#ch3-5-2"><span class="n">3.5.2</span><span class="t"><span class="ar" lang="ar">اختراق عقل: دلائل الإيمان في مواجهة شبهات الملحدين والمتشككين</span><small lang="ar" dir="rtl">أحمد إبراهيم · وجود الشر والقدرة الإلهية والاختبار</small></span></a>
+<a class="pd-list-item" href="#ch3-5-3"><span class="n">3.5.3</span><span class="t"><span class="ar" lang="ar">شبهات وجود الشرور والنقص في العالم الدنيوي (١–٢)</span><small lang="ar" dir="rtl">مركز المعارف للمناهج والمتون التعليمية · كمال الفعل الإلهي والشر في عالم المادة</small></span></a>
+<a class="pd-list-item" href="#ch3-5-4"><span class="n">3.5.4</span><span class="t"><span class="ar" lang="ar">إجابة ابن سينا عن مفارقة العناية الإلهية والشر في العالم</span><small lang="ar" dir="rtl">محمد محمد رضائي وحسين رهنمائي · العناية الإلهية والشر بوصفه عدماً أو أمراً نسبياً</small></span></a>
 </div>
 </div>
 
@@ -9598,7 +9624,7 @@ try {
 <div class="tbl-wrap"><table class="comparison"><caption>أقسام النفوس البشرية</caption><thead><tr><th scope="col">القسم</th><th scope="col">النسبة</th><th scope="col">المآل في الحجة</th></tr></thead><tbody><tr><th scope="row">سليمو النفس</th><td>أقلية</td><td>نجاة</td></tr><tr><th scope="row">الجاهلون غير المتضررين أخرويًا</th><td>أغلبية</td><td>نجاة</td></tr><tr><th scope="row">المرضوضون خلقيًا</th><td>أقلية</td><td>الشقاوة الأبدية</td></tr></tbody></table></div>
 <div class="box highyield"><div class="box-label"><span class="ico" aria-hidden="true">★</span><span class="box-heading"><span class="box-category">نقطة محورية</span> — <span class="box-title">الرحمة هي الغالبة</span></span></div><p>ليست كثرة المخالفات دليلًا على غلبة الشقاوة الأبدية؛ فجهة القسمة هي حال النفس ومآلها، وأكثر الناس في القسم الأوسط.</p></div>
 </div>
-<nav class="chapter-endnav" aria-label="التنقّل بين الدروس"><a href="#ch3-5-3" class="endnav-btn endnav-prev">→ الدرس السابق · <bdi>3.5.3</bdi></a><a href="#toc" class="endnav-btn endnav-toc">↑ المحتويات</a><a href="#ch3-6-1" class="endnav-btn endnav-next">الدرس التالي · <bdi>3.6.1</bdi> ←</a></nav>
+<nav class="chapter-endnav" aria-label="التنقّل بين الدروس"><a href="#ch3-5-3" class="endnav-btn endnav-prev">→ الدرس السابق · <bdi>3.5.3</bdi></a><a href="#toc" class="endnav-btn endnav-toc">↑ المحتويات</a><a class="endnav-btn endnav-next" href="#s3-6">المبحث التالي · <bdi>3.6</bdi></a></nav>
 <div class="end-block"><span class="ekick">مراجعة الدرس · <bdi>3.5.4</bdi></span><h2 class="endh">خلاصة الدرس</h2><p>العناية علم الله بالنظام الأكمل وعلّيّته للخير، والشر فقد كمال في محله أو وصف لموجود يسبب الفقد. وتتعدد جهات تقسيمه دون أن يصير موجودًا مستقلًا يحتاج إلى مبدأ آخر. والمادة منشأ الانفعال، ولا تنفك بعض خيراتها عن الشر القليل. فيجب صدور الخير المحض والخير الغالب، ويمتنع سائر الأقسام. ورفع الشرور جميعًا يبدل الذوات أو يحجب خير المراتب وعللها. والقضاء يشمل الخلق والقدر يربط الأسباب بمسبباتها؛ والجزاء له وجهان، والاختيار مراد دون تعيين الشر المخصوص. وتغلب الرحمة والنجاة؛ فالخير مقصود بالذات والشر بالعرض، ولا تناقض بين الشر والعناية.</p><h2 class="endh">ورقة المراجعة المختصرة</h2><div class="revision-sheet"><div class="rev-grid"><div class="rev-item"><b>العناية</b><span>علم بالنظام الأكمل وعلّيّة الخير؛ فيض بلا إكراه أو غرض خارجي.</span></div><div class="rev-item"><b>ماهية الشر</b><span>فقد كمال من شأن المحل؛ أو موجود يسبّب الفقد؛ معقول غير ماهوي.</span></div><div class="rev-item"><b>الأقسام</b><span>إدراك، اتصال، ذات وعرض، ابتداء وطروء؛ العارضي مانع أو ماحٍ.</span></div><div class="rev-item"><b>رد الثنوية</b><span>العدم لا يحتاج إلى مبدأ إيجاد مستقل.</span></div><div class="rev-item"><b>الكثرة والاستعداد</b><span>كثرة الشر ليست غلبة؛ غياب الاستعداد غير حرمان المستعد.</span></div><div class="rev-item"><b>المادة</b><span>قابلية الانفعال؛ التلازم القهري؛ رفع المادة يحرم خيرها.</span></div><div class="rev-item"><b>الممكنات</b><span>الخير المحض والغالب واجبان؛ الثلاثة الأخرى ممتنعة.</span></div><div class="rev-item"><b>رفع الشر</b><span>انقلاب الذات مستحيل؛ حذف المرتبة يحجب الفيض وقد يحذف العلل.</span></div><div class="rev-item"><b>الجزاء</b><span>روحي ثمرة العمل؛ جسمي وفاء بالوعيد على فرض المعاد الجسماني.</span></div><div class="rev-item"><b>القضاء والقدر</b><span>إحاطة العلم وضرورة السببية؛ الفيض عام والنقص من القابل.</span></div><div class="rev-item"><b>الاختيار</b><span>إرادة النظام والاختيار لا تعيين الفعل القبيح؛ الشر بالعرض.</span></div><div class="rev-item"><b>الرحمة</b><span>سليمو النفس والمرضوضون أقلية؛ الجاهلون غير المتضررين أخرويًا أغلبية.</span></div></div></div><h2 class="endh">التعريفات الأساسية</h2><div class="keydefs"><div class="keydef-item"><div class="kd-term">العناية الإلهية</div><div class="kd-def">علم الله بالنظام الأكمل الممكن وبعلّيّته للخير والكمال، وهو مبدأ فيض النظام.</div></div><div class="keydef-item"><div class="kd-term">الشرّ</div><div class="kd-def">عدم الكمال الذي من شأن المحل أن يحوزه، أو وصف ما يلازم حدوث هذا العدم.</div></div><div class="keydef-item"><div class="kd-term">المعقول الفلسفي الثانوي</div><div class="kd-def">مفهوم ينتزع من المقارنة، لا جنس ماهوي تندرج تحته المصاديق.</div></div><div class="keydef-item"><div class="kd-term">الشرّ بالذات</div><div class="kd-def">فقد الكمال الذي تقتضيه طبيعة المحل، كالعمى.</div></div><div class="keydef-item"><div class="kd-term">الشرّ بالعرض</div><div class="kd-def">موجود ذو وجه خير، يوصف بالشر لمنع كمال غيره أو إزالته.</div></div><div class="keydef-item"><div class="kd-term">التلازم القهري</div><div class="kd-def">عدم انفكاك بعض الخيرات عن بعض الشرور بحيث يستلزم رفع الشر رفع الخير الملازم.</div></div><div class="keydef-item"><div class="kd-term">انقلاب الذات</div><div class="kd-def">تبديل حقيقة الشيء بسلب خاصيته المقوّمة مع افتراض بقائه الشيء نفسه؛ وهو مستحيل عقلًا.</div></div><div class="keydef-item"><div class="kd-term">العقاب الروحي</div><div class="kd-def">الجزاء الأخروي المتولد من العمل نفسه وحصيلته.</div></div><div class="keydef-item"><div class="kd-term">العقاب الجسمي</div><div class="kd-def">جزاء يفرض من خارج الإنسان، وفق ظاهر النصوص وعلى فرض قبول المعاد الجسماني.</div></div><div class="keydef-item"><div class="kd-term">القضاء</div><div class="kd-def">إحاطة علم الله بأشياء عالم الخلق، المبدعات والمكونات.</div></div><div class="keydef-item"><div class="kd-term">القدر</div><div class="kd-def">إيجاد الضرورة بين الأسباب والمسببات.</div></div></div><h2 class="endh">جدول المراجعة</h2><div class="tbl-wrap"><table class="comparison"><caption>مفاتيح الجواب</caption><thead><tr><th scope="col">المسألة</th><th scope="col">التمييز</th><th scope="col">النتيجة</th></tr></thead><tbody><tr><th scope="row">ماهية الشر</th><td>الفقد وسبب الفقد</td><td>نفي المبدأ الثاني</td></tr><tr><th scope="row">كثرة الشر</th><td>الكثير والأكثر</td><td>الخير غالب</td></tr><tr><th scope="row">المادة</th><td>الفاعل والقابل</td><td>النقص بالانفعال</td></tr><tr><th scope="row">الممكنات</th><td>الخير الغالب والشر الغالب</td><td>صدور الأول دون الثاني</td></tr><tr><th scope="row">الجزاء</th><td>ثمرة الفعل والعقاب الخارجي</td><td>اختلاف وجه الجواب</td></tr><tr><th scope="row">الإرادة</th><td>الاختيار والفعل المخصوص</td><td>الشر بالعرض</td></tr><tr><th scope="row">النفوس</th><td>الصحة والوسط والمرض</td><td>غلبة الرحمة</td></tr></tbody></table></div>
 <h2 class="endh">وسائل التذكّر</h2><ul class="memlist"><li>إحاطة بالنظام الأكمل، وعلم بعلّيّة الخير، وصدور النظام بلا إكراه ولا غرض خارج عن الذات.</li><li>ماذا أُدرك؟ كيف اتصل السبب؟ بأي جهة يوصف؟ متى طرأ النقص؟</li><li>المادة تقبل الانفعال؛ والانفعال يتيح النقص؛ وإلغاء المادة يحرم النظام خير مرتبة كاملة.</li><li>خير محض وخير غالب: صدور؛ شر محض وشر غالب ومساوٍ: امتناع.</li><li>القدرة خير؛ والفعل من اختيار صاحبه؛ والنقص اللاحق شر؛ ونسبة الشر إلى القضاء بالعرض.</li></ul><h2 class="endh">أسئلة امتحانية محتملة</h2><div class="examq"><div class="examq-cat">إجابة قصيرة</div><ul><li>ما تعريف العناية الإلهية؟</li><li>عدد جهات تقسيم الشر الأربع وفرعي العارضي.</li><li>اذكر الممكنات الخمسة وحكم صدورها.</li><li>ما الأقسام الثلاثة للنفوس البشرية؟</li></ul><div class="examq-cat">إجابة مطوّلة</div><ul><li>بيّن حقيقة الشر عند ابن سينا ووجه نفي الثنوية.</li><li>ناقش شبهة كثرة الشر وغياب الاستعداد للكمال.</li><li>أعد بناء حجة التلازم القهري وآثار إلغاء المادة والعلل السابقة.</li><li>اشرح إشكال الجزاء وجواب كل نوع وحدّ افتراض المعاد الجسماني.</li><li>فسّر نسبة الشر الأخلاقي إلى القضاء بالعرض مع الاختيار.</li></ul><div class="examq-cat">مقارنة</div><ul><li>قارن الشر بالذات والشر بالعرض والشر العارضي.</li><li>ميّز القضاء من القدر.</li><li>قابل الخير المحض بالخير الغالب في حكم الصدور ومناطه.</li></ul><div class="examq-cat">مفاهيم</div><ul><li>عرّف العناية والمعقول الفلسفي الثانوي.</li><li>ما التلازم القهري وانقلاب الذات؟</li><li>ما الفرق بين العقاب الروحي والجسمي؟</li></ul><div class="examq-cat">تطبيق</div><ul><li>صنّف حجب الغيم نور الشمس وإتلاف البرد النبات بحسب فرعي العارضي.</li><li>إذا فُرضت نار لا تحرق، فما لازم هذا الفرض؟</li><li>بيّن جهات الخير والشر في مثال الظلم.</li><li>إذا لم يوجد استعداد فلسفي لدى فرد، فهل يلزم نقص النوع؟</li></ul></div></div>
 </section>
@@ -9609,15 +9635,15 @@ try {
 <div class="pd-kicker">Topic 3 · Sub-topic 3.6</div>
 <h1 class="ar" lang="ar">النبوة وشبهاتها</h1>
 <div class="pd-en-title">Prophecy &amp; Polemics</div>
-<div class="pd-sub">Six dossiers ready</div>
-<p class="pd-lede">Six assigned Arabic readings on the need for prophecy, evidence for revelation, and objections to religion.</p>
+<div class="pd-sub">Six dossiers</div>
+<p class="pd-lede">What need does prophecy meet, and how can a claim to revelation be known to be true? The opening readings examine the grounds for prophecy, the deist alternative and the purposes of religion. The later readings take up objections to prophetic missions, the grounds of religious criticism and rival accounts of religion’s origin.</p>
 <div class="pd-list">
-<div class="pd-list-item"><span class="n">3.6.1</span><span class="t"><span class="ar" lang="ar">براهين النبوة</span><small>سامي عامري</small></span></div>
-<div class="pd-list-item"><span class="n">3.6.2</span><span class="t"><span class="ar" lang="ar">عالم دون أنبياء!</span><small>حسين أحمد الخشن</small></span></div>
-<div class="pd-list-item"><span class="n">3.6.3</span><span class="t"><span class="ar" lang="ar">ما هي الحاجة إلى الدين؟</span><small>علي آل محسن</small></span></div>
-<div class="pd-list-item"><span class="n">3.6.4</span><span class="t"><span class="ar" lang="ar">شبهات حول ضرورة ابتعاث الأنبياء وسبل إثبات النبوة</span><small>عبد الحسين خسروپناه</small></span></div>
-<div class="pd-list-item"><span class="n">3.6.5</span><span class="t"><span class="ar" lang="ar">ظاهرة نقد الدين</span><small>سلطان بن عبد الرحمن العميري</small></span></div>
-<div class="pd-list-item"><span class="n">3.6.6</span><span class="t"><span class="ar" lang="ar">أهمّيّة الدين وشبهات النبوّة وأصل الدين</span><small>مركز المعارف للمناهج والمتون التعليمية</small></span></div>
+<a class="pd-list-item" href="#ch3-6-1"><span class="n">3.6.1</span><span class="t"><span class="ar" lang="ar">براهين النبوة</span><small lang="ar" dir="rtl">سامي عامري · الحاجة إلى الوحي ودلالة المعجزة والسيرة</small></span></a>
+<a class="pd-list-item" href="#ch3-6-2"><span class="n">3.6.2</span><span class="t"><span class="ar" lang="ar">عالم دون أنبياء!</span><small lang="ar" dir="rtl">حسين أحمد الخشن · الربوبية وإمكان الاستغناء عن الأنبياء</small></span></a>
+<a class="pd-list-item" href="#ch3-6-3"><span class="n">3.6.3</span><span class="t"><span class="ar" lang="ar">ما هي الحاجة إلى الدين؟</span><small lang="ar" dir="rtl">علي آل محسن · غاية التشريع وبناء الخلق والحياة الروحية</small></span></a>
+<a class="pd-list-item" href="#ch3-6-4"><span class="n">3.6.4</span><span class="t"><span class="ar" lang="ar">شبهات حول ضرورة ابتعاث الأنبياء وسبل إثبات النبوة</span><small lang="ar" dir="rtl">عبد الحسين خسروپناه · ضرورة البعثة وإمكان إثباتها</small></span></a>
+<a class="pd-list-item" href="#ch3-6-5"><span class="n">3.6.5</span><span class="t"><span class="ar" lang="ar">ظاهرة نقد الدين</span><small lang="ar" dir="rtl">سلطان بن عبد الرحمن العميري · الفطرة والضرورة المعرفية والأخلاقية</small></span></a>
+<a class="pd-list-item" href="#ch3-6-6"><span class="n">3.6.6</span><span class="t"><span class="ar" lang="ar">أهمّيّة الدين وشبهات النبوّة وأصل الدين</span><small lang="ar" dir="rtl">مركز المعارف للمناهج والمتون التعليمية · أهمية البحث عن الدين والشبهات حول النبوة وأصل الدين</small></span></a>
 </div>
 </div>
 
@@ -10334,7 +10360,7 @@ try {
 <section class="hikam-source-depth-item" id="source-depth-h366-testimony-2"><h4>جان رايوث وزيجموند فرويد</h4><p>ينقل الكتاب عن جان رايوث (الأستاذ في جامعة كلمبيا) قوله باستحالة العثور على حضارة لا تصطبغ بصورة من صور الدين، وأن جذوره ضاربة في أعماق التاريخ غير المعروفة. وينقل عن العالم النفساني زيجموند فرويد: «الدين قوّة عظمى، تمتلك أقوى المشاعر البشريّة».</p><p class="hikam-source-depth-citation">مركز المعارف للمناهج والمتون التعليمية، أجوبة الشبهات العقدية، ج ٣، ص 25.</p></section>
 </div></details>
 </div>
-<nav class="chapter-endnav" aria-label="التنقّل بين الدروس"><a href="#ch3-6-5" class="endnav-btn endnav-prev">→ الدرس السابق · <bdi>3.6.5</bdi></a><a href="#toc" class="endnav-btn endnav-toc">↑ المحتويات</a><a href="#ch3-7-1" class="endnav-btn endnav-next">الدرس التالي · <bdi>3.7.1</bdi> ←</a></nav>
+<nav class="chapter-endnav" aria-label="التنقّل بين الدروس"><a href="#ch3-6-5" class="endnav-btn endnav-prev">→ الدرس السابق · <bdi>3.6.5</bdi></a><a href="#toc" class="endnav-btn endnav-toc">↑ المحتويات</a><a class="endnav-btn endnav-next" href="#s3-7">المبحث التالي · <bdi>3.7</bdi></a></nav>
 <div class="end-block"><span class="ekick">مراجعة الدرس · <bdi>3.6.6</bdi></span><h2 class="endh">خلاصة الدرس</h2><p>يستند طلب العلم بالدين إلى المنفعة الروحية والقيمة الذاتية للأسئلة الوجودية. ولا يحصر الارتقاء في التقنية، ولا يحاكم الدين بحال أتباعه، ولا ينفي الغيب بمنهج لا يتناوله. وتقتضي الهداية الإلهية سفراء يتلقون الوحي، ويتصفون بالجعل والعصمة والتنزه والعلم والكفاءة. وبشريّة الرسول تحفظ الاختيار؛ وختم النبوّة التشريعية لا يقطع البيان والهداية بالأمر عبر الإمامة المعصومة. وفطرية الدين تجتمع مع وحدة الأصول وتدرج تفاصيل الشرائع؛ والنسخ والتحريف غير التدرج. واستثقال التكليف لا ينفي غايته، ولا تعارض بين الأحكام المتميزة في زمنها ومتعلقها وحالها.</p><h2 class="endh">ورقة المراجعة المختصرة</h2><div class="revision-sheet"><div class="rev-grid"><div class="rev-item"><b>أهمية البحث</b><span>المنفعة المعنوية والطمأنينة، وقيمة الأسئلة في نفسها، وفطرة حب العلم.</span></div><div class="rev-item"><b>التقدم الحضاري</b><span>تعدد أبعاده؛ المنظومة غير المنتسبين؛ ازدهار المسلمين المبكر.</span></div><div class="rev-item"><b>المنهج</b><span>افتراض الحصر في المادة؛ فرق الجهل والنفي؛ اختصاص التجربة؛ البرهان العقلي.</span></div><div class="rev-item"><b>السفارة</b><span>الخالق الحكيم المتعالي له سفراء؛ الوحي تلقي والنبوّة حالة والرسالة إتمام حجة.</span></div><div class="rev-item"><b>خصائص النبوّة</b><span>جعل، عصمة، تنزه، علم، كفاءة؛ والعصمة عن المعصية وفي التبليغ والتطبيق.</span></div><div class="rev-item"><b>بشرية الرسول</b><span>الجسد والروح؛ المَلَك على حقيقته إلجاء، وفي صورة رجل عودة الالتباس.</span></div><div class="rev-item"><b>الختم والإمامة</b><span>اكتمال التشريع؛ بيان وتطبيق وهداية بالأمر الملكوتي؛ الإمام موجود في كل زمان ومعصوم.</span></div><div class="rev-item"><b>الفطرة والتعدد</b><span>الانجذاب إلى الحق والكمال؛ وحدة الأصول، تدرج التفاصيل، هيمنة الخاتمة؛ التحريف غير التدرج.</span></div><div class="rev-item"><b>النفور والاستثقال</b><span>فلسفة التشريع، ضوابط التطبيق، المصلحة في الدنيا والآخرة.</span></div><div class="rev-item"><b>التعارض الظاهر</b><span>حقانية السابق في زمانه؛ النسخ بعد الختم؛ الرحمة لا تنافي دفع الشر.</span></div><div class="rev-item"><b>الحوار والسلم</b><span>الحوار أصل، الجزية لتدبير غير المحاربين، الزكاة والخمس، دفاع بلا تعدٍّ وسلم عند شروطه.</span></div></div></div><h2 class="endh">التعريفات الأساسية</h2><div class="keydefs"><div class="keydef-item"><div class="kd-term">التجربة</div><div class="kd-def">منهج مادي للتحقق مما يقبل الاختبار الحسي.</div></div><div class="keydef-item"><div class="kd-term">البرهان العقلي</div><div class="kd-def">دليل عقلي يعتمد على البديهيات العقلية التي قد لا تكون حسية.</div></div><div class="keydef-item"><div class="kd-term">الوحي</div><div class="kd-def">إدراك المعارف وتلقيها من عالم الغيب.</div></div><div class="keydef-item"><div class="kd-term">النبوّة</div><div class="kd-def">حالة إلهية غيبية تُدرك بها معارف ترفع الاختلاف والتناقض في الحياة الإنسانية.</div></div><div class="keydef-item"><div class="kd-term">النبي</div><div class="kd-def">حامل النبأ الذي يبيّن صلاح المعاش والمعاد من أصول الدين وفروعه.</div></div><div class="keydef-item"><div class="kd-term">الرسول</div><div class="kd-def">حامل رسالة خاصة تتم بها حجة تستتبع مخالفتها هلاكًا أو عذابًا أو نحوهما.</div></div><div class="keydef-item"><div class="kd-term">العصمة</div><div class="kd-def">التنزه عن المعصية، وصيانة تبليغ الرسالة وتطبيق الشريعة.</div></div><div class="keydef-item"><div class="kd-term">الإلجاء</div><div class="kd-def">انقلاب حال الدعوة إلى ما لا يملك معه المخاطب إلا الإيمان، فينتفي الاختيار.</div></div><div class="keydef-item"><div class="kd-term">النبوّة التشريعية</div><div class="kd-def">النبوّة المشتملة على رسالة وتشريع إلهي.</div></div><div class="keydef-item"><div class="kd-term">الإمامة</div><div class="kd-def">الهداية بأمر الله؛ تتابع بيان الدين وتستكمله بإيصال الناس إلى التحقق به.</div></div><div class="keydef-item"><div class="kd-term">فطرية الدين</div><div class="kd-def">انجذاب الإنسان بفطرته السليمة إلى تعاليم الدين لما تحققه من الحق والكمال.</div></div><div class="keydef-item"><div class="kd-term">النسخ</div><div class="kd-def">ارتفاع وجوب اتباع الشرائع السابقة بعد مجيء الشريعة الإسلامية الخاتمة المهيمنة عليها.</div></div></div><h2 class="endh">جدول المراجعة</h2><div class="tbl-wrap"><table class="comparison"><caption>مصفوفة الشبهات والجواب</caption><thead><tr><th scope="col">الشبهة</th><th scope="col">موضع الخلط</th><th scope="col">مناط الجواب</th></tr></thead><tbody><tr><th scope="row">الدين والتقدم</th><td>المنظومة والمنتسبون</td><td>تعدد أبعاد الحضارة والمنهج العلمي</td></tr><tr><th scope="row">الدين والعلم</th><td>عدم العلم والعلم بالعدم</td><td>اختصاص التجربة والبرهان العقلي</td></tr><tr><th scope="row">الاتصال بالغيب</th><td>حصر الإنسان في الجسد</td><td>الروح وحفظ الاختيار</td></tr><tr><th scope="row">ختم النبوّة</th><td>التشريع والهداية</td><td>اكتمال التشريع واستمرار الإمامة</td></tr><tr><th scope="row">تعدد الأديان</th><td>الأصول والتفاصيل</td><td>التدرج والتكامل والهيمنة</td></tr><tr><th scope="row">استثقال الأحكام</th><td>الغاية والتطبيق والكلفة</td><td>المصالح والضوابط والمآل</td></tr><tr><th scope="row">التعارض</th><td>الزمان والمتعلق والحال</td><td>النسخ والرحمة والحوار والدفاع المقيد</td></tr></tbody></table></div>
 <h2 class="endh">وسائل التذكّر</h2><ul class="memlist"><li>إن نُظر إلى المنفعة، فالمعنوية من المنافع؛ وإن نُظر إلى السؤال نفسه، فحب العلم والاستطلاع باعث فطري.</li><li>عيّن مجال الدليل قبل الحكم: خروج الغيب عن التجربة يثبت حدّ المنهج، لا عدم الغيب.</li><li>الوحي: التلقي؛ النبوّة: حالة المتلقي؛ النبي يحمل النبأ، والرسول يحمل الرسالة الخاصة المتممة للحجة.</li><li>جعل، عصمة، تنزه، علم، كفاءة. وتُستعاد العصمة في ثلاثة مواضع: المعصية، وتبليغ الرسالة، وتطبيق الشريعة.</li><li>استئداء الميثاق، تذكير النعمة، إتمام الحجة، إثارة دفائن العقول، وإراءة الآيات؛ خمس وظائف مترابطة في البعثة.</li><li>السابق يمهّد، واللاحق يكمل ويهيمن، والخاتم يتم به الدين. اختلاف التفاصيل لا يعني اختلاف الأصول.</li><li>اضبط زمن الحكم ومتعلقه وحاله: حقانية السابق والنسخ، الرحمة ودفع الشر، الحوار والدفاع، السلم وشرط رد العدوان.</li></ul><h2 class="endh">أسئلة امتحانية محتملة</h2><div class="examq"><div class="examq-cat">إجابة قصيرة</div><ul><li>اذكر الوجهين اللذين تتأسس عليهما أهمية البحث عن الدين.</li><li>ما وجوه الرد الثلاثة على شبهة تأخر المجتمعات الدينية؟</li><li>اذكر خصائص النبوّة والرسالة الخمس ومجالات العصمة.</li><li>ما وظائف النبوّة في حديث الإمام علي عليه السلام؟</li></ul><div class="examq-cat">إجابة مطوّلة</div><ul><li>أعد بناء مقدمات الرد على حصر العلم فيما يقبل التجربة، وبيّن وجه الانتقال إلى البرهان العقلي.</li><li>ناقش الاعتراض على بشرية الرسول، وبيّن أثر كل من فرضي إرسال المَلَك.</li><li>بيّن لماذا ختم التشريع، وكيف تتصل الهداية بالأمر الملكوتي بالإمامة، وما وجه عصمة الإمام.</li><li>اشرح أجوبة الشبهة المتعلقة بالنفور من بعض الأحكام واستثقال التكاليف.</li><li>ناقش أمثلة التعارض الظاهر الأربعة، مع بيان القيود المتعلقة بكل مورد.</li></ul><div class="examq-cat">مقارنة</div><ul><li>قارن بين النبي والرسول في جهة الشرف والوظيفة.</li><li>قابل النبوّة التشريعية بدور الإمامة في البيان والتطبيق والهداية.</li><li>ميّز وحدة الأصول عن اختلاف التفاصيل وعن التحريف.</li></ul><div class="examq-cat">مفاهيم</div><ul><li>عرّف الوحي والنبوّة والرسول.</li><li>ما معنى فطرية الدين، وما مقتضى التدرج التربوي؟</li><li>ما معنى الإلجاء، وما صلته بالاختيار؟</li></ul><div class="examq-cat">تطبيق</div><ul><li>إذا استدل أحد بتأخر بعض المسلمين في التقنية على فساد الدين، فبيّن وجه الخلط وميزان الحكم الصحيح.</li><li>إذا قال باحث إن ما لا يمكن اختباره ماديًا لا وجود له، فميّز حال المعرفة من الحكم على الواقع.</li><li>إذا استدل شخص بالاعتراف بالتوراة والإنجيل على استمرار وجوب اتباعهما بعد الختم، فما وجه الجواب؟</li></ul></div></div>
 </section>
@@ -10345,12 +10371,12 @@ try {
 <div class="pd-kicker">Topic 3 · Sub-topic 3.7</div>
 <h1 class="ar" lang="ar">الدين والأخلاق</h1>
 <div class="pd-en-title">Religion &amp; Ethics</div>
-<div class="pd-sub">Three dossiers ready</div>
-<p class="pd-lede">Three readings on the source, scope and practice of morality in relation to religion.</p>
+<div class="pd-sub">Three dossiers</div>
+<p class="pd-lede">Does religion corrupt human morals? The first reading addresses that accusation. The second asks what religious ethics shares with rational moral inquiry and what religion adds. The third turns to the origin of moral standards and the distinction between good and evil.</p>
 <div class="pd-list">
-<div class="pd-list-item"><span class="n">3.7.1</span><span class="t"><span class="ar" lang="ar">الادعاء بأن الأديان تفسد الأخلاق الإنسانية</span><small>سلطان بن عبد الرحمن العميري</small></span></div>
-<div class="pd-list-item"><span class="n">3.7.2</span><span class="t"><span class="ar" lang="ar">الدين والأخلاق</span><small>محمد باقر السيستاني</small></span></div>
-<div class="pd-list-item"><span class="n">3.7.3</span><span class="t"><span class="ar" lang="ar">منشأ الأخلاق والكتاب الصالح</span><small>أيمن المصري</small></span></div>
+<a class="pd-list-item" href="#ch3-7-1"><span class="n">3.7.1</span><span class="t"><span class="ar" lang="ar">الادعاء بأن الأديان تفسد الأخلاق الإنسانية</span><small lang="ar" dir="rtl">سلطان بن عبد الرحمن العميري · أثر الإيمان في بناء الأخلاق والرد على دعوى إفسادها</small></span></a>
+<a class="pd-list-item" href="#ch3-7-2"><span class="n">3.7.2</span><span class="t"><span class="ar" lang="ar">الدين والأخلاق</span><small lang="ar" dir="rtl">محمد باقر السيستاني · المشترك بين الدين والعقل وخصائص الأخلاق الدينية</small></span></a>
+<a class="pd-list-item" href="#ch3-7-3"><span class="n">3.7.3</span><span class="t"><span class="ar" lang="ar">منشأ الأخلاق والكتاب الصالح</span><small lang="ar" dir="rtl">أيمن المصري · معيار الحسن والقبح وكلّيّات الأخلاق وتفاصيل الحقوق</small></span></a>
 </div>
 </div>
 
@@ -10753,7 +10779,7 @@ try {
 <div class="box memory"><div class="box-label"><span class="ico" aria-hidden="true">ذ</span><span class="box-heading"><span class="box-category">مفتاح الاستذكار</span> — <span class="box-title">خاتمة الاستدلال</span></span></div><p>النفي ليس مجموع الاعتقاد؛ تُبحث معه الغاية والرقيب والجزاء وإمكان الفرار من القانون، مع استثناء من يردعه ضميره.</p></div>
 <div class="golden-quote">«ليس هناك اعتقادٌ عدميٌّ، بل اعتقادٌ وجوديٌّ يستلزم اعتقادًا عدميًّا»<cite>— أيمن المصري، ص 223</cite></div>
 </div>
-<nav class="chapter-endnav" aria-label="التنقّل بين الدروس"><a href="#ch3-7-2" class="endnav-btn endnav-prev">→ الدرس السابق · <bdi>3.7.2</bdi></a><a href="#toc" class="endnav-btn endnav-toc">↑ المحتويات</a><a href="#ch3-8-2" class="endnav-btn endnav-next">الدرس التالي · <bdi>3.8.2</bdi> ←</a></nav>
+<nav class="chapter-endnav" aria-label="التنقّل بين الدروس"><a href="#ch3-7-2" class="endnav-btn endnav-prev">→ الدرس السابق · <bdi>3.7.2</bdi></a><a href="#toc" class="endnav-btn endnav-toc">↑ المحتويات</a><a class="endnav-btn endnav-next" href="#s3-8">المبحث التالي · <bdi>3.8</bdi></a></nav>
 <div class="end-block"><span class="ekick">مراجعة الدرس · <bdi>3.7.3</bdi></span><h2 class="endh">خلاصة الدرس</h2><p>القيمة الأخلاقية مناسبة واقعية، وكاشفها العقل الفطري البرهاني الذي أودعه الله في الإنسان. ويستقل العقل بالكليات ولا يستغني عن الدين الصحيح في تعيين الحقوق التفصيلية. وتتفاوت مراتب الصلاح، ولا يثبت اتفاق الأحكام الفطرية تمام كفاية العقل. والرقابة رادعة مع بقاء الاختيار. ولا يقوم النقل حجة بلا تحقق الصدور وفهم الدلالة؛ فما يناقض أحكام العقل الراسخة يرد أو يؤول. وفي مناقشة العنف تتميز دواعي الشر من مجرد الشعار؛ ويتعلق احتجاج المصري باجتماع النزعة المادية والطمع وغياب المراقبة والجزاء، مع إقراره بإمكان صلاح غير المتدين واستثنائه أصحاب الضمائر الحية.</p><h2 class="endh">ورقة المراجعة المختصرة</h2><div class="revision-sheet"><div class="rev-grid"><div class="rev-item"><b>معيار الحسن والقبح</b><span>المناسبة الواقعية معيار؛ العقل الفطري كاشف؛ المصمم الإلهي منشأ القوة.</span></div><div class="rev-item"><b>التشريع</b><span>الكليات عقلية؛ التفاصيل حقوقية؛ الخالق أعلم بما خلق.</span></div><div class="rev-item"><b>مراتب الصلاح</b><span>الالتزام بالكليات والتفاصيل، لا العرف والقوة أو مجرد الانتساب.</span></div><div class="rev-item"><b>التجربة</b><span>تقارب الأجوبة في المشتركات لا يثبت كفاية العقل في التفاصيل.</span></div><div class="rev-item"><b>الرقابة</b><span>الردع لا يسلب الاختيار؛ الاعتقاد لا يستلزم الامتثال.</span></div><div class="rev-item"><b>حجية النقل</b><span>أصل نزول الكتاب غير ثبوت نص بعينه؛ والسند غير الدلالة.</span></div><div class="rev-item"><b>قاعدتا النقل</b><span>التواتر أو الثقات، ثم الفهم العقلائي والرد أو التأويل عند المخالفة.</span></div><div class="rev-item"><b>دواعي الشر</b><span>الجهل والطمع وأمن العقاب؛ أثر اعتقاد الرقابة والحساب.</span></div><div class="rev-item"><b>الحروب</b><span>استغلال الشعارات وتحريف القيم والنصوص لغايات غير مشروعة.</span></div><div class="rev-item"><b>النفي</b><span>ما يصاحب النفي من تصور وغاية ووازع؛ استثناء أصحاب الضمائر الحية.</span></div></div></div><h2 class="endh">التعريفات الأساسية</h2><div class="keydefs"><div class="keydef-item"><div class="kd-term">معيار الحسن والقبح</div><div class="kd-def">مناسبة الفعل في الواقع لطبيعة الإنسان والعالم أو عدم مناسبته لهما.</div></div><div class="keydef-item"><div class="kd-term">العقل الفطري البرهاني</div><div class="kd-def">القوة الكاشفة لحقيقة الإنسان والعالم ولما يناسبهما، دون استحسان شخصي أو حكم مسبق.</div></div><div class="keydef-item"><div class="kd-term">النظام الحقوقي التفصيلي</div><div class="kd-def">بيان الحقوق الواقعية والواجبات في تعامل الإنسان مع الله ونفسه وغيره.</div></div><div class="keydef-item"><div class="kd-term">الصلاح</div><div class="kd-def">الالتزام بالقيم والمبادئ الأخلاقية إجمالًا بالعقل وتفصيلًا بالشرع الصحيح، ومراتبه بحسب الالتزام.</div></div><div class="keydef-item"><div class="kd-term">المشكلة السندية</div><div class="kd-def">احتمال عدم صحة صدور النص المنقول عن المصدر الذي نُسب إليه.</div></div><div class="keydef-item"><div class="kd-term">المشكلة الدلالية</div><div class="kd-def">غموض المعنى وخفاء المراد الحقيقي للمتكلم بما يمنع التيقن منه.</div></div><div class="keydef-item"><div class="kd-term">التواتر القطعي</div><div class="kd-def">طريق لإثبات الصدور يفيد اليقين.</div></div><div class="keydef-item"><div class="kd-term">منطقة الفراغ العقلي</div><div class="kd-def">التفاصيل الحقوقية التي لا يحيط العقل بها مستقلًا، لا المباحث الفيزيائية والرياضية.</div></div></div><h2 class="endh">جدول المراجعة</h2><div class="tbl-wrap"><table class="comparison"><caption>خلاصة المقارنات</caption><thead><tr><th scope="col">المسألة</th><th scope="col">المورد الأول</th><th scope="col">المورد الثاني</th></tr></thead><tbody><tr><th scope="row">المعرفة الأخلاقية</th><td>كليات يدركها العقل</td><td>تفاصيل يبينها التشريع</td></tr><tr><th scope="row">الصلاح</th><td>التزام ببعض الفضائل</td><td>تمام الحقوق والاستقامة</td></tr><tr><th scope="row">التجربة</th><td>اشتراك الحكم الفطري</td><td>عدم إثبات الكفاية التفصيلية</td></tr><tr><th scope="row">النقل</th><td>ثبوت الصدور</td><td>فهم المراد</td></tr><tr><th scope="row">الإصلاح</th><td>مراقبة وردع</td><td>اختيار لا جبر</td></tr><tr><th scope="row">الجريمة</th><td>الشعار المرفوع</td><td>الدافع الحقيقي</td></tr><tr><th scope="row">الاعتقاد</th><td>النفي</td><td>التصور الوجودي المقترن به</td></tr></tbody></table></div>
 <h2 class="endh">وسائل التذكّر</h2><ul class="memlist"><li>المعيار: المناسبة الواقعية؛ الكاشف: العقل الفطري البرهاني؛ منشأ القوة: المصمم الإلهي الذي أودعها في الإنسان.</li><li>اشتراك الكليات لا يساوي كفاية التفاصيل؛ واختلاف الانتماء لا يمنع إدراك الفضائل المشتركة.</li><li>ردع الرقيب، والإصلاح بالاختيار، والإقرار غير الامتثال، وتفاوت سلوك المؤمن وغيره؛ فلا يلزم من المخالفة بطلان الدين.</li><li>أثبت النسبة أولًا، وافهم المراد ثانيًا، ثم اختبر المعنى بالأحكام العقلية الضرورية والعقلائية الراسخة.</li><li>الجهل متعلق بمعرفة الفعل، والطمع بغاية الفاعل، وأمن العقاب بغياب الرادع.</li><li>النفي ليس مجموع الاعتقاد؛ تُبحث معه الغاية والرقيب والجزاء وإمكان الفرار من القانون، مع استثناء من يردعه ضميره.</li></ul><h2 class="endh">أسئلة امتحانية محتملة</h2><div class="examq"><div class="examq-cat">إجابة قصيرة</div><ul><li>ما معيار حسن الفعل وقبحه؟</li><li>ما محل الخلاف بين الاتجاه العلماني والحكماء في التشريع؟</li><li>اذكر مشكلتي الدليل النقلي.</li><li>عدد دواعي الشر الثلاثة.</li></ul><div class="examq-cat">إجابة مطوّلة</div><ul><li>ناقش استدلال دوكينز بتجربة هاوسر وسينجر، وبيّن حد ما تقيسه.</li><li>أعد بناء وجوه الرد الأربعة على اعتراض المراقبة والامتثال.</li><li>اشرح قاعدتي التعامل العقلي مع النص الديني ووجه الرد أو التأويل.</li><li>ناقش الاعتراضات الثلاثة حول العنف والإلحاد، مميزًا الشعار من الدافع.</li></ul><div class="examq-cat">مقارنة</div><ul><li>قارن بين العقل الفطري والتشريع في معرفة الأخلاق.</li><li>قابل معيار العرف والقوة بمعيار الالتزام الأخلاقي.</li><li>ميّز ثبوت أصل نزول الكتاب من ثبوت النص وفهم دلالته.</li></ul><div class="examq-cat">مفاهيم</div><ul><li>عرّف العقل الفطري البرهاني ومنطقة الفراغ العقلي.</li><li>ما المراد بالمشكلة السندية والدلالية؟</li><li>كيف يتميز الاطمئنان بالسند من مجرد وجود النص في كتاب؟</li></ul><div class="examq-cat">تطبيق</div><ul><li>إذا أجاب ملحد ومؤمن إجابة متماثلة عن إنقاذ طفل غريق، فما الذي يثبت وما الذي لا يثبت؟</li><li>إذا ثبت صدور نص وخالف ظاهره حكمًا عقليًا ضروريًا، فما منهج التعامل معه؟</li><li>إذا خالف شخص قانونًا يعتقد بمشروعيته، فما أثر ذلك على حجة ضرورة القانون؟</li><li>إذا استُعمل شعار المساواة أو الجهاد لتبرير جريمة، كيف تميز غاية الشعار من دافع الفاعل؟</li></ul></div></div>
 </section>
@@ -10764,12 +10790,11 @@ try {
 <div class="pd-kicker">Topic 3 · Sub-topic 3.8</div>
 <h1 class="ar" lang="ar">العلم والدين</h1>
 <div class="pd-en-title">Science &amp; Religion</div>
-<div class="pd-sub">Two dossiers ready; 3.8.1 forthcoming</div>
-<p class="pd-lede">Assigned readings on models of the relationship between science and religion, their mutual services, and the objection of conflict.</p>
+<div class="pd-sub">Two dossiers</div>
+<p class="pd-lede">The first dossier distinguishes models of conflict and cooperation between science and religion. Dossier 3.8.3 pairs Mostafa Azizi on their mutual services with Sultan al-Umayri’s reply to the claim that science and religion conflict.</p>
 <div class="pd-list">
-<div class="pd-list-item"><span class="n">3.8.1</span><span class="t"><span class="ar" lang="ar">الاقتباسات النورانية 1447هـ</span><small>Forthcoming</small></span></div>
-<div class="pd-list-item"><span class="n">3.8.2</span><span class="t"><span class="ar" lang="ar">النظريّات في نسبة العلم والدين</span><small>مصطفى عزيزي</small></span></div>
-<div class="pd-list-item"><span class="n">3.8.3<br> 3.8.4</span><span class="t"><span class="ar" lang="ar">الخدمات المتبادلة بين العلم والدين والردّ على دعوى التعارض</span><small>مصطفى عزيزي وسلطان بن عبد الرحمن العميري</small></span></div>
+<a class="pd-list-item" href="#ch3-8-2"><span class="n">3.8.2</span><span class="t"><span class="ar" lang="ar">النظريّات في نسبة العلم والدين</span><small lang="ar" dir="rtl">مصطفى عزيزي · معنى التعارض وشروطه وتاريخه</small></span></a>
+<a class="pd-list-item" href="#ch3-8-3"><span class="n">3.8.3</span><span class="t"><span class="ar" lang="ar">الخدمات المتبادلة بين العلم والدين والردّ على دعوى التعارض</span><small lang="ar" dir="rtl">مصطفى عزيزي وسلطان بن عبد الرحمن العميري · عزيزي في خدمات العلم والدين، والعميري في دعوى التعارض</small></span></a>
 </div>
 </div>
 
@@ -10923,13 +10948,13 @@ try {
 <div class="box memory"><div class="box-label"><span class="ico" aria-hidden="true">ذ</span><span class="box-heading"><span class="box-category">مفتاح الاستذكار</span> — <span class="box-title">حد المقرر</span></span></div><p>التعارض عرضًا ونقدًا وتطبيقًا؛ التمايز عرضًا وأول نقده؛ التداخل والتعاضد اسمان في افتتاح المبحث لا دراستان مستقلتان هنا.</p></div>
 <div class="golden-quote">«تشتمل التعاليم الإسلاميّة على كلّ الجوانب الفرديّة والاجتماعيّة»<cite>— مصطفى عزيزي، ص 68</cite></div>
 </div>
-<nav class="chapter-endnav" aria-label="التنقّل بين الدروس"><a href="#ch3-7-3" class="endnav-btn endnav-prev">→ الدرس السابق · <bdi>3.7.3</bdi></a><a href="#toc" class="endnav-btn endnav-toc">↑ المحتويات</a><a href="#ch3-8-3" class="endnav-btn endnav-next">الدرس التالي · <bdi>3.8.3–3.8.4</bdi> ←</a></nav>
+<nav class="chapter-endnav" aria-label="التنقّل بين الدروس"><a href="#ch3-7-3" class="endnav-btn endnav-prev">→ الدرس السابق · <bdi>3.7.3</bdi></a><a href="#toc" class="endnav-btn endnav-toc">↑ المحتويات</a><a href="#ch3-8-3" class="endnav-btn endnav-next">الدرس التالي · <bdi>3.8.3</bdi> ←</a></nav>
 <div class="end-block"><span class="ekick">مراجعة الدرس · <bdi>3.8.2</bdi></span><h2 class="endh">خلاصة الدرس</h2><p>تتعلق دعوى التعارض بتكاذب الأحكام عند تحقق الاشتراك في الموضوع والغاية والمنهج واللغة. وتكشف جذور النزاع الغربي وأدلة أنصاره خلل تعميمه؛ فالتكوين والتشريع صادران عن الله تعالى، والمطلوب في العلم والدين غير الموجود في المعرفة البشرية. وتختبر التطبيقات الثمانية صحة النقل ودلالة اللفظ والسياق ومنزلة الدليل وشروط التطبيق وحدود الرصد. والتمايز محاولة لتجنب التعارض باستقلال النطاقين، لكن حصر الدين في التجربة الفردية يغفل شمول تعاليمه الفرد والمجتمع. ويقف المقرر أثناء أول نقد للتّمايز.</p><h2 class="endh">ورقة المراجعة المختصرة</h2><div class="revision-sheet"><div class="rev-grid"><div class="rev-item"><b>التعارض</b><span>تكاذب في الكشف عن الواقع؛ المبادئ والمسائل واللغة والمنهج.</span></div><div class="rev-item"><b>الشروط</b><span>موضوع وغاية ومنهج، ثم لغة، ثم تنافي الحكمين.</span></div><div class="rev-item"><b>التاريخ</b><span>إدانة كوبرنيكوس، دفاع غاليليه، داروين، فرويد، الطبيعية التكاملية.</span></div><div class="rev-item"><b>الجذور</b><span>استئثار الكنيسة والتعاليم المنتقدة والمادية وتجاوز الاختصاص.</span></div><div class="rev-item"><b>الدليلان</b><span>التجربة والوحي؛ التغاير التام ينفي الاشتراك، ووحدة مصدر الكتابين.</span></div><div class="rev-item"><b>الملاحظات الست</b><span>المطلوب والموجود، الطولية، الإلهام، العلية، الاستقراء والبرهان، القرآن.</span></div><div class="rev-item"><b>١–٢</b><span>حركة الأرض: الرواية؛ القصاص: شرط التطبيق.</span></div><div class="rev-item"><b>٣–٤</b><span>الصلب والترائب: الدلالة؛ آدم: وجود الله وشرف الروح ودرجة النظرية.</span></div><div class="rev-item"><b>٥–٦</b><span>الجنين: المضغة قبل العظام؛ الزوجية: مطلق القرين.</span></div><div class="rev-item"><b>٧–٨</b><span>السماوات: القرائن والسكوت؛ الشهب: تفسير المحسوس لا نفي الغيب.</span></div><div class="rev-item"><b>التمايز</b><span>أربع مدارس وإله الفجوات؛ تمايز شامل أو جزئي.</span></div><div class="rev-item"><b>النقد الأول</b><span>رفض حصر الدين في العلاقة الفردية؛ المقرر ينتهي أثناءه.</span></div></div></div><h2 class="endh">التعريفات الأساسية</h2><div class="keydefs"><div class="keydef-item"><div class="kd-term">التعارض</div><div class="kd-def">تنافي حكمين على وجه التناقض أو التضاد بحيث يكذب أحدهما الآخر في الكشف عن الواقع.</div></div><div class="keydef-item"><div class="kd-term">الاشتراك الجزئي</div><div class="kd-def">التقاء موضوعي العلم والدين في بعض المسائل دون اتحادهما في جميع الأبواب.</div></div><div class="keydef-item"><div class="kd-term">العلم المطلوب</div><div class="kd-def">المعرفة المطابقة للواقع والكاشفة عن الحقيقة.</div></div><div class="keydef-item"><div class="kd-term">العلم الموجود</div><div class="kd-def">المعرفة المتحصلة للباحثين التي يمتزج فيها الحق والباطل.</div></div><div class="keydef-item"><div class="kd-term">الزوجية العامة</div><div class="kd-def">مقارنة شيء لشيء ووجود قرين أو مشابه، لا الانحصار في الذكر والأنثى.</div></div><div class="keydef-item"><div class="kd-term">التمايز</div><div class="kd-def">استقلال نطاق العلم ونطاق الدين، دون تدخل أحدهما في شأن الآخر.</div></div><div class="keydef-item"><div class="kd-term">إله الفجوات</div><div class="kd-def">اتجاه يجعل وظيفة الدين ملء الفراغ الذي يعجز العلم عن تفسير قضاياه.</div></div></div><h2 class="endh">جدول المراجعة</h2><div class="tbl-wrap"><table class="comparison"><caption>مراجعة التطبيقات الثمانية</caption><thead><tr><th scope="col">التطبيق</th><th scope="col">الدعوى المدعاة</th><th scope="col">مفتاح الجواب</th></tr></thead><tbody><tr><th scope="row">حركة الأرض</th><td>روايات السكون</td><td>ضعفها ومخالفتها القطعي</td></tr><tr><th scope="row">القصاص</th><td>عدم الردع</td><td>شرط التطبيق</td></tr><tr><th scope="row">الصلب والترائب</th><td>ظهر الرجل وصدر المرأة</td><td>تأويلهما في الرجل</td></tr><tr><th scope="row">آدم</th><td>الخلق المستقل والتطور</td><td>وجود الله وشرف الروح ودرجة النظرية</td></tr><tr><th scope="row">الجنين</th><td>العظام قبل اللحم</td><td>المضغة السابقة والكساء اللاحق</td></tr><tr><th scope="row">الزوجية</th><td>حصرها في الجنسين</td><td>مطلق القرين</td></tr><tr><th scope="row">السماوات</th><td>سبعة أفلاك</td><td>تسعة أفلاك وقرينة وسكوت</td></tr><tr><th scope="row">الشهب</th><td>نفي العلاقة غير المحسوسة</td><td>حد التفسير الفلكي</td></tr></tbody></table></div>
 <h2 class="endh">وسائل التذكّر</h2><ul class="memlist"><li>موضوع وغاية ومنهج؛ لغة؛ ثم تنافٍ في الحكم. احفظ أن الاشتراك وحده لا يساوي التناقض.</li><li>الفلك ثم التطور ثم التحليل النفسي؛ وموقفان متقابلان: معيارية قراءة الكنيسة ونفي الطبيعية التكاملية لما وراء المادة.</li><li>الجواب الداخلي: انتفاء الاشتراك؛ والجواب الإيجابي: وحدة مصدر التكوين والتشريع وغايتهما.</li><li>حرّر ثبوت النقل ودلالته، ودرجة النتيجة العلمية وحدودها؛ فالموجود في الجانبين لا يساوي المطلوب.</li><li>المضغة قبل العظام؛ والكساء بعدها. الزوج أعم من الذكر والأنثى. لا تحصر الدلالة في جزء أو معنى واحد.</li><li>الأرثوذكسية: جهات متعددة؛ الوجودية: موضوع ومنهج؛ الوضعية: منهج؛ التحليلية: لغة؛ الفجوات: موضوع.</li><li>التعارض عرضًا ونقدًا وتطبيقًا؛ التمايز عرضًا وأول نقده؛ التداخل والتعاضد اسمان في افتتاح المبحث لا دراستان مستقلتان هنا.</li></ul><h2 class="endh">أسئلة امتحانية محتملة</h2><div class="examq"><div class="examq-cat">إجابة قصيرة</div><ul><li>عدد المستويات الأربعة للتعارض والشروط الثلاثة لتحققه.</li><li>اذكر المراحل التاريخية لتطور النزاع الغربي.</li><li>ما الملاحظات الست في نقد التعارض؟</li><li>عدد التطبيقات الثمانية.</li></ul><div class="examq-cat">إجابة مطوّلة</div><ul><li>اشرح حجتي أنصار التعارض وناقش الثانية بشروط التعارض نفسها.</li><li>بيّن علاقة العلم المطلوب والموجود بالمعرفة الدينية ومناط نفي التعارض.</li><li>ناقش وجهي الجواب في حركة الأرض والقصاص.</li><li>بيّن أوجه الرد الثلاثة في قضية آدم ونظرية داروين.</li><li>اشرح مدارس التمايز الأربع ونظرية إله الفجوات وحدود النقد الأول.</li></ul><div class="examq-cat">مقارنة</div><ul><li>قارن المواقف في الموضوع والغاية والمنهج واللغة في حجة الأنصار.</li><li>قابل التمايز المنهجي بالتمايز اللغوي والموضوعي.</li><li>ميز بين سكوت العلم ونفيه في السماوات والشهب.</li></ul><div class="examq-cat">مفاهيم</div><ul><li>عرّف التعارض والاشتراك الجزئي.</li><li>ما الفرق بين العلم المطلوب والعلم الموجود؟</li><li>عرّف التمايز وإله الفجوات.</li></ul><div class="examq-cat">تطبيق</div><ul><li>إذا استُدل بحكم ديني من رواية ضعيفة مخالفة للقطعي، فما موضع المراجعة؟</li><li>إذا قُصر لفظ الزوج على الذكر والأنثى، فأين يقع الخلل في الجواب اللغوي؟</li><li>إذا فسرت تجربة ظاهرة مادية وسكتت عن علاقة غيبية، فهل أثبتت نفيها؟</li><li>إذا اشترك العلم والدين في موضوع ولم يتنازع الحكمان، فهل تحقق التعارض؟</li></ul></div></div>
 </section>
 
 <section class="chapter rtl" id="ch3-8-3" lang="ar" style="--hue:348;">
-<div class="chapter-frontmatter"><div class="chapter-banner"><div class="chapter-tabnum"><span dir="ltr">DOSSIER 3.8.3–3.8.4</span></div><div class="chapter-stamp"><span>العلم والدين</span></div><div class="chapter-banner-inner"><div class="chapter-kicker">العلم والدين<span class="dot"></span>مصطفى عزيزي وسلطان بن عبد الرحمن العميري<a class="toc-back" href="#toc">↑ المحتويات</a></div><h1 class="chapter-title">الخدمات المتبادلة بين العلم والدين والردّ على دعوى التعارض</h1><div class="chapter-source"><strong>مصطفى عزيزي <bdi lang="en" dir="ltr" style="white-space:nowrap" data-person-name="PN-298">(Mostafa&nbsp;Azizi)</bdi></strong>، العلم والدين، افتتاح المبحث غير المرقّم وص 86–96.<br><strong>سلطان بن عبد الرحمن العميري <bdi lang="en" dir="ltr" style="white-space:nowrap" data-person-name="PN-389">(Sultan&nbsp;al-Umayri)</bdi></strong>، ظاهرة نقد الدين في الفكر الغربي الحديث، الاعتراض الثالث، ص 460–464.</div></div></div><div class="chapter-map-pad"><div class="in-this-chapter"><h3>مسار القراءة</h3><ol><li><strong>الاتجاهات الثلاثة:</strong> رد العلم باسم الدين ورد الدين باسم العلم والتعاضد</li><li><strong>الكشف والنظم:</strong> إظهار الإعجاز العلمي وتكوين الصغرى وضم الكبرى الكلية</li><li><strong>الحِكَم والقيم:</strong> كشف بعض مصالح المناسك وترسيخ القيم بتراكم العلوم والتجارب</li><li><strong>الدوافع والإشارات:</strong> التفكر في الخلق وتطور العلوم وفتح آفاق معرفية جديدة</li><li><strong>الأخلاق والغايات:</strong> موازين استعمال العلم والجواب عن الأسئلة الوجودية والحقوقية</li><li><strong>الرؤية التوحيدية:</strong> قابلية الطبيعة للفهم والنظرية الشاملة ومعرفة حقيقة الإنسان</li><li><strong>القبليّات المعرفية:</strong> وجود العالم ومعرفته والوثوق بالمعطيات والرياضيات واطراد القوانين</li><li><strong>دعوى التعارض:</strong> الصدام الكنسي وتفسير الظواهر والتعميم على الأديان والإسلام</li><li><strong>الخلط والتوسع:</strong> فساد تعميم الحكم على الأديان ونفي التلازم مع إنكار الخالق</li><li><strong>الفهم والظنون:</strong> دقة فهم المخالف وتمييز الحقيقة العلمية من ظنية دلالتها</li><li><strong>نطاق التطبيق والتكوير:</strong> اختصاص الأمثلة بالإسلام ووجه رد اعتراض مد الأرض وفرشها</li></ol></div></div></div>
+<div class="chapter-frontmatter"><div class="chapter-banner"><div class="chapter-tabnum"><span dir="ltr">DOSSIER 3.8.3</span></div><div class="chapter-stamp"><span>العلم والدين</span></div><div class="chapter-banner-inner"><div class="chapter-kicker">العلم والدين<span class="dot"></span>مصطفى عزيزي وسلطان بن عبد الرحمن العميري<a class="toc-back" href="#toc">↑ المحتويات</a></div><h1 class="chapter-title">الخدمات المتبادلة بين العلم والدين والردّ على دعوى التعارض</h1><div class="chapter-source"><strong>مصطفى عزيزي <bdi lang="en" dir="ltr" style="white-space:nowrap" data-person-name="PN-298">(Mostafa&nbsp;Azizi)</bdi></strong>، العلم والدين، افتتاح المبحث غير المرقّم وص 86–96.<br><strong>سلطان بن عبد الرحمن العميري <bdi lang="en" dir="ltr" style="white-space:nowrap" data-person-name="PN-389">(Sultan&nbsp;al-Umayri)</bdi></strong>، ظاهرة نقد الدين في الفكر الغربي الحديث، الاعتراض الثالث، ص 460–464.</div></div></div><div class="chapter-map-pad"><div class="in-this-chapter"><h3>مسار القراءة</h3><ol><li><strong>الاتجاهات الثلاثة:</strong> رد العلم باسم الدين ورد الدين باسم العلم والتعاضد</li><li><strong>الكشف والنظم:</strong> إظهار الإعجاز العلمي وتكوين الصغرى وضم الكبرى الكلية</li><li><strong>الحِكَم والقيم:</strong> كشف بعض مصالح المناسك وترسيخ القيم بتراكم العلوم والتجارب</li><li><strong>الدوافع والإشارات:</strong> التفكر في الخلق وتطور العلوم وفتح آفاق معرفية جديدة</li><li><strong>الأخلاق والغايات:</strong> موازين استعمال العلم والجواب عن الأسئلة الوجودية والحقوقية</li><li><strong>الرؤية التوحيدية:</strong> قابلية الطبيعة للفهم والنظرية الشاملة ومعرفة حقيقة الإنسان</li><li><strong>القبليّات المعرفية:</strong> وجود العالم ومعرفته والوثوق بالمعطيات والرياضيات واطراد القوانين</li><li><strong>دعوى التعارض:</strong> الصدام الكنسي وتفسير الظواهر والتعميم على الأديان والإسلام</li><li><strong>الخلط والتوسع:</strong> فساد تعميم الحكم على الأديان ونفي التلازم مع إنكار الخالق</li><li><strong>الفهم والظنون:</strong> دقة فهم المخالف وتمييز الحقيقة العلمية من ظنية دلالتها</li><li><strong>نطاق التطبيق والتكوير:</strong> اختصاص الأمثلة بالإسلام ووجه رد اعتراض مد الأرض وفرشها</li></ol></div></div></div>
 <div class="chapter-body">
 <div class="box concept"><div class="box-label"><span class="ico" aria-hidden="true">م</span><span class="box-heading"><span class="box-category">الفكرة الجامعة المركزية</span> — <span class="box-title">التعاضد بين العلم والدين وضوابط دعوى التعارض</span></span></div><p>تتحقق صلة العلم والدين بالتعاضد المتبادل&nbsp;<bdi lang="en" dir="ltr" style="white-space:nowrap">(mutual&nbsp;support)</bdi>: فكشف أسرار الطبيعة يمدّ الاستدلال على الله بمقدمته الجزئية، ويكشف بعض حِكَم التعبّد&nbsp;<bdi lang="en" dir="ltr" style="white-space:nowrap">(devotional&nbsp;prescriptions)</bdi>، والدين يحفّز البحث ويوجّه استعماله ويمدّه بالرؤية الكونية والقبليّات المعرفية. وأما دعوى التعارض الكلية فتفتقر إلى ضبط نطاق الحكم، وصحة فهم الشاهد الشرعي، وتحقيق مرتبة القضية العلمية ودلالتها. فلا يلزم من بطلان بعض المقولات الدينية بطلان سائر الأديان أو نفي وجود الله.</p></div>
 <h2 class="sec"><span class="secnum">§1</span>عزيزي: الاتجاهات الثلاثة في علاقة العلم والدين</h2>
@@ -11059,8 +11084,8 @@ try {
 <div class="golden-quote">«مأخوذ من كور العمامة، وهو إدارتها»<cite>— ابن حزم، في النقل الوارد ص 464</cite></div>
 <div class="box highyield"><div class="box-label"><span class="ico" aria-hidden="true">★</span><span class="box-heading"><span class="box-category">نقطة محورية</span> — <span class="box-title">حد النقض وحد المقرر</span></span></div><p>صحة دين واحد تنقض دعوى كلية في جميع الأديان. ويقتصر التطبيق المتاح على بدء مثال كروية الأرض، لا سائر الأمثلة الفلكية.</p></div>
 </div>
-<nav class="chapter-endnav" aria-label="التنقّل بين الدروس"><a href="#ch3-8-2" class="endnav-btn endnav-prev">→ الدرس السابق · <bdi>3.8.2</bdi></a><a href="#toc" class="endnav-btn endnav-toc">↑ المحتويات</a></nav>
-<div class="end-block"><span class="ekick">مراجعة الدرس · <bdi>3.8.3–3.8.4</bdi></span><h2 class="endh">خلاصة الدرس</h2><p>يتأسس التعاضد على أربع خدمات للعلم للدين: كشف الإعجاز، وصغرى برهان النظم، وبعض حِكَم المناسك، وترسيخ القيم؛ وست خدمات للدين للعلم: دوافع التفكر، والإخبار السابق، والموازين الأخلاقية، والأجوبة المبدئية، والرؤية التوحيدية، والقبليّات. ويقوم الجواب عن دعوى تعارض الدين والعلم على ضبط نطاق النماذج والتلازم والفهم ومرتبة القضية العلمية ومدلولها. ويختص الجواب التفصيلي بالإسلام وبالأمثلة الفلكية، ويبدأ بكروية الأرض والتكوير، وينقطع المقرر أثناءه.</p><h2 class="endh">ورقة المراجعة المختصرة</h2><div class="revision-sheet"><div class="rev-grid"><div class="rev-item"><b>الاتجاهات</b><span>رفض العلم باسم الدين؛ رفض الدين باسم العلم؛ التعاضد.</span></div><div class="rev-item"><b>خدمة العلم</b><span>كشف الإعجاز، صغرى النظم، بعض حِكَم التعبديات، ترسيخ القيم.</span></div><div class="rev-item"><b>برهان النظم</b><span>العالم ذو نظم دقيق؛ وكل نظم دقيق له ناظم حكيم قادر عليم.</span></div><div class="rev-item"><b>الدوافع والإشارات</b><span>التفكر والترجمة والابتكار؛ الإخبار السابق عن ست حقائق طبيعية.</span></div><div class="rev-item"><b>القيم والغايات</b><span>ضبط استعمال العلم والجواب عن الأسئلة المبدئية السبعة.</span></div><div class="rev-item"><b>الرؤية</b><span>قابلية الطبيعة للفهم، طلب نظرية شاملة، هوية الإنسان الروحية والبدنية.</span></div><div class="rev-item"><b>القبليّات</b><span>العالم ومعرفته والمعطيات والرياضيات والقوانين؛ منشؤها الدين التوحيدي والفلسفات العقلية.</span></div><div class="rev-item"><b>دعوى التعارض</b><span>الصدام الكنسي، التفسيرات الطبيعية، التعميم على الأديان والإسلام.</span></div><div class="rev-item"><b>الخلط والتوسع</b><span>لا تعميم للخاص؛ ولا تلازم بين بطلان الأديان ونفي الله.</span></div><div class="rev-item"><b>الفهم والظنون</b><span>فهم الشاهد؛ ثبوت القضية ومدلولها المعرفي والديني.</span></div><div class="rev-item"><b>التفصيل</b><span>اختصاص الإسلام والفلك؛ مد وفرش في الاعتراض وتكوير في الجواب؛ حد المقرر.</span></div></div></div><h2 class="endh">التعريفات الأساسية</h2><div class="keydefs">
+<nav class="chapter-endnav" aria-label="التنقّل بين الدروس"><a href="#ch3-8-2" class="endnav-btn endnav-prev">→ الدرس السابق · <bdi>3.8.2</bdi></a><a href="#toc" class="endnav-btn endnav-toc">↑ المحتويات</a><a class="endnav-btn endnav-next" href="#colophon">ختام الكتاب ←</a></nav>
+<div class="end-block"><span class="ekick">مراجعة الدرس · <bdi>3.8.3</bdi></span><h2 class="endh">خلاصة الدرس</h2><p>يتأسس التعاضد على أربع خدمات للعلم للدين: كشف الإعجاز، وصغرى برهان النظم، وبعض حِكَم المناسك، وترسيخ القيم؛ وست خدمات للدين للعلم: دوافع التفكر، والإخبار السابق، والموازين الأخلاقية، والأجوبة المبدئية، والرؤية التوحيدية، والقبليّات. ويقوم الجواب عن دعوى تعارض الدين والعلم على ضبط نطاق النماذج والتلازم والفهم ومرتبة القضية العلمية ومدلولها. ويختص الجواب التفصيلي بالإسلام وبالأمثلة الفلكية، ويبدأ بكروية الأرض والتكوير، وينقطع المقرر أثناءه.</p><h2 class="endh">ورقة المراجعة المختصرة</h2><div class="revision-sheet"><div class="rev-grid"><div class="rev-item"><b>الاتجاهات</b><span>رفض العلم باسم الدين؛ رفض الدين باسم العلم؛ التعاضد.</span></div><div class="rev-item"><b>خدمة العلم</b><span>كشف الإعجاز، صغرى النظم، بعض حِكَم التعبديات، ترسيخ القيم.</span></div><div class="rev-item"><b>برهان النظم</b><span>العالم ذو نظم دقيق؛ وكل نظم دقيق له ناظم حكيم قادر عليم.</span></div><div class="rev-item"><b>الدوافع والإشارات</b><span>التفكر والترجمة والابتكار؛ الإخبار السابق عن ست حقائق طبيعية.</span></div><div class="rev-item"><b>القيم والغايات</b><span>ضبط استعمال العلم والجواب عن الأسئلة المبدئية السبعة.</span></div><div class="rev-item"><b>الرؤية</b><span>قابلية الطبيعة للفهم، طلب نظرية شاملة، هوية الإنسان الروحية والبدنية.</span></div><div class="rev-item"><b>القبليّات</b><span>العالم ومعرفته والمعطيات والرياضيات والقوانين؛ منشؤها الدين التوحيدي والفلسفات العقلية.</span></div><div class="rev-item"><b>دعوى التعارض</b><span>الصدام الكنسي، التفسيرات الطبيعية، التعميم على الأديان والإسلام.</span></div><div class="rev-item"><b>الخلط والتوسع</b><span>لا تعميم للخاص؛ ولا تلازم بين بطلان الأديان ونفي الله.</span></div><div class="rev-item"><b>الفهم والظنون</b><span>فهم الشاهد؛ ثبوت القضية ومدلولها المعرفي والديني.</span></div><div class="rev-item"><b>التفصيل</b><span>اختصاص الإسلام والفلك؛ مد وفرش في الاعتراض وتكوير في الجواب؛ حد المقرر.</span></div></div></div><h2 class="endh">التعريفات الأساسية</h2><div class="keydefs">
 <div class="keydef-item"><div class="kd-term">التعاضد</div><div class="kd-def">انتفاع العلم والدين كل منهما بخدمات الآخر من غير تنافٍ بينهما.</div></div>
 <div class="keydef-item"><div class="kd-term">الصغرى في برهان النظم</div><div class="kd-def">المقدمة المثبتة لاتصاف العالم بنظم ونظام دقيق.</div></div>
 <div class="keydef-item"><div class="kd-term">الكبرى الكلية</div><div class="kd-def">الحكم بأن كل ما يسوده نظم دقيق فله ناظم حكيم قادر عليم.</div></div>
@@ -11083,11 +11108,10 @@ try {
 
 <!-- COLOPHON / CLOSING                                            -->
 <!-- ============================================================ -->
-<div class="page colophon">
+<div class="page colophon" id="colophon">
   <div class="cseal">Φ</div>
   <h3>End of Dossier</h3>
-  <p>Sixty-two dossiers across eleven started sub-topics, one continuous argument: philosophy spent the twentieth century tightening its tools of meaning, political philosophy has spent centuries asking who gets to wield power, metaphysics has spent millennia asking what is actually there beneath it all, and the philosophy of religion asks whether any of it can be reasoned about at the highest stakes. The new design-and-evolution chapters examine how those questions intersect with biology and the inference of purpose. Revise in cycles — banners first, then full text, then amber/purple/gold only — and this book will hold up under exam pressure.</p>
-  <p style="margin-top:28px; font-family:var(--font-sans); font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint);">Compiled &amp; Redesigned Study Edition · For Examination Revision Only</p>
+  <p>This study edition brings together 62 dossiers across eleven sub-topics in philosophy and religious study. To review a reading, return to its opening questions, trace the author’s argument through the section headings, and use the revision sheet and examination questions to test recall. The contents identify each reading by its curriculum number.</p>
 </div>
 
 
