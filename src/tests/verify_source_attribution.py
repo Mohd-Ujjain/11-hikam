@@ -48,7 +48,7 @@ assert '<em>An Introduction to Political Philosophy</em>' in bird
 bird_toc = re.search(r'<a class="toc-item" href="#ch2-1-1">([\s\S]*?)</a>', MAIN)
 assert bird_toc
 assert '<span class="tt">Introduction</span>' in bird_toc.group(1)
-assert '<span class="ts">Colin Bird · Cambridge</span>' in bird_toc.group(1)
+assert '<span class="ts">Colin Bird</span>' in bird_toc.group(1)
 
 # Bird chapter 2: verify the original source title and credit independently
 # from the previous Introduction, preserving both contents entries.
@@ -62,7 +62,7 @@ assert '<em>An Introduction to Political Philosophy</em>' in common
 common_toc = re.search(r'<a class="toc-item" href="#ch2-1-2">([\s\S]*?)</a>', MAIN)
 assert common_toc
 assert '<span class="tt">The Common Good</span>' in common_toc.group(1)
-assert '<span class="ts">Colin Bird · Cambridge</span>' in common_toc.group(1)
+assert '<span class="ts">Colin Bird</span>' in common_toc.group(1)
 
 # 2.1.3 belongs to the second edition (2019): it is chapter 11, not
 # chapter 10 as in the distinct 2006 first edition.
@@ -76,7 +76,7 @@ assert '<em>An Introduction to Political Philosophy</em>' in war
 war_toc = re.search(r'<a class="toc-item" href="#ch2-1-3">([\s\S]*?)</a>', MAIN)
 assert war_toc
 assert '<span class="tt">War</span>' in war_toc.group(1)
-assert '<span class="ts">Colin Bird · Cambridge</span>' in war_toc.group(1)
+assert '<span class="ts">Colin Bird</span>' in war_toc.group(1)
 
 # Wolff 2.1.4 combines the Oxford Introduction and opening Who Should Rule?
 wolff_start = bird_html.index('<section class="chapter" id="ch2-1-4"')
@@ -90,7 +90,7 @@ assert 'Oxford University Press' in wolff and '2006' in wolff
 wolff_toc = re.search(r'<a class="toc-item" href="#ch2-1-4">([\s\S]*?)</a>', MAIN)
 assert wolff_toc
 assert '<span class="tt">Introduction &amp; Who Should Rule?</span>' in wolff_toc.group(1)
-assert '<span class="ts">Jonathan Wolff · Oxford</span>' in wolff_toc.group(1)
+assert '<span class="ts">Jonathan Wolff</span>' in wolff_toc.group(1)
 # Wolff 2.1.5: the distinct Oxford chapter is his own original work.
 liberty_start = bird_html.index('<section class="chapter" id="ch2-1-5"')
 liberty_end = bird_html.index('<nav class="chapter-endnav"', liberty_start)
@@ -104,5 +104,5 @@ assert 'Oxford University Press' in liberty and '2006' in liberty
 liberty_toc = re.search(r'<a class="toc-item" href="#ch2-1-5">([\s\S]*?)</a>', MAIN)
 assert liberty_toc
 assert '<span class="tt">The Place of Liberty</span>' in liberty_toc.group(1)
-assert '<span class="ts">Jonathan Wolff · Oxford</span>' in liberty_toc.group(1)
+assert '<span class="ts">Jonathan Wolff</span>' in liberty_toc.group(1)
 print(f"Verified {len(READINGS)+5} primary-source titles and author credits in chapter frontmatter and TOC")

@@ -106,7 +106,7 @@ def run():
         for rendered in [INDEX, SUB]:
             assert rendered.count(f'id="{id_}"') == 1, (id_, "missing or duplicate published chapter")
             assert f'<a class="toc-item" href="#{id_}">' in rendered, (id_, "missing TOC entry")
-        assert f'<a class="endnav-btn" href="#ch3-4-{n-1}">' in chunk, (id_, "missing previous")
+        assert f'<a class="endnav-btn endnav-prev" href="#ch3-4-{n-1}">' in chunk, (id_, "missing previous")
         if n < 9:
             assert f'href="#ch3-4-{n+1}"' in chunk, (id_, "missing next")
     print("PASS: five substantive, six-part, print-registered 3.4 dossiers; sibling print DOM and linked revisions verified.")
